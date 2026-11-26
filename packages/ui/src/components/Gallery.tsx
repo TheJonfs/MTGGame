@@ -6,6 +6,7 @@ import { loadOracle, loadPool, type OracleEntry } from "../engine-bridge";
 import { CardFrame } from "./CardFrame";
 import { readUnlocked } from "../seen";
 import { devMenuEnabled } from "../dev";
+import { parseRegistry, batchOrder, type RegistryRow } from "./registry-batches";
 
 /**
  * Card gallery (ADR-046, S7 brief Part 2): every pool card in our frame,
@@ -14,36 +15,6 @@ import { devMenuEnabled } from "../dev";
  * strip. The pool registry is the source of truth for membership and
  * session batches (served by the dev endpoint /__registry).
  */
-
-interface RegistryRow {
-  batch: string; // "S1".."S5"
-  status: string; // planned | implemented | tested | cut
-}
-
-/** Parse the "## Session N ..." tables out of pool-registry.md. */
-function parseRegistry(md: string): Map<string, RegistryRow> {
-  const rows = new Map<string, RegistryRow>();
-  let batch: string | null = null;
-  for (const line of md.split("\n")) {
-    const h = line.match(/^## Session (\d+)/);
-    if (h) {
-      batch = `S${h[1]}`;
-      continue;
-    }
-    if (line.startsWith("## ")) {
-      batch = null; // ceiling anchors / decklists / test-only / printings sections
-      continue;
-    }
-    if (!batch || !line.startsWith("|")) continue;
-    const cells = line.split("|").map((c) => c.trim());
-    // | cardId | name | status | vocabulary | notes | -> ["", cardId, name, status, ...]
-    const cardId = cells[1];
-    const status = cells[3];
-    if (!cardId || cardId === "cardId" || /^-+$/.test(cardId)) continue;
-    rows.set(cardId, { batch, status: status ?? "" });
-  }
-  return rows;
-}
 
 const COLOR_FILTERS = ["all", "W", "U", "B", "R", "G", "multicolor", "colorless", "land"] as const;
 const TYPE_FILTERS = ["all", "Creature", "Instant", "Sorcery", "Enchantment", "Artifact", "Land", "Token"] as const;
@@ -266,7 +237,7 @@ export function Gallery() {
     return list.sort((a, b) => a.def.name.localeCompare(b.def.name));
   }, [pool, registry, decks]);
 
-  const batches = useMemo(() => [...new Set(cards.map((c) => c.batch))].sort(), [cards]);
+  const batches = useMemo(() => [...new Set(cards.map((c) => c.batch))].sort((a, b) => batchOrder(a) - batchOrder(b) || a.localeCompare(b)), [cards]);
 
   const shown = cards.filter((c) => {
     if (color !== "all" && colorBucket(c.def) !== color) return false;
