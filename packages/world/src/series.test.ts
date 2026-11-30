@@ -67,4 +67,22 @@ describe("MatchSeries — best-of-three over single games (S47 Part 4)", () => {
     expect(breaks.length).toBeGreaterThanOrEqual(1);
     expect(breaks[0]).toBe(1);
   }, 120_000);
+
+  it("a DECIDED series (the bracket — MTR 2.1, 2.4; Chris, 2026-11-30): draw, win, loss is not over — a fourth game is played, on the same seeds as a Swiss series' first three; the cap ends two lists that can only draw", () => {
+    const swiss = new MatchSeries({ seed: 9, firstChooser: 0 }), m = new MatchSeries({ seed: 9, firstChooser: 0, decided: true });
+    for (const w of [null, 0, 1] as const) {
+      const a = swiss.nextGame(), b = m.nextGame();
+      expect(b.seed).toBe(a.seed); // the first three games are what they always were
+      swiss.record(a, { winner: w, reason: w === null ? "DRAW" : "LIFE", turns: 10 }); m.record(b, { winner: w, reason: w === null ? "DRAW" : "LIFE", turns: 10 });
+    }
+    expect(swiss.done).toBe(true); expect(swiss.winner).toBe("draw"); // the Swiss: a drawn match, a point each
+    expect(m.done).toBe(false); expect(m.winner).toBeNull();
+    const resumed = new MatchSeries({ seed: 9, firstChooser: 0, decided: true, games: m.state().games });
+    const g4 = resumed.nextGame(); expect(g4.index).toBe(3); expect(g4.chooser).toBe(0); // game three's loser chooses
+    resumed.record(g4, { winner: 0, reason: "LIFE", turns: 12 });
+    expect(resumed.done).toBe(true); expect(resumed.winner).toBe(0); expect(resumed.wins).toEqual([2, 1]);
+    const stuck = new MatchSeries({ seed: 9, decided: true });
+    while (!stuck.done) stuck.record(stuck.nextGame(), { winner: null, reason: "DRAW", turns: 120 });
+    expect(stuck.games.length).toBe(stuck.maxGames); expect(stuck.maxGames).toBe(9); expect(stuck.winner).toBe("draw");
+  });
 });

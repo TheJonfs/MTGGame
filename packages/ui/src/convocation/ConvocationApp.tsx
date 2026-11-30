@@ -348,6 +348,13 @@ function Bracket({ c }: { c: ConvocationController }) {
       <h2 style={{ fontFamily: "var(--serif)", margin: "0 0 4px" }}>The Umbel — {over ? "decided" : BRACKET_ROUND_NAMES[round]}</h2>
       {c.isStaged() && round === 0 && !b.rounds[0]!.some((m) => m.series) && <p style={{ margin: "0 0 6px", fontFamily: "var(--serif)", fontSize: 16 }}>Eight remain. The Umbel opens in {c.formatName().replace(/^The /, "the ")}.</p>}
       <p style={{ margin: "0 0 12px", fontSize: 13 }}>{over ? (b.rounds[b.rounds.length - 1]![0]!.winner === 0 ? "The Umbel is yours." : `${e.field[b.rounds[b.rounds.length - 1]![0]!.winner!]!.name} takes the Umbel.`) : inEight ? (opp !== null ? `You are seeded ${ORDINAL[seedOf(0)]}. You meet ${e.field[opp]!.name}.` : "You are out of the eight's running; the bracket plays on.") : "You finished outside the eight. The final table plays without you."}</p>
+      {/* Post-S73a (Chris): the matchup as the Swiss shows it — the opponent's face, colours and record */}
+      {!over && opp !== null && (() => { const them = e.field[opp]!, rec = c.standings().find((r) => r.seat === opp); return (
+        <div style={{ display: "flex", gap: 12, alignItems: "center", marginBottom: 12 }}>
+          <Face slug={them.face} size={72} name={them.name} />
+          <div><b>{them.name}</b><div style={{ fontSize: 13 }}><Pips colors={them.colors} />{rec ? ` · ${rec.wins}–${rec.losses}${rec.draws ? `–${rec.draws}` : ""} in the rounds` : ""}</div></div>
+        </div>
+      ); })()}
       <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 14, clear: "both" }}>
         {[0, 1, 2].map((r) => (
           <div key={r}>
@@ -356,7 +363,7 @@ function Bracket({ c }: { c: ConvocationController }) {
               <div key={i} style={{ border: "1.5px solid var(--ink)", borderRadius: 6, padding: "6px 8px", margin: "6px 0", fontSize: 12.5, background: m.a === 0 || m.b === 0 ? "rgba(160,120,40,0.12)" : "transparent" }}>
                 {[m.a, m.b].map((s, k) => (
                   <div key={s} style={{ display: "flex", justifyContent: "space-between", fontWeight: m.winner === s ? 700 : 400, opacity: m.winner !== undefined && m.winner !== s ? 0.55 : 1 }}>
-                    <span>{name(s)}</span><span>{m.series ? m.series.wins[k] : ""}</span>
+                    <span>{name(s)} <Pips colors={e.field[s]!.colors} /></span><span>{m.series ? m.series.wins[k] : ""}</span>
                   </div>
                 ))}
               </div>

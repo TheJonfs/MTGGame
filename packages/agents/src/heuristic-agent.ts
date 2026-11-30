@@ -608,6 +608,7 @@ export class HeuristicAgent implements Agent {
    * Mana model: untapped lands + untapped rested creature producers + the floating pool vs. nonland
    * cards' mana values (colour-blind — v1). Returns null for non-burst actions. */
   private sinkMemo = new WeakMap<GameView, boolean>();
+  private sinkCost = new WeakMap<GameView, { cost: string; except?: string }>(); // book 185: the ability the sink found, for the tap's colour
   private burstAsking = 0;
   manaBurst(view: GameView, action: Action): { enables: boolean } | null {
     const me = view.you;
@@ -670,6 +671,10 @@ export class HeuristicAgent implements Agent {
       const theirEnd = view.activePlayer !== me && view.step === "END" && view.stack.length === 0;
       const payoff = tapBurst.gives > 0 && view.battlefield.some((o) => o.controller === me && (this.def(o.cardId)?.abilities ?? []).some((a) => a.kind === "triggered" && a.event === "LIFE_GAINED" && a.condition?.controller === "opponent"));
       if (theirEnd && payoff && !this.profile.off?.includes("tapburst")) { const col = (action as { color?: string }).color; return { enables: col === undefined || col === "G" }; } // one colour's action, not five alike
+      // Book 187 (`taptrick` — Chris's Mono-Black Midrange run: a Rage Cobra blocked by a 2/2, a Manaba untapped beside
+      // it, and the trade taken): the same pair in COMBAT — once blocks are declared, on an empty stack, the taps we
+      // have ready put counters enough on a creature of ours in a one-on-one fight to change who dies.
+      if (tapBurst.gives > 0 && this.counterTrickTarget(view, tapBurst.ready.length * tapBurst.gives) !== null) { const col = (action as { color?: string }).color; return { enables: col === undefined || col === "G" }; }
     }
     const pool = Object.values(view.manaPool).reduce((a, b) => a + b, 0);
     const producers = view.battlefield.filter((o) => {
@@ -686,6 +691,7 @@ export class HeuristicAgent implements Agent {
     // castable in THIS step — a sorcery-speed card only in our main phase on an empty stack.
     const sorceryWindow = view.activePlayer === me && (view.step === "MAIN1" || view.step === "MAIN2") && view.stack.length === 0;
     const tapRules = !!tapBurst && !this.profile.off?.includes("tapburst");
+    const colourRules = tapRules && !this.profile.off?.includes("burstcast"); // book 185
     let found = false;
     // Book 120 (Chris: "I have noticed the AI occasionally crack a Black Lotus and then not use the mana"): the card a
     // burst enables must be one the pilot would in fact cast — asked of its own scorer — for the Lotus and the
@@ -732,11 +738,13 @@ export class HeuristicAgent implements Agent {
           if (found || ab.kind !== "activated" || !ab.cost.mana || ab.effects.some((e) => e.type === "addMana") || ab.cost.tapCreature || ab.cost.sacrifice || (ab.cost.tap && (o.tapped || !this.canActNow(o)))) return;
           if ((ab.timing === "sorcery" || ab.equip) && !sorceryWindow) return;
           const cost = manaValue(parseManaCost(ab.cost.mana));
-          if (!(cost > available && cost <= available + produced) || exposes(cost - available)) return;
+          const except = ab.cost.tap ? o.id : undefined;
+          if (colourRules) { if (this.tapBurstPays(view, ab.cost.mana, 0, except) || !this.tapBurstPays(view, ab.cost.mana, produced, except) || exposes(Math.max(1, cost - available))) return; } // book 185: in its colours
+          else if (!(cost > available && cost <= available + produced) || exposes(cost - available)) return;
           const spec = (ab.targets ?? [])[0] as { predicate?: string } | undefined;
           if ((ab.targets ?? []).length > 1) return;
           const pick = spec ? view.battlefield.filter((b) => b.power !== null && (spec.predicate === "creatureYouControl" ? b.controller === me : spec.predicate === "creatureYouDontControl" ? b.controller !== me : spec.predicate === "creature")).map((b) => [{ kind: "object" as const, id: b.id }]) : [[]];
-          for (const targets of pick) if (this.scorePriorityAction(view, { type: "activateAbility", objectId: o.id, abilityIndex, targets }) > pass + 0.25) { found = true; return; }
+          for (const targets of pick) if (this.scorePriorityAction(view, { type: "activateAbility", objectId: o.id, abilityIndex, targets }) > pass + 0.25) { found = true; this.sinkCost.set(view, { cost: ab.cost.mana, ...(except ? { except } : {}) }); return; }
         });
         if (found) return true;
       }
@@ -744,7 +752,7 @@ export class HeuristicAgent implements Agent {
         })(); } finally { this.burstAsking -= 1; }
         this.sinkMemo.set(view, sink);
       }
-      if (sink) return { enables: true };
+      if (sink) { const sc = colourRules ? this.sinkCost.get(view) : undefined, col = (action as { color?: string }).color; return { enables: !sc || !col || this.tapBurstPays(view, sc.cost, produced - 1, sc.except, col) }; }
     }
     // Book 157 (the Mountain ritual): a spell burst also pays into an X spell already castable — a Blaze is never "out
     // of reach" at its mana value, so the test above could not see it — when the spell at the X the burst reaches
@@ -770,7 +778,8 @@ export class HeuristicAgent implements Agent {
       const d = this.def(c.cardId);
       if (!d || d.types.includes("Land")) return false;
       const mv = manaValue(parseManaCost(d.manaCost));
-      if (!(mv > available && mv <= available + produced)) return false;
+      if (colourRules && !/\{X\}/.test(d.manaCost)) { const col = (action as { color?: string }).color; if (this.tapBurstPays(view, d.manaCost, 0) || !this.tapBurstPays(view, d.manaCost, produced) || (col !== undefined && !this.tapBurstPays(view, d.manaCost, produced - 1, undefined, col))) return false; }
+      else if (!(mv > available && mv <= available + produced)) return false;
       if (!sorceryWindow && !d.types.includes("Instant") && !(d.keywords ?? []).includes("flash")) return false;
       if (this.targetsAbsent(view, d)) return false; // a Terror with nothing to kill enables nothing
       // An untargeted, unmoded, X-less card is its own cast action — ask our own scorer whether we would cast
@@ -780,7 +789,12 @@ export class HeuristicAgent implements Agent {
       const itselfBurst = !!d.spellEffect?.length && d.spellEffect.every((e) => e.type === "addMana");
       if (!d.targets?.length && !d.modes && !/\{X\}/.test(d.manaCost) && asked && !itselfBurst && this.burstAsking === 0) {
         this.burstAsking += 1;
-        try { if (this.scorePriorityAction(view, { type: "castSpell", objectId: c.objectId, targets: [] }) === -Infinity) return false; } finally { this.burstAsking -= 1; }
+        try {
+          const sc = this.scorePriorityAction(view, { type: "castSpell", objectId: c.objectId, targets: [] });
+          if (sc === -Infinity) return false;
+          // Book 185 (`burstcast`): a creature tapped for mana is tapped for a card we WOULD cast — one that beats passing
+          if (colourRules && sc <= this.scorePriorityAction(view, { type: "pass" })) return false;
+        } finally { this.burstAsking -= 1; }
       }
       // Book 172 (`burstaim` — the RUW Spells sim: 9 of 22 Highland Rituals cast into nothing, the mana "enabling" a Char
       // the face-burn hold then kept, or a Helix whose white the Ritual's red could not pay): a single-target card is put
@@ -807,7 +821,7 @@ export class HeuristicAgent implements Agent {
           try { if (x < 1 || this.scorePriorityAction(view, { type: "castSpell", objectId: c.objectId, targets: [], x }) <= this.scorePriorityAction(view, { type: "pass" })) return false; } finally { this.burstAsking -= 1; }
         }
       }
-      if (tapRules && exposes(mv - available)) return false;
+      if (tapRules && exposes(Math.max(1, mv - available))) return false;
       if (fixedColors.length > 0 && !this.burstPayable(view, spendsCard!, fixedColors, d.manaCost)) return false;
       // S26: a coloured burst must match a pip of the card it enables (a Lotus popped for red
       // enables nothing blue); colourless costs take any colour.
@@ -859,6 +873,73 @@ export class HeuristicAgent implements Agent {
   /** Post-S43: can the Ritual be cast AND the card it enables be paid after it resolves — by colour? The
    * Ritual's own pips and the card's pips its mana does not make are matched to our untapped producers
    * (each by the colours it taps for) and the floating pool; the generic parts take whatever is left. */
+  /** Book 185 (`burstcast` — Chris's Mono-Black Midrange run, the semifinal: six Manaba taps with nothing cast, each a
+   * life to him — the mana "enabled" a Reaper's Forerunner whose second green nothing could make, and a Court's
+   * {2}{U}{R} draw with the lands already spent; the burst's count of mana was colour-blind): can `costText` be paid, in
+   * its colours, by the mana in our pool, our untapped mana permanents (each once, in a colour it makes; `exceptId` is
+   * a permanent the cost itself taps), `fixed` (one mana of that colour) and `wild` further mana of any colour (the
+   * taps)? A hybrid pip takes either half. A tap is then ENABLING when the cost cannot be paid without the taps, can with
+   * them, and can with this tap in the colour it names (the pilot had tapped for black toward a blue-red cost, and
+   * stopped a tap short when the colour-blind count read the card as already in reach). Off: "burstcast". Exposed. */
+  tapBurstPays(view: GameView, costText: string, wild: number, exceptId?: string, fixed?: string): boolean {
+    const me = view.you, sources: string[][] = [];
+    for (const [c, n] of Object.entries(view.manaPool)) for (let i = 0; i < n; i++) sources.push([c]);
+    for (const o of view.battlefield) {
+      if (o.controller !== me || o.id === exceptId || !this.canActNow(o)) continue;
+      const cols = new Set<string>();
+      for (const ab of this.def(o.cardId)?.abilities ?? []) {
+        if (!(ab.kind === "activated" && ab.cost.tap && !ab.cost.sacrifice && !ab.cost.mana && ab.effects.length > 0 && ab.effects.every((e) => e.type === "addMana" && !e.choice))) continue;
+        for (const e of ab.effects) if (e.type === "addMana") for (const c of (e.mana ?? "").match(/[WUBRGC]/g) ?? []) cols.add(c);
+      }
+      if (cols.size > 0) sources.push([...cols]);
+    }
+    if (fixed) sources.push([fixed]); // this tap, in the colour the action names
+    for (let i = 0; i < wild; i++) sources.push(["W", "U", "B", "R", "G"]);
+    const symbols = costText.match(/\{[^}]+\}/g) ?? [];
+    const need = symbols.map((x) => x.slice(1, -1)).filter((x) => /^[WUBRG](\/[WUBRG])?$/.test(x)).map((x) => x.split("/"));
+    const generic = symbols.map((x) => x.slice(1, -1)).filter((x) => /^\d+$/.test(x)).reduce((n, x) => n + Number(x), 0);
+    const used = new Array(sources.length).fill(false);
+    const match = (k: number): boolean => {
+      if (k === need.length) return true;
+      for (let i = 0; i < sources.length; i++) {
+        if (used[i] || !need[k]!.some((c) => sources[i]!.includes(c))) continue;
+        used[i] = true;
+        if (match(k + 1)) return true;
+        used[i] = false;
+      }
+      return false;
+    };
+    return match(0) && used.filter((u) => !u).length >= generic;
+  }
+
+  /** Book 187 (`taptrick`): after blocks, on an empty stack — the creature of ours in a one-on-one combat that `n`
+   * +1/+1 counters or fewer would save (it dies now and would not; no deathtouch across) or make a killer (it does not
+   * kill now and would), while we control a permanent that puts counters on a creature when an opponent gains life.
+   * The one most worth it; null when there is none. Off: "taptrick". Exposed. */
+  counterTrickTarget(view: GameView, n: number): string | null {
+    if (this.profile.off?.includes("taptrick") || n <= 0 || view.step !== "DECLARE_BLOCKERS" || view.stack.length !== 0) return null;
+    const me = view.you;
+    const pays = view.battlefield.some((o) => o.controller === me && (this.def(o.cardId)?.abilities ?? []).some((a) => a.kind === "triggered" && a.event === "LIFE_GAINED" && a.condition?.controller === "opponent" && a.effects.some((e) => e.type === "addCounters" && e.kind === "+1/+1" && e.target !== undefined)));
+    if (!pays) return null;
+    const by = (id: string) => view.battlefield.find((o) => o.id === id);
+    let best: string | null = null, bestV = 0;
+    for (const b of view.combat.blocks) {
+      const x = by(b.attacker), y = by(b.blocker);
+      if (!x || !y || view.combat.blocks.filter((z) => z.attacker === b.attacker).length !== 1 || view.combat.blocks.filter((z) => z.blocker === b.blocker).length !== 1) continue;
+      const [mine, theirs] = x.controller === me ? [x, y] : [y, x];
+      if (mine.controller !== me || theirs.controller === me || mine.power === null || mine.toughness === null || theirs.power === null || theirs.toughness === null) continue;
+      const touch = theirs.keywords.includes("deathtouch") && theirs.power > 0;
+      const dies = (k: number) => touch || theirs.power! >= mine.toughness! + k - mine.damage;
+      const kills = (k: number) => (mine.keywords.includes("deathtouch") && mine.power! + k > 0) || mine.power! + k >= theirs.toughness! - theirs.damage;
+      for (let k = 1; k <= n; k++) {
+        const gain = (dies(0) && !dies(k) ? this.boardValue(view, mine.id) : 0) + (!kills(0) && kills(k) ? this.boardValue(view, theirs.id) : 0);
+        if (gain > bestV) { bestV = gain; best = mine.id; }
+        if (gain > 0) break;
+      }
+    }
+    return best;
+  }
+
   private burstPayable(view: GameView, ritualId: string, burst: string[], costText: string): boolean {
     const me = view.you;
     const sources: string[][] = [];
@@ -3864,6 +3945,15 @@ export class HeuristicAgent implements Agent {
           ? [...(d.spellEffect ?? []), ...(d.subtypes?.includes("Aura") ? (d.abilities ?? []).flatMap((a) => (a.kind === "static" ? a.effects.filter((e) => (e as { scope?: string }).scope === "attached") : [])) : [])]
           : (d.abilities ?? []).flatMap((a) => (a.kind === "activated" || a.kind === "triggered" ? a.effects : []));
         if (effs.some((e) => TAKES.has(e.type))) return true;
+        // Book 186 (`fightaim` — Chris's Mono-Black Midrange run: the Forerunner's fight trigger at a Nighthawk, then
+        // Putrefy at the same Nighthawk in response): our own creature's fight on the stack answers its target when
+        // the fighter is still there and kills it — deathtouch, or power to its toughness. A modal trigger's modes are
+        // read (the view does not say which was chosen; only the fight aims at a creature).
+        if (!this.profile.off?.includes("fightaim") && it.kind !== "spell") {
+          const modal = (d.abilities ?? []).flatMap((a) => (a.kind === "triggered" ? (a.modes ?? []).flatMap((m) => m.effects) : []));
+          const src = view.battlefield.find((b) => b.id === it.sourceId && b.controller === me);
+          if ([...effs, ...modal].some((e) => e.type === "fight" && e.self) && src && src.power !== null && o.toughness !== null && ((src.keywords.includes("deathtouch") && src.power > 0) || src.power >= o.toughness - o.damage)) return true;
+        }
       }
       return o.toughness !== null && this.pendingDamageAt(view, o.id, me) >= o.toughness - o.damage;
     };

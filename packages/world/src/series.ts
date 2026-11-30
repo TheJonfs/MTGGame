@@ -12,6 +12,11 @@
  *  - a game with no winner (the turn cap; both players losing at once — CR 104.4a) is a DRAWN GAME;
  *  - the series ends when a seat holds a majority of N (two wins of three), or after N games; without a majority after
  *    N games it is a DRAWN SERIES — a drawn game plays on to the third (S48 ruling). Standings: 3 / 1 / 0.
+ *  - post-S73a (Chris, 2026-11-30; MTR 2.1: "played until one side has won a set number of games … Drawn games do not
+ *    count toward this goal"; MTR 2.4: "In single-elimination rounds, matches may not end in a draw"): a series made
+ *    `decided` (the bracket) is not over after N games — it plays a fourth, a fifth … until a seat holds the majority.
+ *    A Swiss series is unchanged: one win each and a drawn game is a drawn match. The safety cap is
+ *    `DECIDED_EXTRA_GAMES` more games (the game has no clock; two lists that can only draw must still end) — then drawn.
  */
 import { runMatch, type Agent, type MatchResult, type MatchSpec } from "@shandalar/engine";
 import type { CardDef } from "@shandalar/cards";
@@ -22,29 +27,36 @@ export type Decklist = { cardId: string; count: number }[];
 export interface SeriesGame { index: number; seed: number; startingPlayer: Seat; chooser: Seat; winner: Seat | null; reason: string; turns: number }
 export interface SeriesState { seed: number; bestOf: number; games: SeriesGame[]; wins: [number, number]; draws: number; done: boolean; winner: Seat | "draw" | null }
 export const SERIES_POINTS = { win: 3, draw: 1, loss: 0 } as const;
+/** A `decided` series plays at most this many games past its N before it is called drawn (the caller's tie-break then). */
+export const DECIDED_EXTRA_GAMES = 6;
 
 export class MatchSeries {
   readonly seed: number;
   readonly bestOf: number;
+  /** Elimination: play past N games until a seat holds the majority (to `maxGames`). */
+  readonly decided: boolean;
+  readonly maxGames: number;
   readonly games: SeriesGame[] = [];
   private readonly seeds: number[];
   /** Game one's chooser: the coin's winner. */
   readonly firstChooser: Seat;
 
-  constructor(opts: { seed: number; bestOf?: number; firstChooser?: Seat; games?: SeriesGame[] }) {
+  constructor(opts: { seed: number; bestOf?: number; firstChooser?: Seat; games?: SeriesGame[]; decided?: boolean }) {
     this.seed = opts.seed;
     this.bestOf = opts.bestOf ?? 3;
     if (!Number.isInteger(this.bestOf) || this.bestOf < 1 || this.bestOf % 2 === 0) throw new Error(`MatchSeries: bestOf must be a positive odd integer, got ${this.bestOf}`);
+    this.decided = opts.decided ?? false;
+    this.maxGames = this.bestOf + (this.decided ? DECIDED_EXTRA_GAMES : 0);
     const rng = new WorldRng(opts.seed);
     const coin = rng.int(2) as Seat;
     this.firstChooser = opts.firstChooser ?? coin;
-    this.seeds = Array.from({ length: this.bestOf }, () => rng.int(0x7fffffff));
+    this.seeds = Array.from({ length: this.maxGames }, () => rng.int(0x7fffffff)); // the first N are what they always were
     for (const g of opts.games ?? []) this.games.push({ ...g }); // a resumed series (the save holds the games played)
   }
 
   get wins(): [number, number] { return [this.games.filter((g) => g.winner === 0).length, this.games.filter((g) => g.winner === 1).length]; }
   get draws(): number { return this.games.filter((g) => g.winner === null).length; }
-  get done(): boolean { const [a, b] = this.wins, need = Math.floor(this.bestOf / 2) + 1; return a >= need || b >= need || this.games.length >= this.bestOf; }
+  get done(): boolean { const [a, b] = this.wins, need = Math.floor(this.bestOf / 2) + 1; return a >= need || b >= need || this.games.length >= this.maxGames; }
   /** The series' result once done: the seat with a majority, or a draw. */
   get winner(): Seat | "draw" | null { if (!this.done) return null; const [a, b] = this.wins, need = Math.floor(this.bestOf / 2) + 1; return a >= need ? 0 : b >= need ? 1 : "draw"; }
   /** Standings points for a seat once done. */
@@ -78,6 +90,8 @@ export interface RunSeriesOptions {
   seed: number;
   bestOf?: number;
   firstChooser?: Seat;
+  /** Elimination: play on past N games until a seat holds the majority. */
+  decided?: boolean;
   /** The two seats' lists for game one. */
   decklists: [Decklist, Decklist];
   /** Fresh agents per game (an agent's memo is per game). */
@@ -92,7 +106,7 @@ export interface RunSeriesOptions {
 
 /** A series headless: `runMatch` per game, the hook between games. */
 export async function runSeries(opts: RunSeriesOptions, cards: Map<string, CardDef>): Promise<SeriesState> {
-  const series = new MatchSeries({ seed: opts.seed, ...(opts.bestOf !== undefined ? { bestOf: opts.bestOf } : {}), ...(opts.firstChooser !== undefined ? { firstChooser: opts.firstChooser } : {}) });
+  const series = new MatchSeries({ seed: opts.seed, ...(opts.bestOf !== undefined ? { bestOf: opts.bestOf } : {}), ...(opts.firstChooser !== undefined ? { firstChooser: opts.firstChooser } : {}), ...(opts.decided ? { decided: true } : {}) });
   let lists = opts.decklists;
   while (!series.done) {
     const game = series.nextGame(opts.choosePlayDraw?.(series.nextChooser(), series.state()) ?? "play");

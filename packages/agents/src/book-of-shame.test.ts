@@ -3123,6 +3123,53 @@ describe("books of shame 178–182 (post-S73a — the five High Ground legends' 
     expect(a.endStepTapBonus(end, { type: "activateAbility", objectId: "bp", abilityIndex: 0 } as never, end, 0)).toBe(0);
   });
 
+  it("book of shame 185 (burstcast — Chris's Mono-Black Midrange semifinal: six Manaba taps with nothing cast): a creature is tapped for mana only toward a cost the taps can pay in its colours, and in a colour that cost still needs", () => {
+    const a = agent(), off = offAgent("burstcast");
+    const lands: Obj[] = [{ id: "vi", cardId: "volcanic_island", controller: 0 }, { id: "tc", cardId: "tallyflame_court", controller: 0 }];
+    const v = mkView({ battlefield: lands });
+    // a Reaper's Forerunner, {1}{G}{G}, beside two blue-red lands: one tap cannot make the second green; two can — in green
+    expect(a.tapBurstPays(v, "{1}{G}{G}", 1)).toBe(false);
+    expect(a.tapBurstPays(v, "{1}{G}{G}", 2)).toBe(true);
+    expect(a.tapBurstPays(v, "{1}{G}{G}", 1, undefined, "G")).toBe(true);
+    expect(a.tapBurstPays(v, "{1}{G}{G}", 1, undefined, "B")).toBe(false);
+    // the Court's own {2}{U}{R}, {T}: the Court pays none of it; a hybrid pip takes either half
+    expect(a.tapBurstPays(v, "{2}{U}{R}", 2, "tc")).toBe(false);
+    expect(a.tapBurstPays(v, "{2}{U}{R}", 3, "tc")).toBe(true);
+    expect(a.tapBurstPays(v, "{B/G}{B/G}", 1, undefined, "B")).toBe(true);
+    expect(a.tapBurstPays(v, "{B/G}{B/G}", 0, undefined, "B")).toBe(false);
+    // the semifinal's end step: one Manaba, the Forerunner in hand — the old count read three mana and tapped; now refused
+    const end = mkView({ hand: [{ objectId: "h_f", cardId: "reapers_forerunner" }], battlefield: [...lands, { id: "mb", cardId: "manaba", controller: 0 }, { id: "gb", cardId: "grizzly_bears", controller: 1 }], step: "END", activePlayer: 1 });
+    const tap = (color: string) => ({ type: "activateAbility" as const, objectId: "mb", abilityIndex: 0, targets: [], color }) as never;
+    expect(a.manaBurst(end, tap("G"))?.enables).toBe(false);
+    expect(off.manaBurst(end, tap("G"))?.enables).toBe(true);
+  });
+
+  it("book of shame 186 (fightaim — the Forerunner's fight at a Nighthawk, then Putrefy at the same Nighthawk): our own fight trigger on the stack answers its target", () => {
+    const a = agent();
+    const bf: Obj[] = [{ id: "rf", cardId: "reapers_forerunner", controller: 0 }, { id: "vn", cardId: "vampire_nighthawk", controller: 1 }, { id: "sa", cardId: "serra_angel", controller: 1 }];
+    const stack = [{ id: "s1", kind: "trigger", cardId: "reapers_forerunner", controller: 0 as const, sourceId: "rf", targets: [{ kind: "object" as const, id: "vn" }] }];
+    const hand = [{ objectId: "h_p", cardId: "putrefy" }];
+    const at = (id: string) => ({ type: "castSpell" as const, objectId: "h_p", targets: [{ kind: "object" as const, id }] });
+    const v = mkView({ hand, battlefield: bf, stack: stack as never, step: "END", activePlayer: 1 });
+    expect(a.alreadyAnsweredGated(v, at("vn"))).toBe(true); // the deathtouch fight already kills it
+    expect(a.alreadyAnsweredGated(v, at("sa"))).toBe(false); // another creature is fair game
+    expect(offAgent("fightaim").alreadyAnsweredGated(v, at("vn"))).toBe(false);
+    expect(a.alreadyAnsweredGated(mkView({ hand, battlefield: bf.slice(1), stack: stack as never, step: "END", activePlayer: 1 }), at("vn"))).toBe(false); // the fighter is gone: the fight does nothing
+  });
+
+  it("book of shame 187 (taptrick — a Rage Cobra blocked by a 2/2, a Manaba untapped beside it): after blocks, a tap whose life to the opponent puts the counter that changes who dies", () => {
+    const a = agent();
+    const fight = (blocker: string, extra: Obj[] = []) => mkView({ battlefield: [{ id: "rc", cardId: "rage_cobra", controller: 0, tapped: true }, { id: "mb", cardId: "manaba", controller: 0 }, { id: "bk", cardId: blocker, controller: 1 }, ...extra], step: "DECLARE_BLOCKERS", activePlayer: 0, combat: { attackers: ["rc"], blocks: [{ blocker: "bk", attacker: "rc" }] } });
+    const tap = (color: string) => ({ type: "activateAbility" as const, objectId: "mb", abilityIndex: 0, targets: [], color }) as never;
+    expect(a.counterTrickTarget(fight("grizzly_bears"), 1)).toBe("rc"); // 2/2 into 2/2: one counter and the Cobra lives
+    expect(a.manaBurst(fight("grizzly_bears"), tap("G"))?.enables).toBe(true);
+    expect(a.manaBurst(fight("grizzly_bears"), tap("B"))?.enables).toBe(false); // one colour's action, not five alike
+    expect(offAgent("taptrick").manaBurst(fight("grizzly_bears"), tap("G"))?.enables).toBe(false);
+    expect(a.counterTrickTarget(fight("wall_of_air"), 1)).toBeNull(); // a 1/5 wall: one counter changes nothing
+    expect(a.counterTrickTarget(fight("grizzly_bears"), 0)).toBeNull();
+    expect(a.counterTrickTarget(mkView({ battlefield: [{ id: "gb", cardId: "grizzly_bears", controller: 0, tapped: true }, { id: "mb", cardId: "manaba", controller: 0 }, { id: "bk", cardId: "grizzly_bears", controller: 1 }], step: "DECLARE_BLOCKERS", combat: { attackers: ["gb"], blocks: [{ blocker: "bk", attacker: "gb" }] } }), 1)).toBeNull(); // no Cobra: a life for nothing
+  });
+
   it("book of shame 181 (powermode, Corontzasol): the damage when it kills a creature worth a card, else the counters; never the damage with only our side to hit", () => {
     const a = agent(), co: Obj = { id: "co", cardId: "corontzasol", controller: 0 };
     expect(mode(a, mkView({ battlefield: [co, { id: "sa", cardId: "serra_angel", controller: 1 }] }), "corontzasol")).toBe(1);

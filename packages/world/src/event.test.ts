@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import { loadCardPool } from "@shandalar/cards/loader";
 import { HeuristicAgent, difficultyProfile } from "@shandalar/agents";
 import { defaultKnobs } from "./knobs.js";
-import { draftDirection, draftPack, draftStep, newDraftEvent, suggestedPick, lifeModifiers, advanceBracket, aliveInBracket, bracketRound, bracketRoundComplete, bracketWinner, finalPlaces, playBracketFieldRound, recordBracketSeries, startBracket, advanceEvent, checkEventDeck, closeRound, deserializeEvent, ledgerEntry, newSealedEvent, pairingOf, playFieldRound, playSeriesHeadless, recordSeries, registerDeck, roundComplete, serializeEvent, seriesSetup, standings, type ConvocationEvent, type SeatAgents } from "./event.js";
+import { draftDirection, draftPack, draftStep, newDraftEvent, suggestedPick, lifeModifiers, advanceBracket, aliveInBracket, bracketRound, bracketRoundComplete, bracketWinner, eventSeries, finalPlaces, playBracketFieldRound, recordBracketSeries, startBracket, advanceEvent, checkEventDeck, closeRound, deserializeEvent, ledgerEntry, newSealedEvent, pairingOf, playFieldRound, playSeriesHeadless, recordSeries, registerDeck, roundComplete, serializeEvent, seriesSetup, standings, type ConvocationEvent, type SeatAgents } from "./event.js";
 import { buildLimitedDeck, LIMITED_TARGETS } from "./limited-builder.js";
 import { rollSealedPool, type ConvocationPackData } from "./packs.js";
 import { convocationSeat } from "./matchup.js";
@@ -248,6 +248,9 @@ describe("sixteen seats, five rounds, a Top 8 (S49 Part 2)", () => {
     const [hi, lo] = [e.bracket!.seeds[0]!, e.bracket!.seeds[7]!];
     expect(bracketWinner(e, hi, lo, drawn)).toBe(hi);
     expect(bracketWinner(e, lo, hi, drawn)).toBe(hi);
+    // post-S73a: a bracket series is DECIDED — it plays past three games; a Swiss series is not
+    expect(eventSeries(e, hi, lo).decided).toBe(true);
+    expect(eventSeries({ ...e, phase: "round" } as ConvocationEvent, hi, lo).decided).toBe(false);
   });
 
   it("byes: fifteen seats — one bye a round to the lowest seat without one, never twice; a bye is a win of three points with no games", async () => {

@@ -10,7 +10,7 @@ import { HeuristicAgent, difficultyProfile } from "@shandalar/agents";
 import {
   CONSTRUCTED_FORMATS, CONVOCATION_SEATS, shortStages, stagePodDrafts, checkSideboard, suggestedSideboard, SIDEBOARD_SIZE, eventDifficulty, type ConvocationDifficulty, buildConstructedDeck, selectCandidates, type ConstructedFormat, currentStage, defaultStages, finishTitle, keepAllowance, lastLimitedPool, newConvocation, nextStage, registerDecklist, stageLastRound, type ConvocationStage, convocationNames, limitedView, DRAFT_PLANE, authoredListsFrom, cardLegal, copyCap, deserializeWorld, eventFormat, isBasic, newConstructedEvent, suggestedConstructedDeck, draftDirection, draftPack, draftStep, draftTotalPicks, newDraftEvent, suggestedPick, EVENT_SAVE_KEY, LEDGER_KEY, MatchSeries, SEALED_PLANE, addCopy, advanceBracket, advanceEvent, bracketRound, bracketRoundComplete, buildLimitedDeck, checkEventDeck, closeRound, deserializeEvent, finalPlaces, playBracketFieldRound, recordBracketSeries, resolveKnobs, seatForGame,
   GAMES_KEY, GAMES_KEPT, ledgerEntry, lifeModifiers, newSealedEvent, pairingOf, playFieldRound, poolCollection, recordSeries, registerDeck, removeCopy, resultOf, roundComplete, saveCurrentSeries,
-  serializeEvent, seriesSeed, seriesSetup, standings, type CardRatingTable, type Catalog, type ConvocationEvent, type ConvocationLedgerEntry, type ConvocationPackData,
+  serializeEvent, eventSeries, seriesSeed, seriesSetup, standings, type CardRatingTable, type Catalog, type ConvocationEvent, type ConvocationLedgerEntry, type ConvocationPackData,
   type Decklist, type KnobValues, type SeatAgents, type Standing,
 } from "@shandalar/world";
 import { FORMAT_DECKS } from "@shandalar/sim/open-decks";
@@ -236,7 +236,7 @@ export class ConvocationController {
     if (e.phase === "interlude") { this.screen = { kind: "interlude" }; return this.emit(); }
     if (e.phase === "over") { this.screen = { kind: "prize" }; return this.emit(); }
     const opp = this.opponentSeat();
-    if (e.current && opp !== null) { this.series = new MatchSeries({ seed: seriesSeed(e, 0, opp), games: e.current.games }); this.screen = { kind: "between" }; return this.emit(); }
+    if (e.current && opp !== null) { this.series = eventSeries(e, 0, opp, e.current.games); this.screen = { kind: "between" }; return this.emit(); }
     if (e.phase === "bracket") { this.screen = { kind: "bracket" }; return this.emit(); }
     if (resultOf(e, e.round, 0) && !roundComplete(e)) { this.screen = { kind: "field" }; this.emit(); void this.finishRound(); return; }
     this.screen = { kind: "pairings" }; this.emit();
@@ -407,7 +407,7 @@ export class ConvocationController {
   /** "Play the match": the series begins (or continues); the coin's winner chooses — the AI plays first. */
   playMatch(): void {
     const e = this.event, opp = this.opponentSeat(); if (!e || opp === null) return;
-    if (!this.series) this.series = new MatchSeries({ seed: seriesSeed(e, 0, opp), ...(e.current ? { games: e.current.games } : {}) });
+    if (!this.series) this.series = eventSeries(e, 0, opp, e.current?.games);
     this.nextGame();
   }
   /** The next game: the human chooser is asked; the AI chooser plays. */

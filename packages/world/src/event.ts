@@ -508,9 +508,14 @@ export interface SeriesDeps { cards: Map<string, CardDef>; knobs: EntranceKnobs;
 export type EntranceKnobs = Pick<KnobValues, "convocationEntrance"> & Partial<Pick<KnobValues, "convocationBracketEntrance">>;
 export type SeatAgents = (seat: EventSeat, opponent: EventSeat, gameSeed: number, side: Seat) => Agent;
 
+/** The series for a pairing of this event: a bracket series is `decided` — it plays on past three games until a seat has
+ * two wins (MTR 2.1, 2.4; Chris, 2026-11-30); a Swiss series may end drawn. `games` resumes one. */
+export function eventSeries(event: ConvocationEvent, a: number, b: number, games?: SeriesState["games"]): MatchSeries {
+  return new MatchSeries({ seed: seriesSeed(event, a, b), ...(games ? { games } : {}), ...(event.phase === "bracket" ? { decided: true } : {}) });
+}
 /** One pairing's series, start to finish, headless (every seat an agent). Resumes from `from` when given. */
 export async function playSeriesHeadless(event: ConvocationEvent, a: number, b: number, deps: SeriesDeps, agents: SeatAgents, from?: SeriesState): Promise<SeriesState> {
-  const series = new MatchSeries({ seed: seriesSeed(event, a, b), ...(from ? { games: from.games } : {}) });
+  const series = eventSeries(event, a, b, from?.games);
   const setup = seriesSetup(event, a, b, deps.knobs);
   while (!series.done) {
     const game = series.nextGame("play");
@@ -560,7 +565,8 @@ export function startBracket(event: ConvocationEvent): ConvocationEvent {
 const order = (x: number, y: number) => (y === 0 ? { a: 0, b: x } : { a: x, b: y });
 export const bracketRound = (event: ConvocationEvent) => event.bracket?.rounds[event.bracket.rounds.length - 1] ?? [];
 export const BRACKET_ROUND_NAMES = ["the quarter-finals", "the semi-finals", "the final"] as const;
-/** A bracket series must have a winner: a drawn series (no majority after three) goes to the higher seed. */
+/** A bracket series must have a winner. It plays on until a seat has two wins (`eventSeries`); only a series still
+ * drawn at the safety cap — or one saved under the old rule, drawn after three — goes to the higher seed. */
 export function bracketWinner(event: ConvocationEvent, a: number, b: number, series: SeriesState): number {
   if (series.winner === 0) return a;
   if (series.winner === 1) return b;
