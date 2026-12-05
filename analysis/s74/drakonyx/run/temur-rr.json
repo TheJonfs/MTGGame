@@ -1,0 +1,574 @@
+{
+ "name": "open_rr_1",
+ "when": "2026-12-05T22:24:47.834Z",
+ "games": 6600,
+ "table": {
+  "kiln": {
+   "tally": [
+    55,
+    100
+   ],
+   "ramp": [
+    50,
+    100
+   ],
+   "stompy": [
+    41,
+    100
+   ],
+   "temurcontrol": [
+    52,
+    100
+   ],
+   "emeraldsnakes": [
+    28,
+    100
+   ],
+   "drakonyx": [
+    41,
+    100
+   ],
+   "wurmspeaker": [
+    44,
+    100
+   ],
+   "rabble": [
+    22,
+    100
+   ],
+   "reaper": [
+    23,
+    100
+   ],
+   "kindling": [
+    50,
+    100
+   ],
+   "unwinder": [
+    31,
+    100
+   ]
+  },
+  "tally": {
+   "kiln": [
+    45,
+    100
+   ],
+   "kindling": [
+    26,
+    100
+   ],
+   "unwinder": [
+    34,
+    100
+   ],
+   "ramp": [
+    31,
+    100
+   ],
+   "stompy": [
+    30,
+    100
+   ],
+   "temurcontrol": [
+    49,
+    100
+   ],
+   "emeraldsnakes": [
+    36,
+    100
+   ],
+   "drakonyx": [
+    41,
+    100
+   ],
+   "wurmspeaker": [
+    63,
+    100
+   ],
+   "rabble": [
+    19,
+    100
+   ],
+   "reaper": [
+    11,
+    100
+   ]
+  },
+  "ramp": {
+   "kiln": [
+    50,
+    100
+   ],
+   "rabble": [
+    60,
+    100
+   ],
+   "drakonyx": [
+    55,
+    100
+   ],
+   "kindling": [
+    66,
+    100
+   ],
+   "tally": [
+    68,
+    100
+   ],
+   "wurmspeaker": [
+    51,
+    100
+   ],
+   "stompy": [
+    68,
+    100
+   ],
+   "emeraldsnakes": [
+    44,
+    100
+   ],
+   "unwinder": [
+    59,
+    100
+   ],
+   "reaper": [
+    58,
+    100
+   ],
+   "temurcontrol": [
+    51,
+    100
+   ]
+  },
+  "kindling": {
+   "tally": [
+    73,
+    100
+   ],
+   "wurmspeaker": [
+    41,
+    100
+   ],
+   "unwinder": [
+    45,
+    100
+   ],
+   "stompy": [
+    28,
+    100
+   ],
+   "emeraldsnakes": [
+    32,
+    100
+   ],
+   "ramp": [
+    32,
+    100
+   ],
+   "temurcontrol": [
+    55,
+    100
+   ],
+   "reaper": [
+    27,
+    100
+   ],
+   "drakonyx": [
+    34,
+    100
+   ],
+   "kiln": [
+    50,
+    100
+   ],
+   "rabble": [
+    45,
+    100
+   ]
+  },
+  "stompy": {
+   "reaper": [
+    30,
+    100
+   ],
+   "kiln": [
+    59,
+    100
+   ],
+   "kindling": [
+    71,
+    100
+   ],
+   "unwinder": [
+    54,
+    100
+   ],
+   "tally": [
+    67,
+    100
+   ],
+   "ramp": [
+    32,
+    100
+   ],
+   "temurcontrol": [
+    34,
+    100
+   ],
+   "emeraldsnakes": [
+    26,
+    100
+   ],
+   "drakonyx": [
+    32,
+    100
+   ],
+   "wurmspeaker": [
+    45,
+    100
+   ],
+   "rabble": [
+    33,
+    100
+   ]
+  },
+  "reaper": {
+   "stompy": [
+    70,
+    100
+   ],
+   "emeraldsnakes": [
+    47,
+    100
+   ],
+   "kindling": [
+    73,
+    100
+   ],
+   "unwinder": [
+    79,
+    100
+   ],
+   "kiln": [
+    77,
+    100
+   ],
+   "rabble": [
+    66,
+    100
+   ],
+   "ramp": [
+    42,
+    100
+   ],
+   "temurcontrol": [
+    72,
+    100
+   ],
+   "tally": [
+    89,
+    100
+   ],
+   "wurmspeaker": [
+    68,
+    100
+   ],
+   "drakonyx": [
+    69,
+    100
+   ]
+  },
+  "emeraldsnakes": {
+   "reaper": [
+    53,
+    100
+   ],
+   "kindling": [
+    67,
+    100
+   ],
+   "kiln": [
+    72,
+    100
+   ],
+   "unwinder": [
+    70,
+    100
+   ],
+   "ramp": [
+    56,
+    100
+   ],
+   "tally": [
+    64,
+    100
+   ],
+   "temurcontrol": [
+    55,
+    100
+   ],
+   "stompy": [
+    74,
+    100
+   ],
+   "drakonyx": [
+    62,
+    100
+   ],
+   "wurmspeaker": [
+    62,
+    100
+   ],
+   "rabble": [
+    65,
+    100
+   ]
+  },
+  "wurmspeaker": {
+   "kindling": [
+    59,
+    100
+   ],
+   "unwinder": [
+    29,
+    100
+   ],
+   "ramp": [
+    49,
+    100
+   ],
+   "kiln": [
+    56,
+    100
+   ],
+   "temurcontrol": [
+    26,
+    100
+   ],
+   "drakonyx": [
+    47,
+    100
+   ],
+   "tally": [
+    36,
+    100
+   ],
+   "stompy": [
+    55,
+    100
+   ],
+   "emeraldsnakes": [
+    38,
+    100
+   ],
+   "rabble": [
+    40,
+    100
+   ],
+   "reaper": [
+    32,
+    100
+   ]
+  },
+  "rabble": {
+   "ramp": [
+    39,
+    100
+   ],
+   "temurcontrol": [
+    69,
+    100
+   ],
+   "drakonyx": [
+    49,
+    100
+   ],
+   "kiln": [
+    78,
+    100
+   ],
+   "reaper": [
+    34,
+    100
+   ],
+   "tally": [
+    77,
+    100
+   ],
+   "wurmspeaker": [
+    60,
+    100
+   ],
+   "kindling": [
+    53,
+    100
+   ],
+   "stompy": [
+    66,
+    100
+   ],
+   "emeraldsnakes": [
+    34,
+    100
+   ],
+   "unwinder": [
+    70,
+    100
+   ]
+  },
+  "unwinder": {
+   "kindling": [
+    55,
+    100
+   ],
+   "tally": [
+    65,
+    100
+   ],
+   "wurmspeaker": [
+    71,
+    100
+   ],
+   "stompy": [
+    46,
+    100
+   ],
+   "emeraldsnakes": [
+    30,
+    100
+   ],
+   "reaper": [
+    21,
+    100
+   ],
+   "ramp": [
+    41,
+    100
+   ],
+   "temurcontrol": [
+    58,
+    100
+   ],
+   "drakonyx": [
+    43,
+    100
+   ],
+   "kiln": [
+    69,
+    100
+   ],
+   "rabble": [
+    30,
+    100
+   ]
+  },
+  "drakonyx": {
+   "ramp": [
+    45,
+    100
+   ],
+   "temurcontrol": [
+    57,
+    100
+   ],
+   "kiln": [
+    59,
+    100
+   ],
+   "rabble": [
+    51,
+    100
+   ],
+   "kindling": [
+    66,
+    100
+   ],
+   "tally": [
+    58,
+    100
+   ],
+   "wurmspeaker": [
+    53,
+    100
+   ],
+   "stompy": [
+    68,
+    100
+   ],
+   "emeraldsnakes": [
+    38,
+    100
+   ],
+   "unwinder": [
+    57,
+    100
+   ],
+   "reaper": [
+    31,
+    100
+   ]
+  },
+  "temurcontrol": {
+   "kiln": [
+    48,
+    100
+   ],
+   "rabble": [
+    30,
+    100
+   ],
+   "drakonyx": [
+    43,
+    100
+   ],
+   "kindling": [
+    45,
+    100
+   ],
+   "tally": [
+    51,
+    100
+   ],
+   "wurmspeaker": [
+    74,
+    100
+   ],
+   "stompy": [
+    66,
+    100
+   ],
+   "emeraldsnakes": [
+    45,
+    100
+   ],
+   "unwinder": [
+    38,
+    100
+   ],
+   "reaper": [
+    28,
+    100
+   ],
+   "ramp": [
+    48,
+    100
+   ]
+  }
+ },
+ "means": {
+  "kiln": 40,
+  "tally": 35,
+  "stompy": 44,
+  "emeraldsnakes": 64,
+  "wurmspeaker": 42,
+  "rabble": 57,
+  "reaper": 68,
+  "kindling": 42,
+  "unwinder": 48,
+  "ramp": 57,
+  "temurcontrol": 47,
+  "drakonyx": 53
+ },
+ "report": "# The Open's round-robin (S46) — 6600 games, master both, 20 life, no entrances; the ROW's win rate\n\n| | kiln | tally | stompy | emeraldsnakes | wurmspeaker | rabble | reaper | kindling | unwinder | ramp | temurcontrol | drakonyx | **mean** |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| **kiln** | — | 55 | 41 | 28 | 44 | 22 | 23 | 50 | 31 | 50 | 52 | 41 | **40** |\n| **tally** | 45 | — | 30 | 36 | 63 | 19 | 11 | 26 | 34 | 31 | 49 | 41 | **35** |\n| **stompy** | 59 | 67 | — | 26 | 45 | 33 | 30 | 71 | 54 | 32 | 34 | 32 | **44** |\n| **emeraldsnakes** | 72 | 64 | 74 | — | 62 | 65 | 53 | 67 | 70 | 56 | 55 | 62 | **64** |\n| **wurmspeaker** | 56 | 36 | 55 | 38 | — | 40 | 32 | 59 | 29 | 49 | 26 | 47 | **42** |\n| **rabble** | 78 | 77 | 66 | 34 | 60 | — | 34 | 53 | 70 | 39 | 69 | 49 | **57** |\n| **reaper** | 77 | 89 | 70 | 47 | 68 | 66 | — | 73 | 79 | 42 | 72 | 69 | **68** |\n| **kindling** | 50 | 73 | 28 | 32 | 41 | 45 | 27 | — | 45 | 32 | 55 | 34 | **42** |\n| **unwinder** | 69 | 65 | 46 | 30 | 71 | 30 | 21 | 55 | — | 41 | 58 | 43 | **48** |\n| **ramp** | 50 | 68 | 68 | 44 | 51 | 60 | 58 | 66 | 59 | — | 51 | 55 | **57** |\n| **temurcontrol** | 48 | 51 | 66 | 45 | 74 | 30 | 28 | 45 | 38 | 48 | — | 43 | **47** |\n| **drakonyx** | 59 | 58 | 68 | 38 | 53 | 51 | 31 | 66 | 57 | 45 | 57 | — | **53** |\n\nSolvable (a list over 65% against the field): reaper. Under 35%: none.\nMuster vs Warband: the Muster 0% (0 games).\n\n## Staples (ADR-170)\n\nIn more than half of the 12 lists: Flametongue Kavu (9 lists, 35 copies); Lightning Bolt (8 lists, 31 copies). The most played: Flametongue Kavu 9 · Lightning Bolt 8 · Reaper's Forerunner 6 · Birds of Paradise 5 · Counterspell 5 · Char 4 · Control Magic 4 · Gaean Wurm 4.\n\n## Restricted cards — % of the list's games in which it was cast (or, a land, played)\n\n- **kiln**: time_walk 24% · tallyflame_court 29% · black_lotus 30% · mox_sapphire 28% · mox_ruby 29% · library_of_alexandria 29%\n- **tally**: tallyflame_court 28% · black_lotus 33% · mox_ruby 30% · mox_sapphire 33%\n- **stompy**: black_lotus 25% · mox_emerald 26% · mox_ruby 26%\n- **emeraldsnakes**: black_lotus 32% · mox_emerald 31% · mox_sapphire 33% · mox_ruby 33%\n- **wurmspeaker**: black_lotus 25% · mox_emerald 26%\n- **rabble**: mox_ruby 28% · black_lotus 29%\n- **reaper**: black_lotus 33% · mox_emerald 32% · mox_sapphire 34% · mox_ruby 34% · tallyflame_court 33% · wrackroot 33%\n- **kindling**: mox_ruby 29% · black_lotus 29%\n- **unwinder**: black_lotus 33% · mox_sapphire 31% · mox_ruby 34% · mox_emerald 32% · time_walk 31% · tallyflame_court 33% · wrackroot 32%\n- **ramp**: black_lotus 35% · mox_emerald 33% · mox_sapphire 34% · mox_ruby 34% · wrackroot 33%\n- **temurcontrol**: black_lotus 26% · mox_emerald 28% · mox_ruby 30% · mox_sapphire 29% · time_walk 30% · library_of_alexandria 33% · tallyflame_court 32% · wrackroot 32%\n- **drakonyx**: earthrise 22% · mox_emerald 25% · mox_ruby 25% · black_lotus 25% · burnfallow 25%\n\n## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)\n\n- **kiln**: \n- **tally**: young_pyromancer 76% · guttersnipe 76% · ponder 59%\n- **stompy**: \n- **emeraldsnakes**: \n- **wurmspeaker**: seedborn_muse 56% · rampaging_baloths 28% · gaean_wurm 54%\n- **rabble**: \n- **reaper**: \n- **kindling**: \n- **unwinder**: \n- **ramp**: \n- **temurcontrol**: \n- **drakonyx**: \n\n## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play\n\nAssembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00."
+}

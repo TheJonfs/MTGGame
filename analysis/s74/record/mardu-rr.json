@@ -1,0 +1,574 @@
+{
+ "name": "open_rr_1",
+ "when": "2026-12-05T13:58:29.254Z",
+ "games": 6600,
+ "table": {
+  "pall": {
+   "marducontrol": [
+    62,
+    100
+   ],
+   "brremoval": [
+    77,
+    100
+   ],
+   "rabble": [
+    57,
+    100
+   ],
+   "burn": [
+    64,
+    100
+   ],
+   "muster": [
+    66,
+    100
+   ],
+   "witch": [
+    54,
+    100
+   ],
+   "warband": [
+    63,
+    100
+   ],
+   "roll": [
+    68,
+    100
+   ],
+   "levy": [
+    70,
+    100
+   ],
+   "chancel": [
+    72,
+    100
+   ],
+   "watch": [
+    48,
+    100
+   ]
+  },
+  "marducontrol": {
+   "pall": [
+    38,
+    100
+   ],
+   "chancel": [
+    60,
+    100
+   ],
+   "watch": [
+    45,
+    100
+   ],
+   "brremoval": [
+    74,
+    100
+   ],
+   "rabble": [
+    51,
+    100
+   ],
+   "burn": [
+    65,
+    100
+   ],
+   "muster": [
+    60,
+    100
+   ],
+   "witch": [
+    53,
+    100
+   ],
+   "warband": [
+    56,
+    100
+   ],
+   "roll": [
+    64,
+    100
+   ],
+   "levy": [
+    66,
+    100
+   ]
+  },
+  "brremoval": {
+   "pall": [
+    23,
+    100
+   ],
+   "roll": [
+    47,
+    100
+   ],
+   "witch": [
+    38,
+    100
+   ],
+   "chancel": [
+    34,
+    100
+   ],
+   "marducontrol": [
+    26,
+    100
+   ],
+   "warband": [
+    56,
+    100
+   ],
+   "rabble": [
+    43,
+    100
+   ],
+   "muster": [
+    54,
+    100
+   ],
+   "watch": [
+    52,
+    100
+   ],
+   "levy": [
+    51,
+    100
+   ],
+   "burn": [
+    53,
+    100
+   ]
+  },
+  "chancel": {
+   "marducontrol": [
+    40,
+    100
+   ],
+   "warband": [
+    53,
+    100
+   ],
+   "watch": [
+    53,
+    100
+   ],
+   "rabble": [
+    50,
+    100
+   ],
+   "muster": [
+    62,
+    100
+   ],
+   "brremoval": [
+    66,
+    100
+   ],
+   "burn": [
+    60,
+    100
+   ],
+   "levy": [
+    60,
+    100
+   ],
+   "witch": [
+    52,
+    100
+   ],
+   "pall": [
+    28,
+    100
+   ],
+   "roll": [
+    57,
+    100
+   ]
+  },
+  "rabble": {
+   "levy": [
+    73,
+    100
+   ],
+   "pall": [
+    43,
+    100
+   ],
+   "chancel": [
+    50,
+    100
+   ],
+   "watch": [
+    39,
+    100
+   ],
+   "marducontrol": [
+    49,
+    100
+   ],
+   "brremoval": [
+    56,
+    100
+   ],
+   "burn": [
+    68,
+    100
+   ],
+   "muster": [
+    58,
+    100
+   ],
+   "witch": [
+    57,
+    100
+   ],
+   "warband": [
+    56,
+    100
+   ],
+   "roll": [
+    54,
+    100
+   ]
+  },
+  "levy": {
+   "rabble": [
+    26,
+    100
+   ],
+   "muster": [
+    41,
+    100
+   ],
+   "chancel": [
+    40,
+    100
+   ],
+   "watch": [
+    46,
+    100
+   ],
+   "pall": [
+    30,
+    100
+   ],
+   "roll": [
+    44,
+    100
+   ],
+   "brremoval": [
+    49,
+    100
+   ],
+   "burn": [
+    48,
+    100
+   ],
+   "marducontrol": [
+    34,
+    100
+   ],
+   "warband": [
+    46,
+    100
+   ],
+   "witch": [
+    47,
+    100
+   ]
+  },
+  "muster": {
+   "levy": [
+    59,
+    100
+   ],
+   "chancel": [
+    38,
+    100
+   ],
+   "pall": [
+    34,
+    100
+   ],
+   "watch": [
+    55,
+    100
+   ],
+   "brremoval": [
+    46,
+    100
+   ],
+   "marducontrol": [
+    40,
+    100
+   ],
+   "burn": [
+    54,
+    100
+   ],
+   "rabble": [
+    42,
+    100
+   ],
+   "witch": [
+    43,
+    100
+   ],
+   "warband": [
+    55,
+    100
+   ],
+   "roll": [
+    60,
+    100
+   ]
+  },
+  "warband": {
+   "chancel": [
+    47,
+    100
+   ],
+   "watch": [
+    37,
+    100
+   ],
+   "brremoval": [
+    44,
+    100
+   ],
+   "pall": [
+    37,
+    100
+   ],
+   "burn": [
+    63,
+    100
+   ],
+   "witch": [
+    59,
+    100
+   ],
+   "marducontrol": [
+    44,
+    100
+   ],
+   "rabble": [
+    44,
+    100
+   ],
+   "muster": [
+    45,
+    100
+   ],
+   "roll": [
+    47,
+    100
+   ],
+   "levy": [
+    54,
+    100
+   ]
+  },
+  "roll": {
+   "brremoval": [
+    53,
+    100
+   ],
+   "burn": [
+    52,
+    100
+   ],
+   "witch": [
+    55,
+    100
+   ],
+   "pall": [
+    32,
+    100
+   ],
+   "levy": [
+    56,
+    100
+   ],
+   "marducontrol": [
+    36,
+    100
+   ],
+   "warband": [
+    53,
+    100
+   ],
+   "chancel": [
+    43,
+    100
+   ],
+   "rabble": [
+    45,
+    100
+   ],
+   "muster": [
+    40,
+    100
+   ],
+   "watch": [
+    38,
+    100
+   ]
+  },
+  "watch": {
+   "chancel": [
+    47,
+    100
+   ],
+   "marducontrol": [
+    55,
+    100
+   ],
+   "warband": [
+    63,
+    100
+   ],
+   "rabble": [
+    61,
+    100
+   ],
+   "muster": [
+    45,
+    100
+   ],
+   "levy": [
+    54,
+    100
+   ],
+   "brremoval": [
+    48,
+    100
+   ],
+   "burn": [
+    69,
+    100
+   ],
+   "witch": [
+    43,
+    100
+   ],
+   "pall": [
+    52,
+    100
+   ],
+   "roll": [
+    62,
+    100
+   ]
+  },
+  "witch": {
+   "brremoval": [
+    62,
+    100
+   ],
+   "burn": [
+    44,
+    100
+   ],
+   "pall": [
+    46,
+    100
+   ],
+   "roll": [
+    45,
+    100
+   ],
+   "chancel": [
+    48,
+    100
+   ],
+   "marducontrol": [
+    47,
+    100
+   ],
+   "warband": [
+    41,
+    100
+   ],
+   "rabble": [
+    43,
+    100
+   ],
+   "muster": [
+    57,
+    100
+   ],
+   "watch": [
+    57,
+    100
+   ],
+   "levy": [
+    53,
+    100
+   ]
+  },
+  "burn": {
+   "pall": [
+    36,
+    100
+   ],
+   "roll": [
+    47,
+    100
+   ],
+   "witch": [
+    56,
+    100
+   ],
+   "chancel": [
+    39,
+    100
+   ],
+   "marducontrol": [
+    35,
+    100
+   ],
+   "warband": [
+    37,
+    100
+   ],
+   "rabble": [
+    32,
+    100
+   ],
+   "muster": [
+    45,
+    100
+   ],
+   "watch": [
+    30,
+    100
+   ],
+   "levy": [
+    52,
+    100
+   ],
+   "brremoval": [
+    46,
+    100
+   ]
+  }
+ },
+ "means": {
+  "pall": 64,
+  "marducontrol": 57,
+  "rabble": 55,
+  "muster": 48,
+  "warband": 47,
+  "roll": 46,
+  "levy": 41,
+  "chancel": 53,
+  "watch": 54,
+  "brremoval": 43,
+  "burn": 41,
+  "witch": 49
+ },
+ "report": "# The Open's round-robin (S46) — 6600 games, master both, 20 life, no entrances; the ROW's win rate\n\n| | pall | marducontrol | rabble | muster | warband | roll | levy | chancel | watch | brremoval | burn | witch | **mean** |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| **pall** | — | 62 | 57 | 66 | 63 | 68 | 70 | 72 | 48 | 77 | 64 | 54 | **64** |\n| **marducontrol** | 38 | — | 51 | 60 | 56 | 64 | 66 | 60 | 45 | 74 | 65 | 53 | **57** |\n| **rabble** | 43 | 49 | — | 58 | 56 | 54 | 73 | 50 | 39 | 56 | 68 | 57 | **55** |\n| **muster** | 34 | 40 | 42 | — | 55 | 60 | 59 | 38 | 55 | 46 | 54 | 43 | **48** |\n| **warband** | 37 | 44 | 44 | 45 | — | 47 | 54 | 47 | 37 | 44 | 63 | 59 | **47** |\n| **roll** | 32 | 36 | 45 | 40 | 53 | — | 56 | 43 | 38 | 53 | 52 | 55 | **46** |\n| **levy** | 30 | 34 | 26 | 41 | 46 | 44 | — | 40 | 46 | 49 | 48 | 47 | **41** |\n| **chancel** | 28 | 40 | 50 | 62 | 53 | 57 | 60 | — | 53 | 66 | 60 | 52 | **53** |\n| **watch** | 52 | 55 | 61 | 45 | 63 | 62 | 54 | 47 | — | 48 | 69 | 43 | **54** |\n| **brremoval** | 23 | 26 | 43 | 54 | 56 | 47 | 51 | 34 | 52 | — | 53 | 38 | **43** |\n| **burn** | 36 | 35 | 32 | 45 | 37 | 47 | 52 | 39 | 30 | 46 | — | 56 | **41** |\n| **witch** | 46 | 47 | 43 | 57 | 41 | 45 | 53 | 48 | 57 | 62 | 44 | — | **49** |\n\nSolvable (a list over 65% against the field): none. Under 35%: none.\nMuster vs Warband: the Muster 55% (100 games).\n\n## Staples (ADR-170)\n\nIn more than half of the 12 lists: none. The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vindicate 5 · Flametongue Kavu 5 · Swords to Plowshares 5 · Blood Artist 4 · Raise the Alarm 4.\n\n## Restricted cards — % of the list's games in which it was cast (or, a land, played)\n\n- **pall**: demonic_tutor 20% · mox_jet 23% · black_lotus 23% · mox_ruby 24% · mox_pearl 26% · cairnbrand 19%\n- **marducontrol**: demonic_tutor 22% · mox_jet 28% · mox_pearl 27% · mox_ruby 28% · black_lotus 29% · cairnbrand 29% · obsidian_observatory 27%\n- **rabble**: cairnbrand 27% · mox_ruby 28% · mox_jet 29% · black_lotus 28%\n- **muster**: hearthspire 25% · black_lotus 25% · mox_pearl 25% · mox_ruby 27%\n- **warband**: hearthspire 24% · black_lotus 22% · mox_ruby 24% · mox_pearl 26%\n- **roll**: obsidian_observatory 23% · black_lotus 24% · mox_pearl 24% · mox_jet 26%\n- **levy**: obsidian_observatory 25% · black_lotus 28% · mox_pearl 28% · mox_jet 25%\n- **chancel**: obsidian_observatory 31% · hearthspire 31% · cairnbrand 29% · black_lotus 28% · mox_jet 30% · mox_pearl 30% · demonic_tutor 21%\n- **watch**: hearthspire 27% · black_lotus 24% · mox_ruby 26% · mox_pearl 25%\n- **brremoval**: cairnbrand 31% · mox_jet 26% · mox_ruby 27% · black_lotus 27% · demonic_tutor 24%\n- **burn**: mox_ruby 29% · black_lotus 30%\n- **witch**: black_lotus 28% · mox_jet 29% · mox_pearl 27% · mox_ruby 29% · demonic_tutor 22% · cairnbrand 27% · obsidian_observatory 29% · library_of_alexandria 28%\n\n## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)\n\n- **pall**: \n- **marducontrol**: \n- **rabble**: \n- **muster**: glorious_anthem 64% · vitalist 0% · emeria_angel 49%\n- **warband**: siege_gang_commander 36% · goblin_chieftain 61% · goblin_grenade 53%\n- **roll**: \n- **levy**: emeria_angel 59% · dread_presence 54% · isaura_the_levy 33%\n- **chancel**: \n- **watch**: \n- **brremoval**: \n- **burn**: \n- **witch**: \n\n## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play\n\nAssembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00."
+}

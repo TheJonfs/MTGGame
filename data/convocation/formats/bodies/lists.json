@@ -1534,6 +1534,118 @@
      "count": 4
     }
    ]
+  },
+  {
+   "key": "mbmid",
+   "name": "Mono-Black Midrange",
+   "title": "Mono-Black Midrange (B)",
+   "archetype": "midrange",
+   "source": "S74 (Chris's, played 2026-11-30): first in a Bodies Convocation (event 414697) — 4–1 in the Swiss (Mardu Control, Bant Countersnake, Emerald Snakes and Reaper Clio beaten; Emerald Snakes lost 1–2 in round five), then Reaper Clio twice in the Umbel and the Stampede in a final that went draw, win, loss and was his on seeding (the rule since changed: a bracket match plays on). Daunting Terror, Nyxathid, Hypnotic Specter, the Jet Witch, Vampire Nighthawk, Revivalist and Glory Hound behind Dark Ritual; four each of four duals for the hybrid costs and the grounds. The sixty and fifteen as he registered them; no guide. Registered at his word to be read at Bodies' next table, and to be suppressed if it proves a list that plays far better in his hands (books 185–187 were read from this run).",
+   "poolAt": 326,
+   "decklist": [
+    {
+     "cardId": "daunting_terror",
+     "count": 4
+    },
+    {
+     "cardId": "nyxathid",
+     "count": 4
+    },
+    {
+     "cardId": "hypnotic_specter",
+     "count": 4
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 3
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 4
+    },
+    {
+     "cardId": "revivalist",
+     "count": 4
+    },
+    {
+     "cardId": "glory_hound",
+     "count": 3
+    },
+    {
+     "cardId": "dark_ritual",
+     "count": 4
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 2
+    },
+    {
+     "cardId": "nekrataal",
+     "count": 3
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 1
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "obsidian_observatory",
+     "count": 1
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "badlands",
+     "count": 4
+    },
+    {
+     "cardId": "bayou",
+     "count": 4
+    },
+    {
+     "cardId": "scrubland",
+     "count": 4
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "barren_moor",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 3
+    },
+    {
+     "cardId": "tendrils_of_corruption",
+     "count": 3
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 3
+    },
+    {
+     "cardId": "den_of_vipers",
+     "count": 3
+    },
+    {
+     "cardId": "bitterblossom",
+     "count": 3
+    }
+   ]
   }
  ]
 }

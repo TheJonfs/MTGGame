@@ -1,0 +1,351 @@
+{
+ "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
+ "when": "2026-11-19",
+ "matchesAPairing": 60,
+ "byList": {
+  "bwtokens": {
+   "matches": 54.8,
+   "gameOne": 54.2,
+   "later": 52.3,
+   "n": 480
+  },
+  "levy": {
+   "matches": 47.9,
+   "gameOne": 48.5,
+   "later": 49.3,
+   "n": 480
+  },
+  "locks": {
+   "matches": 52.5,
+   "gameOne": 50.8,
+   "later": 51.4,
+   "n": 480
+  },
+  "mbc": {
+   "matches": 33.3,
+   "gameOne": 36.5,
+   "later": 39.6,
+   "n": 480
+  },
+  "skies": {
+   "matches": 51.5,
+   "gameOne": 49.8,
+   "later": 52.8,
+   "n": 480
+  },
+  "tempo": {
+   "matches": 60.4,
+   "gameOne": 57.5,
+   "later": 56.7,
+   "n": 480
+  },
+  "undertow": {
+   "matches": 46.7,
+   "gameOne": 49.6,
+   "later": 46.4,
+   "n": 480
+  },
+  "wbcontrol": {
+   "matches": 49.8,
+   "gameOne": 51.9,
+   "later": 48.7,
+   "n": 480
+  },
+  "writ": {
+   "matches": 53.1,
+   "gameOne": 51.3,
+   "later": 52.7,
+   "n": 480
+  }
+ },
+ "byPair": {
+  "bwtokens|levy": {
+   "w": 30,
+   "n": 60
+  },
+  "bwtokens|locks": {
+   "w": 39,
+   "n": 60
+  },
+  "bwtokens|mbc": {
+   "w": 47,
+   "n": 60
+  },
+  "bwtokens|skies": {
+   "w": 33,
+   "n": 60
+  },
+  "bwtokens|tempo": {
+   "w": 28,
+   "n": 60
+  },
+  "bwtokens|undertow": {
+   "w": 32,
+   "n": 60
+  },
+  "bwtokens|wbcontrol": {
+   "w": 23,
+   "n": 60
+  },
+  "bwtokens|writ": {
+   "w": 31,
+   "n": 60
+  },
+  "levy|bwtokens": {
+   "w": 30,
+   "n": 60
+  },
+  "levy|locks": {
+   "w": 25,
+   "n": 60
+  },
+  "levy|mbc": {
+   "w": 39,
+   "n": 60
+  },
+  "levy|skies": {
+   "w": 22,
+   "n": 60
+  },
+  "levy|tempo": {
+   "w": 28,
+   "n": 60
+  },
+  "levy|undertow": {
+   "w": 31,
+   "n": 60
+  },
+  "levy|wbcontrol": {
+   "w": 28,
+   "n": 60
+  },
+  "levy|writ": {
+   "w": 27,
+   "n": 60
+  },
+  "locks|bwtokens": {
+   "w": 21,
+   "n": 60
+  },
+  "locks|levy": {
+   "w": 35,
+   "n": 60
+  },
+  "locks|mbc": {
+   "w": 47,
+   "n": 60
+  },
+  "locks|skies": {
+   "w": 26,
+   "n": 60
+  },
+  "locks|tempo": {
+   "w": 17,
+   "n": 60
+  },
+  "locks|undertow": {
+   "w": 21,
+   "n": 60
+  },
+  "locks|wbcontrol": {
+   "w": 41,
+   "n": 60
+  },
+  "locks|writ": {
+   "w": 44,
+   "n": 60
+  },
+  "mbc|bwtokens": {
+   "w": 13,
+   "n": 60
+  },
+  "mbc|levy": {
+   "w": 21,
+   "n": 60
+  },
+  "mbc|locks": {
+   "w": 13,
+   "n": 60
+  },
+  "mbc|skies": {
+   "w": 22,
+   "n": 60
+  },
+  "mbc|tempo": {
+   "w": 22,
+   "n": 60
+  },
+  "mbc|undertow": {
+   "w": 32,
+   "n": 60
+  },
+  "mbc|wbcontrol": {
+   "w": 21,
+   "n": 60
+  },
+  "mbc|writ": {
+   "w": 16,
+   "n": 60
+  },
+  "skies|bwtokens": {
+   "w": 27,
+   "n": 60
+  },
+  "skies|levy": {
+   "w": 38,
+   "n": 60
+  },
+  "skies|locks": {
+   "w": 34,
+   "n": 60
+  },
+  "skies|mbc": {
+   "w": 38,
+   "n": 60
+  },
+  "skies|tempo": {
+   "w": 29,
+   "n": 60
+  },
+  "skies|undertow": {
+   "w": 28,
+   "n": 60
+  },
+  "skies|wbcontrol": {
+   "w": 33,
+   "n": 60
+  },
+  "skies|writ": {
+   "w": 20,
+   "n": 60
+  },
+  "tempo|bwtokens": {
+   "w": 32,
+   "n": 60
+  },
+  "tempo|levy": {
+   "w": 32,
+   "n": 60
+  },
+  "tempo|locks": {
+   "w": 43,
+   "n": 60
+  },
+  "tempo|mbc": {
+   "w": 38,
+   "n": 60
+  },
+  "tempo|skies": {
+   "w": 31,
+   "n": 60
+  },
+  "tempo|undertow": {
+   "w": 42,
+   "n": 60
+  },
+  "tempo|wbcontrol": {
+   "w": 32,
+   "n": 60
+  },
+  "tempo|writ": {
+   "w": 40,
+   "n": 60
+  },
+  "undertow|bwtokens": {
+   "w": 28,
+   "n": 60
+  },
+  "undertow|levy": {
+   "w": 29,
+   "n": 60
+  },
+  "undertow|locks": {
+   "w": 39,
+   "n": 60
+  },
+  "undertow|mbc": {
+   "w": 28,
+   "n": 60
+  },
+  "undertow|skies": {
+   "w": 32,
+   "n": 60
+  },
+  "undertow|tempo": {
+   "w": 18,
+   "n": 60
+  },
+  "undertow|wbcontrol": {
+   "w": 21,
+   "n": 60
+  },
+  "undertow|writ": {
+   "w": 29,
+   "n": 60
+  },
+  "wbcontrol|bwtokens": {
+   "w": 37,
+   "n": 60
+  },
+  "wbcontrol|levy": {
+   "w": 32,
+   "n": 60
+  },
+  "wbcontrol|locks": {
+   "w": 19,
+   "n": 60
+  },
+  "wbcontrol|mbc": {
+   "w": 39,
+   "n": 60
+  },
+  "wbcontrol|skies": {
+   "w": 27,
+   "n": 60
+  },
+  "wbcontrol|tempo": {
+   "w": 28,
+   "n": 60
+  },
+  "wbcontrol|undertow": {
+   "w": 39,
+   "n": 60
+  },
+  "wbcontrol|writ": {
+   "w": 18,
+   "n": 60
+  },
+  "writ|bwtokens": {
+   "w": 29,
+   "n": 60
+  },
+  "writ|levy": {
+   "w": 33,
+   "n": 60
+  },
+  "writ|locks": {
+   "w": 16,
+   "n": 60
+  },
+  "writ|mbc": {
+   "w": 44,
+   "n": 60
+  },
+  "writ|skies": {
+   "w": 40,
+   "n": 60
+  },
+  "writ|tempo": {
+   "w": 20,
+   "n": 60
+  },
+  "writ|undertow": {
+   "w": 31,
+   "n": 60
+  },
+  "writ|wbcontrol": {
+   "w": 42,
+   "n": 60
+  }
+ }
+}

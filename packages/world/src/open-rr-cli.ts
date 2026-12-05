@@ -21,6 +21,7 @@
  *   --no-guide / --guide-drop c1,c2   S58: a guided fifteen sideboarded by the rules instead, or by its guide without the rows that bring those cards in.
  *   --built-fifteen k1,k2   S58: those lists sideboard from the field builder's fifteen instead of their registered one.
  *   --out-rule none|dead,four,rule9   S57 (Part 4): which of the out-rule's parts run (sideboard-ai SideboardOutRule).
+ *   --unboarded k1,k2 / --keep-fours k1,k2   S74 (ADR-205): those lists never sideboard / never side out a four-of.
  *   --matches N   S59 (ADR-171): N best-of-three MATCHES a pairing instead of games — game one on the registered sixties,
  *                games two and three sideboarded (each seat's fifteen, the event's own sideboarding), the coin and
  *                the loser's choice of the play as the event plays a series (`MatchSeries`). Each game records its
@@ -150,6 +151,10 @@ async function run(): Promise<void> {
   // S61 (Part 2): `--out61 small,graveyard [--out61-for k1,k2]` — the out-rule on trial (for those lists only)
   const out61 = arg("out61", "").split(",").filter(Boolean), out61For = new Set(arg("out61-for", "").split(",").filter(Boolean));
   const boardedOnly = new Set(arg("sideboarded-only", "").split(",").filter(Boolean));
+  // S74 (Part 3, ADR-205): `--unboarded k1,k2` — those lists play their registered sixty in every game while the field sideboards
+  // as it does (what a list's own sideboarding is worth to it); `--keep-fours k1,k2` — those lists' out-rule never takes a card
+  // the list plays four of (sideboard-ai's keepFourOfs, added to whatever out-rule the format runs): the floor on trial.
+  const unboarded = new Set(arg("unboarded", "").split(",").filter(Boolean)), keepFours = new Set(arg("keep-fours", "").split(",").filter(Boolean));
   // S67 (ADR-188): a list's guide is its LIST's (by key), so a fifteen varied by --deck-side keeps it; the test guide
   // (--deck-guide) is the --deck list's; a list sideboarding from a built fifteen (--built-fifteen) has none
   const deckKey = arg("deck", "").split(":")[0] ?? "";
@@ -160,11 +165,11 @@ async function run(): Promise<void> {
     if (g) console.error(`open:rr — ${deckKey}'s guide (${g.key}) sideboards the fifteen under test${dead.length ? `; it holds none of ${[...new Set(dead)].join(", ")}, so those rows do nothing (pass --deck-guide to change the rows)` : ""}`);
   }
   const boarded = (me: (typeof OPEN_DECKS)[string], them: (typeof OPEN_DECKS)[string]): Decklist => {
-    if (!rating || (boardedOnly.size > 0 && !boardedOnly.has(me.key))) return me.decklist;
+    if (!rating || (boardedOnly.size > 0 && !boardedOnly.has(me.key)) || unboarded.has(me.key)) return me.decklist;
     // (S56: a list's own registered fifteen where it has one — the Pall's, the Kiln's — as the event plays it)
     if (!fifteen.has(me.key)) fifteen.set(me.key, me.sideboard && !builtFor.has(me.key) ? [...me.sideboard] : buildSideboard(me.decklist, OPEN_FORMAT, rating, pool, answersRelics, answersCreatures, !!terms.shapes));
     return aiSideboard(me.decklist, fifteen.get(me.key)!, them.decklist, pool, rating, (() => { const { outRule: keptOut, ...rest0 } = terms;
-      const out = outArg === null ? (keptOut ? { outRule: keptOut } : {}) : outArg === "none" ? {} : { outRule: { deadFirst: outArg.includes("dead"), keepFourOfs: outArg.includes("four"), deadOut: outArg.includes("rule9") ? 3 : 0 } };
+      const out = keepFours.has(me.key) ? { outRule: { ...(keptOut ?? {}), keepFourOfs: true } } : outArg === null ? (keptOut ? { outRule: keptOut } : {}) : outArg === "none" ? {} : { outRule: { deadFirst: outArg.includes("dead"), keepFourOfs: outArg.includes("four"), deadOut: outArg.includes("rule9") ? 3 : 0 } };
       return { ...rest0, ...out, ...(process.argv.includes("--counters-stay") ? { countersStay: true } : {}), ...(process.argv.includes("--no-guide") ? { noGuide: true } : {}), ...(process.argv.includes("--no-out-rules") ? { noOutRules: true } : {}), ...(process.argv.includes("--guide-rules-too") ? { guideRulesToo: true } : {}), ...({ guide: guideOf(me.key) }), ...(arg("guide-drop", "") ? { guideDrop: arg("guide-drop", "").split(",") } : {}), ...(out61.length && (out61For.size === 0 || out61For.has(me.key)) ? { out61: { small: out61.includes("small"), spells: out61.includes("spells"), graveyard: out61.includes("graveyard") } } : {}) }; })()).deck;
   };
   const swapArg = arg("swap", "");

@@ -1,0 +1,6 @@
+## mardu:warband no-hearthspire (hearthspire:1:mountain) seed 91
+matches 48.3 -> 42.2  -6.1 +/- 1.3   | game one 46.4 -> 42.4  -4.0 +/- 1.0   | later 50.3 -> 45.6  -4.8 +/- 2.7 (unpaired)   | n 1760
+by opponent: levy 57->55 (-2), roll 60->58 (-2), marducontrol 36->33 (-2), chancel 47->44 (-3), watch 31->28 (-4), pall 42->39 (-4), rabble 39->34 (-5), muster 42->34 (-8), witch 59->49 (-10), burn 62->49 (-13), brremoval 55->42 (-14)
+pairings lost clear of error: brremoval -14+/-5, burn -13+/-5, chancel -3+/-3, marducontrol -2+/-2, muster -8+/-4, rabble -5+/-3, watch -4+/-3, witch -10+/-5
+ADR-168: below (estimate -6.1, lower bound -7.4)
+TRIAL DONE mardu:warband no-hearthspire

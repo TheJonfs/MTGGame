@@ -1,0 +1,6 @@
+## mardu:chancel neither (hearthspire:1:plains;cairnbrand:1:swamp) seed 91
+matches 53.2 -> 46.4  -6.8 +/- 1.4   | game one 52.2 -> 48.3  -3.9 +/- 1.1   | later 51.9 -> 47.0  -4.9 +/- 2.7 (unpaired)   | n 1760
+by opponent: pall 36->36 (+0), levy 69->64 (-5), roll 64->59 (-6), witch 56->50 (-6), watch 43->37 (-6), rabble 40->34 (-6), marducontrol 36->29 (-8), burn 59->52 (-8), warband 53->44 (-9), muster 58->48 (-11), brremoval 70->59 (-11)
+pairings lost clear of error: brremoval -11+/-6, burn -8+/-4, levy -5+/-4, marducontrol -8+/-5, muster -11+/-5, rabble -6+/-4, roll -6+/-4, warband -9+/-5, watch -6+/-4, witch -6+/-4
+ADR-168: below (estimate -6.8, lower bound -8.2)
+TRIAL DONE mardu:chancel neither

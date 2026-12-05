@@ -4,21 +4,22 @@
 
 ## The table of record
 
-11 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/temur/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-11-19; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/temur/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-05; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| Temur Snakes | Temur Snakes (G r u) | midrange | 77.4 | 70 | +3.0 | registered |
-| Temur Ramp (working name) | Temur Ramp (G r u) | midrange | 66.5 | 53 | +3.7 | registered |
-| Emerald Snakes | Snake Keeper (G R) | midrange | 65.7 | 63 | −5.9 | registered |
-| the Rabble (Naya) | Mono-Red Goblins (R) | aggro | 60.2 | 58 | +1.9 | built |
-| the Stampede | Gruul Stompy (R G) | aggro | 50.5 | 47 | +4.7 | built |
-| Temur Unwinder (working name) | Temur Tempo (U R g) | midrange | 49.3 | 51 | −0.1 | registered |
-| Temur Control | Temur Control (U R G) | control | 44.1 | 47 | −1.6 | registered, guided |
-| the Kindling | Mono-Red Spells (R) | aggro | 41.2 | 42 | −0.3 | built |
-| the Wurmspeaker | Mono-Green Ramp | midrange | 34.8 | 42 | −3.0 | built |
-| the Kiln | Izzet Spells (U R) | midrange | 34.8 | 40 | +0.0 | registered |
-| the Tally | Izzet Sparks (U R) | aggro | 25.7 | 35 | −2.4 | built |
+| Temur Snakes | Temur Snakes (G r u) | midrange | 76.1 | 68 | −1.9 | registered |
+| Emerald Snakes | Snake Keeper (G R) | midrange | 66.7 | 64 | −4.2 | registered |
+| Temur Ramp (working name) | Temur Ramp (G r u) | midrange | 62.4 | 57 | +10.0 | registered |
+| the Rabble (Naya) | Mono-Red Goblins (R) | aggro | 60.8 | 57 | −4.8 | built |
+| Gr Drakonyx | Gr Drakonyx (G R) | midrange | 56.1 | 53 | +4.6 | registered, guided |
+| Temur Unwinder (working name) | Temur Tempo (U R g) | midrange | 49.4 | 48 | −3.3 | registered |
+| the Stampede | Gruul Stompy (R G) | aggro | 48.7 | 44 | +4.8 | built |
+| Temur Control | Temur Control (U R G) | control | 42.4 | 47 | −1.1 | registered, guided |
+| the Kindling | Mono-Red Spells (R) | aggro | 36.7 | 42 | +0.9 | built |
+| the Wurmspeaker | Mono-Green Ramp | midrange | 36.2 | 42 | −3.5 | built |
+| the Kiln | Izzet Spells (U R) | midrange | 33.6 | 40 | −2.1 | registered |
+| the Tally | Izzet Sparks (U R) | aggro | 30.8 | 35 | +0.3 | built |
 
 Archived (kept in the data, out of the field): none.
 
@@ -28,31 +29,31 @@ The 5 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | Temur Ramp (working name) | 66.5 ± 6.0 | 66.5 | −0.0 |
-| 2 | Temur Snakes | 61.0 ± 6.2 | 77.4 | −16.4 |
-| 3 | Emerald Snakes | 48.1 ± 6.3 | 65.7 | −17.6 |
-| 4 | the Rabble (Naya) | 37.7 ± 6.1 | 60.2 | −22.5 |
-| 5 | the Stampede | 36.7 ± 6.1 | 50.5 | −13.8 |
+| 1 | Temur Ramp (working name) | 62.1 ± 6.1 | 62.4 | −0.3 |
+| 2 | Temur Snakes | 61.5 ± 6.2 | 76.1 | −14.6 |
+| 3 | Emerald Snakes | 48.5 ± 6.3 | 66.7 | −18.2 |
+| 4 | Gr Drakonyx | 42.1 ± 6.2 | 56.1 | −14.0 |
+| 5 | the Rabble (Naya) | 35.8 ± 6.1 | 60.8 | −25.0 |
 
 Head to head (the row list's matches won, %):
 
-| | ramp | reaper | emeraldsnakes | rabble | stompy |
+| | ramp | reaper | emeraldsnakes | drakonyx | rabble |
 |---|---|---|---|---|---|
-| **ramp** | — | 65 | 65 | 71 | 65 |
-| **reaper** | 35 | — | 64 | 77 | 68 |
-| **emeraldsnakes** | 35 | 36 | — | 58 | 63 |
-| **rabble** | 29 | 23 | 42 | — | 57 |
-| **stompy** | 35 | 32 | 37 | 43 | — |
+| **ramp** | — | 58 | 55 | 62 | 74 |
+| **reaper** | 43 | — | 70 | 62 | 72 |
+| **emeraldsnakes** | 45 | 30 | — | 60 | 59 |
+| **drakonyx** | 38 | 38 | 40 | — | 52 |
+| **rabble** | 26 | 28 | 41 | 48 | — |
 
 ## Staples (ADR-170)
 
-Nonland cards outside the restricted list that more than half of the 11 active lists play: Flametongue Kavu (8 lists, 31 copies); Lightning Bolt (8 lists, 31 copies).
+Nonland cards outside the restricted list that more than half of the 12 active lists play: Flametongue Kavu (9 lists, 35 copies); Lightning Bolt (8 lists, 31 copies).
 
-The most played: Flametongue Kavu 8 · Lightning Bolt 8 · Reaper's Forerunner 5 · Counterspell 5 · Birds of Paradise 4 · Char 4 · Control Magic 4 · Gaean Wurm 4.
+The most played: Flametongue Kavu 9 · Lightning Bolt 8 · Reaper's Forerunner 6 · Birds of Paradise 5 · Counterspell 5 · Char 4 · Control Magic 4 · Gaean Wurm 4.
 
 ## Temur Snakes — Temur Snakes (G r u)
 
-`reaper` · midrange · game one 70 · matches 77.4
+`reaper` · midrange · game one 68 · matches 76.1
 
 - **Lands (18):** 4 Taiga · 4 Stomping Ground · 1 Tallyflame Court · 4 Tropical Island · 4 Volcanic Island · 1 Wrackroot
 - **Creatures (31):** 4 Manaba · 3 Moss Viper · 4 Rage Cobra · 4 Clutch Guard · 3 Seasoned Pyromancer · 4 Reaper's Forerunner · 4 Flametongue Kavu · 2 Voracious Cobra · 3 The Emerald Keeper
@@ -62,21 +63,9 @@ The most played: Flametongue Kavu 8 · Lightning Bolt 8 · Reaper's Forerunner 5
 - **History:**
   - contributed — S69 seed (the planner's) (Chris's ruling): the Open's Reaper Control revived — its three Reapers (Jund's lord) for three Emerald Keepers; Mox Jet for Mox Sapphire, Cairnbrand for the Tallyflame Court, four Bayous and four Badlands for four Tropical and four Volcanic Islands; its fifteen's four Putrefies (black) for four Abrades. Renamed Temur Snakes (Chris, 2026-10-22; the key stays `reaper`). S73a (the vintage audit): 4 clutch_guard for wall_of_blossoms.
 
-## Temur Ramp (working name) — Temur Ramp (G r u)
-
-`ramp` · midrange · game one 53 · matches 66.5
-
-- **Lands (20):** 4 Taiga · 4 Tropical Island · 2 Volcanic Island · 2 Stomping Ground · 1 Breeding Pool · 1 Wrackroot · 6 Forest
-- **Creatures (25):** 4 Llanowar Elves · 4 Birds of Paradise · 4 Wall of Blossoms · 4 Rampaging Baloths · 3 Penumbra Wurm · 2 Gaean Wurm · 4 Flametongue Kavu
-- **Other (15):** 1 Black Lotus · 1 Mox Emerald · 1 Mox Sapphire · 1 Mox Ruby · 4 Harmonize · 4 Pyroclasm · 3 Counterspell
-- **Its fifteen (registered):** 3 Savage Twister · 3 Essence Scatter · 3 Tormod's Crypt · 3 Abrade · 3 Mystic Snake
-- **Its sideboard guide:** none — the general rules sideboard it.
-- **History:**
-  - contributed — S69 seed (the planner's): built by the implementer — Elves, Birds and Walls into Rampaging Baloths, Penumbra Wurm and Gaean Wurm, Harmonize to refuel, Pyroclasm and the Kavu to clear the way (the brief); counters for the top.
-
 ## Emerald Snakes — Snake Keeper (G R)
 
-`emeraldsnakes` · midrange · game one 63 · matches 65.7
+`emeraldsnakes` · midrange · game one 64 · matches 66.7
 
 - **Lands (21):** 4 Taiga · 4 Stomping Ground · 4 Tropical Island · 9 Forest
 - **Creatures (32):** 4 Birds of Paradise · 4 Manaba · 4 Rage Cobra · 4 The Emerald Keeper · 4 Reaper's Forerunner · 4 Flametongue Kavu · 4 Gaean Wurm · 4 Clutch Guard
@@ -86,9 +75,21 @@ The most played: Flametongue Kavu 8 · Lightning Bolt 8 · Reaper's Forerunner 5
 - **History:**
   - contributed — S69 seed (the planner's): Emerald Snakes (Chris's, Jund's mana), its Mox Jet for Mox Sapphire and four Bayous for four Tropical Islands. S73a (the vintage audit): 4 clutch_guard for elvish_visionary.
 
+## Temur Ramp (working name) — Temur Ramp (G r u)
+
+`ramp` · midrange · game one 57 · matches 62.4
+
+- **Lands (20):** 4 Taiga · 4 Tropical Island · 2 Volcanic Island · 2 Stomping Ground · 1 Breeding Pool · 1 Wrackroot · 6 Forest
+- **Creatures (25):** 4 Llanowar Elves · 4 Birds of Paradise · 4 Wall of Blossoms · 4 Rampaging Baloths · 3 Penumbra Wurm · 2 Gaean Wurm · 4 Flametongue Kavu
+- **Other (15):** 1 Black Lotus · 1 Mox Emerald · 1 Mox Sapphire · 1 Mox Ruby · 4 Harmonize · 4 Pyroclasm · 3 Counterspell
+- **Its fifteen (registered):** 3 Savage Twister · 3 Essence Scatter · 3 Tormod's Crypt · 3 Abrade · 3 Mystic Snake
+- **Its sideboard guide:** none — the general rules sideboard it.
+- **History:**
+  - contributed — S69 seed (the planner's): built by the implementer — Elves, Birds and Walls into Rampaging Baloths, Penumbra Wurm and Gaean Wurm, Harmonize to refuel, Pyroclasm and the Kavu to clear the way (the brief); counters for the top.
+
 ## the Rabble (Naya) — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 58 · matches 60.2
+`rabble` · aggro · game one 57 · matches 60.8
 
 - **Lands (20):** 20 Mountain
 - **Creatures (18):** 4 Raging Goblin · 4 Goblin Chieftain · 4 Seasoned Pyromancer · 4 Flametongue Kavu · 2 Siege-Gang Commander
@@ -97,20 +98,24 @@ The most played: Flametongue Kavu 8 · Lightning Bolt 8 · Reaper's Forerunner 5
 - **History:**
   - contributed — S69 seed (the planner's): Naya's Rabble whole.
 
-## the Stampede — Gruul Stompy (R G)
+## Gr Drakonyx — Gr Drakonyx (G R)
 
-`stompy` · aggro · game one 47 · matches 50.5
+`drakonyx` · midrange · game one 53 · matches 56.1
 
-- **Lands (19):** 4 Stomping Ground · 4 Taiga · 9 Forest · 2 Mountain
-- **Creatures (30):** 4 Llanowar Elves · 2 Birds of Paradise · 4 Dungrove Elder · 4 Centaur Courser · 4 Rumbling Baloth · 3 Gaean Wurm · 4 Flametongue Kavu · 3 Reaper's Forerunner · 2 Baru, Wurmspeaker
-- **Other (11):** 1 Black Lotus · 1 Mox Emerald · 1 Mox Ruby · 4 Rancor · 4 Lightning Bolt
-- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **Lands (23):** 4 Valakut, the Molten Pinnacle · 4 Taiga · 4 Stomping Ground · 1 Burnfallow · 4 Forest · 6 Mountain
+- **Creatures (33):** 4 Drakonyx · 4 Order Druid · 4 Burnfallow Exuberant · 3 The Emerald Keeper · 4 Reaper's Forerunner · 1 Pelakka Wurm · 1 Rampaging Baloths · 4 Flametongue Kavu · 4 Birds of Paradise · 4 Manaba
+- **Other (4):** 1 Earthrise · 1 Mox Emerald · 1 Mox Ruby · 1 Black Lotus
+- **Its fifteen (registered):** 4 Voracious Cobra · 4 Pyroclasm · 4 Seasoned Pyromancer · 3 The Ruby Tyrant
+- **Its sideboard guide** (the whole plan: the general rules do not run after it):
+  - against wide: 4 Pyroclasm in for Birds of Paradise
+  - against wide: 4 Voracious Cobra in for Manaba
+  - against wide: 3 The Ruby Tyrant in for The Emerald Keeper
 - **History:**
-  - contributed — S69 seed (the planner's): Naya's Stampede whole.
+  - contributed — Post-S74 (Chris's, 2026-12-05): 16–0 and the Umbel in a Temur Grand Convocation (event 968156; 38–6 in games). Order Druid into Drakonyx and Rampaging Baloths; Drakonyx, Earthrise and Burnfallow Exuberant fetch Valakuts and the one Burnfallow; Reaper's Forerunners and Flametongue Kavus hold the ground. The first list of record with a High Ground legend (Chris's ruling). As he played it but for one Forest become a sixth Mountain (his tweak after the run: Burnfallow's targets, Valakut's count). The fifteen as he registered it; the guide read from his swaps in the thirty recorded games (the mana creatures and the Keepers out for Pyroclasm, the Cobras and the Tyrants).
 
 ## Temur Unwinder (working name) — Temur Tempo (U R g)
 
-`unwinder` · midrange · game one 51 · matches 49.3
+`unwinder` · midrange · game one 48 · matches 49.4
 
 - **Lands (22):** 4 Volcanic Island · 4 Tropical Island · 4 Taiga · 2 Steam Vents · 2 Stomping Ground · 1 Tallyflame Court · 1 Wrackroot · 2 Island · 1 Mountain · 1 Forest
 - **Creatures (18):** 2 The Unwinder · 4 Man-o'-War · 4 Aether Channeler · 4 Reaper's Forerunner · 4 Flametongue Kavu
@@ -120,9 +125,20 @@ The most played: Flametongue Kavu 8 · Lightning Bolt 8 · Reaper's Forerunner 5
 - **History:**
   - contributed — S69 seed (the planner's): built by the implementer — the Unwinder (Temur's lord) with bounce (Man-o'-War, Aether Channeler, Boomerang), the Forerunner, Kavu and Control Magic (the brief); counters and Bolts.
 
+## the Stampede — Gruul Stompy (R G)
+
+`stompy` · aggro · game one 44 · matches 48.7
+
+- **Lands (19):** 4 Stomping Ground · 4 Taiga · 9 Forest · 2 Mountain
+- **Creatures (30):** 4 Llanowar Elves · 2 Birds of Paradise · 4 Dungrove Elder · 4 Centaur Courser · 4 Rumbling Baloth · 3 Gaean Wurm · 4 Flametongue Kavu · 3 Reaper's Forerunner · 2 Baru, Wurmspeaker
+- **Other (11):** 1 Black Lotus · 1 Mox Emerald · 1 Mox Ruby · 4 Rancor · 4 Lightning Bolt
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S69 seed (the planner's): Naya's Stampede whole.
+
 ## Temur Control — Temur Control (U R G)
 
-`temurcontrol` · control · game one 47 · matches 44.1
+`temurcontrol` · control · game one 47 · matches 42.4
 
 - **Lands (23):** 1 Library of Alexandria · 1 Tallyflame Court · 1 Wrackroot · 4 Taiga · 4 Tropical Island · 4 Volcanic Island · 4 Steam Vents · 3 Stomping Ground · 1 Breeding Pool
 - **Creatures (18):** 4 Reaper's Forerunner · 4 Voracious Cobra · 4 Mystic Snake · 4 Wall of Razors · 2 Drakuseth, Maw of Flames
@@ -138,7 +154,7 @@ The most played: Flametongue Kavu 8 · Lightning Bolt 8 · Reaper's Forerunner 5
 
 ## the Kindling — Mono-Red Spells (R)
 
-`kindling` · aggro · game one 42 · matches 41.2
+`kindling` · aggro · game one 42 · matches 36.7
 
 - **Lands (21):** 21 Mountain
 - **Creatures (16):** 4 Guttersnipe · 4 Young Pyromancer · 3 Seasoned Pyromancer · 2 Arc Mage · 1 The Ruby Tyrant · 2 Furnace Whelp
@@ -149,7 +165,7 @@ The most played: Flametongue Kavu 8 · Lightning Bolt 8 · Reaper's Forerunner 5
 
 ## the Wurmspeaker — Mono-Green Ramp
 
-`wurmspeaker` · midrange · game one 42 · matches 34.8
+`wurmspeaker` · midrange · game one 42 · matches 36.2
 
 - **Lands (22):** 20 Forest · 2 Tranquil Thicket
 - **Creatures (34):** 4 Llanowar Elves · 4 Birds of Paradise · 4 Wood Elves · 4 Seedborn Muse · 3 Gaean Wurm · 2 Pelakka Wurm · 3 Baru, Wurmspeaker · 2 Treetop Snarespinner · 2 The Emerald Keeper · 4 Order Druid · 2 Rampaging Baloths
@@ -160,7 +176,7 @@ The most played: Flametongue Kavu 8 · Lightning Bolt 8 · Reaper's Forerunner 5
 
 ## the Kiln — Izzet Spells (U R)
 
-`kiln` · midrange · game one 40 · matches 34.8
+`kiln` · midrange · game one 40 · matches 33.6
 
 - **Lands (19):** 1 Tallyflame Court · 4 Volcanic Island · 4 Steam Vents · 1 Library of Alexandria · 5 Mountain · 4 Island
 - **Creatures (21):** 3 Flametongue Kavu · 4 Tidewall · 3 Odile, the Tallyflame · 3 The Ruby Tyrant · 4 Guttersnipe · 4 Young Pyromancer
@@ -172,7 +188,7 @@ The most played: Flametongue Kavu 8 · Lightning Bolt 8 · Reaper's Forerunner 5
 
 ## the Tally — Izzet Sparks (U R)
 
-`tally` · aggro · game one 35 · matches 25.7
+`tally` · aggro · game one 35 · matches 30.8
 
 - **Lands (22):** 4 Volcanic Island · 4 Steam Vents · 8 Mountain · 4 Island · 1 Tallyflame Court · 1 Forgotten Cave
 - **Creatures (12):** 4 Young Pyromancer · 4 Guttersnipe · 4 Flametongue Kavu

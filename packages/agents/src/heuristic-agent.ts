@@ -356,6 +356,7 @@ export class HeuristicAgent implements Agent {
     if (this.glaciersDropGated(view, action)) return -Infinity; // S36 (book 52): the Glaciers as the land drop only for a reason; otherwise the real land
     if (this.glaciersActivationGated(view, action)) return -Infinity; // S36 (book 52): fetch at their end step, or on our turn for a colour we lack
     if (this.libraryDrawGated(view, action)) return -Infinity; // S36: the Library draws at the opponent's end step only
+    if (this.ownDeckGated(view, action)) return -Infinity; // S74 (book 188): the last ten cards of our library are turns, not cards
     if (this.collectorGated(view, action)) return -Infinity; // S36: the Collector at the opponent's end step (every turn at one card in hand)
     if (this.plainscyclingGated(view, action)) return -Infinity; // S36 (book 53): the Angel cycles for a reanimator in hand or a short land count
     if (this.edictWasteGated(view, action)) return -Infinity; // S32: never an Edict into no creatures, a token shield, or our own face
@@ -392,7 +393,7 @@ export class HeuristicAgent implements Agent {
     }
     if (this.misfireGated(view, action, pred.view)) return -Infinity; // post-S65 (book 137): a spell that leaves its target of theirs alive and no worse is not cast
     const hosted = this.equipOnHost(view, action, pred.view);
-    return evaluate(pred.view, this.profile, this.defs) + pred.adjustment - (hosted ? 0.25 : 0) - misaim + this.wheelSpendBonus(view, action) + this.harvestSwingBonus(view, action) + this.lifegainPayoffBonus(view, action) + this.hallowAnswerBonus(view, action) + this.entersKillBonus(view, action) + this.entersModesBonus(view, action) + this.lockStealBonus(view, action) + this.planBonus(view, action) + this.againstPlanBonus(view, action) + this.loopCastBonus(view, action) + this.untapSpellBonus(view, action) + this.holdKeptBonus(view, action) + this.landHitBonus(view, action) + this.endStepTapBonus(view, action, pred.view, pred.adjustment);
+    return evaluate(pred.view, this.profile, this.defs) + pred.adjustment - (hosted ? 0.25 : 0) - misaim + this.wheelSpendBonus(view, action) + this.harvestSwingBonus(view, action) + this.lifegainPayoffBonus(view, action) + this.hallowAnswerBonus(view, action) + this.entersKillBonus(view, action) + this.entersModesBonus(view, action) + this.lockStealBonus(view, action) + this.planBonus(view, action) + this.againstPlanBonus(view, action) + this.loopCastBonus(view, action) + this.untapSpellBonus(view, action) + this.holdKeptBonus(view, action) + this.landHitBonus(view, action) + this.endStepTapBonus(view, action, pred.view, pred.adjustment) + this.deckClockBonus(view, action, pred.view);
   }
 
   /** S46 (Vitalist — the brief's "a term, not a rule"): while we control a LIFE_GAINED payoff (the shape: a trigger on
@@ -1504,6 +1505,24 @@ export class HeuristicAgent implements Agent {
     return Math.max(0, refund) + (gain > 0 ? 2 : 0);
   }
 
+  /** Book 189 (concern 94; the probe — with a Silt Spirit out the pilot attacked on 26% of its turns, the Traumatizer
+   * on 17 of the 20 it could, and on 38% of those turns in the games it lost against 17% in the games it won; Chris on
+   * 12% of his, with Whelkin alone, which has vigilance): the cards a creature's {T}-only mill takes (book 176's shape:
+   * no mana, no sacrifice; its own ability or a granted one), 0 when it has none. Exposed. */
+  tapMillOf(view: GameView, objectId: string): number {
+    const src = view.battlefield.find((o) => o.id === objectId);
+    if (!src || src.power === null) return 0;
+    let best = 0;
+    for (let i = 0; i < 24; i++) {
+      const ab = viewAbilityAt(view, this.defs, objectId, i);
+      if (!ab) break;
+      if (ab.kind !== "activated" || !ab.cost.tap || ab.cost.mana || ab.cost.sacrifice) continue;
+      const n = ab.effects.reduce((m, e) => m + (e.type === "mill" ? (typeof e.count === "number" ? e.count : (e.count as { ref?: string }).ref === "sourceToughness" ? Math.max(0, src.toughness ?? 0) : 0) : 0), 0);
+      if (n > best) best = n;
+    }
+    return best;
+  }
+
   /** Book 176 (R-133, the Silt Spirit): a creature's {T}-only mill (no mana in the cost) at a player is spent at the
    * opponent's end step — the creature untaps in our untap step, so it costs no block and no attack — or at once when the
    * creature may not live to use it (an opposing threat on the stack), or when the mill empties the target's library.
@@ -2050,6 +2069,9 @@ export class HeuristicAgent implements Agent {
       // fragile trader (the deathtouch 1/1 of book-of-shame's deterrence pin) keeps the full deduction.
       const safe = (o.toughness ?? 0) > maxOppPower && !oppDeathtouch;
       score -= deterrence(this.defs, o, oppCreatures, this.C, !this.profile.off?.includes("equiphost")) * (safe ? raceRisk : 1);
+      // S74 (book 189, `off: ["tapholds"]` — concern 94): an attacker that taps gives up its {T} mill at their end step
+      // (book 176) — the attack pays what that mill is worth on the S29 curve.
+      if (!this.profile.off?.includes("tapholds")) score -= millValue(this.tapMillOf(view, id), view.librarySizes[opp] ?? 0);
     }
     // S23 (the Gallows Djinn): each attacker's own attack tax is priced at the archetype's
     // own-life rate — the 5/5's swing is honest, not free.
@@ -2087,9 +2109,12 @@ export class HeuristicAgent implements Agent {
    * trampler pushes its excess. Their tricks, burn and hasty creatures are not counted — the floor of the swing.
    * Exposed for the book. */
   crackbackLethal(view: GameView, attackers: string[], outcome: { dead: Set<string>; playerDamage: [number, number] } | null): boolean {
+    const life = view.life[view.you] - (outcome ? outcome.playerDamage[view.you] : 0);
+    return life <= 0 || this.crackbackDamage(view, attackers, outcome) >= life;
+  }
+  /** Book 139's swing, as the damage it puts through (book 188 reads the number). */
+  crackbackDamage(view: GameView, attackers: string[], outcome: { dead: Set<string>; playerDamage: [number, number] } | null): number {
     const me = view.you, dead = outcome?.dead ?? new Set<string>();
-    const life = view.life[me] - (outcome ? outcome.playerDamage[me] : 0);
-    if (life <= 0) return true;
     const kw = (o: { keywords?: string[] }) => o.keywords ?? [];
     const seedborn = view.battlefield.some((b) => b.controller === me && (this.def(b.cardId)?.abilities ?? []).some((a) => a.kind === "static" && a.effects.some((e) => e.type === "untapDuringOthersUntap")));
     const swing = view.battlefield
@@ -2109,7 +2134,7 @@ export class HeuristicAgent implements Agent {
       for (const p of picks) blockers.splice(blockers.indexOf(p), 1);
       if (kw(a).includes("trample")) total += Math.max(0, (a.power ?? 0) - picks.reduce((n, p) => n + Math.max(0, (p.toughness ?? 0)), 0));
     }
-    return total >= life;
+    return total;
   }
 
   /** Exposed for the book-of-shame suite: gain of one block, in mana units. */
@@ -2776,6 +2801,47 @@ export class HeuristicAgent implements Agent {
     const ab = viewAbilityAt(view, this.defs, action.objectId, action.abilityIndex);
     if (!ab || ab.kind !== "activated" || !ab.activateOnlyIf) return false;
     return !(view.activePlayer !== view.you && view.step === "END");
+  }
+  /** S74 (book 188, `off: ["deckclock"]` — concern 96 and Jeskai Sweepers, which decked itself in 13–23% of its games:
+   * six decked games read, the Tallyflame Court drawing 3 to 21 extra cards in each and the last card of the library
+   * at the opponent's end step, the opponent at 4 and 5 life under a Hearthspire). A player loses at the draw step
+   * their library cannot serve (CR 104.3c, 704.5b), so a card left in ours is a turn. OUR clock: a draw nothing forces
+   * — an ability whose effects are our draws (the Court, the Library), a spell that only draws (Divination) — is
+   * refused when it would leave the library under DECK_FLOOR cards, unless we are losing the race on the board (then
+   * the card may be the answer and the turns are not ours anyway). Exposed. */
+  static readonly DECK_FLOOR = 10;
+  ownDeckGated(view: GameView, action: Action): boolean {
+    if ((action.type !== "activateAbility" && action.type !== "castSpell") || this.profile.off?.includes("deckclock")) return false;
+    type Fx = readonly { type: string; count?: unknown; who?: string }[];
+    let effects: Fx | undefined;
+    if (action.type === "activateAbility") {
+      const ab = viewAbilityAt(view, this.defs, action.objectId, action.abilityIndex);
+      if (!ab || ab.kind !== "activated" || this.isCycling(view, action)) return false;
+      effects = ab.effects as unknown as Fx;
+    } else effects = this.def(view.hand.find((h) => h.objectId === action.objectId)?.cardId ?? "")?.spellEffect as unknown as Fx | undefined;
+    if (!effects || effects.length === 0 || !effects.every((e) => e.type === "draw" && (e.who ?? "you") === "you")) return false;
+    const n = effects.reduce((a, e) => a + (typeof e.count === "number" ? e.count : 1), 0);
+    // (tried and dropped: under twice the floor, no draw that leaves our library shorter than theirs — 4 decked
+    // losses to 3 in 33 recorded games, but it shuts the Witch and every draw engine at equal libraries of twenty)
+    if ((view.librarySizes[view.you] ?? 99) - n >= HeuristicAgent.DECK_FLOOR) return false;
+    return !this.losingRace(view, view.you);
+  }
+  /** Book 188, THEIR clock (pilot game 1 of the Bant Silt read: the opponent at one card, our mana spent on a second
+   * Whelkin for two ground Snails where a Wall of Reverence blocked the second flying Valkyrie; dead that turn, a turn
+   * short of their empty draw). When the opponent's library is two cards or fewer they lose within two of their own
+   * turns, and all we need is to be alive: a main-phase play after which their swing back is no longer lethal (book
+   * 139's floor of the swing, read on the predicted board) where passing leaves it lethal is worth the game; short of
+   * that, each point the play takes off the swing is worth DECK_LIFE (in that game the floor was five at six life, and
+   * a flashed Angel made it six — at the clock, life is the only material). One swing is read; at two cards the
+   * second is not. Exposed. */
+  static readonly DECK_LIFE = 3;
+  deckClockBonus(view: GameView, action: Action, predView: GameView): number {
+    if ((action.type !== "castSpell" && action.type !== "activateAbility") || this.profile.off?.includes("deckclock")) return 0;
+    const me = view.you, opp = (1 - me) as 0 | 1, lib = view.librarySizes[opp] ?? 99;
+    if (lib > 2 || view.activePlayer !== me || (view.step !== "MAIN1" && view.step !== "MAIN2") || view.stack.length > 0) return 0;
+    const now = this.crackbackDamage(view, [], null), then = this.crackbackDamage(predView, [], null) + Math.max(0, view.life[me] - predView.life[me]);
+    if (now >= view.life[me] && then < view.life[me]) return 40;
+    return now >= view.life[me] ? 0 : HeuristicAgent.DECK_LIFE * (now - then);
   }
   /** The Collector at the opponent's end step with the mana spare; at one card in hand, every turn (its own too). */
   collectorGated(view: GameView, action: Action): boolean {
@@ -4369,6 +4435,16 @@ export class HeuristicAgent implements Agent {
       case "bounce": {
         if (!objT || objT.controller !== opp) return true;
         const best = [...view.battlefield.filter((o) => o.controller === opp && o.power !== null)].sort((a, b) => objectValue(this.defs, b, this.C) - objectValue(this.defs, a, this.C))[0];
+        // S74 (book 190, `off: ["ownturnbounce"]` — concern 95; the probe: Chris used Wrackroot 21 times in 7 games, 18
+        // in his own first main phase, 16 with a hand empty or all lands; the pilot 7 times in 13 games, never on its
+        // own turn): a land's bounce to the TOP of the library is removal that also takes their draw, and on our own
+        // turn it is the turn's spare mana — allowed at their best creature when the mana sources left after it still
+        // pay for the dearest spell in our hand (or the hand holds none).
+        if (!this.profile.off?.includes("ownturnbounce") && onLand && ourMain && e0.to === "libraryTop" && best?.id === objT.id) {
+          const sources = view.battlefield.filter((o) => o.controller === me && o.id !== src.id && !o.tapped && o.power === null && (this.def(o.cardId)?.abilities ?? []).some((x) => x.kind === "activated" && x.effects.some((e) => e.type === "addMana"))).length;
+          const dearest = Math.max(0, ...view.hand.filter((c) => !this.def(c.cardId)?.types.includes("Land")).map((c) => this.mv(c.cardId)).filter((v) => v <= sources));
+          if (sources - manaValue(parseManaCost(ab.cost.mana ?? "")) >= dearest) return false;
+        }
         return !(view.combat.attackers.includes(objT.id) || (theirEnd && best?.id === objT.id));
       }
       case "grantKeyword":

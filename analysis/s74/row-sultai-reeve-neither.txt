@@ -1,0 +1,6 @@
+## sultai:reeve neither (volmaw:1:island;nightbower:1:forest) seed 91
+matches 75.6 -> 69.3  -6.2 +/- 1.6   | game one 68.7 -> 64.2  -4.4 +/- 1.4   | later 67.4 -> 62.5  -4.8 +/- 2.8 (unpaired)   | n 1600
+by opponent: wurmspeaker 99->99 (+0), bfh 84->84 (+0), auras 57->54 (-2), mbc 87->82 (-5), massocrafts 74->69 (-5), mill 58->52 (-6), tempo 62->55 (-8), undertow 72->61 (-11), depths 85->73 (-12), writ 78->64 (-14)
+pairings lost clear of error: depths -12+/-5, mbc -5+/-4, tempo -8+/-6, undertow -11+/-6, writ -14+/-6
+ADR-168: below (estimate -6.2, lower bound -7.9)
+TRIAL DONE sultai:reeve neither

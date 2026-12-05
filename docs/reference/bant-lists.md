@@ -4,22 +4,22 @@
 
 ## The table of record
 
-12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/bant/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-11-20; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/bant/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-05; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| Bant Sower (working name) | Bant Midrange (G W u) | midrange | 72.6 | 65 | +4.5 | registered |
-| the Aerie | Azorius Skies (W U) | midrange | 63.9 | 58 | +4.8 | registered |
-| Jeskai Locks (working name) | Azorius Control (W U) | control | 55.9 | 53 | +2.6 | registered |
-| Sour Worms | Bant Wurm Ramp (G w u) | midrange | 55.0 | 57 | +1.0 | registered, guided |
-| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 51.4 | 55 | −7.7 | registered |
-| Bant Auras (working name) | Bant Hexproof Auras (G w u) | aggro | 49.5 | 50 | −0.9 | registered |
-| Dungrove Auras | Mono-Green Auras (G) | midrange | 48.5 | 51 | +0.8 | built |
-| White Skies | Mono-White Lifegain Skies (W) | midrange | 45.0 | 44 | −5.4 | registered |
-| the Wurmspeaker | Mono-Green Ramp | midrange | 44.8 | 45 | −2.1 | built |
-| the Thicket | Selesnya Auras (G W) | aggro | 44.8 | 44 | +1.1 | built |
-| UW Skies | Azorius Skies (W U) | midrange | 43.6 | 45 | −0.1 | registered |
-| Bant Silt | Bant Mill Walls (U w g) | control | 24.8 | 33 | +2.0 | registered |
+| Bant Sower (working name) | Bant Midrange (G W u) | midrange | 71.1 | 64 | +3.6 | registered |
+| the Aerie | Azorius Skies (W U) | midrange | 61.4 | 57 | +4.4 | registered |
+| Sour Worms | Bant Wurm Ramp (G w u) | midrange | 57.6 | 56 | +0.9 | registered, guided |
+| Jeskai Locks (working name) | Azorius Control (W U) | control | 55.0 | 53 | +2.2 | registered |
+| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 51.8 | 56 | −7.3 | registered |
+| Bant Auras (working name) | Bant Hexproof Auras (G w u) | aggro | 49.2 | 50 | −0.8 | registered |
+| Dungrove Auras | Mono-Green Auras (G) | midrange | 47.7 | 50 | +0.6 | built |
+| the Thicket | Selesnya Auras (G W) | aggro | 45.5 | 44 | +1.4 | built |
+| White Skies | Mono-White Lifegain Skies (W) | midrange | 43.8 | 44 | −5.8 | registered |
+| the Wurmspeaker | Mono-Green Ramp | midrange | 43.3 | 45 | −2.9 | built |
+| UW Skies | Azorius Skies (W U) | midrange | 43.2 | 44 | +0.9 | registered |
+| Bant Silt | Bant Mill Walls (U w g) | control | 30.5 | 37 | +3.1 | registered |
 
 Archived (kept in the data, out of the field): none.
 
@@ -29,21 +29,21 @@ The 5 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | Bant Sower (working name) | 70.4 ± 5.8 | 72.6 | −2.2 |
-| 2 | the Aerie | 57.1 ± 6.3 | 63.9 | −6.8 |
-| 3 | Jeskai Locks (working name) | 42.9 ± 6.3 | 55.9 | −13.0 |
-| 4 | Sour Worms | 41.7 ± 6.2 | 55.0 | −13.3 |
-| 5 | Countersnake | 37.9 ± 6.1 | 51.4 | −13.5 |
+| 1 | Bant Sower (working name) | 68.3 ± 5.9 | 71.1 | −2.8 |
+| 2 | the Aerie | 54.2 ± 6.3 | 61.4 | −7.2 |
+| 3 | Sour Worms | 48.3 ± 6.3 | 57.6 | −9.3 |
+| 4 | Jeskai Locks (working name) | 40.0 ± 6.2 | 55.0 | −15.0 |
+| 5 | Countersnake | 39.2 ± 6.2 | 51.8 | −12.6 |
 
 Head to head (the row list's matches won, %):
 
-| | sower | skies | locks | sourworms | countersnake |
+| | sower | skies | sourworms | locks | countersnake |
 |---|---|---|---|---|---|
-| **sower** | — | 45 | 67 | 85 | 85 |
-| **skies** | 55 | — | 43 | 77 | 53 |
-| **locks** | 33 | 57 | — | 38 | 43 |
-| **sourworms** | 15 | 23 | 62 | — | 67 |
-| **countersnake** | 15 | 47 | 57 | 33 | — |
+| **sower** | — | 47 | 75 | 67 | 85 |
+| **skies** | 53 | — | 72 | 43 | 48 |
+| **sourworms** | 25 | 28 | — | 68 | 72 |
+| **locks** | 33 | 57 | 32 | — | 38 |
+| **countersnake** | 15 | 52 | 28 | 62 | — |
 
 ## Staples (ADR-170)
 
@@ -53,7 +53,7 @@ The most played: Swords to Plowshares 7 · Birds of Paradise 6 · Restoration An
 
 ## Bant Sower (working name) — Bant Midrange (G W u)
 
-`sower` · midrange · game one 65 · matches 72.6
+`sower` · midrange · game one 64 · matches 71.1
 
 - **Lands (23):** 4 Savannah · 4 Tropical Island · 4 Tundra · 2 Temple Garden · 2 Hallowed Fountain · 1 Shevelport · 1 Wrackroot · 2 Forest · 2 Plains · 1 Island
 - **Creatures (20):** 4 The Sower · 4 Reaper's Forerunner · 4 Restoration Angel · 4 Wall of Blossoms · 4 Birds of Paradise
@@ -65,7 +65,7 @@ The most played: Swords to Plowshares 7 · Birds of Paradise 6 · Restoration An
 
 ## the Aerie — Azorius Skies (W U)
 
-`skies` · midrange · game one 58 · matches 63.9
+`skies` · midrange · game one 57 · matches 61.4
 
 - **Lands (21):** 4 Hallowed Fountain · 4 Tundra · 5 Plains · 8 Island
 - **Creatures (25):** 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Plumecreed Escort · 4 Restoration Angel · 2 Traumatizer · 2 Karmic Mentor · 2 Serra Angel · 2 Emeria Angel · 1 Faerie Formation
@@ -75,21 +75,9 @@ The most played: Swords to Plowshares 7 · Birds of Paradise 6 · Restoration An
 - **History:**
   - contributed — S69 seed (the planner's): the Aerie (Jeskai's: the Observatory for a Plains, the Macabre for a third Crypt).
 
-## Jeskai Locks (working name) — Azorius Control (W U)
-
-`locks` · control · game one 53 · matches 55.9
-
-- **Lands (22):** 4 Tundra · 4 Hallowed Fountain · 7 Island · 6 Plains · 1 Library of Alexandria
-- **Creatures (9):** 4 Serra Angel · 1 Arcanis the Omnipotent · 2 Karmic Mentor · 2 Faerie Formation
-- **Other (29):** 1 Black Lotus · 1 Mox Sapphire · 1 Mox Pearl · 4 Counterspell · 2 Essence Scatter · 4 Absorb · 3 Swords to Plowshares · 3 Wrath of God · 1 Divination · 1 Time Walk · 4 Control Magic · 2 Protocol · 1 Wave of Reckoning · 1 Brainstorm
-- **Its fifteen (registered):** 2 Essence Scatter · 2 Protocol · 3 Tormod's Crypt · 3 Vigil Keeper · 2 Disenchant · 1 Wrath of God · 1 Wave of Reckoning · 1 Retribution of the Meek
-- **Its sideboard guide:** none — the general rules sideboard it.
-- **History:**
-  - contributed — S69 seed (the planner's): Jeskai Locks (UW) whole.
-
 ## Sour Worms — Bant Wurm Ramp (G w u)
 
-`sourworms` · midrange · game one 57 · matches 55.0
+`sourworms` · midrange · game one 56 · matches 57.6
 
 - **Lands (24):** 1 Library of Alexandria · 1 Shevelport · 1 Wrackroot · 4 Tropical Island · 4 Savannah · 4 Breeding Pool · 4 Temple Garden · 5 Forest
 - **Creatures (31):** 4 Birds of Paradise · 4 Manaba · 4 Elvish Visionary · 4 The Emerald Keeper · 4 Reaper's Forerunner · 4 Gaean Wurm · 3 Baru, Wurmspeaker · 3 The Sower · 1 Pelakka Wurm
@@ -102,9 +90,21 @@ The most played: Swords to Plowshares 7 · Birds of Paradise 6 · Restoration An
 - **History:**
   - contributed — Post-S69 (Chris's, 2026-10-28): 8–0 in a Bant Convocation (event 221140; 16–2 in games — Jeskai Locks, Countersnake, White Skies and Bant Sower twice in the Swiss; Dungrove Auras, Bant Auras and Bant Sower in the bracket). Birds, Manaba and Elvish Visionary into Gaean Wurms, Baru, Pelakka, the Emerald Keeper and the Sower (the name's pun); Reaper's Forerunner. The fifteen as Chris registered it; the guide read from his swaps (Chris: the boarding was haphazard — the coherent plan was the deathtouchers in against the Aura decks).
 
+## Jeskai Locks (working name) — Azorius Control (W U)
+
+`locks` · control · game one 53 · matches 55.0
+
+- **Lands (22):** 4 Tundra · 4 Hallowed Fountain · 7 Island · 6 Plains · 1 Library of Alexandria
+- **Creatures (9):** 4 Serra Angel · 1 Arcanis the Omnipotent · 2 Karmic Mentor · 2 Faerie Formation
+- **Other (29):** 1 Black Lotus · 1 Mox Sapphire · 1 Mox Pearl · 4 Counterspell · 2 Essence Scatter · 4 Absorb · 3 Swords to Plowshares · 3 Wrath of God · 1 Divination · 1 Time Walk · 4 Control Magic · 2 Protocol · 1 Wave of Reckoning · 1 Brainstorm
+- **Its fifteen (registered):** 2 Essence Scatter · 2 Protocol · 3 Tormod's Crypt · 3 Vigil Keeper · 2 Disenchant · 1 Wrath of God · 1 Wave of Reckoning · 1 Retribution of the Meek
+- **Its sideboard guide:** none — the general rules sideboard it.
+- **History:**
+  - contributed — S69 seed (the planner's): Jeskai Locks (UW) whole.
+
 ## Countersnake — Four-Colour Countersnake (G U w b)
 
-`countersnake` · midrange · game one 55 · matches 51.4
+`countersnake` · midrange · game one 56 · matches 51.8
 
 - **Lands (19):** 2 Forest · 2 Temple Garden · 1 Plains · 4 Savannah · 4 Tropical Island · 4 Tundra · 1 Wrackroot · 1 Shevelport
 - **Creatures (26):** 4 Birds of Paradise · 2 Deadly Recluse · 2 Wall of Blossoms · 3 Serra Angel · 4 Reaper's Forerunner · 2 Tidewall · 2 Mystic Snake · 4 Restoration Angel · 3 The Sower
@@ -116,7 +116,7 @@ The most played: Swords to Plowshares 7 · Birds of Paradise 6 · Restoration An
 
 ## Bant Auras (working name) — Bant Hexproof Auras (G w u)
 
-`hexaura` · aggro · game one 50 · matches 49.5
+`hexaura` · aggro · game one 50 · matches 49.2
 
 - **Lands (22):** 10 Forest · 4 Savannah · 2 Temple Garden · 2 Tropical Island · 2 Plains · 1 Island · 1 Shevelport
 - **Creatures (16):** 4 Dungrove Elder · 4 Gladecover Scout · 2 Ovna, the Enchantress · 4 Llanowar Elves · 2 Birds of Paradise
@@ -128,7 +128,7 @@ The most played: Swords to Plowshares 7 · Birds of Paradise 6 · Restoration An
 
 ## Dungrove Auras — Mono-Green Auras (G)
 
-`auras` · midrange · game one 51 · matches 48.5
+`auras` · midrange · game one 50 · matches 47.7
 
 - **Lands (22):** 22 Forest
 - **Creatures (27):** 4 Dungrove Elder · 2 Penumbra Wurm · 4 Llanowar Elves · 4 Gladecover Scout · 4 Wall of Blossoms · 4 Gaean Wurm · 2 Centaur Courser · 3 Reaper's Forerunner
@@ -137,9 +137,20 @@ The most played: Swords to Plowshares 7 · Birds of Paradise 6 · Restoration An
 - **History:**
   - contributed — S69 seed (the planner's): Peasant's Dungrove Auras whole.
 
+## the Thicket — Selesnya Auras (G W)
+
+`thicket` · aggro · game one 44 · matches 45.5
+
+- **Lands (22):** 4 Savannah · 4 Temple Garden · 8 Forest · 5 Plains · 1 Shevelport
+- **Creatures (18):** 4 Gladecover Scout · 4 Blurred Mongoose · 4 Ovna, the Enchantress · 4 Dungrove Elder · 2 The Emerald Keeper
+- **Other (20):** 1 Black Lotus · 1 Mox Emerald · 1 Mox Pearl · 4 Rancor · 4 Blanchwood Armor · 1 Spirit Link · 4 Pacifism · 4 Angelic Destiny
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S69 seed (the planner's): Naya's Thicket whole.
+
 ## White Skies — Mono-White Lifegain Skies (W)
 
-`wskies` · midrange · game one 44 · matches 45.0
+`wskies` · midrange · game one 44 · matches 43.8
 
 - **Lands (23):** 23 Plains
 - **Creatures (30):** 4 Dazzling Angel · 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Wall of Reverence · 4 Soul Warden · 4 Restoration Angel · 4 Vitalist · 2 Karmic Mentor
@@ -151,7 +162,7 @@ The most played: Swords to Plowshares 7 · Birds of Paradise 6 · Restoration An
 
 ## the Wurmspeaker — Mono-Green Ramp
 
-`wurmspeaker` · midrange · game one 45 · matches 44.8
+`wurmspeaker` · midrange · game one 45 · matches 43.3
 
 - **Lands (22):** 20 Forest · 2 Tranquil Thicket
 - **Creatures (34):** 4 Llanowar Elves · 4 Birds of Paradise · 4 Wood Elves · 4 Seedborn Muse · 3 Gaean Wurm · 2 Pelakka Wurm · 3 Baru, Wurmspeaker · 2 Treetop Snarespinner · 2 The Emerald Keeper · 4 Order Druid · 2 Rampaging Baloths
@@ -160,20 +171,9 @@ The most played: Swords to Plowshares 7 · Birds of Paradise 6 · Restoration An
 - **History:**
   - contributed — S69 seed (the planner's): the Open's Wurmspeaker whole. S73a (the vintage audit): 4 order_druid for rampant_growth.
 
-## the Thicket — Selesnya Auras (G W)
-
-`thicket` · aggro · game one 44 · matches 44.8
-
-- **Lands (22):** 4 Savannah · 4 Temple Garden · 8 Forest · 5 Plains · 1 Shevelport
-- **Creatures (18):** 4 Gladecover Scout · 4 Blurred Mongoose · 4 Ovna, the Enchantress · 4 Dungrove Elder · 2 The Emerald Keeper
-- **Other (20):** 1 Black Lotus · 1 Mox Emerald · 1 Mox Pearl · 4 Rancor · 4 Blanchwood Armor · 1 Spirit Link · 4 Pacifism · 4 Angelic Destiny
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S69 seed (the planner's): Naya's Thicket whole.
-
 ## UW Skies — Azorius Skies (W U)
 
-`uwskies` · midrange · game one 45 · matches 43.6
+`uwskies` · midrange · game one 44 · matches 43.2
 
 - **Lands (24):** 4 Hallowed Fountain · 10 Plains · 10 Island
 - **Creatures (26):** 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Plumecreed Escort · 4 Restoration Angel · 4 Traumatizer · 4 Dawnwing Marshal · 2 Karmic Mentor
@@ -185,7 +185,7 @@ The most played: Swords to Plowshares 7 · Birds of Paradise 6 · Restoration An
 
 ## Bant Silt — Bant Mill Walls (U w g)
 
-`silt` · control · game one 33 · matches 24.8
+`silt` · control · game one 37 · matches 30.5
 
 - **Lands (22):** 1 Wrackroot · 1 Library of Alexandria · 1 Ranksmere · 1 Shevelport · 4 Tropical Island · 4 Temple Garden · 4 Breeding Pool · 4 Savannah · 2 Tundra
 - **Creatures (32):** 4 Birds of Paradise · 3 Manaba · 4 Hedron Crab · 3 Arcane Collector · 4 Tidewall · 4 Traumatizer · 3 Whelkin · 1 The Sower · 4 Silt Spirit · 2 Wall of Reverence

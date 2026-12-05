@@ -1,0 +1,574 @@
+{
+ "name": "open_rr_1",
+ "when": "2026-12-05T14:32:21.173Z",
+ "games": 6600,
+ "table": {
+  "skies": {
+   "thicket": [
+    62,
+    100
+   ],
+   "hexaura": [
+    55,
+    100
+   ],
+   "uwskies": [
+    63,
+    100
+   ],
+   "sourworms": [
+    55,
+    100
+   ],
+   "countersnake": [
+    45,
+    100
+   ],
+   "silt": [
+    62,
+    100
+   ],
+   "auras": [
+    56,
+    100
+   ],
+   "wurmspeaker": [
+    66,
+    100
+   ],
+   "wskies": [
+    63,
+    100
+   ],
+   "locks": [
+    56,
+    100
+   ],
+   "sower": [
+    48,
+    100
+   ]
+  },
+  "thicket": {
+   "skies": [
+    38,
+    100
+   ],
+   "locks": [
+    57,
+    100
+   ],
+   "sower": [
+    35,
+    100
+   ],
+   "hexaura": [
+    51,
+    100
+   ],
+   "uwskies": [
+    45,
+    100
+   ],
+   "sourworms": [
+    31,
+    100
+   ],
+   "countersnake": [
+    44,
+    100
+   ],
+   "silt": [
+    67,
+    100
+   ],
+   "auras": [
+    42,
+    100
+   ],
+   "wurmspeaker": [
+    37,
+    100
+   ],
+   "wskies": [
+    40,
+    100
+   ]
+  },
+  "hexaura": {
+   "skies": [
+    45,
+    100
+   ],
+   "wurmspeaker": [
+    51,
+    100
+   ],
+   "silt": [
+    75,
+    100
+   ],
+   "locks": [
+    51,
+    100
+   ],
+   "thicket": [
+    49,
+    100
+   ],
+   "auras": [
+    36,
+    100
+   ],
+   "uwskies": [
+    59,
+    100
+   ],
+   "countersnake": [
+    52,
+    100
+   ],
+   "sower": [
+    46,
+    100
+   ],
+   "wskies": [
+    45,
+    100
+   ],
+   "sourworms": [
+    45,
+    100
+   ]
+  },
+  "locks": {
+   "thicket": [
+    43,
+    100
+   ],
+   "auras": [
+    46,
+    100
+   ],
+   "sower": [
+    35,
+    100
+   ],
+   "uwskies": [
+    64,
+    100
+   ],
+   "countersnake": [
+    42,
+    100
+   ],
+   "hexaura": [
+    49,
+    100
+   ],
+   "sourworms": [
+    43,
+    100
+   ],
+   "wskies": [
+    75,
+    100
+   ],
+   "silt": [
+    62,
+    100
+   ],
+   "skies": [
+    44,
+    100
+   ],
+   "wurmspeaker": [
+    78,
+    100
+   ]
+  },
+  "uwskies": {
+   "wskies": [
+    46,
+    100
+   ],
+   "skies": [
+    37,
+    100
+   ],
+   "locks": [
+    36,
+    100
+   ],
+   "sower": [
+    39,
+    100
+   ],
+   "thicket": [
+    55,
+    100
+   ],
+   "hexaura": [
+    41,
+    100
+   ],
+   "sourworms": [
+    39,
+    100
+   ],
+   "countersnake": [
+    35,
+    100
+   ],
+   "silt": [
+    51,
+    100
+   ],
+   "auras": [
+    52,
+    100
+   ],
+   "wurmspeaker": [
+    54,
+    100
+   ]
+  },
+  "wskies": {
+   "uwskies": [
+    54,
+    100
+   ],
+   "countersnake": [
+    30,
+    100
+   ],
+   "locks": [
+    25,
+    100
+   ],
+   "sower": [
+    16,
+    100
+   ],
+   "skies": [
+    37,
+    100
+   ],
+   "wurmspeaker": [
+    63,
+    100
+   ],
+   "hexaura": [
+    55,
+    100
+   ],
+   "sourworms": [
+    45,
+    100
+   ],
+   "thicket": [
+    60,
+    100
+   ],
+   "auras": [
+    63,
+    100
+   ],
+   "silt": [
+    35,
+    100
+   ]
+  },
+  "countersnake": {
+   "wskies": [
+    70,
+    100
+   ],
+   "locks": [
+    58,
+    100
+   ],
+   "skies": [
+    55,
+    100
+   ],
+   "sower": [
+    35,
+    100
+   ],
+   "hexaura": [
+    48,
+    100
+   ],
+   "thicket": [
+    56,
+    100
+   ],
+   "sourworms": [
+    47,
+    100
+   ],
+   "uwskies": [
+    65,
+    100
+   ],
+   "silt": [
+    55,
+    100
+   ],
+   "auras": [
+    59,
+    100
+   ],
+   "wurmspeaker": [
+    63,
+    100
+   ]
+  },
+  "auras": {
+   "locks": [
+    54,
+    100
+   ],
+   "sower": [
+    47,
+    100
+   ],
+   "hexaura": [
+    64,
+    100
+   ],
+   "skies": [
+    44,
+    100
+   ],
+   "sourworms": [
+    45,
+    100
+   ],
+   "silt": [
+    72,
+    100
+   ],
+   "thicket": [
+    58,
+    100
+   ],
+   "uwskies": [
+    48,
+    100
+   ],
+   "countersnake": [
+    41,
+    100
+   ],
+   "wurmspeaker": [
+    41,
+    100
+   ],
+   "wskies": [
+    37,
+    100
+   ]
+  },
+  "wurmspeaker": {
+   "hexaura": [
+    49,
+    100
+   ],
+   "sourworms": [
+    47,
+    100
+   ],
+   "silt": [
+    72,
+    100
+   ],
+   "skies": [
+    34,
+    100
+   ],
+   "wskies": [
+    37,
+    100
+   ],
+   "thicket": [
+    63,
+    100
+   ],
+   "auras": [
+    59,
+    100
+   ],
+   "locks": [
+    22,
+    100
+   ],
+   "uwskies": [
+    46,
+    100
+   ],
+   "countersnake": [
+    37,
+    100
+   ],
+   "sower": [
+    25,
+    100
+   ]
+  },
+  "sower": {
+   "locks": [
+    65,
+    100
+   ],
+   "thicket": [
+    65,
+    100
+   ],
+   "auras": [
+    53,
+    100
+   ],
+   "uwskies": [
+    61,
+    100
+   ],
+   "countersnake": [
+    63,
+    100
+   ],
+   "wskies": [
+    84,
+    100
+   ],
+   "hexaura": [
+    54,
+    100
+   ],
+   "sourworms": [
+    63,
+    100
+   ],
+   "silt": [
+    70,
+    100
+   ],
+   "skies": [
+    52,
+    100
+   ],
+   "wurmspeaker": [
+    75,
+    100
+   ]
+  },
+  "silt": {
+   "hexaura": [
+    25,
+    100
+   ],
+   "sourworms": [
+    24,
+    100
+   ],
+   "skies": [
+    38,
+    100
+   ],
+   "wurmspeaker": [
+    28,
+    100
+   ],
+   "locks": [
+    38,
+    100
+   ],
+   "thicket": [
+    33,
+    100
+   ],
+   "auras": [
+    28,
+    100
+   ],
+   "uwskies": [
+    49,
+    100
+   ],
+   "countersnake": [
+    45,
+    100
+   ],
+   "sower": [
+    30,
+    100
+   ],
+   "wskies": [
+    65,
+    100
+   ]
+  },
+  "sourworms": {
+   "skies": [
+    45,
+    100
+   ],
+   "wurmspeaker": [
+    53,
+    100
+   ],
+   "silt": [
+    76,
+    100
+   ],
+   "locks": [
+    57,
+    100
+   ],
+   "thicket": [
+    69,
+    100
+   ],
+   "auras": [
+    55,
+    100
+   ],
+   "uwskies": [
+    61,
+    100
+   ],
+   "countersnake": [
+    53,
+    100
+   ],
+   "sower": [
+    37,
+    100
+   ],
+   "wskies": [
+    55,
+    100
+   ],
+   "hexaura": [
+    55,
+    100
+   ]
+  }
+ },
+ "means": {
+  "skies": 57,
+  "thicket": 44,
+  "uwskies": 44,
+  "countersnake": 56,
+  "auras": 50,
+  "wurmspeaker": 45,
+  "wskies": 44,
+  "locks": 53,
+  "sower": 64,
+  "hexaura": 50,
+  "sourworms": 56,
+  "silt": 37
+ },
+ "report": "# The Open's round-robin (S46) — 6600 games, master both, 20 life, no entrances; the ROW's win rate\n\n| | skies | thicket | uwskies | countersnake | auras | wurmspeaker | wskies | locks | sower | hexaura | sourworms | silt | **mean** |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| **skies** | — | 62 | 63 | 45 | 56 | 66 | 63 | 56 | 48 | 55 | 55 | 62 | **57** |\n| **thicket** | 38 | — | 45 | 44 | 42 | 37 | 40 | 57 | 35 | 51 | 31 | 67 | **44** |\n| **uwskies** | 37 | 55 | — | 35 | 52 | 54 | 46 | 36 | 39 | 41 | 39 | 51 | **44** |\n| **countersnake** | 55 | 56 | 65 | — | 59 | 63 | 70 | 58 | 35 | 48 | 47 | 55 | **56** |\n| **auras** | 44 | 58 | 48 | 41 | — | 41 | 37 | 54 | 47 | 64 | 45 | 72 | **50** |\n| **wurmspeaker** | 34 | 63 | 46 | 37 | 59 | — | 37 | 22 | 25 | 49 | 47 | 72 | **45** |\n| **wskies** | 37 | 60 | 54 | 30 | 63 | 63 | — | 25 | 16 | 55 | 45 | 35 | **44** |\n| **locks** | 44 | 43 | 64 | 42 | 46 | 78 | 75 | — | 35 | 49 | 43 | 62 | **53** |\n| **sower** | 52 | 65 | 61 | 63 | 53 | 75 | 84 | 65 | — | 54 | 63 | 70 | **64** |\n| **hexaura** | 45 | 49 | 59 | 52 | 36 | 51 | 45 | 51 | 46 | — | 45 | 75 | **50** |\n| **sourworms** | 45 | 69 | 61 | 53 | 55 | 53 | 55 | 57 | 37 | 55 | — | 76 | **56** |\n| **silt** | 38 | 33 | 49 | 45 | 28 | 28 | 65 | 38 | 30 | 25 | 24 | — | **37** |\n\nSolvable (a list over 65% against the field): none. Under 35%: none.\nMuster vs Warband: the Muster 0% (0 games).\n\n## Staples (ADR-170)\n\nIn more than half of the 12 lists: Swords to Plowshares (7 lists, 26 copies). The most played: Swords to Plowshares 7 · Birds of Paradise 6 · Restoration Angel 5 · Counterspell 5 · Wave of Reckoning 5 · Reaper's Forerunner 4 · The Sower 4 · Karmic Mentor 4.\n\n## Restricted cards — % of the list's games in which it was cast (or, a land, played)\n\n- **skies**: black_lotus 29% · mox_pearl 30% · mox_sapphire 29%\n- **thicket**: shevelport 26% · black_lotus 27% · mox_emerald 25% · mox_pearl 27%\n- **countersnake**: wrackroot 34% · black_lotus 36% · mox_emerald 37% · mox_pearl 31% · mox_sapphire 35% · shevelport 33% · time_walk 34%\n- **wurmspeaker**: black_lotus 26% · mox_emerald 26%\n- **locks**: library_of_alexandria 38% · black_lotus 36% · mox_sapphire 36% · mox_pearl 36% · time_walk 40%\n- **sower**: black_lotus 36% · mox_pearl 34% · mox_sapphire 34% · mox_emerald 35% · time_walk 32% · shevelport 34% · wrackroot 37%\n- **hexaura**: black_lotus 29% · mox_emerald 28% · mox_pearl 29% · shevelport 25%\n- **sourworms**: black_lotus 25% · mox_emerald 25% · mox_pearl 29% · mox_sapphire 27% · time_walk 27% · library_of_alexandria 27% · shevelport 26% · wrackroot 26%\n- **silt**: black_lotus 27% · mox_emerald 27% · mox_pearl 28% · mox_sapphire 28% · wrackroot 25% · library_of_alexandria 26% · ranksmere 27% · shevelport 29% · earthrise 26% · time_walk 27%\n\n## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)\n\n- **skies**: \n- **thicket**: \n- **uwskies**: \n- **countersnake**: \n- **auras**: \n- **wurmspeaker**: seedborn_muse 59% · rampaging_baloths 33% · gaean_wurm 55%\n- **wskies**: \n- **locks**: the_dredger 0% · counterspell 65% · wrath_of_god 47%\n- **sower**: \n- **hexaura**: \n- **sourworms**: \n- **silt**: \n\n## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play\n\nAssembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00."
+}

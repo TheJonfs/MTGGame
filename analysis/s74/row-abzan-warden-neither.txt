@@ -1,0 +1,6 @@
+## abzan:warden neither (nightbower:1:forest;obsidian_observatory:1:plains) seed 91
+matches 51.6 -> 38.1  -13.4 +/- 1.8   | game one 55.8 -> 46.8  -9.0 +/- 1.6   | later 48.6 -> 39.5  -9.1 +/- 2.8 (unpaired)   | n 1600
+by opponent: thicket 46->40 (-6), abzantokens 42->34 (-8), bwmassacrats 46->37 (-9), auras 55->46 (-9), levy 47->37 (-10), roll 43->31 (-12), bfh 61->46 (-15), chancel 29->12 (-17), bw 68->44 (-24), wskies 79->55 (-24)
+pairings lost clear of error: abzantokens -8+/-5, auras -9+/-5, bfh -15+/-6, bw -24+/-7, bwmassacrats -9+/-6, chancel -17+/-6, levy -10+/-6, roll -12+/-6, thicket -6+/-4, wskies -24+/-7
+ADR-168: below (estimate -13.4, lower bound -15.3)
+TRIAL DONE abzan:warden neither

@@ -149,9 +149,10 @@ function Door({ c }: { c: ConvocationController }) {
           <a className="linkish" href="/" style={{ marginLeft: "auto", fontSize: 12 }}>⟵ the menu</a>
         </div>
       )}
-      {c.recordedGames().length > 0 && (
-        <div style={{ marginTop: 14, fontSize: 12.5 }}>
-          <button className="linkish" title="your last games in this browser — each one's decks and every move — as one file: what `pnpm play-diff` reads to compare your play with the AI's" onClick={() => { const games = c.recordedGames(), b = new Blob([JSON.stringify({ format: "shandalar-games-v1", games })], { type: "application/json" }), a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = `convocation-games-${games.length}.json`; a.click(); URL.revokeObjectURL(a.href); }}>download my recorded games ({c.recordedGames().length})</button>
+      {(c.recordedGames().length > 0 || c.runExport()) && (
+        <div style={{ marginTop: 14, fontSize: 12.5, display: "flex", gap: 14 }}>
+          {c.runExport() && <button className="linkish" title="this run as one file — your deck and sideboard, the result, every round's pairings and games, and the ledger: the file a run's read starts from" onClick={() => { const x = c.runExport(); if (!x) return; const b = new Blob([JSON.stringify(x.data, null, 1)], { type: "application/json" }), a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = x.name; a.click(); URL.revokeObjectURL(a.href); }}>download this run</button>}
+          {c.recordedGames().length > 0 && <button className="linkish" title="your last games in this browser — each one's decks and every move — as one file: what `pnpm play-diff` reads to compare your play with the AI's" onClick={() => { const games = c.recordedGames(), b = new Blob([JSON.stringify({ format: "shandalar-games-v1", games })], { type: "application/json" }), a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = `convocation-games-${games.length}.json`; a.click(); URL.revokeObjectURL(a.href); }}>download my recorded games ({c.recordedGames().length})</button>}
         </div>
       )}
       {ledger.length > 0 && (

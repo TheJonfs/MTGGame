@@ -1,11 +1,11 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-11-19",
+ "when": "2026-12-05",
  "matchesAPairing": 60,
  "byList": {
   "brremoval": {
-   "matches": 35.7,
-   "gameOne": 42.1,
+   "matches": 35.8,
+   "gameOne": 42.3,
    "later": 39.8,
    "n": 660
   },
@@ -16,14 +16,14 @@
    "n": 660
   },
   "chancel": {
-   "matches": 55.5,
-   "gameOne": 55.1,
+   "matches": 55.4,
+   "gameOne": 54.9,
    "later": 52,
    "n": 660
   },
   "levy": {
-   "matches": 40.2,
-   "gameOne": 43,
+   "matches": 40.1,
+   "gameOne": 42.9,
    "later": 43.1,
    "n": 660
   },
@@ -40,21 +40,21 @@
    "n": 660
   },
   "pall": {
-   "matches": 52.6,
+   "matches": 52.4,
    "gameOne": 60.9,
-   "later": 46.8,
+   "later": 46.7,
    "n": 660
   },
   "rabble": {
-   "matches": 60.6,
-   "gameOne": 54.2,
-   "later": 59.7,
+   "matches": 60.8,
+   "gameOne": 54.4,
+   "later": 59.8,
    "n": 660
   },
   "roll": {
    "matches": 40,
    "gameOne": 42.9,
-   "later": 43.6,
+   "later": 43.5,
    "n": 660
   },
   "warband": {
@@ -70,9 +70,9 @@
    "n": 660
   },
   "witch": {
-   "matches": 49.8,
+   "matches": 50,
    "gameOne": 56.6,
-   "later": 46.7,
+   "later": 46.8,
    "n": 660
   }
  },
@@ -82,7 +82,7 @@
    "n": 60
   },
   "brremoval|chancel": {
-   "w": 11.5,
+   "w": 12.5,
    "n": 60
   },
   "brremoval|levy": {
@@ -166,7 +166,7 @@
    "n": 60
   },
   "chancel|brremoval": {
-   "w": 48.5,
+   "w": 47.5,
    "n": 60
   },
   "chancel|burn": {
@@ -234,7 +234,7 @@
    "n": 60
   },
   "levy|rabble": {
-   "w": 20,
+   "w": 19,
    "n": 60
   },
   "levy|roll": {
@@ -382,7 +382,7 @@
    "n": 60
   },
   "pall|witch": {
-   "w": 24,
+   "w": 23,
    "n": 60
   },
   "rabble|brremoval": {
@@ -398,7 +398,7 @@
    "n": 60
   },
   "rabble|levy": {
-   "w": 40,
+   "w": 41,
    "n": 60
   },
   "rabble|marducontrol": {
@@ -586,7 +586,7 @@
    "n": 60
   },
   "witch|pall": {
-   "w": 36,
+   "w": 37,
    "n": 60
   },
   "witch|rabble": {

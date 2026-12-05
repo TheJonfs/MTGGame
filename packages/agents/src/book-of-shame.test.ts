@@ -3170,6 +3170,58 @@ describe("books of shame 178–182 (post-S73a — the five High Ground legends' 
     expect(a.counterTrickTarget(mkView({ battlefield: [{ id: "gb", cardId: "grizzly_bears", controller: 0, tapped: true }, { id: "mb", cardId: "manaba", controller: 0 }, { id: "bk", cardId: "grizzly_bears", controller: 1 }], step: "DECLARE_BLOCKERS", combat: { attackers: ["gb"], blocks: [{ blocker: "bk", attacker: "gb" }] } }), 1)).toBeNull(); // no Cobra: a life for nothing
   });
 
+  it("book of shame 188 (deckclock — Jeskai Sweepers drew the last card of its library with the Tallyflame Court, the opponent at 4 life; the Bant Silt pilot died a turn before the opponent's empty draw): the last ten cards of our library are turns, and one swing from their decking the blocker is the play", () => {
+    const a = agent(), off = offAgent("deckclock");
+    const court = (lib: number, extra: Obj[] = [], life: [number, number] = [20, 20]) => mkView({ battlefield: [{ id: "tc", cardId: "tallyflame_court", controller: 0 }, ...extra], librarySizes: [lib, 30], life, step: "END", activePlayer: 1 });
+    const draw = { type: "activateAbility" as const, objectId: "tc", abilityIndex: 2, targets: [] } as never;
+    expect(a.ownDeckGated(court(30), draw)).toBe(false);
+    expect(a.ownDeckGated(court(10), draw)).toBe(true); // it would leave nine
+    expect(a.ownDeckGated(court(1), draw)).toBe(true);
+    expect(off.ownDeckGated(court(1), draw)).toBe(false);
+    expect(a.ownDeckGated(court(5, [{ id: "sa", cardId: "serra_angel", controller: 1 }, { id: "sb", cardId: "serra_angel", controller: 1 }], [8, 20]), draw)).toBe(false); // dying on the board: the card may be the answer
+    expect(a.ownDeckGated(court(5), { type: "activateAbility", objectId: "tc", abilityIndex: 0, targets: [], color: "U" } as never)).toBe(false); // its mana is no draw
+    const div = (lib: number) => mkView({ hand: [{ objectId: "dv", cardId: "divination" }], librarySizes: [lib, 30] });
+    expect(a.ownDeckGated(div(11), { type: "castSpell", objectId: "dv", targets: [] } as never)).toBe(true);
+    expect(a.ownDeckGated(div(12), { type: "castSpell", objectId: "dv", targets: [] } as never)).toBe(false);
+    // their clock: a flying 4/4 at our four life; a Wall of Reverence in play (the predicted board) stops the swing
+    const swing: Obj = { id: "sa", cardId: "serra_angel", controller: 1 }, cast = { type: "castSpell", objectId: "wr", targets: [] } as never;
+    const before = (theirLib: number) => mkView({ hand: [{ objectId: "wr", cardId: "wall_of_reverence" }], battlefield: [swing], life: [4, 20], librarySizes: [30, theirLib] });
+    const after = (theirLib: number) => mkView({ battlefield: [swing, { id: "wr", cardId: "wall_of_reverence", controller: 0 }], life: [4, 20], librarySizes: [30, theirLib] });
+    expect(a.deckClockBonus(before(1), cast, after(1))).toBe(40);
+    expect(a.deckClockBonus(before(2), cast, after(2))).toBe(40);
+    expect(a.deckClockBonus(before(3), cast, after(3))).toBe(0); // three cards: not yet the clock
+    expect(a.deckClockBonus(before(1), cast, before(1))).toBe(0); // a play that does not stop the swing
+    expect(off.deckClockBonus(before(1), cast, after(1))).toBe(0);
+    // not lethal on the board (four at six life): each point off the swing is still worth DECK_LIFE
+    const six = (bf: Obj[]) => mkView({ hand: [{ objectId: "wr", cardId: "wall_of_reverence" }], battlefield: bf, life: [6, 20], librarySizes: [30, 1] });
+    expect(a.deckClockBonus(six([swing]), cast, six([swing, { id: "wr", cardId: "wall_of_reverence", controller: 0 }]))).toBe(12);
+    expect(a.deckClockBonus(six([swing]), cast, six([swing, { id: "gb", cardId: "grizzly_bears", controller: 0 }]))).toBe(0); // a ground blocker under a flyer
+  });
+
+  it("book of shame 189 (tapholds — with a Silt Spirit out the pilot's Traumatizer attacked on 17 turns of 20; Chris attacked with Whelkin alone): an attack pays for the tap mill it gives up, and a vigilant attacker pays nothing", async () => {
+    const a = agent(), off = offAgent("tapholds");
+    const board = (extra: Obj[] = []) => mkView({ battlefield: [{ id: "ss", cardId: "silt_spirit", controller: 0 }, { id: "tr", cardId: "traumatizer", controller: 0 }, { id: "wk", cardId: "whelkin", controller: 0 }, ...extra], librarySizes: [30, 30] });
+    expect(a.tapMillOf(board(), "tr")).toBe(4); // its toughness, by the Spirit's grant
+    expect(a.tapMillOf(mkView({ battlefield: [{ id: "tr", cardId: "traumatizer", controller: 0 }] }), "tr")).toBe(0);
+    const v = board();
+    const on = await a.scoreAttackSet(v, viewCreatures(v), 0, ["tr"]), was = await off.scoreAttackSet(v, viewCreatures(v), 0, ["tr"]);
+    expect(was - on).toBeCloseTo(0.3 * 4 + 4 * (4 / 30) ** 2, 5); // the S29 curve for four cards of thirty
+    expect(await a.scoreAttackSet(v, viewCreatures(v), 0, ["wk"])).toBe(await off.scoreAttackSet(v, viewCreatures(v), 0, ["wk"])); // vigilance: it attacks and still taps
+  });
+
+  it("book of shame 190 (ownturnbounce — Chris used Wrackroot 18 times of 21 in his own main phase, the pilot never): a land's bounce to the top of the library on our turn, at their best creature, when the mana left still pays for the hand", () => {
+    const a = agent(), off = offAgent("ownturnbounce");
+    const lands = (n: number): Obj[] => Array.from({ length: n }, (_, i) => ({ id: `l${i}`, cardId: "tropical_island", controller: 0 as const }));
+    const v = (n: number, hand: string[] = []) => mkView({ hand: hand.map((c, i) => ({ objectId: `h${i}`, cardId: c })), battlefield: [{ id: "wr", cardId: "wrackroot", controller: 0 }, ...lands(n), { id: "sa", cardId: "serra_angel", controller: 1 }, { id: "gb", cardId: "grizzly_bears", controller: 1 }] });
+    const at = (id: string) => ({ type: "activateAbility", objectId: "wr", abilityIndex: 2, targets: [{ kind: "object", id }] }) as never;
+    expect(a.floodSinkGated(v(5), at("sa"))).toBe(false); // nothing in hand: the turn's spare mana
+    expect(off.floodSinkGated(v(5), at("sa"))).toBe(true);
+    expect(a.floodSinkGated(v(5), at("gb"))).toBe(true); // not their best creature
+    expect(a.floodSinkGated(v(5, ["serra_angel"]), at("sa"))).toBe(true); // five lands beside it: the Angel in hand comes first
+    expect(a.floodSinkGated(v(10, ["serra_angel"]), at("sa"))).toBe(false); // ten: both
+    expect(a.floodSinkGated(v(5, ["tropical_island"]), at("sa"))).toBe(false); // a hand of lands holds nothing back
+  });
+
   it("book of shame 181 (powermode, Corontzasol): the damage when it kills a creature worth a card, else the counters; never the damage with only our side to hit", () => {
     const a = agent(), co: Obj = { id: "co", cardId: "corontzasol", controller: 0 };
     expect(mode(a, mkView({ battlefield: [co, { id: "sa", cardId: "serra_angel", controller: 1 }] }), "corontzasol")).toBe(1);

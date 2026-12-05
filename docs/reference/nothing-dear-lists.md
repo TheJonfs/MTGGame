@@ -4,23 +4,23 @@
 
 ## The table of record
 
-13 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/nothing-dear/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-11-19; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+13 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/nothing-dear/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-05; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| the Minefield | Naya Valakut (R W G) | control | 66.5 | 61 | +1.4 | registered |
-| Emerald Snakes | Snake Keeper (G R) | midrange | 65.8 | 61 | −0.8 | registered |
-| Bant Auras (working name) | Bant Hexproof Auras (G w u) | aggro | 56.4 | 53 | +7.1 | registered |
-| Mardu Control | Usher Midrange (W B R) | midrange | 55.2 | 50 | +4.7 | registered, guided |
-| the Muster | Boros Weenie (W R) | aggro | 54.8 | 53 | +1.1 | built |
-| the Rabble | Mono-Red Goblins (R) | aggro | 52.2 | 52 | −1.1 | registered |
-| Mono-Black Clio | Mono-Black Clio (B u r) | midrange | 51.5 | 52 | +0.0 | registered, guided |
-| the Thicket | Selesnya Auras (G W) | aggro | 47.1 | 46 | +7.3 | built |
-| BR Removal | Rakdos Removal (B R) | midrange | 46.9 | 50 | −2.7 | built |
-| Massocrafts | Sultai Massacre Snakes (G B u) | midrange | 45.6 | 47 | −3.9 | registered, guided |
-| the Tally | Izzet Sparks (U R) | aggro | 36.7 | 41 | −6.4 | built |
-| the Levy | Orzhov Landfall (W B) | midrange | 35.7 | 43 | −3.6 | registered, guided |
-| the Undertow | Dimir Mill (U B) | control | 35.6 | 40 | −3.0 | built |
+| Emerald Snakes | Snake Keeper (G R) | midrange | 68.6 | 61 | −0.6 | registered |
+| the Minefield | Naya Valakut (R W G) | control | 65.1 | 60 | +0.1 | registered |
+| Bant Auras (working name) | Bant Hexproof Auras (G w u) | aggro | 56.3 | 53 | +6.8 | registered |
+| Mardu Control | Usher Midrange (W B R) | midrange | 55.3 | 49 | +4.6 | registered, guided |
+| the Muster | Boros Weenie (W R) | aggro | 54.4 | 53 | +1.3 | built |
+| the Rabble | Mono-Red Goblins (R) | aggro | 52.4 | 52 | −0.7 | registered |
+| Mono-Black Clio | Mono-Black Clio (B u r) | midrange | 51.8 | 52 | +0.8 | registered, guided |
+| BR Removal | Rakdos Removal (B R) | midrange | 47.0 | 50 | −2.6 | built |
+| Massocrafts | Sultai Massacre Snakes (G B u) | midrange | 46.9 | 49 | −6.0 | registered, guided |
+| the Thicket | Selesnya Auras (G W) | aggro | 46.9 | 46 | +7.7 | built |
+| the Tally | Izzet Sparks (U R) | aggro | 36.6 | 42 | −6.4 | built |
+| the Levy | Orzhov Landfall (W B) | midrange | 34.7 | 43 | −3.6 | registered, guided |
+| the Undertow | Dimir Mill (U B) | control | 33.8 | 39 | −1.5 | built |
 
 Archived (kept in the data, out of the field): none.
 
@@ -30,25 +30,25 @@ The 7 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | the Minefield | 65.8 ± 4.9 | 66.5 | −0.7 |
-| 2 | Emerald Snakes | 63.6 ± 5.0 | 65.8 | −2.2 |
-| 3 | Mono-Black Clio | 47.8 ± 5.2 | 51.5 | −3.7 |
-| 4 | Mardu Control | 45.8 ± 5.1 | 55.2 | −9.4 |
-| 5 | the Muster | 45.6 ± 5.1 | 54.8 | −9.2 |
-| 6 | Bant Auras (working name) | 44.2 ± 5.1 | 56.4 | −12.2 |
-| 7 | the Rabble | 37.2 ± 5.0 | 52.2 | −15.0 |
+| 1 | Emerald Snakes | 65.6 ± 4.9 | 68.6 | −3.0 |
+| 2 | the Minefield | 65.0 ± 4.9 | 65.1 | −0.1 |
+| 3 | Mono-Black Clio | 46.7 ± 5.2 | 51.8 | −5.1 |
+| 4 | Mardu Control | 45.6 ± 5.1 | 55.3 | −9.7 |
+| 5 | the Muster | 45.3 ± 5.1 | 54.4 | −9.1 |
+| 6 | Bant Auras (working name) | 44.6 ± 5.1 | 56.3 | −11.7 |
+| 7 | the Rabble | 37.4 ± 5.0 | 52.4 | −15.0 |
 
 Head to head (the row list's matches won, %):
 
-| | minefield | emeraldsnakes | mbclio | marducontrol | muster | hexaura | rabble |
+| | emeraldsnakes | minefield | mbclio | marducontrol | muster | hexaura | rabble |
 |---|---|---|---|---|---|---|---|
-| **minefield** | — | 30 | 83 | 58 | 87 | 65 | 72 |
-| **emeraldsnakes** | 70 | — | 63 | 62 | 65 | 57 | 65 |
-| **mbclio** | 17 | 37 | — | 42 | 60 | 62 | 70 |
-| **marducontrol** | 42 | 38 | 58 | — | 35 | 40 | 62 |
-| **muster** | 13 | 35 | 40 | 65 | — | 53 | 67 |
-| **hexaura** | 35 | 43 | 38 | 60 | 47 | — | 42 |
-| **rabble** | 28 | 35 | 30 | 38 | 33 | 58 | — |
+| **emeraldsnakes** | — | 73 | 68 | 65 | 68 | 53 | 65 |
+| **minefield** | 27 | — | 83 | 58 | 87 | 65 | 70 |
+| **mbclio** | 32 | 17 | — | 40 | 58 | 62 | 72 |
+| **marducontrol** | 35 | 42 | 60 | — | 35 | 40 | 62 |
+| **muster** | 32 | 13 | 42 | 65 | — | 53 | 67 |
+| **hexaura** | 47 | 35 | 38 | 60 | 47 | — | 41 |
+| **rabble** | 35 | 30 | 28 | 38 | 33 | 59 | — |
 
 ## Staples (ADR-170)
 
@@ -56,21 +56,9 @@ Nonland cards outside the restricted list that more than half of the 13 active l
 
 The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 · Swords to Plowshares 4 · Blood Artist 3 · Clio, Lady of the Depths 3 · Soul Warden 3 · Birds of Paradise 3.
 
-## the Minefield — Naya Valakut (R W G)
-
-`minefield` · control · game one 61 · matches 66.5
-
-- **Lands (27):** 1 Burnfallow · 1 Hearthspire · 1 Shevelport · 4 Taiga · 4 Plateau · 2 Sacred Foundry · 2 Stomping Ground · 4 Valakut, the Molten Pinnacle · 1 Savannah · 7 Mountain
-- **Creatures (12):** 4 Burnfallow Exuberant · 4 Wood Elves · 4 Wall of Blossoms
-- **Other (21):** 4 Powerstone Minefield · 4 Sacred Helix · 4 Highland Ritual · 4 Savage Twister · 4 Wrath of God · 1 Pyroclasm
-- **Its fifteen (registered):** 4 Foxglove Dose · 3 Pyroclasm · 4 Tormod's Crypt · 3 Faerie Macabre · 1 Flametongue Kavu
-- **Its sideboard guide:** none — the general rules sideboard it.
-- **History:**
-  - contributed — S72 (the Nothing Dear seeds): the Minefield from the Open, without the Power — Library, the Lotus and the Emerald for three Mountains, the Pearl and the Ruby for a second Sacred Foundry and Stomping Ground, Earthrise for a fourth Wrath, Balance for a fourth Savage Twister, Wheel for a Pyroclasm (from its fifteen, a third Faerie Macabre in its place).
-
 ## Emerald Snakes — Snake Keeper (G R)
 
-`emeraldsnakes` · midrange · game one 61 · matches 65.8
+`emeraldsnakes` · midrange · game one 61 · matches 68.6
 
 - **Lands (21):** 2 Bayou · 4 Taiga · 4 Stomping Ground · 1 Tallyflame Court · 1 Wrackroot · 1 Shevelport · 1 Cairnbrand · 4 Tropical Island · 1 Volcanic Island · 2 Forest
 - **Creatures (32):** 4 Birds of Paradise · 4 Manaba · 4 Rage Cobra · 4 The Emerald Keeper · 4 Reaper's Forerunner · 4 Flametongue Kavu · 4 Gaean Wurm · 4 Clutch Guard
@@ -80,9 +68,21 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 - **History:**
   - contributed — S72 (the Nothing Dear seeds): Emerald Snakes as Bodies plays it (the Open's without the Power: two Forests, a third Harmonize, Rancor and Bolt) — nothing above four; its fifteen's Pelakka and Penumbra Wurms (seven) for two more Walls of Razors and two more Savage Twisters. S73 (Part 0; ADR-168): four Clutch Guards for the four Elvish Visionaries — +3.9 ± 1.0 in matches (S72 Part 4, 160 a pairing, paired).
 
+## the Minefield — Naya Valakut (R W G)
+
+`minefield` · control · game one 60 · matches 65.1
+
+- **Lands (27):** 1 Burnfallow · 1 Hearthspire · 1 Shevelport · 4 Taiga · 4 Plateau · 2 Sacred Foundry · 2 Stomping Ground · 4 Valakut, the Molten Pinnacle · 1 Savannah · 7 Mountain
+- **Creatures (12):** 4 Burnfallow Exuberant · 4 Wood Elves · 4 Wall of Blossoms
+- **Other (21):** 4 Powerstone Minefield · 4 Sacred Helix · 4 Highland Ritual · 4 Savage Twister · 4 Wrath of God · 1 Pyroclasm
+- **Its fifteen (registered):** 4 Foxglove Dose · 3 Pyroclasm · 4 Tormod's Crypt · 3 Faerie Macabre · 1 Flametongue Kavu
+- **Its sideboard guide:** none — the general rules sideboard it.
+- **History:**
+  - contributed — S72 (the Nothing Dear seeds): the Minefield from the Open, without the Power — Library, the Lotus and the Emerald for three Mountains, the Pearl and the Ruby for a second Sacred Foundry and Stomping Ground, Earthrise for a fourth Wrath, Balance for a fourth Savage Twister, Wheel for a Pyroclasm (from its fifteen, a third Faerie Macabre in its place).
+
 ## Bant Auras (working name) — Bant Hexproof Auras (G w u)
 
-`hexaura` · aggro · game one 53 · matches 56.4
+`hexaura` · aggro · game one 53 · matches 56.3
 
 - **Lands (23):** 11 Forest · 4 Savannah · 2 Temple Garden · 2 Tropical Island · 2 Plains · 1 Island · 1 Shevelport
 - **Creatures (16):** 4 Dungrove Elder · 4 Gladecover Scout · 2 Ovna, the Enchantress · 4 Llanowar Elves · 2 Birds of Paradise
@@ -94,7 +94,7 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 
 ## Mardu Control — Usher Midrange (W B R)
 
-`marducontrol` · midrange · game one 50 · matches 55.2
+`marducontrol` · midrange · game one 49 · matches 55.3
 
 - **Lands (21):** 4 Badlands · 4 Scrubland · 4 Plateau · 4 Godless Shrine · 1 Cairnbrand · 1 Obsidian Observatory · 2 Blood Crypt · 1 Sacred Foundry
 - **Creatures (26):** 3 Lumen, the Hearth Fire · 3 Restoration Angel · 3 The Jet Witch · 4 Vampire Nighthawk · 4 Blood Artist · 4 Soul Warden · 2 Flametongue Kavu · 3 Revivalist
@@ -119,7 +119,7 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 
 ## the Muster — Boros Weenie (W R)
 
-`muster` · aggro · game one 53 · matches 54.8
+`muster` · aggro · game one 53 · matches 54.4
 
 - **Lands (22):** 4 Plateau · 4 Sacred Foundry · 1 Hearthspire · 7 Plains · 4 Mountain · 2 Secluded Steppe
 - **Creatures (24):** 4 Savannah Lions · 4 Soul Warden · 2 Suntail Hawk · 1 Fencing Ace · 3 Emeria Angel · 4 Flametongue Kavu · 3 Vigil Keeper · 3 Dawnwing Marshal
@@ -130,7 +130,7 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 
 ## the Rabble — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 52 · matches 52.2
+`rabble` · aggro · game one 52 · matches 52.4
 
 - **Lands (20):** 1 Cairnbrand · 4 Badlands · 1 Tallyflame Court · 4 Volcanic Island · 10 Mountain
 - **Creatures (20):** 4 Raging Goblin · 4 Goblin Chieftain · 4 Seasoned Pyromancer · 4 Flametongue Kavu · 4 Boggart Brute
@@ -142,7 +142,7 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 
 ## Mono-Black Clio — Mono-Black Clio (B u r)
 
-`mbclio` · midrange · game one 52 · matches 51.5
+`mbclio` · midrange · game one 52 · matches 51.8
 
 - **Lands (24):** 1 Cairnbrand · 1 Tallyflame Court · 4 Badlands · 4 Blood Crypt · 4 Underground Sea · 4 Watery Grave · 6 Swamp
 - **Creatures (25):** 4 Vampire Nighthawk · 4 The Jet Witch · 4 Hypnotic Specter · 4 Clio, Lady of the Depths · 4 Dread Presence · 2 Child of Night · 3 Typhoid Rats
@@ -157,20 +157,9 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 - **History:**
   - contributed — S72 (the Nothing Dear seeds): Mono-Black Clio from Grixis, without the Power or the top — Library and the Lotus for two Swamps, the rest and the three Dranas (five) for two Children of Night, three Doom Blades (Bodies' picks) and three Typhoid Rats (its fifteen kept whole for its guide).
 
-## the Thicket — Selesnya Auras (G W)
-
-`thicket` · aggro · game one 46 · matches 47.1
-
-- **Lands (23):** 4 Savannah · 4 Temple Garden · 9 Forest · 5 Plains · 1 Shevelport
-- **Creatures (18):** 4 Gladecover Scout · 4 Blurred Mongoose · 4 Ovna, the Enchantress · 4 Dungrove Elder · 2 The Emerald Keeper
-- **Other (19):** 4 Rancor · 4 Blanchwood Armor · 3 Spirit Link · 4 Pacifism · 4 Angelic Destiny
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S72 (the Nothing Dear seeds): the Thicket from Abzan, without the Power — the Power for a Forest and two Spirit Links.
-
 ## BR Removal — Rakdos Removal (B R)
 
-`br` · midrange · game one 50 · matches 46.9
+`br` · midrange · game one 50 · matches 47.0
 
 - **Lands (23):** 4 Blood Crypt · 12 Swamp · 7 Mountain
 - **Creatures (28):** 4 Typhoid Rats · 4 Blood Artist · 4 Daunting Terror · 4 Vampire Nighthawk · 4 Nekrataal · 4 Flametongue Kavu · 2 Reassembling Skeleton · 2 Gravedigger
@@ -181,7 +170,7 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 
 ## Massocrafts — Sultai Massacre Snakes (G B u)
 
-`massocrafts` · midrange · game one 47 · matches 45.6
+`massocrafts` · midrange · game one 49 · matches 46.9
 
 - **Lands (24):** 4 Bayou · 4 Overgrown Tomb · 4 Underground Sea · 4 Tropical Island · 1 Wrackroot · 4 Breeding Pool · 3 Watery Grave
 - **Creatures (32):** 4 Birds of Paradise · 4 Manaba · 4 Blood Artist · 4 Clio, Lady of the Depths · 4 Reaper's Forerunner · 4 Vampire Nighthawk · 4 The Emerald Keeper · 2 The Jet Witch · 2 Wall of Blossoms
@@ -193,9 +182,20 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 - **History:**
   - contributed — S72 (the Nothing Dear seeds): Massocrafts from Sultai, without the Power — Library for a Breeding Pool, the Lotus for a Watery Grave, the rest for a second Jet Witch, two Walls of Blossoms and two Doom Blades (its fifteen kept whole for its guide); its fifteen's Drana (five) for a Tormod's Crypt.
 
+## the Thicket — Selesnya Auras (G W)
+
+`thicket` · aggro · game one 46 · matches 46.9
+
+- **Lands (23):** 4 Savannah · 4 Temple Garden · 9 Forest · 5 Plains · 1 Shevelport
+- **Creatures (18):** 4 Gladecover Scout · 4 Blurred Mongoose · 4 Ovna, the Enchantress · 4 Dungrove Elder · 2 The Emerald Keeper
+- **Other (19):** 4 Rancor · 4 Blanchwood Armor · 3 Spirit Link · 4 Pacifism · 4 Angelic Destiny
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S72 (the Nothing Dear seeds): the Thicket from Abzan, without the Power — the Power for a Forest and two Spirit Links.
+
 ## the Tally — Izzet Sparks (U R)
 
-`tally` · aggro · game one 41 · matches 36.7
+`tally` · aggro · game one 42 · matches 36.6
 
 - **Lands (23):** 4 Volcanic Island · 4 Steam Vents · 9 Mountain · 4 Island · 1 Tallyflame Court · 1 Forgotten Cave
 - **Creatures (12):** 4 Young Pyromancer · 4 Guttersnipe · 4 Flametongue Kavu
@@ -206,7 +206,7 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 
 ## the Levy — Orzhov Landfall (W B)
 
-`levy` · midrange · game one 43 · matches 35.7
+`levy` · midrange · game one 43 · matches 34.7
 
 - **Lands (25):** 4 Scrubland · 4 Godless Shrine · 6 Plains · 5 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers · 1 Obsidian Observatory
 - **Creatures (16):** 4 Emeria Angel · 4 Dread Presence · 4 Soul Warden · 2 Vampire Nighthawk · 2 Isaura, the Levy
@@ -221,7 +221,7 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 
 ## the Undertow — Dimir Mill (U B)
 
-`undertow` · control · game one 40 · matches 35.6
+`undertow` · control · game one 39 · matches 33.8
 
 - **Lands (23):** 3 Underground Sea · 1 Volmaw · 4 Watery Grave · 7 Island · 3 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers
 - **Creatures (19):** 4 Hedron Crab · 4 Traumatizer · 4 Tidewall · 4 Clio, Lady of the Depths · 3 Vampire Nighthawk

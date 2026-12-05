@@ -1,78 +1,78 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-11-19",
+ "when": "2026-12-05",
  "matchesAPairing": 60,
  "byList": {
   "auras": {
-   "matches": 42.4,
-   "gameOne": 42.7,
-   "later": 46.1,
+   "matches": 42.7,
+   "gameOne": 41.7,
+   "later": 47,
    "n": 660
   },
   "emeraldsnakes": {
-   "matches": 56.8,
-   "gameOne": 60.1,
-   "later": 52.1,
+   "matches": 58.3,
+   "gameOne": 61,
+   "later": 52.8,
    "n": 660
   },
   "lifegain": {
-   "matches": 47.3,
-   "gameOne": 49,
-   "later": 48.1,
+   "matches": 46.1,
+   "gameOne": 49.3,
+   "later": 46.9,
    "n": 660
   },
   "minefield": {
-   "matches": 52.6,
-   "gameOne": 51.2,
-   "later": 52.7,
+   "matches": 52.3,
+   "gameOne": 51.8,
+   "later": 51.8,
    "n": 660
   },
   "muster": {
-   "matches": 44.9,
-   "gameOne": 47.3,
-   "later": 46.3,
+   "matches": 43.9,
+   "gameOne": 46.7,
+   "later": 45.7,
    "n": 660
   },
   "rabble": {
-   "matches": 54.2,
+   "matches": 54.5,
    "gameOne": 49.5,
-   "later": 54.3,
+   "later": 54.5,
    "n": 660
   },
   "snakes": {
-   "matches": 51.8,
-   "gameOne": 50.8,
-   "later": 51.6,
+   "matches": 53.6,
+   "gameOne": 51.9,
+   "later": 52.8,
    "n": 660
   },
   "stompy": {
-   "matches": 56.7,
-   "gameOne": 52.9,
-   "later": 55.1,
+   "matches": 56.1,
+   "gameOne": 52.3,
+   "later": 54.9,
    "n": 660
   },
   "tokens": {
-   "matches": 54.4,
-   "gameOne": 50,
-   "later": 54.3,
+   "matches": 54.5,
+   "gameOne": 49.8,
+   "later": 54.6,
    "n": 660
   },
   "tollgate": {
-   "matches": 45.8,
-   "gameOne": 47.4,
-   "later": 46.2,
+   "matches": 45.6,
+   "gameOne": 47.3,
+   "later": 46.1,
    "n": 660
   },
   "warband": {
    "matches": 47.8,
-   "gameOne": 49.2,
+   "gameOne": 49.4,
    "later": 47.2,
    "n": 660
   },
   "wurms": {
-   "matches": 45.3,
-   "gameOne": 49.7,
-   "later": 46,
+   "matches": 44.7,
+   "gameOne": 49.2,
+   "later": 45.7,
    "n": 660
   }
  },
@@ -86,7 +86,7 @@
    "n": 60
   },
   "auras|minefield": {
-   "w": 31,
+   "w": 36,
    "n": 60
   },
   "auras|muster": {
@@ -98,7 +98,7 @@
    "n": 60
   },
   "auras|snakes": {
-   "w": 20,
+   "w": 17,
    "n": 60
   },
   "auras|stompy": {
@@ -126,19 +126,19 @@
    "n": 60
   },
   "emeraldsnakes|lifegain": {
-   "w": 38,
+   "w": 40,
    "n": 60
   },
   "emeraldsnakes|minefield": {
-   "w": 44,
+   "w": 43,
    "n": 60
   },
   "emeraldsnakes|muster": {
-   "w": 31,
+   "w": 33,
    "n": 60
   },
   "emeraldsnakes|rabble": {
-   "w": 16,
+   "w": 17.5,
    "n": 60
   },
   "emeraldsnakes|snakes": {
@@ -146,7 +146,7 @@
    "n": 60
   },
   "emeraldsnakes|stompy": {
-   "w": 31,
+   "w": 33,
    "n": 60
   },
   "emeraldsnakes|tokens": {
@@ -154,15 +154,15 @@
    "n": 60
   },
   "emeraldsnakes|tollgate": {
-   "w": 36,
+   "w": 37,
    "n": 60
   },
   "emeraldsnakes|warband": {
-   "w": 29,
+   "w": 30,
    "n": 60
   },
   "emeraldsnakes|wurms": {
-   "w": 47,
+   "w": 48,
    "n": 60
   },
   "lifegain|auras": {
@@ -170,11 +170,11 @@
    "n": 60
   },
   "lifegain|emeraldsnakes": {
-   "w": 22,
+   "w": 20,
    "n": 60
   },
   "lifegain|minefield": {
-   "w": 20,
+   "w": 15,
    "n": 60
   },
   "lifegain|muster": {
@@ -186,7 +186,7 @@
    "n": 60
   },
   "lifegain|snakes": {
-   "w": 27,
+   "w": 25,
    "n": 60
   },
   "lifegain|stompy": {
@@ -198,7 +198,7 @@
    "n": 60
   },
   "lifegain|tollgate": {
-   "w": 38,
+   "w": 39,
    "n": 60
   },
   "lifegain|warband": {
@@ -210,35 +210,35 @@
    "n": 60
   },
   "minefield|auras": {
-   "w": 29,
+   "w": 24,
    "n": 60
   },
   "minefield|emeraldsnakes": {
-   "w": 16,
+   "w": 17,
    "n": 60
   },
   "minefield|lifegain": {
-   "w": 40,
+   "w": 45,
    "n": 60
   },
   "minefield|muster": {
-   "w": 33,
+   "w": 38,
    "n": 60
   },
   "minefield|rabble": {
-   "w": 40,
+   "w": 39,
    "n": 60
   },
   "minefield|snakes": {
-   "w": 35,
+   "w": 30,
    "n": 60
   },
   "minefield|stompy": {
-   "w": 26,
+   "w": 27,
    "n": 60
   },
   "minefield|tokens": {
-   "w": 30,
+   "w": 27,
    "n": 60
   },
   "minefield|tollgate": {
@@ -246,11 +246,11 @@
    "n": 60
   },
   "minefield|warband": {
-   "w": 32,
+   "w": 29,
    "n": 60
   },
   "minefield|wurms": {
-   "w": 7,
+   "w": 10,
    "n": 60
   },
   "muster|auras": {
@@ -258,7 +258,7 @@
    "n": 60
   },
   "muster|emeraldsnakes": {
-   "w": 29,
+   "w": 27,
    "n": 60
   },
   "muster|lifegain": {
@@ -266,7 +266,7 @@
    "n": 60
   },
   "muster|minefield": {
-   "w": 27,
+   "w": 22,
    "n": 60
   },
   "muster|rabble": {
@@ -274,7 +274,7 @@
    "n": 60
   },
   "muster|snakes": {
-   "w": 28,
+   "w": 27,
    "n": 60
   },
   "muster|stompy": {
@@ -286,7 +286,7 @@
    "n": 60
   },
   "muster|tollgate": {
-   "w": 21,
+   "w": 22,
    "n": 60
   },
   "muster|warband": {
@@ -302,7 +302,7 @@
    "n": 60
   },
   "rabble|emeraldsnakes": {
-   "w": 44,
+   "w": 42.5,
    "n": 60
   },
   "rabble|lifegain": {
@@ -310,7 +310,7 @@
    "n": 60
   },
   "rabble|minefield": {
-   "w": 20,
+   "w": 21,
    "n": 60
   },
   "rabble|muster": {
@@ -318,7 +318,7 @@
    "n": 60
   },
   "rabble|snakes": {
-   "w": 34,
+   "w": 36,
    "n": 60
   },
   "rabble|stompy": {
@@ -342,7 +342,7 @@
    "n": 60
   },
   "snakes|auras": {
-   "w": 40,
+   "w": 43,
    "n": 60
   },
   "snakes|emeraldsnakes": {
@@ -350,35 +350,35 @@
    "n": 60
   },
   "snakes|lifegain": {
-   "w": 33,
+   "w": 35,
    "n": 60
   },
   "snakes|minefield": {
-   "w": 25,
+   "w": 30,
    "n": 60
   },
   "snakes|muster": {
-   "w": 32,
+   "w": 33,
    "n": 60
   },
   "snakes|rabble": {
-   "w": 26,
+   "w": 24,
    "n": 60
   },
   "snakes|stompy": {
-   "w": 22,
+   "w": 23,
    "n": 60
   },
   "snakes|tokens": {
-   "w": 32,
+   "w": 34,
    "n": 60
   },
   "snakes|tollgate": {
-   "w": 26,
+   "w": 24,
    "n": 60
   },
   "snakes|warband": {
-   "w": 33,
+   "w": 35,
    "n": 60
   },
   "snakes|wurms": {
@@ -390,7 +390,7 @@
    "n": 60
   },
   "stompy|emeraldsnakes": {
-   "w": 29,
+   "w": 27,
    "n": 60
   },
   "stompy|lifegain": {
@@ -398,7 +398,7 @@
    "n": 60
   },
   "stompy|minefield": {
-   "w": 34,
+   "w": 33,
    "n": 60
   },
   "stompy|muster": {
@@ -410,7 +410,7 @@
    "n": 60
   },
   "stompy|snakes": {
-   "w": 38,
+   "w": 37,
    "n": 60
   },
   "stompy|tokens": {
@@ -442,7 +442,7 @@
    "n": 60
   },
   "tokens|minefield": {
-   "w": 30,
+   "w": 33,
    "n": 60
   },
   "tokens|muster": {
@@ -454,7 +454,7 @@
    "n": 60
   },
   "tokens|snakes": {
-   "w": 28,
+   "w": 26,
    "n": 60
   },
   "tokens|stompy": {
@@ -478,11 +478,11 @@
    "n": 60
   },
   "tollgate|emeraldsnakes": {
-   "w": 24,
+   "w": 23,
    "n": 60
   },
   "tollgate|lifegain": {
-   "w": 22,
+   "w": 21,
    "n": 60
   },
   "tollgate|minefield": {
@@ -490,7 +490,7 @@
    "n": 60
   },
   "tollgate|muster": {
-   "w": 39,
+   "w": 38,
    "n": 60
   },
   "tollgate|rabble": {
@@ -498,7 +498,7 @@
    "n": 60
   },
   "tollgate|snakes": {
-   "w": 34,
+   "w": 36,
    "n": 60
   },
   "tollgate|stompy": {
@@ -522,7 +522,7 @@
    "n": 60
   },
   "warband|emeraldsnakes": {
-   "w": 31,
+   "w": 30,
    "n": 60
   },
   "warband|lifegain": {
@@ -530,7 +530,7 @@
    "n": 60
   },
   "warband|minefield": {
-   "w": 28,
+   "w": 31,
    "n": 60
   },
   "warband|muster": {
@@ -542,7 +542,7 @@
    "n": 60
   },
   "warband|snakes": {
-   "w": 27,
+   "w": 25,
    "n": 60
   },
   "warband|stompy": {
@@ -566,7 +566,7 @@
    "n": 60
   },
   "wurms|emeraldsnakes": {
-   "w": 13,
+   "w": 12,
    "n": 60
   },
   "wurms|lifegain": {
@@ -574,7 +574,7 @@
    "n": 60
   },
   "wurms|minefield": {
-   "w": 53,
+   "w": 50,
    "n": 60
   },
   "wurms|muster": {

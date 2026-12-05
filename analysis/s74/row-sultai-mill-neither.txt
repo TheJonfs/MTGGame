@@ -1,0 +1,6 @@
+## sultai:mill neither (wrackroot:1:island;nightbower:1:swamp) seed 91
+matches 53.6 -> 48.8  -4.8 +/- 1.5   | game one 51.0 -> 48.6  -2.4 +/- 1.1   | later 53.3 -> 49.2  -4.1 +/- 2.8 (unpaired)   | n 1600
+by opponent: auras 34->36 (+2), wurmspeaker 68->65 (-2), massocrafts 62->59 (-2), tempo 49->46 (-3), writ 51->47 (-4), undertow 77->72 (-5), bfh 49->42 (-6), depths 64->57 (-8), mbc 41->32 (-8), reeve 42->31 (-11)
+pairings lost clear of error: bfh -6+/-4, depths -8+/-5, mbc -8+/-5, reeve -11+/-6
+ADR-168: below (estimate -4.8, lower bound -6.3)
+TRIAL DONE sultai:mill neither

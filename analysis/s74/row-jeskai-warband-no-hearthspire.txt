@@ -1,0 +1,6 @@
+## jeskai:warband no-hearthspire (hearthspire:1:mountain) seed 91
+matches 57.9 -> 47.4  -10.4 +/- 1.5   | game one 56.8 -> 49.4  -7.4 +/- 1.2   | later 54.3 -> 47.3  -7.0 +/- 2.7 (unpaired)   | n 1760
+by opponent: watch 32->29 (-3), skies 54->49 (-5), rabble 35->29 (-6), muster 44->38 (-6), tally 81->72 (-9), urcontrol 85->75 (-9), kiln 66->56 (-10), theft 45->34 (-11), locks 67->54 (-13), sweepers 56->41 (-15), minefield 73->46 (-28)
+pairings lost clear of error: kiln -10+/-5, locks -13+/-6, minefield -28+/-7, muster -6+/-4, rabble -6+/-4, skies -5+/-3, sweepers -15+/-6, tally -9+/-4, theft -11+/-5, urcontrol -9+/-5, watch -3+/-3
+ADR-168: below (estimate -10.4, lower bound -11.9)
+TRIAL DONE jeskai:warband no-hearthspire

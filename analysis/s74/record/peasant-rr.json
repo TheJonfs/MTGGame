@@ -1,0 +1,895 @@
+{
+ "name": "open_rr_1",
+ "when": "2026-12-05T13:45:14.968Z",
+ "games": 10500,
+ "table": {
+  "br": {
+   "brdjinn": [
+    55,
+    100
+   ],
+   "bw": [
+    55,
+    100
+   ],
+   "mbc": [
+    63,
+    100
+   ],
+   "urcontrol": [
+    76,
+    100
+   ],
+   "rabble": [
+    63,
+    100
+   ],
+   "elder": [
+    28,
+    100
+   ],
+   "stompy": [
+    70,
+    100
+   ],
+   "naya": [
+    60,
+    100
+   ],
+   "muster": [
+    62,
+    100
+   ],
+   "wskies": [
+    32,
+    100
+   ],
+   "tokens": [
+    58,
+    100
+   ],
+   "wbbasilisk": [
+    69,
+    100
+   ],
+   "skies": [
+    47,
+    100
+   ],
+   "skieswall": [
+    57,
+    100
+   ]
+  },
+  "brdjinn": {
+   "br": [
+    45,
+    100
+   ],
+   "stompy": [
+    72,
+    100
+   ],
+   "naya": [
+    66,
+    100
+   ],
+   "muster": [
+    47,
+    100
+   ],
+   "wskies": [
+    41,
+    100
+   ],
+   "tokens": [
+    49,
+    100
+   ],
+   "wbbasilisk": [
+    61,
+    100
+   ],
+   "skies": [
+    54,
+    100
+   ],
+   "skieswall": [
+    60,
+    100
+   ],
+   "bw": [
+    65,
+    100
+   ],
+   "mbc": [
+    68,
+    100
+   ],
+   "urcontrol": [
+    83,
+    100
+   ],
+   "rabble": [
+    59,
+    100
+   ],
+   "elder": [
+    31,
+    100
+   ]
+  },
+  "bw": {
+   "br": [
+    45,
+    100
+   ],
+   "mbc": [
+    55,
+    100
+   ],
+   "urcontrol": [
+    66,
+    100
+   ],
+   "elder": [
+    44,
+    100
+   ],
+   "rabble": [
+    53,
+    100
+   ],
+   "skieswall": [
+    61,
+    100
+   ],
+   "naya": [
+    57,
+    100
+   ],
+   "brdjinn": [
+    35,
+    100
+   ],
+   "wskies": [
+    53,
+    100
+   ],
+   "stompy": [
+    60,
+    100
+   ],
+   "skies": [
+    45,
+    100
+   ],
+   "wbbasilisk": [
+    91,
+    100
+   ],
+   "muster": [
+    56,
+    100
+   ],
+   "tokens": [
+    59,
+    100
+   ]
+  },
+  "stompy": {
+   "brdjinn": [
+    28,
+    100
+   ],
+   "elder": [
+    32,
+    100
+   ],
+   "naya": [
+    45,
+    100
+   ],
+   "muster": [
+    55,
+    100
+   ],
+   "wskies": [
+    33,
+    100
+   ],
+   "br": [
+    30,
+    100
+   ],
+   "tokens": [
+    52,
+    100
+   ],
+   "wbbasilisk": [
+    57,
+    100
+   ],
+   "mbc": [
+    19,
+    100
+   ],
+   "skies": [
+    56,
+    100
+   ],
+   "skieswall": [
+    60,
+    100
+   ],
+   "bw": [
+    40,
+    100
+   ],
+   "rabble": [
+    55,
+    100
+   ],
+   "urcontrol": [
+    68,
+    100
+   ]
+  },
+  "naya": {
+   "brdjinn": [
+    34,
+    100
+   ],
+   "urcontrol": [
+    49,
+    100
+   ],
+   "stompy": [
+    55,
+    100
+   ],
+   "skies": [
+    47,
+    100
+   ],
+   "muster": [
+    61,
+    100
+   ],
+   "tokens": [
+    48,
+    100
+   ],
+   "br": [
+    40,
+    100
+   ],
+   "elder": [
+    27,
+    100
+   ],
+   "mbc": [
+    28,
+    100
+   ],
+   "bw": [
+    43,
+    100
+   ],
+   "wskies": [
+    44,
+    100
+   ],
+   "rabble": [
+    56,
+    100
+   ],
+   "skieswall": [
+    48,
+    100
+   ],
+   "wbbasilisk": [
+    64,
+    100
+   ]
+  },
+  "mbc": {
+   "skieswall": [
+    55,
+    100
+   ],
+   "br": [
+    37,
+    100
+   ],
+   "bw": [
+    45,
+    100
+   ],
+   "urcontrol": [
+    80,
+    100
+   ],
+   "rabble": [
+    65,
+    100
+   ],
+   "elder": [
+    45,
+    100
+   ],
+   "stompy": [
+    81,
+    100
+   ],
+   "naya": [
+    72,
+    100
+   ],
+   "muster": [
+    70,
+    100
+   ],
+   "wskies": [
+    53,
+    100
+   ],
+   "brdjinn": [
+    32,
+    100
+   ],
+   "tokens": [
+    51,
+    100
+   ],
+   "wbbasilisk": [
+    40,
+    100
+   ],
+   "skies": [
+    48,
+    100
+   ]
+  },
+  "skieswall": {
+   "mbc": [
+    45,
+    100
+   ],
+   "wskies": [
+    50,
+    100
+   ],
+   "wbbasilisk": [
+    74,
+    100
+   ],
+   "rabble": [
+    35,
+    100
+   ],
+   "brdjinn": [
+    40,
+    100
+   ],
+   "bw": [
+    39,
+    100
+   ],
+   "stompy": [
+    40,
+    100
+   ],
+   "skies": [
+    41,
+    100
+   ],
+   "urcontrol": [
+    60,
+    100
+   ],
+   "muster": [
+    51,
+    100
+   ],
+   "tokens": [
+    35,
+    100
+   ],
+   "elder": [
+    43,
+    100
+   ],
+   "br": [
+    43,
+    100
+   ],
+   "naya": [
+    52,
+    100
+   ]
+  },
+  "rabble": {
+   "muster": [
+    51,
+    100
+   ],
+   "wskies": [
+    38,
+    100
+   ],
+   "tokens": [
+    42,
+    100
+   ],
+   "wbbasilisk": [
+    53,
+    100
+   ],
+   "br": [
+    36,
+    100
+   ],
+   "skies": [
+    46,
+    100
+   ],
+   "mbc": [
+    34,
+    100
+   ],
+   "skieswall": [
+    65,
+    100
+   ],
+   "bw": [
+    45,
+    100
+   ],
+   "urcontrol": [
+    71,
+    100
+   ],
+   "elder": [
+    46,
+    100
+   ],
+   "brdjinn": [
+    41,
+    100
+   ],
+   "stompy": [
+    42,
+    100
+   ],
+   "naya": [
+    44,
+    100
+   ]
+  },
+  "muster": {
+   "rabble": [
+    49,
+    100
+   ],
+   "urcontrol": [
+    58,
+    100
+   ],
+   "brdjinn": [
+    53,
+    100
+   ],
+   "elder": [
+    30,
+    100
+   ],
+   "stompy": [
+    45,
+    100
+   ],
+   "naya": [
+    39,
+    100
+   ],
+   "wskies": [
+    33,
+    100
+   ],
+   "br": [
+    38,
+    100
+   ],
+   "tokens": [
+    39,
+    100
+   ],
+   "wbbasilisk": [
+    68,
+    100
+   ],
+   "mbc": [
+    30,
+    100
+   ],
+   "skies": [
+    54,
+    100
+   ],
+   "skieswall": [
+    49,
+    100
+   ],
+   "bw": [
+    44,
+    100
+   ]
+  },
+  "wskies": {
+   "rabble": [
+    62,
+    100
+   ],
+   "skieswall": [
+    50,
+    100
+   ],
+   "wbbasilisk": [
+    94,
+    100
+   ],
+   "brdjinn": [
+    59,
+    100
+   ],
+   "urcontrol": [
+    70,
+    100
+   ],
+   "stompy": [
+    67,
+    100
+   ],
+   "skies": [
+    46,
+    100
+   ],
+   "muster": [
+    67,
+    100
+   ],
+   "tokens": [
+    70,
+    100
+   ],
+   "br": [
+    68,
+    100
+   ],
+   "elder": [
+    58,
+    100
+   ],
+   "mbc": [
+    47,
+    100
+   ],
+   "bw": [
+    47,
+    100
+   ],
+   "naya": [
+    56,
+    100
+   ]
+  },
+  "elder": {
+   "stompy": [
+    68,
+    100
+   ],
+   "skies": [
+    57,
+    100
+   ],
+   "muster": [
+    70,
+    100
+   ],
+   "tokens": [
+    56,
+    100
+   ],
+   "br": [
+    72,
+    100
+   ],
+   "mbc": [
+    55,
+    100
+   ],
+   "bw": [
+    56,
+    100
+   ],
+   "naya": [
+    73,
+    100
+   ],
+   "wskies": [
+    42,
+    100
+   ],
+   "wbbasilisk": [
+    42,
+    100
+   ],
+   "rabble": [
+    54,
+    100
+   ],
+   "skieswall": [
+    57,
+    100
+   ],
+   "brdjinn": [
+    69,
+    100
+   ],
+   "urcontrol": [
+    92,
+    100
+   ]
+  },
+  "urcontrol": {
+   "muster": [
+    40,
+    100
+   ],
+   "tokens": [
+    35,
+    100
+   ],
+   "naya": [
+    49,
+    100
+   ],
+   "br": [
+    22,
+    100
+   ],
+   "wskies": [
+    30,
+    100
+   ],
+   "mbc": [
+    17,
+    100
+   ],
+   "bw": [
+    34,
+    100
+   ],
+   "wbbasilisk": [
+    63,
+    100
+   ],
+   "rabble": [
+    25,
+    100
+   ],
+   "skieswall": [
+    40,
+    100
+   ],
+   "brdjinn": [
+    16,
+    100
+   ],
+   "stompy": [
+    32,
+    100
+   ],
+   "skies": [
+    32,
+    100
+   ],
+   "elder": [
+    8,
+    100
+   ]
+  },
+  "tokens": {
+   "urcontrol": [
+    65,
+    100
+   ],
+   "rabble": [
+    57,
+    100
+   ],
+   "elder": [
+    44,
+    100
+   ],
+   "brdjinn": [
+    51,
+    100
+   ],
+   "naya": [
+    52,
+    100
+   ],
+   "stompy": [
+    48,
+    100
+   ],
+   "wskies": [
+    30,
+    100
+   ],
+   "muster": [
+    61,
+    100
+   ],
+   "wbbasilisk": [
+    58,
+    100
+   ],
+   "br": [
+    42,
+    100
+   ],
+   "skies": [
+    49,
+    100
+   ],
+   "mbc": [
+    49,
+    100
+   ],
+   "skieswall": [
+    65,
+    100
+   ],
+   "bw": [
+    41,
+    100
+   ]
+  },
+  "skies": {
+   "elder": [
+    43,
+    100
+   ],
+   "naya": [
+    53,
+    100
+   ],
+   "rabble": [
+    54,
+    100
+   ],
+   "wskies": [
+    54,
+    100
+   ],
+   "brdjinn": [
+    46,
+    100
+   ],
+   "wbbasilisk": [
+    74,
+    100
+   ],
+   "stompy": [
+    44,
+    100
+   ],
+   "muster": [
+    46,
+    100
+   ],
+   "tokens": [
+    51,
+    100
+   ],
+   "skieswall": [
+    59,
+    100
+   ],
+   "br": [
+    53,
+    100
+   ],
+   "bw": [
+    55,
+    100
+   ],
+   "mbc": [
+    52,
+    100
+   ],
+   "urcontrol": [
+    67,
+    100
+   ]
+  },
+  "wbbasilisk": {
+   "wskies": [
+    6,
+    100
+   ],
+   "rabble": [
+    47,
+    100
+   ],
+   "skieswall": [
+    26,
+    100
+   ],
+   "brdjinn": [
+    39,
+    100
+   ],
+   "urcontrol": [
+    37,
+    100
+   ],
+   "stompy": [
+    43,
+    100
+   ],
+   "skies": [
+    26,
+    100
+   ],
+   "muster": [
+    32,
+    100
+   ],
+   "tokens": [
+    42,
+    100
+   ],
+   "br": [
+    31,
+    100
+   ],
+   "elder": [
+    58,
+    100
+   ],
+   "mbc": [
+    60,
+    100
+   ],
+   "bw": [
+    9,
+    100
+   ],
+   "naya": [
+    36,
+    100
+   ]
+  }
+ },
+ "means": {
+  "br": 57,
+  "brdjinn": 57,
+  "mbc": 55,
+  "rabble": 47,
+  "stompy": 45,
+  "muster": 45,
+  "tokens": 51,
+  "skies": 54,
+  "skieswall": 46,
+  "bw": 56,
+  "urcontrol": 32,
+  "elder": 62,
+  "naya": 46,
+  "wskies": 62,
+  "wbbasilisk": 35
+ },
+ "report": "# The Open's round-robin (S46) — 10500 games, master both, 20 life, no entrances; the ROW's win rate\n\n| | br | brdjinn | mbc | rabble | stompy | muster | tokens | skies | skieswall | bw | urcontrol | elder | naya | wskies | wbbasilisk | **mean** |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| **br** | — | 55 | 63 | 63 | 70 | 62 | 58 | 47 | 57 | 55 | 76 | 28 | 60 | 32 | 69 | **57** |\n| **brdjinn** | 45 | — | 68 | 59 | 72 | 47 | 49 | 54 | 60 | 65 | 83 | 31 | 66 | 41 | 61 | **57** |\n| **mbc** | 37 | 32 | — | 65 | 81 | 70 | 51 | 48 | 55 | 45 | 80 | 45 | 72 | 53 | 40 | **55** |\n| **rabble** | 36 | 41 | 34 | — | 42 | 51 | 42 | 46 | 65 | 45 | 71 | 46 | 44 | 38 | 53 | **47** |\n| **stompy** | 30 | 28 | 19 | 55 | — | 55 | 52 | 56 | 60 | 40 | 68 | 32 | 45 | 33 | 57 | **45** |\n| **muster** | 38 | 53 | 30 | 49 | 45 | — | 39 | 54 | 49 | 44 | 58 | 30 | 39 | 33 | 68 | **45** |\n| **tokens** | 42 | 51 | 49 | 57 | 48 | 61 | — | 49 | 65 | 41 | 65 | 44 | 52 | 30 | 58 | **51** |\n| **skies** | 53 | 46 | 52 | 54 | 44 | 46 | 51 | — | 59 | 55 | 67 | 43 | 53 | 54 | 74 | **54** |\n| **skieswall** | 43 | 40 | 45 | 35 | 40 | 51 | 35 | 41 | — | 39 | 60 | 43 | 52 | 50 | 74 | **46** |\n| **bw** | 45 | 35 | 55 | 53 | 60 | 56 | 59 | 45 | 61 | — | 66 | 44 | 57 | 53 | 91 | **56** |\n| **urcontrol** | 22 | 16 | 17 | 25 | 32 | 40 | 35 | 32 | 40 | 34 | — | 8 | 49 | 30 | 63 | **32** |\n| **elder** | 72 | 69 | 55 | 54 | 68 | 70 | 56 | 57 | 57 | 56 | 92 | — | 73 | 42 | 42 | **62** |\n| **naya** | 40 | 34 | 28 | 56 | 55 | 61 | 48 | 47 | 48 | 43 | 49 | 27 | — | 44 | 64 | **46** |\n| **wskies** | 68 | 59 | 47 | 62 | 67 | 67 | 70 | 46 | 50 | 47 | 70 | 58 | 56 | — | 94 | **62** |\n| **wbbasilisk** | 31 | 39 | 60 | 47 | 43 | 32 | 42 | 26 | 26 | 9 | 37 | 58 | 36 | 6 | — | **35** |\n\nSolvable (a list over 65% against the field): none. Under 35%: urcontrol.\nMuster vs Warband: the Muster 0% (0 games).\n\n## Staples (ADR-170)\n\nIn more than half of the 15 lists: Lightning Bolt (8 lists, 32 copies); Flametongue Kavu (8 lists, 31 copies). The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 · Swords to Plowshares 6 · Soul Warden 5 · Vampire Nighthawk 5 · Blood Artist 5 · Child of Night 4.\n\n## Restricted cards — % of the list's games in which it was cast (or, a land, played)\n\n\n## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)\n\n- **br**: \n- **brdjinn**: \n- **mbc**: \n- **rabble**: \n- **stompy**: \n- **muster**: glorious_anthem 67% · vitalist 0% · emeria_angel 0%\n- **tokens**: \n- **skies**: \n- **skieswall**: \n- **bw**: \n- **urcontrol**: \n- **elder**: \n- **naya**: \n- **wskies**: \n- **wbbasilisk**: \n\n## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play\n\nAssembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00."
+}

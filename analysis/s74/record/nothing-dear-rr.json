@@ -1,0 +1,673 @@
+{
+ "name": "open_rr_1",
+ "when": "2026-12-05T13:27:59.397Z",
+ "games": 7800,
+ "table": {
+  "muster": {
+   "rabble": [
+    62,
+    100
+   ],
+   "br": [
+    45,
+    100
+   ],
+   "thicket": [
+    64,
+    100
+   ],
+   "minefield": [
+    30,
+    100
+   ],
+   "hexaura": [
+    59,
+    100
+   ],
+   "undertow": [
+    67,
+    100
+   ],
+   "tally": [
+    67,
+    100
+   ],
+   "marducontrol": [
+    56,
+    100
+   ],
+   "emeraldsnakes": [
+    40,
+    100
+   ],
+   "levy": [
+    55,
+    100
+   ],
+   "massocrafts": [
+    44,
+    100
+   ],
+   "mbclio": [
+    41,
+    100
+   ]
+  },
+  "rabble": {
+   "muster": [
+    38,
+    100
+   ],
+   "levy": [
+    52,
+    100
+   ],
+   "massocrafts": [
+    50,
+    100
+   ],
+   "mbclio": [
+    37,
+    100
+   ],
+   "br": [
+    40,
+    100
+   ],
+   "thicket": [
+    66,
+    100
+   ],
+   "minefield": [
+    33,
+    100
+   ],
+   "hexaura": [
+    59,
+    100
+   ],
+   "undertow": [
+    84,
+    100
+   ],
+   "tally": [
+    72,
+    100
+   ],
+   "marducontrol": [
+    54,
+    100
+   ],
+   "emeraldsnakes": [
+    39,
+    100
+   ]
+  },
+  "br": {
+   "muster": [
+    55,
+    100
+   ],
+   "massocrafts": [
+    39,
+    100
+   ],
+   "minefield": [
+    38,
+    100
+   ],
+   "undertow": [
+    62,
+    100
+   ],
+   "marducontrol": [
+    42,
+    100
+   ],
+   "rabble": [
+    60,
+    100
+   ],
+   "levy": [
+    51,
+    100
+   ],
+   "mbclio": [
+    37,
+    100
+   ],
+   "thicket": [
+    48,
+    100
+   ],
+   "emeraldsnakes": [
+    48,
+    100
+   ],
+   "hexaura": [
+    48,
+    100
+   ],
+   "tally": [
+    68,
+    100
+   ]
+  },
+  "levy": {
+   "rabble": [
+    48,
+    100
+   ],
+   "massocrafts": [
+    40,
+    100
+   ],
+   "thicket": [
+    53,
+    100
+   ],
+   "emeraldsnakes": [
+    33,
+    100
+   ],
+   "mbclio": [
+    44,
+    100
+   ],
+   "hexaura": [
+    48,
+    100
+   ],
+   "tally": [
+    34,
+    100
+   ],
+   "br": [
+    49,
+    100
+   ],
+   "minefield": [
+    34,
+    100
+   ],
+   "muster": [
+    45,
+    100
+   ],
+   "undertow": [
+    52,
+    100
+   ],
+   "marducontrol": [
+    41,
+    100
+   ]
+  },
+  "thicket": {
+   "tally": [
+    75,
+    100
+   ],
+   "marducontrol": [
+    53,
+    100
+   ],
+   "muster": [
+    36,
+    100
+   ],
+   "emeraldsnakes": [
+    36,
+    100
+   ],
+   "levy": [
+    47,
+    100
+   ],
+   "massocrafts": [
+    41,
+    100
+   ],
+   "rabble": [
+    34,
+    100
+   ],
+   "mbclio": [
+    28,
+    100
+   ],
+   "br": [
+    51,
+    100
+   ],
+   "minefield": [
+    47,
+    100
+   ],
+   "hexaura": [
+    39,
+    100
+   ],
+   "undertow": [
+    62,
+    100
+   ]
+  },
+  "tally": {
+   "thicket": [
+    24,
+    100
+   ],
+   "undertow": [
+    77,
+    100
+   ],
+   "hexaura": [
+    42,
+    100
+   ],
+   "marducontrol": [
+    47,
+    100
+   ],
+   "emeraldsnakes": [
+    29,
+    100
+   ],
+   "muster": [
+    33,
+    100
+   ],
+   "levy": [
+    65,
+    100
+   ],
+   "massocrafts": [
+    57,
+    100
+   ],
+   "mbclio": [
+    56,
+    100
+   ],
+   "rabble": [
+    26,
+    100
+   ],
+   "br": [
+    31,
+    100
+   ],
+   "minefield": [
+    13,
+    100
+   ]
+  },
+  "marducontrol": {
+   "thicket": [
+    47,
+    100
+   ],
+   "emeraldsnakes": [
+    38,
+    100
+   ],
+   "hexaura": [
+    37,
+    100
+   ],
+   "tally": [
+    53,
+    100
+   ],
+   "br": [
+    58,
+    100
+   ],
+   "muster": [
+    44,
+    100
+   ],
+   "massocrafts": [
+    65,
+    100
+   ],
+   "minefield": [
+    40,
+    100
+   ],
+   "undertow": [
+    47,
+    100
+   ],
+   "rabble": [
+    46,
+    100
+   ],
+   "levy": [
+    59,
+    100
+   ],
+   "mbclio": [
+    56,
+    100
+   ]
+  },
+  "hexaura": {
+   "undertow": [
+    73,
+    100
+   ],
+   "tally": [
+    58,
+    100
+   ],
+   "marducontrol": [
+    63,
+    100
+   ],
+   "muster": [
+    41,
+    100
+   ],
+   "emeraldsnakes": [
+    53,
+    100
+   ],
+   "levy": [
+    52,
+    100
+   ],
+   "massocrafts": [
+    59,
+    100
+   ],
+   "rabble": [
+    40,
+    100
+   ],
+   "mbclio": [
+    43,
+    100
+   ],
+   "br": [
+    51,
+    100
+   ],
+   "thicket": [
+    61,
+    100
+   ],
+   "minefield": [
+    47,
+    100
+   ]
+  },
+  "undertow": {
+   "hexaura": [
+    27,
+    100
+   ],
+   "tally": [
+    23,
+    100
+   ],
+   "br": [
+    38,
+    100
+   ],
+   "muster": [
+    33,
+    100
+   ],
+   "massocrafts": [
+    56,
+    100
+   ],
+   "minefield": [
+    63,
+    100
+   ],
+   "rabble": [
+    16,
+    100
+   ],
+   "levy": [
+    48,
+    100
+   ],
+   "marducontrol": [
+    53,
+    100
+   ],
+   "mbclio": [
+    47,
+    100
+   ],
+   "thicket": [
+    38,
+    100
+   ],
+   "emeraldsnakes": [
+    25,
+    100
+   ]
+  },
+  "emeraldsnakes": {
+   "marducontrol": [
+    62,
+    100
+   ],
+   "thicket": [
+    64,
+    100
+   ],
+   "hexaura": [
+    47,
+    100
+   ],
+   "tally": [
+    71,
+    100
+   ],
+   "levy": [
+    67,
+    100
+   ],
+   "massocrafts": [
+    56,
+    100
+   ],
+   "muster": [
+    60,
+    100
+   ],
+   "mbclio": [
+    54,
+    100
+   ],
+   "br": [
+    51,
+    100
+   ],
+   "minefield": [
+    65,
+    100
+   ],
+   "rabble": [
+    61,
+    100
+   ],
+   "undertow": [
+    75,
+    100
+   ]
+  },
+  "massocrafts": {
+   "br": [
+    60,
+    100
+   ],
+   "rabble": [
+    50,
+    100
+   ],
+   "levy": [
+    60,
+    100
+   ],
+   "minefield": [
+    38,
+    100
+   ],
+   "undertow": [
+    44,
+    100
+   ],
+   "thicket": [
+    59,
+    100
+   ],
+   "emeraldsnakes": [
+    44,
+    100
+   ],
+   "marducontrol": [
+    35,
+    100
+   ],
+   "hexaura": [
+    41,
+    100
+   ],
+   "tally": [
+    42,
+    100
+   ],
+   "muster": [
+    56,
+    100
+   ],
+   "mbclio": [
+    55,
+    100
+   ]
+  },
+  "minefield": {
+   "br": [
+    61,
+    100
+   ],
+   "muster": [
+    70,
+    100
+   ],
+   "massocrafts": [
+    62,
+    100
+   ],
+   "undertow": [
+    37,
+    100
+   ],
+   "rabble": [
+    67,
+    100
+   ],
+   "levy": [
+    66,
+    100
+   ],
+   "marducontrol": [
+    60,
+    100
+   ],
+   "mbclio": [
+    74,
+    100
+   ],
+   "thicket": [
+    53,
+    100
+   ],
+   "emeraldsnakes": [
+    35,
+    100
+   ],
+   "hexaura": [
+    53,
+    100
+   ],
+   "tally": [
+    87,
+    100
+   ]
+  },
+  "mbclio": {
+   "rabble": [
+    63,
+    100
+   ],
+   "levy": [
+    56,
+    100
+   ],
+   "thicket": [
+    72,
+    100
+   ],
+   "emeraldsnakes": [
+    46,
+    100
+   ],
+   "br": [
+    62,
+    100
+   ],
+   "hexaura": [
+    57,
+    100
+   ],
+   "tally": [
+    44,
+    100
+   ],
+   "minefield": [
+    26,
+    100
+   ],
+   "undertow": [
+    53,
+    100
+   ],
+   "muster": [
+    59,
+    100
+   ],
+   "massocrafts": [
+    45,
+    100
+   ],
+   "marducontrol": [
+    44,
+    100
+   ]
+  }
+ },
+ "means": {
+  "muster": 53,
+  "rabble": 52,
+  "thicket": 46,
+  "hexaura": 53,
+  "tally": 42,
+  "emeraldsnakes": 61,
+  "levy": 43,
+  "massocrafts": 49,
+  "mbclio": 52,
+  "br": 50,
+  "minefield": 60,
+  "undertow": 39,
+  "marducontrol": 49
+ },
+ "report": "# The Open's round-robin (S46) — 7800 games, master both, 20 life, no entrances; the ROW's win rate\n\n| | muster | rabble | thicket | hexaura | tally | emeraldsnakes | levy | massocrafts | mbclio | br | minefield | undertow | marducontrol | **mean** |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| **muster** | — | 62 | 64 | 59 | 67 | 40 | 55 | 44 | 41 | 45 | 30 | 67 | 56 | **53** |\n| **rabble** | 38 | — | 66 | 59 | 72 | 39 | 52 | 50 | 37 | 40 | 33 | 84 | 54 | **52** |\n| **thicket** | 36 | 34 | — | 39 | 75 | 36 | 47 | 41 | 28 | 51 | 47 | 62 | 53 | **46** |\n| **hexaura** | 41 | 40 | 61 | — | 58 | 53 | 52 | 59 | 43 | 51 | 47 | 73 | 63 | **53** |\n| **tally** | 33 | 26 | 24 | 42 | — | 29 | 65 | 57 | 56 | 31 | 13 | 77 | 47 | **42** |\n| **emeraldsnakes** | 60 | 61 | 64 | 47 | 71 | — | 67 | 56 | 54 | 51 | 65 | 75 | 62 | **61** |\n| **levy** | 45 | 48 | 53 | 48 | 34 | 33 | — | 40 | 44 | 49 | 34 | 52 | 41 | **43** |\n| **massocrafts** | 56 | 50 | 59 | 41 | 42 | 44 | 60 | — | 55 | 60 | 38 | 44 | 35 | **49** |\n| **mbclio** | 59 | 63 | 72 | 57 | 44 | 46 | 56 | 45 | — | 62 | 26 | 53 | 44 | **52** |\n| **br** | 55 | 60 | 48 | 48 | 68 | 48 | 51 | 39 | 37 | — | 38 | 62 | 42 | **50** |\n| **minefield** | 70 | 67 | 53 | 53 | 87 | 35 | 66 | 62 | 74 | 61 | — | 37 | 60 | **60** |\n| **undertow** | 33 | 16 | 38 | 27 | 23 | 25 | 48 | 56 | 47 | 38 | 63 | — | 53 | **39** |\n| **marducontrol** | 44 | 46 | 47 | 37 | 53 | 38 | 59 | 65 | 56 | 58 | 40 | 47 | — | **49** |\n\nSolvable (a list over 65% against the field): none. Under 35%: none.\nMuster vs Warband: the Muster 0% (0 games).\nThe Undertow's wins by library: 421 of 467 (90%).\n\n## Staples (ADR-170)\n\nIn more than half of the 13 lists: none. The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 · Swords to Plowshares 4 · Blood Artist 3 · Clio, Lady of the Depths 3 · Soul Warden 3 · Birds of Paradise 3.\n\n## Restricted cards — % of the list's games in which it was cast (or, a land, played)\n\n- **muster**: hearthspire 29%\n- **rabble**: cairnbrand 29% · tallyflame_court 28%\n- **thicket**: shevelport 28%\n- **hexaura**: shevelport 27%\n- **tally**: tallyflame_court 30%\n- **emeraldsnakes**: tallyflame_court 32% · wrackroot 33% · shevelport 31% · cairnbrand 32%\n- **levy**: obsidian_observatory 28%\n- **massocrafts**: wrackroot 31%\n- **mbclio**: cairnbrand 34% · tallyflame_court 33%\n- **minefield**: burnfallow 36% · hearthspire 39% · shevelport 36%\n- **undertow**: volmaw 27%\n- **marducontrol**: cairnbrand 33% · obsidian_observatory 35%\n\n## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)\n\n- **muster**: glorious_anthem 64% · vitalist 0% · emeria_angel 52%\n- **rabble**: \n- **thicket**: \n- **hexaura**: \n- **tally**: young_pyromancer 75% · guttersnipe 74% · ponder 70%\n- **emeraldsnakes**: \n- **levy**: emeria_angel 64% · dread_presence 54% · isaura_the_levy 38%\n- **massocrafts**: \n- **mbclio**: \n- **br**: \n- **minefield**: \n- **undertow**: hedron_crab 69% · zinnia_the_undertow 0% · traumatizer 58%\n- **marducontrol**: \n\n## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play\n\nAssembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00."
+}

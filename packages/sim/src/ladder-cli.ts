@@ -5,7 +5,7 @@
  */
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
-import { formatLadder, runLadder } from "./ladder.js";
+import { formatLadder, formatListMirrors, runLadder, runListMirrors } from "./ladder.js";
 import type { AgentKind } from "./fuzz.js";
 
 function arg(name: string, fallback: number): number {
@@ -40,5 +40,7 @@ for (const baseline of baselines) {
     if (i % 250 === 0) process.stderr.write(`  ${cell}: ${i}/${games}\n`);
   }, options);
   console.log(formatLadder(report));
+  // ADR-204 (S74): the ramp list and the counted-size list, each against itself — report only
+  if (!cellArg && !process.argv.includes("--no-lists")) console.log(formatListMirrors(challenger, baseline, await runListMirrors(cardsDir, challenger, baseline, Math.min(games, arg("list-games", 200)), seed, life)));
   console.log(`  (${((Date.now() - started) / 1000).toFixed(1)}s)\n`);
 }

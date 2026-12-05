@@ -1,0 +1,6 @@
+## esper:tempo no-volmaw (volmaw:1:island) seed 91
+matches 58.0 -> 49.0  -9.0 +/- 1.9   | game one 55.9 -> 50.2  -5.6 +/- 1.5   | later 55.3 -> 48.9  -6.4 +/- 3.2 (unpaired)   | n 1280
+by opponent: levy 58->56 (-2), mbc 68->63 (-4), bwtokens 48->42 (-6), undertow 64->57 (-8), wbcontrol 48->39 (-8), writ 58->45 (-12), skies 59->46 (-13), locks 62->44 (-18)
+pairings lost clear of error: bwtokens -6+/-4, locks -18+/-7, mbc -4+/-3, skies -13+/-6, undertow -8+/-5, wbcontrol -8+/-5, writ -12+/-6
+ADR-168: below (estimate -9.0, lower bound -10.9)
+TRIAL DONE esper:tempo no-volmaw

@@ -1,0 +1,574 @@
+{
+ "name": "open_rr_1",
+ "when": "2026-12-05T14:12:22.295Z",
+ "games": 6600,
+ "table": {
+  "kiln": {
+   "tally": [
+    55,
+    100
+   ],
+   "theft": [
+    36,
+    100
+   ],
+   "skies": [
+    54,
+    100
+   ],
+   "locks": [
+    58,
+    100
+   ],
+   "watch": [
+    30,
+    100
+   ],
+   "minefield": [
+    55,
+    100
+   ],
+   "muster": [
+    40,
+    100
+   ],
+   "warband": [
+    32,
+    100
+   ],
+   "rabble": [
+    26,
+    100
+   ],
+   "urcontrol": [
+    76,
+    100
+   ],
+   "sweepers": [
+    27,
+    100
+   ]
+  },
+  "tally": {
+   "kiln": [
+    45,
+    100
+   ],
+   "urcontrol": [
+    63,
+    100
+   ],
+   "sweepers": [
+    46,
+    100
+   ],
+   "theft": [
+    29,
+    100
+   ],
+   "skies": [
+    48,
+    100
+   ],
+   "locks": [
+    45,
+    100
+   ],
+   "watch": [
+    39,
+    100
+   ],
+   "minefield": [
+    52,
+    100
+   ],
+   "muster": [
+    34,
+    100
+   ],
+   "warband": [
+    27,
+    100
+   ],
+   "rabble": [
+    25,
+    100
+   ]
+  },
+  "theft": {
+   "kiln": [
+    64,
+    100
+   ],
+   "warband": [
+    54,
+    100
+   ],
+   "minefield": [
+    71,
+    100
+   ],
+   "urcontrol": [
+    93,
+    100
+   ],
+   "tally": [
+    71,
+    100
+   ],
+   "muster": [
+    52,
+    100
+   ],
+   "skies": [
+    67,
+    100
+   ],
+   "watch": [
+    35,
+    100
+   ],
+   "sweepers": [
+    69,
+    100
+   ],
+   "rabble": [
+    32,
+    100
+   ],
+   "locks": [
+    80,
+    100
+   ]
+  },
+  "urcontrol": {
+   "tally": [
+    37,
+    100
+   ],
+   "muster": [
+    34,
+    100
+   ],
+   "sweepers": [
+    19,
+    100
+   ],
+   "skies": [
+    21,
+    100
+   ],
+   "watch": [
+    33,
+    100
+   ],
+   "theft": [
+    7,
+    100
+   ],
+   "locks": [
+    19,
+    100
+   ],
+   "rabble": [
+    24,
+    100
+   ],
+   "minefield": [
+    29,
+    100
+   ],
+   "kiln": [
+    23,
+    100
+   ],
+   "warband": [
+    41,
+    100
+   ]
+  },
+  "skies": {
+   "rabble": [
+    45,
+    100
+   ],
+   "kiln": [
+    46,
+    100
+   ],
+   "urcontrol": [
+    79,
+    100
+   ],
+   "sweepers": [
+    37,
+    100
+   ],
+   "tally": [
+    52,
+    100
+   ],
+   "theft": [
+    33,
+    100
+   ],
+   "locks": [
+    55,
+    100
+   ],
+   "watch": [
+    50,
+    100
+   ],
+   "minefield": [
+    76,
+    100
+   ],
+   "muster": [
+    50,
+    100
+   ],
+   "warband": [
+    45,
+    100
+   ]
+  },
+  "rabble": {
+   "skies": [
+    55,
+    100
+   ],
+   "watch": [
+    37,
+    100
+   ],
+   "urcontrol": [
+    75,
+    100
+   ],
+   "sweepers": [
+    69,
+    100
+   ],
+   "kiln": [
+    74,
+    100
+   ],
+   "warband": [
+    56,
+    100
+   ],
+   "theft": [
+    68,
+    100
+   ],
+   "locks": [
+    62,
+    100
+   ],
+   "tally": [
+    73,
+    100
+   ],
+   "muster": [
+    54,
+    100
+   ],
+   "minefield": [
+    58,
+    100
+   ]
+  },
+  "watch": {
+   "rabble": [
+    63,
+    100
+   ],
+   "urcontrol": [
+    67,
+    100
+   ],
+   "kiln": [
+    70,
+    100
+   ],
+   "sweepers": [
+    59,
+    100
+   ],
+   "theft": [
+    65,
+    100
+   ],
+   "tally": [
+    61,
+    100
+   ],
+   "locks": [
+    64,
+    100
+   ],
+   "skies": [
+    50,
+    100
+   ],
+   "minefield": [
+    65,
+    100
+   ],
+   "muster": [
+    50,
+    100
+   ],
+   "warband": [
+    66,
+    100
+   ]
+  },
+  "muster": {
+   "urcontrol": [
+    65,
+    100
+   ],
+   "sweepers": [
+    57,
+    100
+   ],
+   "theft": [
+    48,
+    100
+   ],
+   "kiln": [
+    60,
+    100
+   ],
+   "locks": [
+    54,
+    100
+   ],
+   "minefield": [
+    60,
+    100
+   ],
+   "tally": [
+    66,
+    100
+   ],
+   "skies": [
+    50,
+    100
+   ],
+   "watch": [
+    50,
+    100
+   ],
+   "warband": [
+    63,
+    100
+   ],
+   "rabble": [
+    46,
+    100
+   ]
+  },
+  "warband": {
+   "theft": [
+    46,
+    100
+   ],
+   "locks": [
+    53,
+    100
+   ],
+   "minefield": [
+    69,
+    100
+   ],
+   "kiln": [
+    68,
+    100
+   ],
+   "rabble": [
+    44,
+    100
+   ],
+   "tally": [
+    72,
+    100
+   ],
+   "muster": [
+    37,
+    100
+   ],
+   "urcontrol": [
+    59,
+    100
+   ],
+   "skies": [
+    55,
+    100
+   ],
+   "watch": [
+    34,
+    100
+   ],
+   "sweepers": [
+    61,
+    100
+   ]
+  },
+  "sweepers": {
+   "urcontrol": [
+    81,
+    100
+   ],
+   "tally": [
+    54,
+    100
+   ],
+   "muster": [
+    43,
+    100
+   ],
+   "skies": [
+    63,
+    100
+   ],
+   "watch": [
+    41,
+    100
+   ],
+   "rabble": [
+    31,
+    100
+   ],
+   "theft": [
+    31,
+    100
+   ],
+   "locks": [
+    66,
+    100
+   ],
+   "minefield": [
+    46,
+    100
+   ],
+   "kiln": [
+    73,
+    100
+   ],
+   "warband": [
+    39,
+    100
+   ]
+  },
+  "minefield": {
+   "theft": [
+    29,
+    100
+   ],
+   "locks": [
+    58,
+    100
+   ],
+   "kiln": [
+    45,
+    100
+   ],
+   "warband": [
+    31,
+    100
+   ],
+   "urcontrol": [
+    71,
+    100
+   ],
+   "tally": [
+    48,
+    100
+   ],
+   "muster": [
+    40,
+    100
+   ],
+   "skies": [
+    24,
+    100
+   ],
+   "watch": [
+    35,
+    100
+   ],
+   "sweepers": [
+    54,
+    100
+   ],
+   "rabble": [
+    42,
+    100
+   ]
+  },
+  "locks": {
+   "kiln": [
+    42,
+    100
+   ],
+   "warband": [
+    47,
+    100
+   ],
+   "minefield": [
+    42,
+    100
+   ],
+   "urcontrol": [
+    81,
+    100
+   ],
+   "tally": [
+    53,
+    100
+   ],
+   "muster": [
+    46,
+    100
+   ],
+   "skies": [
+    45,
+    100
+   ],
+   "watch": [
+    36,
+    100
+   ],
+   "sweepers": [
+    34,
+    100
+   ],
+   "rabble": [
+    37,
+    100
+   ],
+   "theft": [
+    20,
+    100
+   ]
+  }
+ },
+ "means": {
+  "kiln": 44,
+  "tally": 41,
+  "skies": 52,
+  "watch": 62,
+  "muster": 56,
+  "warband": 54,
+  "rabble": 62,
+  "urcontrol": 26,
+  "sweepers": 52,
+  "theft": 63,
+  "locks": 44,
+  "minefield": 43
+ },
+ "report": "# The Open's round-robin (S46) — 6600 games, master both, 20 life, no entrances; the ROW's win rate\n\n| | kiln | tally | skies | watch | muster | warband | rabble | urcontrol | sweepers | theft | locks | minefield | **mean** |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| **kiln** | — | 55 | 54 | 30 | 40 | 32 | 26 | 76 | 27 | 36 | 58 | 55 | **44** |\n| **tally** | 45 | — | 48 | 39 | 34 | 27 | 25 | 63 | 46 | 29 | 45 | 52 | **41** |\n| **skies** | 46 | 52 | — | 50 | 50 | 45 | 45 | 79 | 37 | 33 | 55 | 76 | **52** |\n| **watch** | 70 | 61 | 50 | — | 50 | 66 | 63 | 67 | 59 | 65 | 64 | 65 | **62** |\n| **muster** | 60 | 66 | 50 | 50 | — | 63 | 46 | 65 | 57 | 48 | 54 | 60 | **56** |\n| **warband** | 68 | 72 | 55 | 34 | 37 | — | 44 | 59 | 61 | 46 | 53 | 69 | **54** |\n| **rabble** | 74 | 73 | 55 | 37 | 54 | 56 | — | 75 | 69 | 68 | 62 | 58 | **62** |\n| **urcontrol** | 23 | 37 | 21 | 33 | 34 | 41 | 24 | — | 19 | 7 | 19 | 29 | **26** |\n| **sweepers** | 73 | 54 | 63 | 41 | 43 | 39 | 31 | 81 | — | 31 | 66 | 46 | **52** |\n| **theft** | 64 | 71 | 67 | 35 | 52 | 54 | 32 | 93 | 69 | — | 80 | 71 | **63** |\n| **locks** | 42 | 53 | 45 | 36 | 46 | 47 | 37 | 81 | 34 | 20 | — | 42 | **44** |\n| **minefield** | 45 | 48 | 24 | 35 | 40 | 31 | 42 | 71 | 54 | 29 | 58 | — | **43** |\n\nSolvable (a list over 65% against the field): none. Under 35%: urcontrol.\nMuster vs Warband: the Muster 63% (100 games).\n\n## Staples (ADR-170)\n\nIn more than half of the 12 lists: Lightning Bolt (9 lists, 34 copies); Flametongue Kavu (9 lists, 28 copies); Counterspell (8 lists, 26 copies). The most played: Lightning Bolt 9 · Flametongue Kavu 9 · Counterspell 8 · Control Magic 6 · Swords to Plowshares 5 · Wrath of God 4 · Wave of Reckoning 4 · Hordeling Outburst 3.\n\n## Restricted cards — % of the list's games in which it was cast (or, a land, played)\n\n- **kiln**: time_walk 33% · tallyflame_court 35% · black_lotus 37% · mox_sapphire 34% · mox_ruby 34% · library_of_alexandria 36%\n- **tally**: tallyflame_court 35% · black_lotus 39% · mox_ruby 38% · mox_sapphire 38%\n- **skies**: black_lotus 33% · mox_pearl 34% · mox_sapphire 33%\n- **watch**: hearthspire 28% · black_lotus 31% · mox_ruby 28% · mox_pearl 29%\n- **muster**: hearthspire 32% · black_lotus 29% · mox_pearl 31% · mox_ruby 33%\n- **warband**: hearthspire 28% · black_lotus 28% · mox_ruby 29% · mox_pearl 29%\n- **rabble**: mox_ruby 29% · black_lotus 31%\n- **sweepers**: black_lotus 51% · mox_pearl 51% · mox_sapphire 50% · mox_ruby 51% · time_walk 52% · library_of_alexandria 50% · tallyflame_court 46% · hearthspire 54%\n- **theft**: black_lotus 43% · mox_pearl 41% · mox_sapphire 40% · mox_ruby 42% · time_walk 38% · tallyflame_court 38% · hearthspire 41%\n- **locks**: library_of_alexandria 45% · black_lotus 40% · mox_sapphire 40% · mox_pearl 41% · time_walk 44%\n- **minefield**: time_walk 52% · black_lotus 50% · mox_pearl 48% · mox_ruby 50% · mox_sapphire 48% · tallyflame_court 48% · library_of_alexandria 52%\n\n## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)\n\n- **kiln**: \n- **tally**: young_pyromancer 81% · guttersnipe 81% · ponder 68%\n- **skies**: \n- **watch**: \n- **muster**: glorious_anthem 73% · vitalist 0% · emeria_angel 60%\n- **warband**: siege_gang_commander 44% · goblin_chieftain 70% · goblin_grenade 60%\n- **rabble**: \n- **urcontrol**: \n- **sweepers**: \n- **theft**: \n- **locks**: the_dredger 0% · counterspell 70% · wrath_of_god 35%\n- **minefield**: \n\n## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play\n\nAssembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00."
+}

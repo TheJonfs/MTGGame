@@ -1,0 +1,6 @@
+## mardu:chancel no-hearthspire (hearthspire:1:plains) seed 91
+matches 53.2 -> 48.1  -5.1 +/- 1.1   | game one 52.2 -> 49.1  -3.1 +/- 0.9   | later 51.9 -> 48.5  -3.5 +/- 2.7 (unpaired)   | n 1760
+by opponent: pall 36->36 (+0), roll 64->61 (-3), marducontrol 36->32 (-4), watch 43->39 (-4), witch 56->51 (-5), warband 53->48 (-5), levy 69->64 (-5), burn 59->54 (-5), muster 58->52 (-6), rabble 40->33 (-7), brremoval 70->58 (-12)
+pairings lost clear of error: brremoval -12+/-5, burn -5+/-4, levy -5+/-3, muster -6+/-4, rabble -7+/-4, roll -3+/-3, warband -5+/-4, watch -4+/-3, witch -5+/-3
+ADR-168: below (estimate -5.1, lower bound -6.2)
+TRIAL DONE mardu:chancel no-hearthspire

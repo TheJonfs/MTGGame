@@ -59,10 +59,43 @@
      "small"
     ]
    }
+  ],
+  "drakonyx": [
+   {
+    "in": "pyroclasm",
+    "n": 4,
+    "out": [
+     "birds_of_paradise"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "voracious_cobra",
+    "n": 4,
+    "out": [
+     "manaba"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 3,
+    "out": [
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
   ]
  },
  "guidesOnly": [
-  "temurcontrol"
+  "temurcontrol",
+  "drakonyx"
  ],
  "outRules": {},
  "lists": [
@@ -1172,6 +1205,114 @@
     },
     {
      "cardId": "flametongue_kavu",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "key": "drakonyx",
+   "name": "Gr Drakonyx",
+   "title": "Gr Drakonyx (G R)",
+   "archetype": "midrange",
+   "source": "Post-S74 (Chris's, 2026-12-05): 16–0 and the Umbel in a Temur Grand Convocation (event 968156; 38–6 in games). Order Druid into Drakonyx and Rampaging Baloths; Drakonyx, Earthrise and Burnfallow Exuberant fetch Valakuts and the one Burnfallow; Reaper's Forerunners and Flametongue Kavus hold the ground. The first list of record with a High Ground legend (Chris's ruling). As he played it but for one Forest become a sixth Mountain (his tweak after the run: Burnfallow's targets, Valakut's count). The fifteen as he registered it; the guide read from his swaps in the thirty recorded games (the mana creatures and the Keepers out for Pyroclasm, the Cobras and the Tyrants).",
+   "poolAt": 326,
+   "decklist": [
+    {
+     "cardId": "drakonyx",
+     "count": 4
+    },
+    {
+     "cardId": "order_druid",
+     "count": 4
+    },
+    {
+     "cardId": "earthrise",
+     "count": 1
+    },
+    {
+     "cardId": "valakut_the_molten_pinnacle",
+     "count": 4
+    },
+    {
+     "cardId": "mox_emerald",
+     "count": 1
+    },
+    {
+     "cardId": "mox_ruby",
+     "count": 1
+    },
+    {
+     "cardId": "black_lotus",
+     "count": 1
+    },
+    {
+     "cardId": "taiga",
+     "count": 4
+    },
+    {
+     "cardId": "stomping_ground",
+     "count": 4
+    },
+    {
+     "cardId": "burnfallow",
+     "count": 1
+    },
+    {
+     "cardId": "burnfallow_exuberant",
+     "count": 4
+    },
+    {
+     "cardId": "the_emerald_keeper",
+     "count": 3
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 4
+    },
+    {
+     "cardId": "pelakka_wurm",
+     "count": 1
+    },
+    {
+     "cardId": "rampaging_baloths",
+     "count": 1
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 4
+    },
+    {
+     "cardId": "birds_of_paradise",
+     "count": 4
+    },
+    {
+     "cardId": "manaba",
+     "count": 4
+    },
+    {
+     "cardId": "forest",
+     "count": 4
+    },
+    {
+     "cardId": "mountain",
+     "count": 6
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "voracious_cobra",
+     "count": 4
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 4
+    },
+    {
+     "cardId": "seasoned_pyromancer",
+     "count": 4
+    },
+    {
+     "cardId": "the_ruby_tyrant",
      "count": 3
     }
    ]

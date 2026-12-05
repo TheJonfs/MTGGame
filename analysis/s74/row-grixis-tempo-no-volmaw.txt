@@ -1,0 +1,6 @@
+## grixis:tempo no-volmaw (volmaw:1:island) seed 91
+matches 48.4 -> 41.1  -7.2 +/- 1.4   | game one 48.9 -> 45.8  -3.1 +/- 1.0   | later 49.0 -> 43.2  -5.8 +/- 2.6 (unpaired)   | n 1920
+by opponent: rabble 32->29 (-3), massacrats 54->51 (-3), kindling 57->53 (-4), mbc 66->61 (-5), br 42->37 (-5), mbclio 30->24 (-6), ashen 48->42 (-6), clio 32->25 (-7), tally 44->35 (-9), kiln 50->38 (-12), undertow 68->55 (-12), writ 59->44 (-14)
+pairings lost clear of error: ashen -6+/-4, br -5+/-4, clio -7+/-5, kiln -12+/-5, mbc -5+/-4, mbclio -6+/-4, tally -9+/-4, undertow -12+/-6, writ -14+/-6
+ADR-168: below (estimate -7.2, lower bound -8.6)
+TRIAL DONE grixis:tempo no-volmaw

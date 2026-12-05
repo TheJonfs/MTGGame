@@ -4,43 +4,45 @@
 
 ## The table of record
 
-9 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/esper/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-11-19; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+9 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/esper/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-05; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| the Eddy | Blue Tempo, splash Clio (U b) | midrange | 60.4 | 55 | −0.8 | built |
-| the Roll | Orzhov Tokens (W B) | aggro | 54.8 | 51 | −1.9 | built |
-| the Writ | Dimir Control (U B) | control | 53.1 | 50 | +1.4 | registered |
-| the Locks | Esper Control (W U B) | control | 52.5 | 50 | +0.6 | registered, guided |
-| the Aerie | Azorius Skies (W U) | midrange | 51.5 | 52 | +3.0 | registered, guided |
-| the Chancel | Orzhov Control (W B) | midrange | 49.8 | 54 | −3.2 | registered, guided |
-| the Levy | Orzhov Landfall (W B) | midrange | 47.9 | 47 | +0.8 | registered |
-| the Undertow | Dimir Mill (U B) | control | 46.7 | 50 | −3.2 | built |
-| the Barrow | Mono-Black Control (B) | control | 33.3 | 41 | +3.1 | built |
+| the Eddy | Blue Tempo, splash Clio (U b) | midrange | 59.4 | 54 | −1.3 | built |
+| the Roll | Orzhov Tokens (W B) | aggro | 54.6 | 51 | −1.3 | built |
+| the Writ | Dimir Control (U B) | control | 54.4 | 52 | −1.1 | registered |
+| the Locks | Esper Control (W U B) | control | 53.3 | 50 | +1.7 | registered, guided |
+| the Aerie | Azorius Skies (W U) | midrange | 50.6 | 52 | +3.2 | registered, guided |
+| the Chancel | Orzhov Control (W B) | midrange | 50.4 | 55 | −2.9 | registered, guided |
+| the Levy | Orzhov Landfall (W B) | midrange | 47.9 | 48 | +1.2 | registered |
+| the Undertow | Dimir Mill (U B) | control | 46.5 | 49 | −2.3 | built |
+| the Barrow | Mono-Black Control (B) | control | 32.9 | 40 | +2.6 | built |
 
 Archived (kept in the data, out of the field): the Ossuary.
 
 ## Among the lists above 50 (S71a — a reading lens, not the draw)
 
-The 5 lists above 50 in matches, counted against one another only. A list that gains most of its record from the bottom of the field falls here; the field's seat draw still reads the whole table.
+The 6 lists above 50 in matches, counted against one another only. A list that gains most of its record from the bottom of the field falls here; the field's seat draw still reads the whole table.
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | the Eddy | 60.8 ± 6.2 | 60.4 | +0.4 |
-| 2 | the Roll | 54.6 ± 6.3 | 54.8 | −0.2 |
-| 3 | the Aerie | 45.8 ± 6.3 | 51.5 | −5.7 |
-| 4 | the Locks | 45.0 ± 6.3 | 52.5 | −7.5 |
-| 5 | the Writ | 43.8 ± 6.3 | 53.1 | −9.4 |
+| 1 | the Eddy | 57.3 ± 5.6 | 59.4 | −2.1 |
+| 2 | the Roll | 50.7 ± 5.7 | 54.6 | −3.9 |
+| 3 | the Writ | 50.7 ± 5.7 | 54.4 | −3.7 |
+| 4 | the Locks | 50.7 ± 5.7 | 53.3 | −2.6 |
+| 5 | the Aerie | 47.0 ± 5.6 | 50.6 | −3.6 |
+| 6 | the Chancel | 43.7 ± 5.6 | 50.4 | −6.7 |
 
 Head to head (the row list's matches won, %):
 
-| | tempo | bwtokens | skies | locks | writ |
-|---|---|---|---|---|---|
-| **tempo** | — | 53 | 52 | 72 | 67 |
-| **bwtokens** | 47 | — | 55 | 65 | 52 |
-| **skies** | 48 | 45 | — | 57 | 33 |
-| **locks** | 28 | 35 | 43 | — | 73 |
-| **writ** | 33 | 48 | 67 | 27 | — |
+| | tempo | bwtokens | writ | locks | skies | wbcontrol |
+|---|---|---|---|---|---|---|
+| **tempo** | — | 53 | 62 | 68 | 52 | 52 |
+| **bwtokens** | 47 | — | 48 | 65 | 55 | 38 |
+| **writ** | 38 | 52 | — | 25 | 70 | 68 |
+| **locks** | 32 | 35 | 75 | — | 43 | 68 |
+| **skies** | 48 | 45 | 30 | 57 | — | 55 |
+| **wbcontrol** | 48 | 62 | 32 | 32 | 45 | — |
 
 ## Staples (ADR-170)
 
@@ -50,7 +52,7 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 
 ## the Eddy — Blue Tempo, splash Clio (U b)
 
-`tempo` · midrange · game one 55 · matches 60.4
+`tempo` · midrange · game one 54 · matches 59.4
 
 - **Lands (24):** 4 Underground Sea · 4 Watery Grave · 1 Volmaw · 15 Island
 - **Creatures (22):** 4 Man-o'-War · 4 Aether Channeler · 4 Plumecreed Escort · 3 Tidewall · 3 Clio, Lady of the Depths · 4 Traumatizer
@@ -61,7 +63,7 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 
 ## the Roll — Orzhov Tokens (W B)
 
-`bwtokens` · aggro · game one 51 · matches 54.8
+`bwtokens` · aggro · game one 51 · matches 54.6
 
 - **Lands (21):** 4 Scrubland · 4 Godless Shrine · 1 Obsidian Observatory · 6 Plains · 6 Swamp
 - **Creatures (14):** 3 Captain of the Watch · 2 Isaura, the Levy · 3 Emeria Angel · 4 Soul Warden · 2 Karmic Mentor
@@ -72,7 +74,7 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 
 ## the Writ — Dimir Control (U B)
 
-`writ` · control · game one 50 · matches 53.1
+`writ` · control · game one 52 · matches 54.4
 
 - **Lands (20):** 1 Library of Alexandria · 4 Underground Sea · 4 Watery Grave · 6 Island · 5 Swamp
 - **Creatures (19):** 3 Arcane Collector · 3 Tidewall · 3 The Jet Witch · 4 Vampire Nighthawk · 4 Clio, Lady of the Depths · 1 Faerie Formation · 1 Drana, Kalastria Bloodchief
@@ -84,7 +86,7 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 
 ## the Locks — Esper Control (W U B)
 
-`locks` · control · game one 50 · matches 52.5
+`locks` · control · game one 50 · matches 53.3
 
 - **Lands (24):** 4 Tundra · 4 Underground Sea · 4 Scrubland · 4 Hallowed Fountain · 1 Volmaw · 1 Island · 2 Plains · 2 Swamp · 1 Obsidian Observatory · 1 Library of Alexandria
 - **Creatures (8):** 4 The Dredger · 2 Serra Angel · 2 Karmic Mentor
@@ -102,7 +104,7 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 
 ## the Aerie — Azorius Skies (W U)
 
-`skies` · midrange · game one 52 · matches 51.5
+`skies` · midrange · game one 52 · matches 50.6
 
 - **Lands (21):** 4 Hallowed Fountain · 4 Tundra · 1 Obsidian Observatory · 4 Plains · 8 Island
 - **Creatures (25):** 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Plumecreed Escort · 4 Restoration Angel · 2 Traumatizer · 2 Karmic Mentor · 2 Serra Angel · 2 Emeria Angel · 1 Faerie Formation
@@ -115,7 +117,7 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 
 ## the Chancel — Orzhov Control (W B)
 
-`wbcontrol` · midrange · game one 54 · matches 49.8
+`wbcontrol` · midrange · game one 55 · matches 50.4
 
 - **Lands (19):** 4 Scrubland · 4 Godless Shrine · 1 Obsidian Observatory · 5 Plains · 5 Swamp
 - **Creatures (27):** 4 Karmic Mentor · 3 Restoration Angel · 3 The Jet Witch · 2 Isaura, the Levy · 3 Emeria Angel · 4 Blood Artist · 4 Soul Warden · 4 Vampire Nighthawk
@@ -128,7 +130,7 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 
 ## the Levy — Orzhov Landfall (W B)
 
-`levy` · midrange · game one 47 · matches 47.9
+`levy` · midrange · game one 48 · matches 47.9
 
 - **Lands (24):** 4 Scrubland · 4 Godless Shrine · 5 Plains · 5 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers · 1 Obsidian Observatory
 - **Creatures (15):** 4 Emeria Angel · 4 Dread Presence · 4 Soul Warden · 1 Vampire Nighthawk · 2 Isaura, the Levy
@@ -140,7 +142,7 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 
 ## the Undertow — Dimir Mill (U B)
 
-`undertow` · control · game one 50 · matches 46.7
+`undertow` · control · game one 49 · matches 46.5
 
 - **Lands (22):** 3 Underground Sea · 1 Volmaw · 4 Watery Grave · 6 Island · 3 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers
 - **Creatures (19):** 4 Hedron Crab · 4 Traumatizer · 4 Tidewall · 4 Clio, Lady of the Depths · 3 Vampire Nighthawk
@@ -151,7 +153,7 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 
 ## the Barrow — Mono-Black Control (B)
 
-`mbc` · control · game one 41 · matches 33.3
+`mbc` · control · game one 40 · matches 32.9
 
 - **Lands (24):** 22 Swamp · 2 Barren Moor
 - **Creatures (20):** 4 The Jet Witch · 2 Drana, Kalastria Bloodchief · 4 Vampire Nighthawk · 4 Hypnotic Specter · 4 Nekrataal · 2 Gravedigger

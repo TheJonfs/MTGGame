@@ -130,6 +130,10 @@ describe("the Convocation controller (S48)", () => {
     expect(c.event!.phase).toBe("over");
     const ledger = c.ledger();
     expect(ledger).toHaveLength(1);
+    const run = c.runExport()!; // post-S74: the run as one file, named by its format and record
+    expect(run.name).toBe("convocation-sealed-plane-3–0.json");
+    expect(run.data).toMatchObject({ result: { place: 1, record: "3–0", seed: 7, format: "sealed-plane" }, deck: c.event!.field[0]!.deck });
+    expect((run.data.ledger as unknown[]).length).toBe(1);
     expect(ledger[0]).toMatchObject({ place: 1, record: "3–0", seed: 7, seats: 8, rounds: 3, formatId: "sealed-plane", when: "2026-10-02T00:00:00Z" });
     c.keep("black_lotus"); expect(c.event!.kept).toBeUndefined(); // not in the pool
     const card = c.event!.field[0]!.pool[3]!;
@@ -142,6 +146,8 @@ describe("the Convocation controller (S48)", () => {
     expect(s.getItem(EVENT_SAVE_KEY)).toBeNull();
     expect(s.getItem(LEDGER_KEY)).not.toBeNull();
     expect(c.screen.kind).toBe("door");
+    expect(c.runExport()).toMatchObject({ name: "convocation-sealed-plane-3–0.json", data: { event: null, result: { seed: 7 } } }); // after leaving: from the ledger's line
+    expect((c.runExport()!.data.deck as unknown[]).length).toBeGreaterThan(0);
   }, 180_000);
 
   /** Drive one series: the human wins (auto-win) or loses (concede) every game. */

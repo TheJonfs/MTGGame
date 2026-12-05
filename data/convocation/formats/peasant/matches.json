@@ -1,96 +1,96 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-11-19",
+ "when": "2026-12-05",
  "matchesAPairing": 60,
  "byList": {
   "br": {
-   "matches": 59.6,
-   "gameOne": 57.3,
-   "later": 56.2,
+   "matches": 59.3,
+   "gameOne": 57.1,
+   "later": 56.1,
    "n": 840
   },
   "brdjinn": {
    "matches": 57.3,
-   "gameOne": 55.5,
+   "gameOne": 55.4,
    "later": 55.3,
    "n": 840
   },
   "bw": {
-   "matches": 54.5,
-   "gameOne": 57.1,
-   "later": 51.5,
+   "matches": 54,
+   "gameOne": 57,
+   "later": 51.1,
    "n": 840
   },
   "elder": {
    "matches": 66.4,
-   "gameOne": 60.2,
+   "gameOne": 60.1,
    "later": 61.4,
    "n": 840
   },
   "mbc": {
-   "matches": 59.3,
-   "gameOne": 55,
-   "later": 57.7,
+   "matches": 59.2,
+   "gameOne": 55.2,
+   "later": 57.4,
    "n": 840
   },
   "muster": {
-   "matches": 40,
-   "gameOne": 43.9,
-   "later": 43,
+   "matches": 39.6,
+   "gameOne": 43.8,
+   "later": 42.7,
    "n": 840
   },
   "naya": {
-   "matches": 38.5,
-   "gameOne": 42.6,
-   "later": 41.7,
+   "matches": 40.9,
+   "gameOne": 44.9,
+   "later": 43.3,
    "n": 840
   },
   "rabble": {
-   "matches": 50.8,
-   "gameOne": 48.6,
-   "later": 51.1,
+   "matches": 50.5,
+   "gameOne": 48.3,
+   "later": 50.9,
    "n": 840
   },
   "skies": {
-   "matches": 58.9,
+   "matches": 59,
    "gameOne": 52.4,
-   "later": 58.4,
+   "later": 58.5,
    "n": 840
   },
   "skieswall": {
-   "matches": 46.8,
-   "gameOne": 50.5,
-   "later": 46.9,
+   "matches": 46.7,
+   "gameOne": 50.1,
+   "later": 46.8,
    "n": 840
   },
   "stompy": {
-   "matches": 44,
-   "gameOne": 43.8,
-   "later": 46.9,
+   "matches": 43.5,
+   "gameOne": 43.5,
+   "later": 46.6,
    "n": 840
   },
   "tokens": {
-   "matches": 55.5,
-   "gameOne": 50.4,
-   "later": 54.6,
+   "matches": 55.3,
+   "gameOne": 50.2,
+   "later": 54.4,
    "n": 840
   },
   "urcontrol": {
-   "matches": 28,
-   "gameOne": 32,
-   "later": 35.4,
+   "matches": 28.3,
+   "gameOne": 31.8,
+   "later": 35.7,
    "n": 840
   },
   "wbbasilisk": {
    "matches": 25.6,
-   "gameOne": 35.8,
-   "later": 29.5,
+   "gameOne": 35.4,
+   "later": 29.6,
    "n": 840
   },
   "wskies": {
-   "matches": 64.8,
-   "gameOne": 65.1,
-   "later": 58.6,
+   "matches": 64.5,
+   "gameOne": 64.8,
+   "later": 58.5,
    "n": 840
   }
  },
@@ -116,7 +116,7 @@
    "n": 60
   },
   "brdjinn|naya": {
-   "w": 37.5,
+   "w": 36.5,
    "n": 60
   },
   "brdjinn|rabble": {
@@ -124,7 +124,7 @@
    "n": 60
   },
   "brdjinn|skies": {
-   "w": 34,
+   "w": 35,
    "n": 60
   },
   "brdjinn|skieswall": {
@@ -172,7 +172,7 @@
    "n": 60
   },
   "br|naya": {
-   "w": 45,
+   "w": 43,
    "n": 60
   },
   "br|rabble": {
@@ -228,7 +228,7 @@
    "n": 60
   },
   "bw|naya": {
-   "w": 36,
+   "w": 33,
    "n": 60
   },
   "bw|rabble": {
@@ -236,7 +236,7 @@
    "n": 60
   },
   "bw|skies": {
-   "w": 30,
+   "w": 29,
    "n": 60
   },
   "bw|skieswall": {
@@ -340,7 +340,7 @@
    "n": 60
   },
   "mbc|naya": {
-   "w": 52,
+   "w": 51,
    "n": 60
   },
   "mbc|rabble": {
@@ -348,7 +348,7 @@
    "n": 60
   },
   "mbc|skies": {
-   "w": 25,
+   "w": 24,
    "n": 60
   },
   "mbc|skieswall": {
@@ -368,7 +368,7 @@
    "n": 60
   },
   "mbc|wbbasilisk": {
-   "w": 51,
+   "w": 52,
    "n": 60
   },
   "mbc|wskies": {
@@ -396,7 +396,7 @@
    "n": 60
   },
   "muster|naya": {
-   "w": 23,
+   "w": 20,
    "n": 60
   },
   "muster|rabble": {
@@ -432,15 +432,15 @@
    "n": 60
   },
   "naya|br": {
-   "w": 15,
+   "w": 17,
    "n": 60
   },
   "naya|brdjinn": {
-   "w": 22.5,
+   "w": 23.5,
    "n": 60
   },
   "naya|bw": {
-   "w": 24,
+   "w": 27,
    "n": 60
   },
   "naya|elder": {
@@ -448,15 +448,15 @@
    "n": 60
   },
   "naya|mbc": {
-   "w": 8,
+   "w": 9,
    "n": 60
   },
   "naya|muster": {
-   "w": 37,
+   "w": 40,
    "n": 60
   },
   "naya|rabble": {
-   "w": 12,
+   "w": 15,
    "n": 60
   },
   "naya|skies": {
@@ -464,27 +464,27 @@
    "n": 60
   },
   "naya|skieswall": {
-   "w": 18,
+   "w": 19,
    "n": 60
   },
   "naya|stompy": {
-   "w": 24,
+   "w": 28,
    "n": 60
   },
   "naya|tokens": {
-   "w": 29,
+   "w": 31,
    "n": 60
   },
   "naya|urcontrol": {
-   "w": 28,
+   "w": 26,
    "n": 60
   },
   "naya|wbbasilisk": {
-   "w": 49,
+   "w": 48,
    "n": 60
   },
   "naya|wskies": {
-   "w": 28,
+   "w": 31,
    "n": 60
   },
   "rabble|br": {
@@ -512,7 +512,7 @@
    "n": 60
   },
   "rabble|naya": {
-   "w": 48,
+   "w": 45,
    "n": 60
   },
   "rabble|skies": {
@@ -568,7 +568,7 @@
    "n": 60
   },
   "skieswall|naya": {
-   "w": 42,
+   "w": 41,
    "n": 60
   },
   "skieswall|rabble": {
@@ -604,11 +604,11 @@
    "n": 60
   },
   "skies|brdjinn": {
-   "w": 26,
+   "w": 25,
    "n": 60
   },
   "skies|bw": {
-   "w": 30,
+   "w": 31,
    "n": 60
   },
   "skies|elder": {
@@ -616,7 +616,7 @@
    "n": 60
   },
   "skies|mbc": {
-   "w": 35,
+   "w": 36,
    "n": 60
   },
   "skies|muster": {
@@ -680,7 +680,7 @@
    "n": 60
   },
   "stompy|naya": {
-   "w": 36,
+   "w": 32,
    "n": 60
   },
   "stompy|rabble": {
@@ -736,7 +736,7 @@
    "n": 60
   },
   "tokens|naya": {
-   "w": 31,
+   "w": 29,
    "n": 60
   },
   "tokens|rabble": {
@@ -792,7 +792,7 @@
    "n": 60
   },
   "urcontrol|naya": {
-   "w": 32,
+   "w": 34,
    "n": 60
   },
   "urcontrol|rabble": {
@@ -840,7 +840,7 @@
    "n": 60
   },
   "wbbasilisk|mbc": {
-   "w": 9,
+   "w": 8,
    "n": 60
   },
   "wbbasilisk|muster": {
@@ -848,7 +848,7 @@
    "n": 60
   },
   "wbbasilisk|naya": {
-   "w": 11,
+   "w": 12,
    "n": 60
   },
   "wbbasilisk|rabble": {
@@ -904,7 +904,7 @@
    "n": 60
   },
   "wskies|naya": {
-   "w": 32,
+   "w": 29,
    "n": 60
   },
   "wskies|rabble": {

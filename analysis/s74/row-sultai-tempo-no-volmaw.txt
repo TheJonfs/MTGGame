@@ -1,0 +1,6 @@
+## sultai:tempo no-volmaw (volmaw:1:island) seed 91
+matches 56.9 -> 49.6  -7.2 +/- 1.5   | game one 52.4 -> 48.6  -3.8 +/- 1.1   | later 55.6 -> 50.5  -5.2 +/- 2.8 (unpaired)   | n 1600
+by opponent: bfh 61->60 (-1), auras 36->34 (-2), wurmspeaker 82->79 (-3), mbc 61->58 (-3), mill 51->46 (-6), undertow 60->51 (-9), depths 51->42 (-9), reeve 38->26 (-12), massocrafts 68->55 (-12), writ 62->47 (-15)
+pairings lost clear of error: depths -9+/-5, massocrafts -12+/-5, mill -6+/-5, reeve -12+/-6, undertow -9+/-5, writ -15+/-6
+ADR-168: below (estimate -7.2, lower bound -8.8)
+TRIAL DONE sultai:tempo no-volmaw

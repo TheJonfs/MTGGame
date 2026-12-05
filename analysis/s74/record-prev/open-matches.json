@@ -1,0 +1,1649 @@
+{
+ "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
+ "when": "2026-11-19",
+ "matchesAPairing": 60,
+ "byList": {
+  "countersnake": {
+   "matches": 42.7,
+   "gameOne": 46.1,
+   "later": 44.4,
+   "n": 1140
+  },
+  "depths": {
+   "matches": 37.7,
+   "gameOne": 41.1,
+   "later": 41.7,
+   "n": 1140
+  },
+  "earthrise": {
+   "matches": 54.7,
+   "gameOne": 51.1,
+   "later": 55.4,
+   "n": 1140
+  },
+  "emeraldsnakes": {
+   "matches": 70.7,
+   "gameOne": 63.1,
+   "later": 65.1,
+   "n": 1140
+  },
+  "funpolice": {
+   "matches": 54.1,
+   "gameOne": 53.2,
+   "later": 53.1,
+   "n": 1140
+  },
+  "kiln": {
+   "matches": 31.8,
+   "gameOne": 34.6,
+   "later": 38.3,
+   "n": 1140
+  },
+  "levy": {
+   "matches": 32.6,
+   "gameOne": 39.6,
+   "later": 37.9,
+   "n": 1140
+  },
+  "lumenclio": {
+   "matches": 57,
+   "gameOne": 51.3,
+   "later": 55.4,
+   "n": 1140
+  },
+  "marducontrol": {
+   "matches": 72.7,
+   "gameOne": 63.8,
+   "later": 67.9,
+   "n": 1140
+  },
+  "minefield": {
+   "matches": 49.6,
+   "gameOne": 46.7,
+   "later": 50.8,
+   "n": 1140
+  },
+  "muster": {
+   "matches": 46.1,
+   "gameOne": 47.4,
+   "later": 47.5,
+   "n": 1140
+  },
+  "pall": {
+   "matches": 55,
+   "gameOne": 67,
+   "later": 47.1,
+   "n": 1140
+  },
+  "pinnacle": {
+   "matches": 63.9,
+   "gameOne": 57.9,
+   "later": 60.2,
+   "n": 1140
+  },
+  "rabble": {
+   "matches": 58.5,
+   "gameOne": 57.1,
+   "later": 54.8,
+   "n": 1140
+  },
+  "reaperclio": {
+   "matches": 63.1,
+   "gameOne": 66,
+   "later": 55.7,
+   "n": 1140
+  },
+  "sweep": {
+   "matches": 40.3,
+   "gameOne": 42.5,
+   "later": 44.7,
+   "n": 1140
+  },
+  "tollgate": {
+   "matches": 39,
+   "gameOne": 39.2,
+   "later": 42.7,
+   "n": 1140
+  },
+  "warband": {
+   "matches": 47.8,
+   "gameOne": 47.1,
+   "later": 48.8,
+   "n": 1140
+  },
+  "writ": {
+   "matches": 44.9,
+   "gameOne": 42.4,
+   "later": 48.3,
+   "n": 1140
+  },
+  "wurmspeaker": {
+   "matches": 37.9,
+   "gameOne": 42.8,
+   "later": 40.5,
+   "n": 1140
+  }
+ },
+ "byPair": {
+  "countersnake|depths": {
+   "w": 30,
+   "n": 60
+  },
+  "countersnake|earthrise": {
+   "w": 8,
+   "n": 60
+  },
+  "countersnake|emeraldsnakes": {
+   "w": 18,
+   "n": 60
+  },
+  "countersnake|funpolice": {
+   "w": 19,
+   "n": 60
+  },
+  "countersnake|kiln": {
+   "w": 30,
+   "n": 60
+  },
+  "countersnake|levy": {
+   "w": 45,
+   "n": 60
+  },
+  "countersnake|lumenclio": {
+   "w": 23,
+   "n": 60
+  },
+  "countersnake|marducontrol": {
+   "w": 24,
+   "n": 60
+  },
+  "countersnake|minefield": {
+   "w": 12,
+   "n": 60
+  },
+  "countersnake|muster": {
+   "w": 33,
+   "n": 60
+  },
+  "countersnake|pall": {
+   "w": 45,
+   "n": 60
+  },
+  "countersnake|pinnacle": {
+   "w": 14,
+   "n": 60
+  },
+  "countersnake|rabble": {
+   "w": 20,
+   "n": 60
+  },
+  "countersnake|reaperclio": {
+   "w": 13,
+   "n": 60
+  },
+  "countersnake|sweep": {
+   "w": 33,
+   "n": 60
+  },
+  "countersnake|tollgate": {
+   "w": 10,
+   "n": 60
+  },
+  "countersnake|warband": {
+   "w": 33,
+   "n": 60
+  },
+  "countersnake|writ": {
+   "w": 27,
+   "n": 60
+  },
+  "countersnake|wurmspeaker": {
+   "w": 50,
+   "n": 60
+  },
+  "depths|countersnake": {
+   "w": 30,
+   "n": 60
+  },
+  "depths|earthrise": {
+   "w": 12,
+   "n": 60
+  },
+  "depths|emeraldsnakes": {
+   "w": 23,
+   "n": 60
+  },
+  "depths|funpolice": {
+   "w": 19,
+   "n": 60
+  },
+  "depths|kiln": {
+   "w": 23,
+   "n": 60
+  },
+  "depths|levy": {
+   "w": 31,
+   "n": 60
+  },
+  "depths|lumenclio": {
+   "w": 19,
+   "n": 60
+  },
+  "depths|marducontrol": {
+   "w": 14,
+   "n": 60
+  },
+  "depths|minefield": {
+   "w": 11,
+   "n": 60
+  },
+  "depths|muster": {
+   "w": 34,
+   "n": 60
+  },
+  "depths|pall": {
+   "w": 22,
+   "n": 60
+  },
+  "depths|pinnacle": {
+   "w": 9,
+   "n": 60
+  },
+  "depths|rabble": {
+   "w": 13.5,
+   "n": 60
+  },
+  "depths|reaperclio": {
+   "w": 23,
+   "n": 60
+  },
+  "depths|sweep": {
+   "w": 27,
+   "n": 60
+  },
+  "depths|tollgate": {
+   "w": 21,
+   "n": 60
+  },
+  "depths|warband": {
+   "w": 19,
+   "n": 60
+  },
+  "depths|writ": {
+   "w": 27,
+   "n": 60
+  },
+  "depths|wurmspeaker": {
+   "w": 52,
+   "n": 60
+  },
+  "earthrise|countersnake": {
+   "w": 52,
+   "n": 60
+  },
+  "earthrise|depths": {
+   "w": 48,
+   "n": 60
+  },
+  "earthrise|emeraldsnakes": {
+   "w": 20,
+   "n": 60
+  },
+  "earthrise|funpolice": {
+   "w": 5,
+   "n": 60
+  },
+  "earthrise|kiln": {
+   "w": 55,
+   "n": 60
+  },
+  "earthrise|levy": {
+   "w": 40,
+   "n": 60
+  },
+  "earthrise|lumenclio": {
+   "w": 21,
+   "n": 60
+  },
+  "earthrise|marducontrol": {
+   "w": 8,
+   "n": 60
+  },
+  "earthrise|minefield": {
+   "w": 26,
+   "n": 60
+  },
+  "earthrise|muster": {
+   "w": 43,
+   "n": 60
+  },
+  "earthrise|pall": {
+   "w": 21,
+   "n": 60
+  },
+  "earthrise|pinnacle": {
+   "w": 16,
+   "n": 60
+  },
+  "earthrise|rabble": {
+   "w": 35,
+   "n": 60
+  },
+  "earthrise|reaperclio": {
+   "w": 41,
+   "n": 60
+  },
+  "earthrise|sweep": {
+   "w": 33,
+   "n": 60
+  },
+  "earthrise|tollgate": {
+   "w": 60,
+   "n": 60
+  },
+  "earthrise|warband": {
+   "w": 40,
+   "n": 60
+  },
+  "earthrise|writ": {
+   "w": 42,
+   "n": 60
+  },
+  "earthrise|wurmspeaker": {
+   "w": 18,
+   "n": 60
+  },
+  "emeraldsnakes|countersnake": {
+   "w": 42,
+   "n": 60
+  },
+  "emeraldsnakes|depths": {
+   "w": 37,
+   "n": 60
+  },
+  "emeraldsnakes|earthrise": {
+   "w": 40,
+   "n": 60
+  },
+  "emeraldsnakes|funpolice": {
+   "w": 51,
+   "n": 60
+  },
+  "emeraldsnakes|kiln": {
+   "w": 53,
+   "n": 60
+  },
+  "emeraldsnakes|levy": {
+   "w": 53,
+   "n": 60
+  },
+  "emeraldsnakes|lumenclio": {
+   "w": 38,
+   "n": 60
+  },
+  "emeraldsnakes|marducontrol": {
+   "w": 33,
+   "n": 60
+  },
+  "emeraldsnakes|minefield": {
+   "w": 44,
+   "n": 60
+  },
+  "emeraldsnakes|muster": {
+   "w": 42,
+   "n": 60
+  },
+  "emeraldsnakes|pall": {
+   "w": 41,
+   "n": 60
+  },
+  "emeraldsnakes|pinnacle": {
+   "w": 38.5,
+   "n": 60
+  },
+  "emeraldsnakes|rabble": {
+   "w": 25,
+   "n": 60
+  },
+  "emeraldsnakes|reaperclio": {
+   "w": 38,
+   "n": 60
+  },
+  "emeraldsnakes|sweep": {
+   "w": 43,
+   "n": 60
+  },
+  "emeraldsnakes|tollgate": {
+   "w": 53,
+   "n": 60
+  },
+  "emeraldsnakes|warband": {
+   "w": 44,
+   "n": 60
+  },
+  "emeraldsnakes|writ": {
+   "w": 39,
+   "n": 60
+  },
+  "emeraldsnakes|wurmspeaker": {
+   "w": 51,
+   "n": 60
+  },
+  "funpolice|countersnake": {
+   "w": 41,
+   "n": 60
+  },
+  "funpolice|depths": {
+   "w": 41,
+   "n": 60
+  },
+  "funpolice|earthrise": {
+   "w": 55,
+   "n": 60
+  },
+  "funpolice|emeraldsnakes": {
+   "w": 9,
+   "n": 60
+  },
+  "funpolice|kiln": {
+   "w": 49,
+   "n": 60
+  },
+  "funpolice|levy": {
+   "w": 30,
+   "n": 60
+  },
+  "funpolice|lumenclio": {
+   "w": 31,
+   "n": 60
+  },
+  "funpolice|marducontrol": {
+   "w": 16,
+   "n": 60
+  },
+  "funpolice|minefield": {
+   "w": 57,
+   "n": 60
+  },
+  "funpolice|muster": {
+   "w": 31,
+   "n": 60
+  },
+  "funpolice|pall": {
+   "w": 8,
+   "n": 60
+  },
+  "funpolice|pinnacle": {
+   "w": 12,
+   "n": 60
+  },
+  "funpolice|rabble": {
+   "w": 33,
+   "n": 60
+  },
+  "funpolice|reaperclio": {
+   "w": 23,
+   "n": 60
+  },
+  "funpolice|sweep": {
+   "w": 27,
+   "n": 60
+  },
+  "funpolice|tollgate": {
+   "w": 60,
+   "n": 60
+  },
+  "funpolice|warband": {
+   "w": 30,
+   "n": 60
+  },
+  "funpolice|writ": {
+   "w": 45,
+   "n": 60
+  },
+  "funpolice|wurmspeaker": {
+   "w": 19,
+   "n": 60
+  },
+  "kiln|countersnake": {
+   "w": 30,
+   "n": 60
+  },
+  "kiln|depths": {
+   "w": 37,
+   "n": 60
+  },
+  "kiln|earthrise": {
+   "w": 5,
+   "n": 60
+  },
+  "kiln|emeraldsnakes": {
+   "w": 7,
+   "n": 60
+  },
+  "kiln|funpolice": {
+   "w": 11,
+   "n": 60
+  },
+  "kiln|levy": {
+   "w": 31,
+   "n": 60
+  },
+  "kiln|lumenclio": {
+   "w": 27,
+   "n": 60
+  },
+  "kiln|marducontrol": {
+   "w": 17,
+   "n": 60
+  },
+  "kiln|minefield": {
+   "w": 4,
+   "n": 60
+  },
+  "kiln|muster": {
+   "w": 18,
+   "n": 60
+  },
+  "kiln|pall": {
+   "w": 23,
+   "n": 60
+  },
+  "kiln|pinnacle": {
+   "w": 4,
+   "n": 60
+  },
+  "kiln|rabble": {
+   "w": 11,
+   "n": 60
+  },
+  "kiln|reaperclio": {
+   "w": 18,
+   "n": 60
+  },
+  "kiln|sweep": {
+   "w": 29,
+   "n": 60
+  },
+  "kiln|tollgate": {
+   "w": 16,
+   "n": 60
+  },
+  "kiln|warband": {
+   "w": 19,
+   "n": 60
+  },
+  "kiln|writ": {
+   "w": 30,
+   "n": 60
+  },
+  "kiln|wurmspeaker": {
+   "w": 25,
+   "n": 60
+  },
+  "levy|countersnake": {
+   "w": 15,
+   "n": 60
+  },
+  "levy|depths": {
+   "w": 29,
+   "n": 60
+  },
+  "levy|earthrise": {
+   "w": 20,
+   "n": 60
+  },
+  "levy|emeraldsnakes": {
+   "w": 7,
+   "n": 60
+  },
+  "levy|funpolice": {
+   "w": 30,
+   "n": 60
+  },
+  "levy|kiln": {
+   "w": 29,
+   "n": 60
+  },
+  "levy|lumenclio": {
+   "w": 12,
+   "n": 60
+  },
+  "levy|marducontrol": {
+   "w": 12,
+   "n": 60
+  },
+  "levy|minefield": {
+   "w": 24,
+   "n": 60
+  },
+  "levy|muster": {
+   "w": 18,
+   "n": 60
+  },
+  "levy|pall": {
+   "w": 19,
+   "n": 60
+  },
+  "levy|pinnacle": {
+   "w": 20.5,
+   "n": 60
+  },
+  "levy|rabble": {
+   "w": 12,
+   "n": 60
+  },
+  "levy|reaperclio": {
+   "w": 4,
+   "n": 60
+  },
+  "levy|sweep": {
+   "w": 24,
+   "n": 60
+  },
+  "levy|tollgate": {
+   "w": 19,
+   "n": 60
+  },
+  "levy|warband": {
+   "w": 23,
+   "n": 60
+  },
+  "levy|writ": {
+   "w": 28,
+   "n": 60
+  },
+  "levy|wurmspeaker": {
+   "w": 26,
+   "n": 60
+  },
+  "lumenclio|countersnake": {
+   "w": 37,
+   "n": 60
+  },
+  "lumenclio|depths": {
+   "w": 41,
+   "n": 60
+  },
+  "lumenclio|earthrise": {
+   "w": 39,
+   "n": 60
+  },
+  "lumenclio|emeraldsnakes": {
+   "w": 22,
+   "n": 60
+  },
+  "lumenclio|funpolice": {
+   "w": 29,
+   "n": 60
+  },
+  "lumenclio|kiln": {
+   "w": 33,
+   "n": 60
+  },
+  "lumenclio|levy": {
+   "w": 48,
+   "n": 60
+  },
+  "lumenclio|marducontrol": {
+   "w": 19,
+   "n": 60
+  },
+  "lumenclio|minefield": {
+   "w": 35,
+   "n": 60
+  },
+  "lumenclio|muster": {
+   "w": 38,
+   "n": 60
+  },
+  "lumenclio|pall": {
+   "w": 25,
+   "n": 60
+  },
+  "lumenclio|pinnacle": {
+   "w": 22,
+   "n": 60
+  },
+  "lumenclio|rabble": {
+   "w": 21,
+   "n": 60
+  },
+  "lumenclio|reaperclio": {
+   "w": 30,
+   "n": 60
+  },
+  "lumenclio|sweep": {
+   "w": 39,
+   "n": 60
+  },
+  "lumenclio|tollgate": {
+   "w": 51,
+   "n": 60
+  },
+  "lumenclio|warband": {
+   "w": 37,
+   "n": 60
+  },
+  "lumenclio|writ": {
+   "w": 38,
+   "n": 60
+  },
+  "lumenclio|wurmspeaker": {
+   "w": 46,
+   "n": 60
+  },
+  "marducontrol|countersnake": {
+   "w": 36,
+   "n": 60
+  },
+  "marducontrol|depths": {
+   "w": 46,
+   "n": 60
+  },
+  "marducontrol|earthrise": {
+   "w": 52,
+   "n": 60
+  },
+  "marducontrol|emeraldsnakes": {
+   "w": 27,
+   "n": 60
+  },
+  "marducontrol|funpolice": {
+   "w": 44,
+   "n": 60
+  },
+  "marducontrol|kiln": {
+   "w": 43,
+   "n": 60
+  },
+  "marducontrol|levy": {
+   "w": 48,
+   "n": 60
+  },
+  "marducontrol|lumenclio": {
+   "w": 41,
+   "n": 60
+  },
+  "marducontrol|minefield": {
+   "w": 57,
+   "n": 60
+  },
+  "marducontrol|muster": {
+   "w": 39,
+   "n": 60
+  },
+  "marducontrol|pall": {
+   "w": 29,
+   "n": 60
+  },
+  "marducontrol|pinnacle": {
+   "w": 41.5,
+   "n": 60
+  },
+  "marducontrol|rabble": {
+   "w": 45,
+   "n": 60
+  },
+  "marducontrol|reaperclio": {
+   "w": 40,
+   "n": 60
+  },
+  "marducontrol|sweep": {
+   "w": 44,
+   "n": 60
+  },
+  "marducontrol|tollgate": {
+   "w": 55,
+   "n": 60
+  },
+  "marducontrol|warband": {
+   "w": 49,
+   "n": 60
+  },
+  "marducontrol|writ": {
+   "w": 33,
+   "n": 60
+  },
+  "marducontrol|wurmspeaker": {
+   "w": 59,
+   "n": 60
+  },
+  "minefield|countersnake": {
+   "w": 48,
+   "n": 60
+  },
+  "minefield|depths": {
+   "w": 49,
+   "n": 60
+  },
+  "minefield|earthrise": {
+   "w": 34,
+   "n": 60
+  },
+  "minefield|emeraldsnakes": {
+   "w": 16,
+   "n": 60
+  },
+  "minefield|funpolice": {
+   "w": 3,
+   "n": 60
+  },
+  "minefield|kiln": {
+   "w": 56,
+   "n": 60
+  },
+  "minefield|levy": {
+   "w": 36,
+   "n": 60
+  },
+  "minefield|lumenclio": {
+   "w": 25,
+   "n": 60
+  },
+  "minefield|marducontrol": {
+   "w": 3,
+   "n": 60
+  },
+  "minefield|muster": {
+   "w": 41,
+   "n": 60
+  },
+  "minefield|pall": {
+   "w": 6,
+   "n": 60
+  },
+  "minefield|pinnacle": {
+   "w": 17,
+   "n": 60
+  },
+  "minefield|rabble": {
+   "w": 28,
+   "n": 60
+  },
+  "minefield|reaperclio": {
+   "w": 36,
+   "n": 60
+  },
+  "minefield|sweep": {
+   "w": 29,
+   "n": 60
+  },
+  "minefield|tollgate": {
+   "w": 56,
+   "n": 60
+  },
+  "minefield|warband": {
+   "w": 30,
+   "n": 60
+  },
+  "minefield|writ": {
+   "w": 44,
+   "n": 60
+  },
+  "minefield|wurmspeaker": {
+   "w": 8,
+   "n": 60
+  },
+  "muster|countersnake": {
+   "w": 27,
+   "n": 60
+  },
+  "muster|depths": {
+   "w": 26,
+   "n": 60
+  },
+  "muster|earthrise": {
+   "w": 17,
+   "n": 60
+  },
+  "muster|emeraldsnakes": {
+   "w": 18,
+   "n": 60
+  },
+  "muster|funpolice": {
+   "w": 29,
+   "n": 60
+  },
+  "muster|kiln": {
+   "w": 42,
+   "n": 60
+  },
+  "muster|levy": {
+   "w": 42,
+   "n": 60
+  },
+  "muster|lumenclio": {
+   "w": 22,
+   "n": 60
+  },
+  "muster|marducontrol": {
+   "w": 21,
+   "n": 60
+  },
+  "muster|minefield": {
+   "w": 19,
+   "n": 60
+  },
+  "muster|pall": {
+   "w": 48,
+   "n": 60
+  },
+  "muster|pinnacle": {
+   "w": 22,
+   "n": 60
+  },
+  "muster|rabble": {
+   "w": 20,
+   "n": 60
+  },
+  "muster|reaperclio": {
+   "w": 9,
+   "n": 60
+  },
+  "muster|sweep": {
+   "w": 46,
+   "n": 60
+  },
+  "muster|tollgate": {
+   "w": 28,
+   "n": 60
+  },
+  "muster|warband": {
+   "w": 28,
+   "n": 60
+  },
+  "muster|writ": {
+   "w": 29,
+   "n": 60
+  },
+  "muster|wurmspeaker": {
+   "w": 33,
+   "n": 60
+  },
+  "pall|countersnake": {
+   "w": 15,
+   "n": 60
+  },
+  "pall|depths": {
+   "w": 38,
+   "n": 60
+  },
+  "pall|earthrise": {
+   "w": 39,
+   "n": 60
+  },
+  "pall|emeraldsnakes": {
+   "w": 19,
+   "n": 60
+  },
+  "pall|funpolice": {
+   "w": 52,
+   "n": 60
+  },
+  "pall|kiln": {
+   "w": 37,
+   "n": 60
+  },
+  "pall|levy": {
+   "w": 41,
+   "n": 60
+  },
+  "pall|lumenclio": {
+   "w": 35,
+   "n": 60
+  },
+  "pall|marducontrol": {
+   "w": 31,
+   "n": 60
+  },
+  "pall|minefield": {
+   "w": 54,
+   "n": 60
+  },
+  "pall|muster": {
+   "w": 12,
+   "n": 60
+  },
+  "pall|pinnacle": {
+   "w": 37,
+   "n": 60
+  },
+  "pall|rabble": {
+   "w": 26,
+   "n": 60
+  },
+  "pall|reaperclio": {
+   "w": 14,
+   "n": 60
+  },
+  "pall|sweep": {
+   "w": 42,
+   "n": 60
+  },
+  "pall|tollgate": {
+   "w": 41,
+   "n": 60
+  },
+  "pall|warband": {
+   "w": 23,
+   "n": 60
+  },
+  "pall|writ": {
+   "w": 27,
+   "n": 60
+  },
+  "pall|wurmspeaker": {
+   "w": 44,
+   "n": 60
+  },
+  "pinnacle|countersnake": {
+   "w": 46,
+   "n": 60
+  },
+  "pinnacle|depths": {
+   "w": 51,
+   "n": 60
+  },
+  "pinnacle|earthrise": {
+   "w": 44,
+   "n": 60
+  },
+  "pinnacle|emeraldsnakes": {
+   "w": 21.5,
+   "n": 60
+  },
+  "pinnacle|funpolice": {
+   "w": 48,
+   "n": 60
+  },
+  "pinnacle|kiln": {
+   "w": 56,
+   "n": 60
+  },
+  "pinnacle|levy": {
+   "w": 39.5,
+   "n": 60
+  },
+  "pinnacle|lumenclio": {
+   "w": 38,
+   "n": 60
+  },
+  "pinnacle|marducontrol": {
+   "w": 18.5,
+   "n": 60
+  },
+  "pinnacle|minefield": {
+   "w": 43,
+   "n": 60
+  },
+  "pinnacle|muster": {
+   "w": 38,
+   "n": 60
+  },
+  "pinnacle|pall": {
+   "w": 23,
+   "n": 60
+  },
+  "pinnacle|rabble": {
+   "w": 23,
+   "n": 60
+  },
+  "pinnacle|reaperclio": {
+   "w": 25,
+   "n": 60
+  },
+  "pinnacle|sweep": {
+   "w": 37,
+   "n": 60
+  },
+  "pinnacle|tollgate": {
+   "w": 54,
+   "n": 60
+  },
+  "pinnacle|warband": {
+   "w": 31,
+   "n": 60
+  },
+  "pinnacle|writ": {
+   "w": 52,
+   "n": 60
+  },
+  "pinnacle|wurmspeaker": {
+   "w": 40,
+   "n": 60
+  },
+  "rabble|countersnake": {
+   "w": 40,
+   "n": 60
+  },
+  "rabble|depths": {
+   "w": 46.5,
+   "n": 60
+  },
+  "rabble|earthrise": {
+   "w": 25,
+   "n": 60
+  },
+  "rabble|emeraldsnakes": {
+   "w": 35,
+   "n": 60
+  },
+  "rabble|funpolice": {
+   "w": 27,
+   "n": 60
+  },
+  "rabble|kiln": {
+   "w": 49,
+   "n": 60
+  },
+  "rabble|levy": {
+   "w": 48,
+   "n": 60
+  },
+  "rabble|lumenclio": {
+   "w": 39,
+   "n": 60
+  },
+  "rabble|marducontrol": {
+   "w": 15,
+   "n": 60
+  },
+  "rabble|minefield": {
+   "w": 32,
+   "n": 60
+  },
+  "rabble|muster": {
+   "w": 40,
+   "n": 60
+  },
+  "rabble|pall": {
+   "w": 34,
+   "n": 60
+  },
+  "rabble|pinnacle": {
+   "w": 37,
+   "n": 60
+  },
+  "rabble|reaperclio": {
+   "w": 19,
+   "n": 60
+  },
+  "rabble|sweep": {
+   "w": 39.5,
+   "n": 60
+  },
+  "rabble|tollgate": {
+   "w": 17,
+   "n": 60
+  },
+  "rabble|warband": {
+   "w": 42,
+   "n": 60
+  },
+  "rabble|writ": {
+   "w": 43.5,
+   "n": 60
+  },
+  "rabble|wurmspeaker": {
+   "w": 38,
+   "n": 60
+  },
+  "reaperclio|countersnake": {
+   "w": 47,
+   "n": 60
+  },
+  "reaperclio|depths": {
+   "w": 37,
+   "n": 60
+  },
+  "reaperclio|earthrise": {
+   "w": 19,
+   "n": 60
+  },
+  "reaperclio|emeraldsnakes": {
+   "w": 22,
+   "n": 60
+  },
+  "reaperclio|funpolice": {
+   "w": 37,
+   "n": 60
+  },
+  "reaperclio|kiln": {
+   "w": 42,
+   "n": 60
+  },
+  "reaperclio|levy": {
+   "w": 56,
+   "n": 60
+  },
+  "reaperclio|lumenclio": {
+   "w": 30,
+   "n": 60
+  },
+  "reaperclio|marducontrol": {
+   "w": 20,
+   "n": 60
+  },
+  "reaperclio|minefield": {
+   "w": 24,
+   "n": 60
+  },
+  "reaperclio|muster": {
+   "w": 51,
+   "n": 60
+  },
+  "reaperclio|pall": {
+   "w": 46,
+   "n": 60
+  },
+  "reaperclio|pinnacle": {
+   "w": 35,
+   "n": 60
+  },
+  "reaperclio|rabble": {
+   "w": 41,
+   "n": 60
+  },
+  "reaperclio|sweep": {
+   "w": 47,
+   "n": 60
+  },
+  "reaperclio|tollgate": {
+   "w": 27,
+   "n": 60
+  },
+  "reaperclio|warband": {
+   "w": 52,
+   "n": 60
+  },
+  "reaperclio|writ": {
+   "w": 29,
+   "n": 60
+  },
+  "reaperclio|wurmspeaker": {
+   "w": 57,
+   "n": 60
+  },
+  "sweep|countersnake": {
+   "w": 27,
+   "n": 60
+  },
+  "sweep|depths": {
+   "w": 33,
+   "n": 60
+  },
+  "sweep|earthrise": {
+   "w": 27,
+   "n": 60
+  },
+  "sweep|emeraldsnakes": {
+   "w": 17,
+   "n": 60
+  },
+  "sweep|funpolice": {
+   "w": 33,
+   "n": 60
+  },
+  "sweep|kiln": {
+   "w": 31,
+   "n": 60
+  },
+  "sweep|levy": {
+   "w": 36,
+   "n": 60
+  },
+  "sweep|lumenclio": {
+   "w": 21,
+   "n": 60
+  },
+  "sweep|marducontrol": {
+   "w": 16,
+   "n": 60
+  },
+  "sweep|minefield": {
+   "w": 31,
+   "n": 60
+  },
+  "sweep|muster": {
+   "w": 14,
+   "n": 60
+  },
+  "sweep|pall": {
+   "w": 18,
+   "n": 60
+  },
+  "sweep|pinnacle": {
+   "w": 23,
+   "n": 60
+  },
+  "sweep|rabble": {
+   "w": 20.5,
+   "n": 60
+  },
+  "sweep|reaperclio": {
+   "w": 13,
+   "n": 60
+  },
+  "sweep|tollgate": {
+   "w": 24,
+   "n": 60
+  },
+  "sweep|warband": {
+   "w": 19,
+   "n": 60
+  },
+  "sweep|writ": {
+   "w": 23,
+   "n": 60
+  },
+  "sweep|wurmspeaker": {
+   "w": 33,
+   "n": 60
+  },
+  "tollgate|countersnake": {
+   "w": 50,
+   "n": 60
+  },
+  "tollgate|depths": {
+   "w": 39,
+   "n": 60
+  },
+  "tollgate|earthrise": {
+   "w": 0,
+   "n": 60
+  },
+  "tollgate|emeraldsnakes": {
+   "w": 7,
+   "n": 60
+  },
+  "tollgate|funpolice": {
+   "w": 0,
+   "n": 60
+  },
+  "tollgate|kiln": {
+   "w": 44,
+   "n": 60
+  },
+  "tollgate|levy": {
+   "w": 41,
+   "n": 60
+  },
+  "tollgate|lumenclio": {
+   "w": 9,
+   "n": 60
+  },
+  "tollgate|marducontrol": {
+   "w": 5,
+   "n": 60
+  },
+  "tollgate|minefield": {
+   "w": 4,
+   "n": 60
+  },
+  "tollgate|muster": {
+   "w": 32,
+   "n": 60
+  },
+  "tollgate|pall": {
+   "w": 19,
+   "n": 60
+  },
+  "tollgate|pinnacle": {
+   "w": 6,
+   "n": 60
+  },
+  "tollgate|rabble": {
+   "w": 43,
+   "n": 60
+  },
+  "tollgate|reaperclio": {
+   "w": 33,
+   "n": 60
+  },
+  "tollgate|sweep": {
+   "w": 36,
+   "n": 60
+  },
+  "tollgate|warband": {
+   "w": 25,
+   "n": 60
+  },
+  "tollgate|writ": {
+   "w": 33,
+   "n": 60
+  },
+  "tollgate|wurmspeaker": {
+   "w": 19,
+   "n": 60
+  },
+  "warband|countersnake": {
+   "w": 27,
+   "n": 60
+  },
+  "warband|depths": {
+   "w": 41,
+   "n": 60
+  },
+  "warband|earthrise": {
+   "w": 20,
+   "n": 60
+  },
+  "warband|emeraldsnakes": {
+   "w": 16,
+   "n": 60
+  },
+  "warband|funpolice": {
+   "w": 30,
+   "n": 60
+  },
+  "warband|kiln": {
+   "w": 41,
+   "n": 60
+  },
+  "warband|levy": {
+   "w": 37,
+   "n": 60
+  },
+  "warband|lumenclio": {
+   "w": 23,
+   "n": 60
+  },
+  "warband|marducontrol": {
+   "w": 11,
+   "n": 60
+  },
+  "warband|minefield": {
+   "w": 30,
+   "n": 60
+  },
+  "warband|muster": {
+   "w": 32,
+   "n": 60
+  },
+  "warband|pall": {
+   "w": 37,
+   "n": 60
+  },
+  "warband|pinnacle": {
+   "w": 29,
+   "n": 60
+  },
+  "warband|rabble": {
+   "w": 18,
+   "n": 60
+  },
+  "warband|reaperclio": {
+   "w": 8,
+   "n": 60
+  },
+  "warband|sweep": {
+   "w": 41,
+   "n": 60
+  },
+  "warband|tollgate": {
+   "w": 35,
+   "n": 60
+  },
+  "warband|writ": {
+   "w": 28,
+   "n": 60
+  },
+  "warband|wurmspeaker": {
+   "w": 41,
+   "n": 60
+  },
+  "writ|countersnake": {
+   "w": 33,
+   "n": 60
+  },
+  "writ|depths": {
+   "w": 33,
+   "n": 60
+  },
+  "writ|earthrise": {
+   "w": 18,
+   "n": 60
+  },
+  "writ|emeraldsnakes": {
+   "w": 21,
+   "n": 60
+  },
+  "writ|funpolice": {
+   "w": 15,
+   "n": 60
+  },
+  "writ|kiln": {
+   "w": 30,
+   "n": 60
+  },
+  "writ|levy": {
+   "w": 32,
+   "n": 60
+  },
+  "writ|lumenclio": {
+   "w": 22,
+   "n": 60
+  },
+  "writ|marducontrol": {
+   "w": 27,
+   "n": 60
+  },
+  "writ|minefield": {
+   "w": 16,
+   "n": 60
+  },
+  "writ|muster": {
+   "w": 31,
+   "n": 60
+  },
+  "writ|pall": {
+   "w": 33,
+   "n": 60
+  },
+  "writ|pinnacle": {
+   "w": 8,
+   "n": 60
+  },
+  "writ|rabble": {
+   "w": 16.5,
+   "n": 60
+  },
+  "writ|reaperclio": {
+   "w": 31,
+   "n": 60
+  },
+  "writ|sweep": {
+   "w": 37,
+   "n": 60
+  },
+  "writ|tollgate": {
+   "w": 27,
+   "n": 60
+  },
+  "writ|warband": {
+   "w": 32,
+   "n": 60
+  },
+  "writ|wurmspeaker": {
+   "w": 49,
+   "n": 60
+  },
+  "wurmspeaker|countersnake": {
+   "w": 10,
+   "n": 60
+  },
+  "wurmspeaker|depths": {
+   "w": 8,
+   "n": 60
+  },
+  "wurmspeaker|earthrise": {
+   "w": 42,
+   "n": 60
+  },
+  "wurmspeaker|emeraldsnakes": {
+   "w": 9,
+   "n": 60
+  },
+  "wurmspeaker|funpolice": {
+   "w": 41,
+   "n": 60
+  },
+  "wurmspeaker|kiln": {
+   "w": 35,
+   "n": 60
+  },
+  "wurmspeaker|levy": {
+   "w": 34,
+   "n": 60
+  },
+  "wurmspeaker|lumenclio": {
+   "w": 14,
+   "n": 60
+  },
+  "wurmspeaker|marducontrol": {
+   "w": 1,
+   "n": 60
+  },
+  "wurmspeaker|minefield": {
+   "w": 52,
+   "n": 60
+  },
+  "wurmspeaker|muster": {
+   "w": 27,
+   "n": 60
+  },
+  "wurmspeaker|pall": {
+   "w": 16,
+   "n": 60
+  },
+  "wurmspeaker|pinnacle": {
+   "w": 20,
+   "n": 60
+  },
+  "wurmspeaker|rabble": {
+   "w": 22,
+   "n": 60
+  },
+  "wurmspeaker|reaperclio": {
+   "w": 3,
+   "n": 60
+  },
+  "wurmspeaker|sweep": {
+   "w": 27,
+   "n": 60
+  },
+  "wurmspeaker|tollgate": {
+   "w": 41,
+   "n": 60
+  },
+  "wurmspeaker|warband": {
+   "w": 19,
+   "n": 60
+  },
+  "wurmspeaker|writ": {
+   "w": 11,
+   "n": 60
+  }
+ }
+}

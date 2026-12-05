@@ -838,3 +838,27 @@ See handoff Concerns for the authoritative list. Highlights: auto-pay greedy fea
 - **`git rev-list --objects A --not B` can overcount** (it listed all 580 objects though B held them): do not read it as "what a push will send".
 - **The S70 push failure (HTTP 408) — a slow uplink against an HTTP time limit, solved by splitting.** The home link's sustained upload is about 4 Mbps (a 3 MB speed test read 5 MB/s, a burst): 57 MB takes about 100 s, and GitHub's HTTPS side answers 408 at about that mark. SSH and other networks stalled too. **The fix**: history split so no one push is large — the images as 57 commits of at most 1.5 MB each (a single file goes alone) in `main`'s own ancestry, the real commits replayed on top with messages and dates kept (`commit-tree` with the overlay; the final tree asserted equal), each pushed to a temporary branch, then `main` fast-forwarded: 68 pushes in 206 s, five retries. **Files on a side branch do not help**: a push leaves out only what is reachable through its own history's edge, so a side branch's blobs are sent again. Keep a large art round's commits small, or push them as they are made.
 - **Post-S72: render one subject at a time.** `render.py` rewrites `assets/manifest.json` whole on every render; four renders run in parallel kept 5 of 20 entries (the images were all on disk). Recovery without re-rendering: rebuild the missing entries with the script's own `extract_descriptor` and `sha256_text` (a test render then reports a cache hit).
+
+## How to run
+```
+pnpm install && pnpm typecheck && pnpm test          # FUZZ_FULL=1 pnpm test for the full fuzz
+pnpm viewer                                          # the app (dev); pnpm build:web before any push
+pnpm ladder                                          # the AI gate — alone, ~5 min
+pnpm open:rr [--format <id>] --games 100 --seed 91 --shard i/9 --out rr_i.json     # a table's game ones; then --merge rr_?.json --record
+pnpm open:rr [--format <id>] --matches 60 --seed 91 --shard i/9 --out m_i.json     # its matches; then --matches-report m_?.json --record; then pnpm open:gen
+pnpm open:rr --only <k> --off <rule> --off-for <k> --games 100 --seed 91           # one list without a rule against the field with it (S72's moxkeep read)
+pnpm open:rr --only <k> --vs <a,b> --matches 20 --seed 91 --save-games g.json      # games with logs, for the probes and narrate
+pnpm counter-log-probe g.json --list <k> [--card mystic_snake]                     # S72: a flash counter's windows
+pnpm target-probe g.json --list <k> [--card vindicate] [--windows]                 # S72: a removal spell's targets and timing
+pnpm leak-census                                                                   # S72: no-op casts against passing
+pnpm mulligan-probe [docs/debug_logs/recorded_games]                               # S72: Chris's keeps against the pilot's rule
+pnpm nothingdear:census | pnpm bodies:census                                       # the gate formats' censuses
+pnpm open:rr --only <k> --vs <a,b> --matches 160 --deck <k>:sixty.json --deck-side fifteen.json --deck-guide guide.json [--guide-drop <cards>]   # a sideboard row, paired
+pnpm narrate <recorded-games.json> --event <seed>    # a recorded run, move by move
+pnpm art:fetch                                       # after adding a real card
+pnpm rating:format --format peasant --write          # the Peasant score
+zsh analysis/s72/rating-rebuild.sh                   # the rating runs, sharded (rating:run, sealed-sim, its noise run, draft-cards; shards in analysis/runs, local)
+pnpm rating:build analysis/runs/authored176_shard*.json --prefixes sealed176,noise176 --limited sealed176,noise176,draft176 --candidate p176
+```
+
+(Moved from `handoff.md` by ADR-203, 2026-12-03; the handoff links here.)

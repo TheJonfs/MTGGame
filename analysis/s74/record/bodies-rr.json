@@ -1,0 +1,574 @@
+{
+ "name": "open_rr_1",
+ "when": "2026-12-05T13:24:00.746Z",
+ "games": 6600,
+ "table": {
+  "emeraldsnakes": {
+   "reaperclio": [
+    53,
+    100
+   ],
+   "mbclio": [
+    67,
+    100
+   ],
+   "marducontrol": [
+    54,
+    100
+   ],
+   "bantsnake": [
+    64,
+    100
+   ],
+   "wurmspeaker": [
+    65,
+    100
+   ],
+   "mbmid": [
+    61,
+    100
+   ],
+   "rabble": [
+    68,
+    100
+   ],
+   "muster": [
+    62,
+    100
+   ],
+   "stampede": [
+    56,
+    100
+   ],
+   "dragons": [
+    60,
+    100
+   ],
+   "aerie": [
+    61,
+    100
+   ]
+  },
+  "reaperclio": {
+   "emeraldsnakes": [
+    47,
+    100
+   ],
+   "dragons": [
+    70,
+    100
+   ],
+   "aerie": [
+    66,
+    100
+   ],
+   "mbclio": [
+    58,
+    100
+   ],
+   "marducontrol": [
+    49,
+    100
+   ],
+   "bantsnake": [
+    66,
+    100
+   ],
+   "wurmspeaker": [
+    76,
+    100
+   ],
+   "mbmid": [
+    70,
+    100
+   ],
+   "rabble": [
+    66,
+    100
+   ],
+   "muster": [
+    78,
+    100
+   ],
+   "stampede": [
+    72,
+    100
+   ]
+  },
+  "mbclio": {
+   "emeraldsnakes": [
+    33,
+    100
+   ],
+   "muster": [
+    68,
+    100
+   ],
+   "mbmid": [
+    65,
+    100
+   ],
+   "dragons": [
+    58,
+    100
+   ],
+   "reaperclio": [
+    42,
+    100
+   ],
+   "rabble": [
+    56,
+    100
+   ],
+   "marducontrol": [
+    39,
+    100
+   ],
+   "wurmspeaker": [
+    75,
+    100
+   ],
+   "aerie": [
+    55,
+    100
+   ],
+   "stampede": [
+    63,
+    100
+   ],
+   "bantsnake": [
+    60,
+    100
+   ]
+  },
+  "dragons": {
+   "reaperclio": [
+    30,
+    100
+   ],
+   "rabble": [
+    47,
+    100
+   ],
+   "aerie": [
+    50,
+    100
+   ],
+   "marducontrol": [
+    27,
+    100
+   ],
+   "wurmspeaker": [
+    55,
+    100
+   ],
+   "mbclio": [
+    42,
+    100
+   ],
+   "bantsnake": [
+    47,
+    100
+   ],
+   "stampede": [
+    50,
+    100
+   ],
+   "mbmid": [
+    58,
+    100
+   ],
+   "emeraldsnakes": [
+    40,
+    100
+   ],
+   "muster": [
+    48,
+    100
+   ]
+  },
+  "marducontrol": {
+   "stampede": [
+    55,
+    100
+   ],
+   "emeraldsnakes": [
+    46,
+    100
+   ],
+   "dragons": [
+    73,
+    100
+   ],
+   "aerie": [
+    65,
+    100
+   ],
+   "reaperclio": [
+    51,
+    100
+   ],
+   "mbclio": [
+    61,
+    100
+   ],
+   "bantsnake": [
+    38,
+    100
+   ],
+   "wurmspeaker": [
+    78,
+    100
+   ],
+   "mbmid": [
+    78,
+    100
+   ],
+   "rabble": [
+    60,
+    100
+   ],
+   "muster": [
+    46,
+    100
+   ]
+  },
+  "stampede": {
+   "marducontrol": [
+    45,
+    100
+   ],
+   "wurmspeaker": [
+    47,
+    100
+   ],
+   "dragons": [
+    50,
+    100
+   ],
+   "aerie": [
+    62,
+    100
+   ],
+   "emeraldsnakes": [
+    43,
+    100
+   ],
+   "muster": [
+    52,
+    100
+   ],
+   "mbclio": [
+    37,
+    100
+   ],
+   "bantsnake": [
+    54,
+    100
+   ],
+   "reaperclio": [
+    28,
+    100
+   ],
+   "rabble": [
+    57,
+    100
+   ],
+   "mbmid": [
+    38,
+    100
+   ]
+  },
+  "wurmspeaker": {
+   "stampede": [
+    51,
+    100
+   ],
+   "dragons": [
+    45,
+    100
+   ],
+   "emeraldsnakes": [
+    35,
+    100
+   ],
+   "aerie": [
+    47,
+    100
+   ],
+   "mbclio": [
+    25,
+    100
+   ],
+   "reaperclio": [
+    24,
+    100
+   ],
+   "bantsnake": [
+    57,
+    100
+   ],
+   "marducontrol": [
+    22,
+    100
+   ],
+   "mbmid": [
+    53,
+    100
+   ],
+   "rabble": [
+    53,
+    100
+   ],
+   "muster": [
+    49,
+    100
+   ]
+  },
+  "rabble": {
+   "dragons": [
+    53,
+    100
+   ],
+   "aerie": [
+    54,
+    100
+   ],
+   "mbclio": [
+    44,
+    100
+   ],
+   "emeraldsnakes": [
+    31,
+    100
+   ],
+   "bantsnake": [
+    36,
+    100
+   ],
+   "mbmid": [
+    39,
+    100
+   ],
+   "reaperclio": [
+    34,
+    100
+   ],
+   "marducontrol": [
+    40,
+    100
+   ],
+   "wurmspeaker": [
+    47,
+    100
+   ],
+   "muster": [
+    42,
+    100
+   ],
+   "stampede": [
+    43,
+    100
+   ]
+  },
+  "muster": {
+   "mbclio": [
+    32,
+    100
+   ],
+   "bantsnake": [
+    50,
+    100
+   ],
+   "mbmid": [
+    48,
+    100
+   ],
+   "emeraldsnakes": [
+    38,
+    100
+   ],
+   "stampede": [
+    48,
+    100
+   ],
+   "reaperclio": [
+    22,
+    100
+   ],
+   "rabble": [
+    57,
+    100
+   ],
+   "dragons": [
+    52,
+    100
+   ],
+   "marducontrol": [
+    54,
+    100
+   ],
+   "wurmspeaker": [
+    51,
+    100
+   ],
+   "aerie": [
+    58,
+    100
+   ]
+  },
+  "aerie": {
+   "dragons": [
+    50,
+    100
+   ],
+   "reaperclio": [
+    34,
+    100
+   ],
+   "rabble": [
+    45,
+    100
+   ],
+   "marducontrol": [
+    35,
+    100
+   ],
+   "wurmspeaker": [
+    53,
+    100
+   ],
+   "stampede": [
+    38,
+    100
+   ],
+   "mbclio": [
+    45,
+    100
+   ],
+   "bantsnake": [
+    48,
+    100
+   ],
+   "mbmid": [
+    56,
+    100
+   ],
+   "emeraldsnakes": [
+    39,
+    100
+   ],
+   "muster": [
+    42,
+    100
+   ]
+  },
+  "mbmid": {
+   "mbclio": [
+    35,
+    100
+   ],
+   "bantsnake": [
+    55,
+    100
+   ],
+   "emeraldsnakes": [
+    36,
+    100
+   ],
+   "muster": [
+    52,
+    100
+   ],
+   "dragons": [
+    41,
+    100
+   ],
+   "reaperclio": [
+    30,
+    100
+   ],
+   "rabble": [
+    61,
+    100
+   ],
+   "marducontrol": [
+    22,
+    100
+   ],
+   "wurmspeaker": [
+    46,
+    100
+   ],
+   "aerie": [
+    43,
+    100
+   ],
+   "stampede": [
+    61,
+    100
+   ]
+  },
+  "bantsnake": {
+   "emeraldsnakes": [
+    36,
+    100
+   ],
+   "muster": [
+    50,
+    100
+   ],
+   "mbmid": [
+    43,
+    100
+   ],
+   "dragons": [
+    53,
+    100
+   ],
+   "reaperclio": [
+    34,
+    100
+   ],
+   "rabble": [
+    64,
+    100
+   ],
+   "marducontrol": [
+    62,
+    100
+   ],
+   "wurmspeaker": [
+    43,
+    100
+   ],
+   "aerie": [
+    52,
+    100
+   ],
+   "stampede": [
+    46,
+    100
+   ],
+   "mbclio": [
+    40,
+    100
+   ]
+  }
+ },
+ "means": {
+  "emeraldsnakes": 61,
+  "reaperclio": 65,
+  "marducontrol": 59,
+  "wurmspeaker": 42,
+  "rabble": 42,
+  "muster": 46,
+  "stampede": 47,
+  "dragons": 45,
+  "aerie": 44,
+  "mbclio": 56,
+  "bantsnake": 48,
+  "mbmid": 44
+ },
+ "report": "# The Open's round-robin (S46) — 6600 games, master both, 20 life, no entrances; the ROW's win rate\n\n| | emeraldsnakes | reaperclio | marducontrol | wurmspeaker | rabble | muster | stampede | dragons | aerie | mbclio | bantsnake | mbmid | **mean** |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| **emeraldsnakes** | — | 53 | 54 | 65 | 68 | 62 | 56 | 60 | 61 | 67 | 64 | 61 | **61** |\n| **reaperclio** | 47 | — | 49 | 76 | 66 | 78 | 72 | 70 | 66 | 58 | 66 | 70 | **65** |\n| **marducontrol** | 46 | 51 | — | 78 | 60 | 46 | 55 | 73 | 65 | 61 | 38 | 78 | **59** |\n| **wurmspeaker** | 35 | 24 | 22 | — | 53 | 49 | 51 | 45 | 47 | 25 | 57 | 53 | **42** |\n| **rabble** | 31 | 34 | 40 | 47 | — | 42 | 43 | 53 | 54 | 44 | 36 | 39 | **42** |\n| **muster** | 38 | 22 | 54 | 51 | 57 | — | 48 | 52 | 58 | 32 | 50 | 48 | **46** |\n| **stampede** | 43 | 28 | 45 | 47 | 57 | 52 | — | 50 | 62 | 37 | 54 | 38 | **47** |\n| **dragons** | 40 | 30 | 27 | 55 | 47 | 48 | 50 | — | 50 | 42 | 47 | 58 | **45** |\n| **aerie** | 39 | 34 | 35 | 53 | 45 | 42 | 38 | 50 | — | 45 | 48 | 56 | **44** |\n| **mbclio** | 33 | 42 | 39 | 75 | 56 | 68 | 63 | 58 | 55 | — | 60 | 65 | **56** |\n| **bantsnake** | 36 | 34 | 62 | 43 | 64 | 50 | 46 | 53 | 52 | 40 | — | 43 | **48** |\n| **mbmid** | 36 | 30 | 22 | 46 | 61 | 52 | 61 | 41 | 43 | 35 | 55 | — | **44** |\n\nSolvable (a list over 65% against the field): none. Under 35%: none.\nMuster vs Warband: the Muster 0% (0 games).\n\n## Staples (ADR-170)\n\nIn more than half of the 12 lists: Flametongue Kavu (7 lists, 26 copies). The most played: Flametongue Kavu 7 · Reaper's Forerunner 5 · Birds of Paradise 5 · Lightning Bolt 5 · Vampire Nighthawk 4 · The Jet Witch 4 · Swords to Plowshares 4 · Manaba 3.\n\n## Restricted cards — % of the list's games in which it was cast (or, a land, played)\n\n- **emeraldsnakes**: tallyflame_court 29% · wrackroot 29% · shevelport 30% · cairnbrand 29%\n- **reaperclio**: cairnbrand 30% · tallyflame_court 29% · wrackroot 31%\n- **marducontrol**: cairnbrand 28% · obsidian_observatory 30%\n- **rabble**: cairnbrand 27% · tallyflame_court 26%\n- **muster**: hearthspire 27%\n- **dragons**: cairnbrand 30%\n- **aerie**: obsidian_observatory 30%\n- **mbclio**: cairnbrand 33% · tallyflame_court 30%\n- **bantsnake**: shevelport 33% · ranksmere 34% · wrackroot 32%\n- **mbmid**: cairnbrand 26% · nightbower 25% · obsidian_observatory 27% · volmaw 25%\n\n## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)\n\n- **emeraldsnakes**: \n- **reaperclio**: \n- **marducontrol**: \n- **wurmspeaker**: seedborn_muse 54% · rampaging_baloths 30% · gaean_wurm 56%\n- **rabble**: \n- **muster**: glorious_anthem 60% · vitalist 0% · emeria_angel 47%\n- **stampede**: \n- **dragons**: \n- **aerie**: \n- **mbclio**: \n- **bantsnake**: \n- **mbmid**: \n\n## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play\n\nAssembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00."
+}

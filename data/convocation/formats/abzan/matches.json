@@ -1,11 +1,11 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-11-19",
+ "when": "2026-12-05",
  "matchesAPairing": 60,
  "byList": {
   "abzantokens": {
-   "matches": 44.2,
-   "gameOne": 50.5,
+   "matches": 44,
+   "gameOne": 50.3,
    "later": 43.3,
    "n": 600
   },
@@ -28,21 +28,21 @@
    "n": 600
   },
   "bwmassacrats": {
-   "matches": 51.5,
-   "gameOne": 48.7,
-   "later": 53.2,
+   "matches": 52,
+   "gameOne": 49.3,
+   "later": 53.4,
    "n": 600
   },
   "chancel": {
    "matches": 61.7,
-   "gameOne": 59.2,
-   "later": 58.9,
+   "gameOne": 59,
+   "later": 59,
    "n": 600
   },
   "levy": {
-   "matches": 54.5,
+   "matches": 54.3,
    "gameOne": 50.8,
-   "later": 53.2,
+   "later": 53.1,
    "n": 600
   },
   "roll": {
@@ -64,8 +64,8 @@
    "n": 600
   },
   "wskies": {
-   "matches": 49,
-   "gameOne": 48.8,
+   "matches": 48.8,
+   "gameOne": 48.5,
    "later": 48.3,
    "n": 600
   }
@@ -84,7 +84,7 @@
    "n": 60
   },
   "abzantokens|bwmassacrats": {
-   "w": 24,
+   "w": 23,
    "n": 60
   },
   "abzantokens|chancel": {
@@ -192,7 +192,7 @@
    "n": 60
   },
   "bwmassacrats|abzantokens": {
-   "w": 36,
+   "w": 37,
    "n": 60
   },
   "bwmassacrats|auras": {
@@ -224,11 +224,11 @@
    "n": 60
   },
   "bwmassacrats|warden": {
-   "w": 34,
+   "w": 35,
    "n": 60
   },
   "bwmassacrats|wskies": {
-   "w": 29,
+   "w": 30,
    "n": 60
   },
   "bw|abzantokens": {
@@ -344,7 +344,7 @@
    "n": 60
   },
   "levy|warden": {
-   "w": 32,
+   "w": 31,
    "n": 60
   },
   "levy|wskies": {
@@ -448,7 +448,7 @@
    "n": 60
   },
   "warden|bwmassacrats": {
-   "w": 26,
+   "w": 25,
    "n": 60
   },
   "warden|chancel": {
@@ -456,7 +456,7 @@
    "n": 60
   },
   "warden|levy": {
-   "w": 28,
+   "w": 29,
    "n": 60
   },
   "warden|roll": {
@@ -488,7 +488,7 @@
    "n": 60
   },
   "wskies|bwmassacrats": {
-   "w": 31,
+   "w": 30,
    "n": 60
   },
   "wskies|chancel": {

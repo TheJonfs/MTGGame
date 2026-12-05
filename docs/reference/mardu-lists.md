@@ -4,22 +4,22 @@
 
 ## The table of record
 
-12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/mardu/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-11-19; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/mardu/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-05; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
 | Mardu Control | Usher Control (W B R) | midrange | 69.5 | 57 | +7.1 | registered |
 | the Watch (Mardu) | Boros Tokens (W R) | aggro | 62.0 | 54 | +7.6 | built |
-| the Rabble (Mardu) | Mono-Red Goblins (R) | aggro | 60.6 | 55 | +5.5 | registered |
-| the Chancel (Mardu) | Orzhov Control (W B) | midrange | 55.5 | 53 | −3.1 | built |
-| the Pall | Usher Combo (B w r) | combo | 52.6 | 64 | −14.1 | registered |
-| the Witch | Witch Presence (B w r) | midrange | 49.8 | 49 | −9.9 | registered, guided |
+| the Rabble (Mardu) | Mono-Red Goblins (R) | aggro | 60.8 | 55 | +5.4 | registered |
+| the Chancel (Mardu) | Orzhov Control (W B) | midrange | 55.4 | 53 | −2.9 | built |
+| the Pall | Usher Combo (B w r) | combo | 52.4 | 64 | −14.2 | registered |
+| the Witch | Witch Presence (B w r) | midrange | 50.0 | 49 | −9.8 | registered, guided |
 | the Warband (Mardu) | Boros Goblins (R w) | aggro | 48.0 | 47 | +0.1 | built |
 | the Muster (Mardu) | Boros Weenie (W R) | aggro | 45.2 | 48 | +2.8 | built |
 | the Kindling | Mono-Red Spells (R) | aggro | 40.9 | 41 | +6.1 | built |
-| the Levy | Orzhov Landfall (W B) | midrange | 40.2 | 41 | +0.1 | registered |
-| the Roll (Mardu) | Orzhov Tokens (W B) | aggro | 40.0 | 46 | +0.7 | built |
-| the Ashen | Rakdos Removal (B R) | midrange | 35.7 | 43 | −2.3 | built |
+| the Levy | Orzhov Landfall (W B) | midrange | 40.1 | 41 | +0.2 | registered |
+| the Roll (Mardu) | Orzhov Tokens (W B) | aggro | 40.0 | 46 | +0.6 | built |
+| the Ashen | Rakdos Removal (B R) | midrange | 35.8 | 43 | −2.5 | built |
 
 Archived (kept in the data, out of the field): none.
 
@@ -31,9 +31,9 @@ The 5 lists above 50 in matches, counted against one another only. A list that g
 |---|---|---|---|---|
 | 1 | Mardu Control | 61.3 ± 6.2 | 69.5 | −8.3 |
 | 2 | the Watch (Mardu) | 57.5 ± 6.3 | 62.0 | −4.5 |
-| 3 | the Pall | 48.8 ± 6.3 | 52.6 | −3.9 |
-| 4 | the Rabble (Mardu) | 44.6 ± 6.3 | 60.6 | −16.0 |
-| 5 | the Chancel (Mardu) | 37.9 ± 6.1 | 55.5 | −17.6 |
+| 3 | the Pall | 48.8 ± 6.3 | 52.4 | −3.6 |
+| 4 | the Rabble (Mardu) | 44.6 ± 6.3 | 60.8 | −16.2 |
+| 5 | the Chancel (Mardu) | 37.9 ± 6.1 | 55.4 | −17.5 |
 
 Head to head (the row list's matches won, %):
 
@@ -76,7 +76,7 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 
 ## the Rabble (Mardu) — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 55 · matches 60.6
+`rabble` · aggro · game one 55 · matches 60.8
 
 - **Lands (19):** 1 Cairnbrand · 4 Badlands · 14 Mountain
 - **Creatures (18):** 4 Raging Goblin · 4 Goblin Chieftain · 4 Seasoned Pyromancer · 4 Flametongue Kavu · 2 Siege-Gang Commander
@@ -88,7 +88,7 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 
 ## the Chancel (Mardu) — Orzhov Control (W B)
 
-`chancel` · midrange · game one 53 · matches 55.5
+`chancel` · midrange · game one 53 · matches 55.4
 
 - **Lands (19):** 4 Scrubland · 4 Godless Shrine · 1 Obsidian Observatory · 1 Hearthspire · 2 Plains · 1 Cairnbrand · 2 Swamp · 2 Plateau · 2 Badlands
 - **Creatures (27):** 4 Karmic Mentor · 3 Restoration Angel · 3 The Jet Witch · 2 Isaura, the Levy · 1 Emeria Angel · 4 Blood Artist · 4 Soul Warden · 4 Vampire Nighthawk · 2 The Usher
@@ -99,7 +99,7 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 
 ## the Pall — Usher Combo (B w r)
 
-`pall` · combo · game one 64 · matches 52.6
+`pall` · combo · game one 64 · matches 52.4
 
 - **Lands (21):** 1 Cairnbrand · 4 Badlands · 4 Scrubland · 4 Swamp · 4 Blood Crypt · 4 Godless Shrine
 - **Creatures (20):** 4 The Usher · 4 The Jet Witch · 4 Blood Artist · 4 Typhoid Rats · 4 Vampire Nighthawk
@@ -112,7 +112,7 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 
 ## the Witch — Witch Presence (B w r)
 
-`witch` · midrange · game one 49 · matches 49.8
+`witch` · midrange · game one 49 · matches 50.0
 
 - **Lands (22):** 1 Cairnbrand · 1 Obsidian Observatory · 1 Library of Alexandria · 4 Badlands · 4 Scrubland · 4 Blood Crypt · 4 Godless Shrine · 3 Swamp
 - **Creatures (19):** 4 Hypnotic Specter · 4 Dread Presence · 4 Vampire Nighthawk · 3 The Jet Witch · 3 Drana, Kalastria Bloodchief · 1 Nekrataal
@@ -162,7 +162,7 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 
 ## the Levy — Orzhov Landfall (W B)
 
-`levy` · midrange · game one 41 · matches 40.2
+`levy` · midrange · game one 41 · matches 40.1
 
 - **Lands (24):** 4 Scrubland · 4 Godless Shrine · 5 Plains · 5 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers · 1 Obsidian Observatory
 - **Creatures (15):** 4 Emeria Angel · 4 Dread Presence · 4 Soul Warden · 1 Vampire Nighthawk · 2 Isaura, the Levy
@@ -185,7 +185,7 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 
 ## the Ashen — Rakdos Removal (B R)
 
-`brremoval` · midrange · game one 43 · matches 35.7
+`brremoval` · midrange · game one 43 · matches 35.8
 
 - **Lands (17):** 4 Blood Crypt · 4 Badlands · 1 Cairnbrand · 6 Swamp · 2 Mountain
 - **Creatures (27):** 4 Typhoid Rats · 4 Blood Artist · 4 Hypnotic Specter · 4 Vampire Nighthawk · 4 Nekrataal · 4 Flametongue Kavu · 2 Dread Presence · 1 Drana, Kalastria Bloodchief

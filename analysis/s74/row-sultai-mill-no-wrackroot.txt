@@ -1,0 +1,6 @@
+## sultai:mill no-wrackroot (wrackroot:1:island) seed 91
+matches 53.6 -> 51.3  -2.2 +/- 1.1   | game one 51.0 -> 49.8  -1.2 +/- 0.8   | later 53.3 -> 51.4  -1.9 +/- 2.8 (unpaired)   | n 1600
+by opponent: undertow 77->78 (+1), tempo 49->49 (+0), auras 34->34 (+0), massocrafts 62->61 (-1), mbc 41->39 (-2), wurmspeaker 68->64 (-3), bfh 49->46 (-3), writ 51->46 (-4), depths 64->60 (-4), reeve 42->37 (-5)
+pairings lost clear of error: bfh -3+/-3, depths -4+/-4, writ -4+/-4, wurmspeaker -3+/-3
+ADR-168: below (estimate -2.2, lower bound -3.3)
+TRIAL DONE sultai:mill no-wrackroot

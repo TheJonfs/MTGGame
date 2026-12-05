@@ -1,0 +1,6 @@
+## abzan:abzantokens no-nightbower (nightbower:1:swamp) seed 91
+matches 46.6 -> 43.2  -3.4 +/- 1.1   | game one 50.6 -> 48.4  -2.2 +/- 1.0   | later 46.2 -> 43.9  -2.3 +/- 2.8 (unpaired)   | n 1600
+by opponent: thicket 51->51 (-1), bfh 58->57 (-1), auras 37->36 (-1), bw 49->47 (-2), levy 46->42 (-4), bwmassacrats 39->36 (-4), wskies 50->46 (-4), roll 41->36 (-5), chancel 39->34 (-5), warden 58->50 (-8)
+pairings lost clear of error: chancel -5+/-3, roll -5+/-4, warden -8+/-4, wskies -4+/-4
+ADR-168: below (estimate -3.4, lower bound -4.5)
+TRIAL DONE abzan:abzantokens no-nightbower

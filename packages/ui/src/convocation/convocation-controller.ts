@@ -461,6 +461,26 @@ export class ConvocationController {
     try { const raw = this.storage?.getItem(GAMES_KEY); const xs = raw ? (JSON.parse(raw) as unknown) : []; return Array.isArray(xs) ? (xs as Record<string, unknown>[]) : []; } catch { return []; }
   }
 
+  /** A run as one file (post-S74, Chris — what his console script wrote): the deck and its fifteen, the ledger's line for
+   * this event (the last line when no event is saved), the event itself and the whole ledger. Named by the event's
+   * format and record. Null when there is neither an event nor a ledger. */
+  runExport(): { name: string; data: Record<string, unknown> } | null {
+    const event = this.event, ledger = this.ledger();
+    const last = (event ? [...ledger].reverse().find((l) => l.seed === event.seed && l.formatId === event.formatId) : ledger[ledger.length - 1]) ?? null;
+    if (!event && !last) return null;
+    const formatId = event?.formatId ?? last!.formatId;
+    const sb = event?.sideboards?.[formatId];
+    return {
+      name: `convocation-${formatId}-${last?.record ?? "in-progress"}.json`,
+      data: {
+        deck: event?.field[0]?.deck ?? last?.deck ?? null,
+        sideboard: (sb?.length ? sb : last?.sideboard) ?? null,
+        result: last ? { place: last.place, record: last.record, seed: last.seed, format: last.formatId, difficulty: last.difficulty } : null,
+        event, ledger,
+      },
+    };
+  }
+
   /** The human's series is done: record it, then the field's series (headless, here), then the standings. */
   private async finishSeries(): Promise<void> {
     const opp = this.opponentSeat()!, e = this.event!;

@@ -1,84 +1,84 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-11-20",
+ "when": "2026-12-05",
  "matchesAPairing": 60,
  "byList": {
   "auras": {
-   "matches": 48.5,
-   "gameOne": 48.3,
-   "later": 49.1,
+   "matches": 47.7,
+   "gameOne": 48,
+   "later": 48.6,
    "n": 660
   },
   "countersnake": {
-   "matches": 51.4,
-   "gameOne": 56.1,
-   "later": 48.4,
+   "matches": 51.8,
+   "gameOne": 56.3,
+   "later": 49,
    "n": 660
   },
   "hexaura": {
-   "matches": 49.5,
-   "gameOne": 50.6,
-   "later": 49.7,
+   "matches": 49.2,
+   "gameOne": 50.2,
+   "later": 49.4,
    "n": 660
   },
   "locks": {
-   "matches": 55.9,
-   "gameOne": 52.4,
-   "later": 55,
+   "matches": 55,
+   "gameOne": 52.3,
+   "later": 54.5,
    "n": 660
   },
   "silt": {
-   "matches": 24.8,
-   "gameOne": 32.4,
-   "later": 34.4,
+   "matches": 30.5,
+   "gameOne": 35.3,
+   "later": 38.4,
    "n": 660
   },
   "skies": {
-   "matches": 63.9,
-   "gameOne": 55.9,
-   "later": 60.7,
+   "matches": 61.4,
+   "gameOne": 54.5,
+   "later": 58.9,
    "n": 660
   },
   "sourworms": {
-   "matches": 55,
-   "gameOne": 52.5,
-   "later": 53.5,
+   "matches": 57.6,
+   "gameOne": 54.1,
+   "later": 55,
    "n": 660
   },
   "sower": {
-   "matches": 72.6,
-   "gameOne": 63,
-   "later": 67.5,
+   "matches": 71.1,
+   "gameOne": 62.8,
+   "later": 66.4,
    "n": 660
   },
   "thicket": {
-   "matches": 44.8,
+   "matches": 45.5,
    "gameOne": 45.5,
-   "later": 46.6,
+   "later": 46.9,
    "n": 660
   },
   "uwskies": {
-   "matches": 43.6,
-   "gameOne": 45.5,
+   "matches": 43.2,
+   "gameOne": 44.5,
    "later": 45.4,
    "n": 660
   },
   "wskies": {
-   "matches": 45,
-   "gameOne": 49.8,
-   "later": 44.4,
+   "matches": 43.8,
+   "gameOne": 49.2,
+   "later": 43.4,
    "n": 660
   },
   "wurmspeaker": {
-   "matches": 44.8,
-   "gameOne": 47.9,
-   "later": 45.8,
+   "matches": 43.3,
+   "gameOne": 47.3,
+   "later": 44.4,
    "n": 660
   }
  },
  "byPair": {
   "auras|countersnake": {
-   "w": 37,
+   "w": 36,
    "n": 60
   },
   "auras|hexaura": {
@@ -90,7 +90,7 @@
    "n": 60
   },
   "auras|silt": {
-   "w": 53,
+   "w": 51,
    "n": 60
   },
   "auras|skies": {
@@ -98,11 +98,11 @@
    "n": 60
   },
   "auras|sourworms": {
-   "w": 16,
+   "w": 15,
    "n": 60
   },
   "auras|sower": {
-   "w": 19,
+   "w": 18,
    "n": 60
   },
   "auras|thicket": {
@@ -122,7 +122,7 @@
    "n": 60
   },
   "countersnake|auras": {
-   "w": 23,
+   "w": 24,
    "n": 60
   },
   "countersnake|hexaura": {
@@ -130,19 +130,19 @@
    "n": 60
   },
   "countersnake|locks": {
-   "w": 34,
+   "w": 37,
    "n": 60
   },
   "countersnake|silt": {
-   "w": 32,
+   "w": 31,
    "n": 60
   },
   "countersnake|skies": {
-   "w": 28,
+   "w": 31,
    "n": 60
   },
   "countersnake|sourworms": {
-   "w": 20,
+   "w": 17,
    "n": 60
   },
   "countersnake|sower": {
@@ -158,11 +158,11 @@
    "n": 60
   },
   "countersnake|wskies": {
-   "w": 49,
+   "w": 48,
    "n": 60
   },
   "countersnake|wurmspeaker": {
-   "w": 36,
+   "w": 37,
    "n": 60
   },
   "hexaura|auras": {
@@ -174,7 +174,7 @@
    "n": 60
   },
   "hexaura|locks": {
-   "w": 29,
+   "w": 28,
    "n": 60
   },
   "hexaura|silt": {
@@ -190,7 +190,7 @@
    "n": 60
   },
   "hexaura|sower": {
-   "w": 22,
+   "w": 21,
    "n": 60
   },
   "hexaura|thicket": {
@@ -214,15 +214,15 @@
    "n": 60
   },
   "locks|countersnake": {
-   "w": 26,
+   "w": 23,
    "n": 60
   },
   "locks|hexaura": {
-   "w": 31,
+   "w": 32,
    "n": 60
   },
   "locks|silt": {
-   "w": 47,
+   "w": 45,
    "n": 60
   },
   "locks|skies": {
@@ -230,7 +230,7 @@
    "n": 60
   },
   "locks|sourworms": {
-   "w": 23,
+   "w": 19,
    "n": 60
   },
   "locks|sower": {
@@ -246,7 +246,7 @@
    "n": 60
   },
   "locks|wskies": {
-   "w": 51,
+   "w": 53,
    "n": 60
   },
   "locks|wurmspeaker": {
@@ -254,11 +254,11 @@
    "n": 60
   },
   "silt|auras": {
-   "w": 7,
+   "w": 9,
    "n": 60
   },
   "silt|countersnake": {
-   "w": 28,
+   "w": 29,
    "n": 60
   },
   "silt|hexaura": {
@@ -266,35 +266,35 @@
    "n": 60
   },
   "silt|locks": {
-   "w": 13,
+   "w": 15,
    "n": 60
   },
   "silt|skies": {
-   "w": 11,
+   "w": 21,
    "n": 60
   },
   "silt|sourworms": {
-   "w": 9,
+   "w": 11,
    "n": 60
   },
   "silt|sower": {
-   "w": 12,
-   "n": 60
-  },
-  "silt|thicket": {
    "w": 17,
    "n": 60
   },
+  "silt|thicket": {
+   "w": 14,
+   "n": 60
+  },
   "silt|uwskies": {
-   "w": 12,
+   "w": 19,
    "n": 60
   },
   "silt|wskies": {
-   "w": 40,
+   "w": 45,
    "n": 60
   },
   "silt|wurmspeaker": {
-   "w": 9,
+   "w": 15,
    "n": 60
   },
   "skies|auras": {
@@ -302,7 +302,7 @@
    "n": 60
   },
   "skies|countersnake": {
-   "w": 32,
+   "w": 29,
    "n": 60
   },
   "skies|hexaura": {
@@ -314,15 +314,15 @@
    "n": 60
   },
   "skies|silt": {
-   "w": 49,
+   "w": 39,
    "n": 60
   },
   "skies|sourworms": {
-   "w": 46,
+   "w": 43,
    "n": 60
   },
   "skies|sower": {
-   "w": 33,
+   "w": 32,
    "n": 60
   },
   "skies|thicket": {
@@ -342,11 +342,11 @@
    "n": 60
   },
   "sourworms|auras": {
-   "w": 44,
+   "w": 45,
    "n": 60
   },
   "sourworms|countersnake": {
-   "w": 40,
+   "w": 43,
    "n": 60
   },
   "sourworms|hexaura": {
@@ -354,23 +354,23 @@
    "n": 60
   },
   "sourworms|locks": {
-   "w": 37,
+   "w": 41,
    "n": 60
   },
   "sourworms|silt": {
-   "w": 51,
+   "w": 49,
    "n": 60
   },
   "sourworms|skies": {
-   "w": 14,
+   "w": 17,
    "n": 60
   },
   "sourworms|sower": {
-   "w": 9,
+   "w": 15,
    "n": 60
   },
   "sourworms|thicket": {
-   "w": 41,
+   "w": 40,
    "n": 60
   },
   "sourworms|uwskies": {
@@ -378,15 +378,15 @@
    "n": 60
   },
   "sourworms|wskies": {
-   "w": 22,
+   "w": 23,
    "n": 60
   },
   "sourworms|wurmspeaker": {
-   "w": 35,
+   "w": 37,
    "n": 60
   },
   "sower|auras": {
-   "w": 41,
+   "w": 42,
    "n": 60
   },
   "sower|countersnake": {
@@ -394,7 +394,7 @@
    "n": 60
   },
   "sower|hexaura": {
-   "w": 38,
+   "w": 39,
    "n": 60
   },
   "sower|locks": {
@@ -402,15 +402,15 @@
    "n": 60
   },
   "sower|silt": {
-   "w": 48,
+   "w": 43,
    "n": 60
   },
   "sower|skies": {
-   "w": 27,
+   "w": 28,
    "n": 60
   },
   "sower|sourworms": {
-   "w": 51,
+   "w": 45,
    "n": 60
   },
   "sower|thicket": {
@@ -418,15 +418,15 @@
    "n": 60
   },
   "sower|uwskies": {
-   "w": 45,
-   "n": 60
-  },
-  "sower|wskies": {
    "w": 43,
    "n": 60
   },
+  "sower|wskies": {
+   "w": 42,
+   "n": 60
+  },
   "sower|wurmspeaker": {
-   "w": 53,
+   "w": 54,
    "n": 60
   },
   "thicket|auras": {
@@ -446,7 +446,7 @@
    "n": 60
   },
   "thicket|silt": {
-   "w": 43,
+   "w": 46,
    "n": 60
   },
   "thicket|skies": {
@@ -454,7 +454,7 @@
    "n": 60
   },
   "thicket|sourworms": {
-   "w": 19,
+   "w": 20,
    "n": 60
   },
   "thicket|sower": {
@@ -490,7 +490,7 @@
    "n": 60
   },
   "uwskies|silt": {
-   "w": 48,
+   "w": 41,
    "n": 60
   },
   "uwskies|skies": {
@@ -502,7 +502,7 @@
    "n": 60
   },
   "uwskies|sower": {
-   "w": 15,
+   "w": 17,
    "n": 60
   },
   "uwskies|thicket": {
@@ -510,7 +510,7 @@
    "n": 60
   },
   "uwskies|wskies": {
-   "w": 30,
+   "w": 32,
    "n": 60
   },
   "uwskies|wurmspeaker": {
@@ -522,7 +522,7 @@
    "n": 60
   },
   "wskies|countersnake": {
-   "w": 11,
+   "w": 12,
    "n": 60
   },
   "wskies|hexaura": {
@@ -530,11 +530,11 @@
    "n": 60
   },
   "wskies|locks": {
-   "w": 9,
+   "w": 7,
    "n": 60
   },
   "wskies|silt": {
-   "w": 20,
+   "w": 15,
    "n": 60
   },
   "wskies|skies": {
@@ -542,11 +542,11 @@
    "n": 60
   },
   "wskies|sourworms": {
-   "w": 38,
+   "w": 37,
    "n": 60
   },
   "wskies|sower": {
-   "w": 17,
+   "w": 18,
    "n": 60
   },
   "wskies|thicket": {
@@ -554,7 +554,7 @@
    "n": 60
   },
   "wskies|uwskies": {
-   "w": 30,
+   "w": 28,
    "n": 60
   },
   "wskies|wurmspeaker": {
@@ -566,7 +566,7 @@
    "n": 60
   },
   "wurmspeaker|countersnake": {
-   "w": 24,
+   "w": 23,
    "n": 60
   },
   "wurmspeaker|hexaura": {
@@ -578,7 +578,7 @@
    "n": 60
   },
   "wurmspeaker|silt": {
-   "w": 51,
+   "w": 45,
    "n": 60
   },
   "wurmspeaker|skies": {
@@ -586,11 +586,11 @@
    "n": 60
   },
   "wurmspeaker|sourworms": {
-   "w": 25,
+   "w": 23,
    "n": 60
   },
   "wurmspeaker|sower": {
-   "w": 7,
+   "w": 6,
    "n": 60
   },
   "wurmspeaker|thicket": {

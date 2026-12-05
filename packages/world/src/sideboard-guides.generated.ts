@@ -1760,6 +1760,60 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
   "only": true
  },
  {
+  "key": "temur:drakonyx",
+  "fifteen": [
+   {
+    "cardId": "voracious_cobra",
+    "count": 4
+   },
+   {
+    "cardId": "pyroclasm",
+    "count": 4
+   },
+   {
+    "cardId": "seasoned_pyromancer",
+    "count": 4
+   },
+   {
+    "cardId": "the_ruby_tyrant",
+    "count": 3
+   }
+  ],
+  "rows": [
+   {
+    "in": "pyroclasm",
+    "n": 4,
+    "out": [
+     "birds_of_paradise"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "voracious_cobra",
+    "n": 4,
+    "out": [
+     "manaba"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 3,
+    "out": [
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
   "key": "bant:sourworms",
   "fifteen": [
    {
@@ -2917,6 +2971,7 @@ export const LIST_GUIDES: Record<string, string> = {
  "abzan:wskies": "peasant:wskies",
  "abzan:bwmassacrats": "abzan:bwmassacrats",
  "temur:temurcontrol": "temur:temurcontrol",
+ "temur:drakonyx": "temur:drakonyx",
  "bant:skies": "jeskai:skies",
  "bant:uwskies": "peasant:skies",
  "bant:wskies": "peasant:wskies",

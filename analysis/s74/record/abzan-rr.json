@@ -1,0 +1,483 @@
+{
+ "name": "open_rr_1",
+ "when": "2026-12-05T14:24:39.395Z",
+ "games": 5500,
+ "table": {
+  "levy": {
+   "roll": [
+    43,
+    100
+   ],
+   "abzantokens": [
+    36,
+    100
+   ],
+   "chancel": [
+    48,
+    100
+   ],
+   "bwmassacrats": [
+    58,
+    100
+   ],
+   "thicket": [
+    57,
+    100
+   ],
+   "auras": [
+    62,
+    100
+   ],
+   "bfh": [
+    56,
+    100
+   ],
+   "bw": [
+    57,
+    100
+   ],
+   "wskies": [
+    37,
+    100
+   ],
+   "warden": [
+    51,
+    100
+   ]
+  },
+  "roll": {
+   "levy": [
+    57,
+    100
+   ],
+   "warden": [
+    52,
+    100
+   ],
+   "abzantokens": [
+    55,
+    100
+   ],
+   "chancel": [
+    39,
+    100
+   ],
+   "bwmassacrats": [
+    56,
+    100
+   ],
+   "thicket": [
+    68,
+    100
+   ],
+   "auras": [
+    53,
+    100
+   ],
+   "bfh": [
+    74,
+    100
+   ],
+   "bw": [
+    59,
+    100
+   ],
+   "wskies": [
+    55,
+    100
+   ]
+  },
+  "abzantokens": {
+   "levy": [
+    64,
+    100
+   ],
+   "thicket": [
+    61,
+    100
+   ],
+   "roll": [
+    45,
+    100
+   ],
+   "chancel": [
+    42,
+    100
+   ],
+   "wskies": [
+    46,
+    100
+   ],
+   "bfh": [
+    58,
+    100
+   ],
+   "warden": [
+    46,
+    100
+   ],
+   "auras": [
+    45,
+    100
+   ],
+   "bwmassacrats": [
+    47,
+    100
+   ],
+   "bw": [
+    57,
+    100
+   ]
+  },
+  "warden": {
+   "roll": [
+    48,
+    100
+   ],
+   "chancel": [
+    36,
+    100
+   ],
+   "wskies": [
+    69,
+    100
+   ],
+   "bfh": [
+    63,
+    100
+   ],
+   "abzantokens": [
+    54,
+    100
+   ],
+   "auras": [
+    67,
+    100
+   ],
+   "bwmassacrats": [
+    55,
+    100
+   ],
+   "bw": [
+    60,
+    100
+   ],
+   "levy": [
+    49,
+    100
+   ],
+   "thicket": [
+    58,
+    100
+   ]
+  },
+  "chancel": {
+   "warden": [
+    64,
+    100
+   ],
+   "levy": [
+    52,
+    100
+   ],
+   "abzantokens": [
+    58,
+    100
+   ],
+   "roll": [
+    61,
+    100
+   ],
+   "bwmassacrats": [
+    62,
+    100
+   ],
+   "thicket": [
+    45,
+    100
+   ],
+   "auras": [
+    57,
+    100
+   ],
+   "bfh": [
+    74,
+    100
+   ],
+   "bw": [
+    77,
+    100
+   ],
+   "wskies": [
+    63,
+    100
+   ]
+  },
+  "thicket": {
+   "abzantokens": [
+    39,
+    100
+   ],
+   "bwmassacrats": [
+    41,
+    100
+   ],
+   "levy": [
+    43,
+    100
+   ],
+   "roll": [
+    32,
+    100
+   ],
+   "chancel": [
+    55,
+    100
+   ],
+   "auras": [
+    40,
+    100
+   ],
+   "bfh": [
+    45,
+    100
+   ],
+   "bw": [
+    57,
+    100
+   ],
+   "wskies": [
+    35,
+    100
+   ],
+   "warden": [
+    42,
+    100
+   ]
+  },
+  "bfh": {
+   "bw": [
+    49,
+    100
+   ],
+   "wskies": [
+    47,
+    100
+   ],
+   "auras": [
+    38,
+    100
+   ],
+   "warden": [
+    37,
+    100
+   ],
+   "abzantokens": [
+    42,
+    100
+   ],
+   "levy": [
+    44,
+    100
+   ],
+   "thicket": [
+    55,
+    100
+   ],
+   "bwmassacrats": [
+    42,
+    100
+   ],
+   "roll": [
+    26,
+    100
+   ],
+   "chancel": [
+    26,
+    100
+   ]
+  },
+  "bw": {
+   "bfh": [
+    51,
+    100
+   ],
+   "bwmassacrats": [
+    63,
+    100
+   ],
+   "auras": [
+    55,
+    100
+   ],
+   "levy": [
+    43,
+    100
+   ],
+   "thicket": [
+    43,
+    100
+   ],
+   "wskies": [
+    44,
+    100
+   ],
+   "roll": [
+    41,
+    100
+   ],
+   "chancel": [
+    23,
+    100
+   ],
+   "warden": [
+    40,
+    100
+   ],
+   "abzantokens": [
+    43,
+    100
+   ]
+  },
+  "bwmassacrats": {
+   "bw": [
+    37,
+    100
+   ],
+   "levy": [
+    42,
+    100
+   ],
+   "thicket": [
+    59,
+    100
+   ],
+   "roll": [
+    44,
+    100
+   ],
+   "chancel": [
+    38,
+    100
+   ],
+   "wskies": [
+    54,
+    100
+   ],
+   "bfh": [
+    58,
+    100
+   ],
+   "warden": [
+    45,
+    100
+   ],
+   "abzantokens": [
+    53,
+    100
+   ],
+   "auras": [
+    60,
+    100
+   ]
+  },
+  "wskies": {
+   "bfh": [
+    53,
+    100
+   ],
+   "warden": [
+    31,
+    100
+   ],
+   "abzantokens": [
+    54,
+    100
+   ],
+   "bwmassacrats": [
+    46,
+    100
+   ],
+   "auras": [
+    52,
+    100
+   ],
+   "bw": [
+    56,
+    100
+   ],
+   "levy": [
+    63,
+    100
+   ],
+   "thicket": [
+    65,
+    100
+   ],
+   "roll": [
+    45,
+    100
+   ],
+   "chancel": [
+    37,
+    100
+   ]
+  },
+  "auras": {
+   "bfh": [
+    62,
+    100
+   ],
+   "levy": [
+    38,
+    100
+   ],
+   "thicket": [
+    60,
+    100
+   ],
+   "bw": [
+    45,
+    100
+   ],
+   "roll": [
+    47,
+    100
+   ],
+   "chancel": [
+    43,
+    100
+   ],
+   "wskies": [
+    48,
+    100
+   ],
+   "warden": [
+    33,
+    100
+   ],
+   "abzantokens": [
+    55,
+    100
+   ],
+   "bwmassacrats": [
+    40,
+    100
+   ]
+  }
+ },
+ "means": {
+  "levy": 51,
+  "roll": 57,
+  "chancel": 61,
+  "thicket": 43,
+  "auras": 47,
+  "bfh": 41,
+  "bw": 45,
+  "wskies": 50,
+  "warden": 56,
+  "abzantokens": 51,
+  "bwmassacrats": 49
+ },
+ "report": "# The Open's round-robin (S46) — 5500 games, master both, 20 life, no entrances; the ROW's win rate\n\n| | levy | roll | chancel | thicket | auras | bfh | bw | wskies | warden | abzantokens | bwmassacrats | **mean** |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| **levy** | — | 43 | 48 | 57 | 62 | 56 | 57 | 37 | 51 | 36 | 58 | **51** |\n| **roll** | 57 | — | 39 | 68 | 53 | 74 | 59 | 55 | 52 | 55 | 56 | **57** |\n| **chancel** | 52 | 61 | — | 45 | 57 | 74 | 77 | 63 | 64 | 58 | 62 | **61** |\n| **thicket** | 43 | 32 | 55 | — | 40 | 45 | 57 | 35 | 42 | 39 | 41 | **43** |\n| **auras** | 38 | 47 | 43 | 60 | — | 62 | 45 | 48 | 33 | 55 | 40 | **47** |\n| **bfh** | 44 | 26 | 26 | 55 | 38 | — | 49 | 47 | 37 | 42 | 42 | **41** |\n| **bw** | 43 | 41 | 23 | 43 | 55 | 51 | — | 44 | 40 | 43 | 63 | **45** |\n| **wskies** | 63 | 45 | 37 | 65 | 52 | 53 | 56 | — | 31 | 54 | 46 | **50** |\n| **warden** | 49 | 48 | 36 | 58 | 67 | 63 | 60 | 69 | — | 54 | 55 | **56** |\n| **abzantokens** | 64 | 45 | 42 | 61 | 45 | 58 | 57 | 46 | 46 | — | 47 | **51** |\n| **bwmassacrats** | 42 | 44 | 38 | 59 | 60 | 58 | 37 | 54 | 45 | 53 | — | **49** |\n\nSolvable (a list over 65% against the field): none. Under 35%: none.\nMuster vs Warband: the Muster 0% (0 games).\n\n## Staples (ADR-170)\n\nIn more than half of the 11 lists: Soul Warden (8 lists, 32 copies); Swords to Plowshares (7 lists, 24 copies); Vampire Nighthawk (6 lists, 21 copies). The most played: Soul Warden 8 · Swords to Plowshares 7 · Vampire Nighthawk 6 · Karmic Mentor 5 · Bitterblossom 4 · Vindicate 4 · Emeria Angel 4 · Isaura, the Levy 4.\n\n## Restricted cards — % of the list's games in which it was cast (or, a land, played)\n\n- **levy**: obsidian_observatory 26% · black_lotus 27% · mox_pearl 27% · mox_jet 27%\n- **roll**: obsidian_observatory 26% · black_lotus 27% · mox_pearl 25% · mox_jet 27%\n- **chancel**: obsidian_observatory 36% · black_lotus 35% · mox_jet 36% · mox_pearl 35% · demonic_tutor 28%\n- **thicket**: shevelport 25% · black_lotus 26% · mox_emerald 28% · mox_pearl 26%\n- **warden**: black_lotus 29% · mox_pearl 29% · mox_jet 31% · mox_emerald 31% · obsidian_observatory 33% · nightbower 32%\n- **abzantokens**: obsidian_observatory 28% · nightbower 28% · black_lotus 27% · mox_pearl 25% · mox_emerald 29%\n- **bwmassacrats**: demonic_tutor 29% · black_lotus 32% · mox_emerald 33% · mox_jet 34% · mox_pearl 31% · shevelport 31% · library_of_alexandria 30% · obsidian_observatory 31%\n\n## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)\n\n- **levy**: emeria_angel 65% · dread_presence 59% · isaura_the_levy 38%\n- **roll**: \n- **chancel**: \n- **thicket**: \n- **auras**: \n- **bfh**: \n- **bw**: \n- **wskies**: \n- **warden**: \n- **abzantokens**: \n- **bwmassacrats**: \n\n## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play\n\nAssembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00."
+}
