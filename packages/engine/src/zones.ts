@@ -1,6 +1,6 @@
 import type { EngineCtx } from "./ctx.js";
 import { characteristics, imposedEntersTapped } from "./characteristics.js";
-import { getObject, opponentOf, type GameObject, type PlayerId, type ZoneName } from "./state.js";
+import { getObject, nextTimestamp, opponentOf, type GameObject, type PlayerId, type ZoneName } from "./state.js";
 
 export interface MoveOptions {
   /** For library destinations. Default "top". */
@@ -160,6 +160,7 @@ export function moveObject(
     deathtouchDamage: false,
     summoningSick: entersBattlefield && card.types.includes("Creature"),
     attachedTo: entersBattlefield ? (options.attachedTo ?? null) : null,
+    ...(entersBattlefield && options.attachedTo ? { attachedAt: nextTimestamp(ctx.state) } : {}),
     counters: {},
     // S25: the announced X rides the permanent (battlefield entry only; stripped by any later move).
     ...(entersBattlefield && options.xPaid !== undefined ? { xPaid: options.xPaid } : {}),
@@ -220,6 +221,7 @@ export function createObject(
     deathtouchDamage: false,
     summoningSick: zone === "battlefield" && card.types.includes("Creature"),
     attachedTo: opts.attachedTo ?? null,
+    ...(opts.attachedTo ? { attachedAt: nextTimestamp(ctx.state) } : {}),
     counters: {},
     ...(opts.basePT ? { basePT: opts.basePT } : {}), // A10 (S22): P/T locked at creation (the Weird)
     ...(zone === "battlefield" && card.entersChoose === "opponent" ? { chosenPlayer: opponentOf(owner) } : {}), // R-131

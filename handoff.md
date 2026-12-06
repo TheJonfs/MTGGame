@@ -37,6 +37,8 @@ Brief: `docs/briefs/session-74-brief.md`. By its parts:
 
 - **After the brief — Chris's Gr Drakonyx run, read and registered** (`s74.md`, last section). Thirty games read: one missed lethal of his, the AI's repeatable misplays (concerns 104–109). Registered in Temur with one Forest become a sixth Mountain, his fifteen, and a guide read from his swaps. His three questions, paired on two seeds (4,400 games each): **a second Baloths for the fourth Drakonyx −0.8 ± 0.6; for the Pelakka Wurm −0.8 ± 0.7; the sixth Mountain 0.0 ± 0.7** — the list stays as registered. The guide measures level with the general rules (56.1 both).
 - **A "download this run" button on the Convocation door** (Chris): the file his console script wrote, named by the run's format and record (`runExport`).
+- **A rules bug fixed after the brief (Chris's report)**: the opponent's Control Magic on a creature he had taken with Correspondence did nothing. R-087's logged simplification (a resolved control effect always outranks an Aura) was harmless while every resolved steal ended with the turn; R-126's indefinite exchange made it permanent. The control layer now applies Auras and resolved effects in one timestamp order (CR 613.7); an attached permanent carries `attachedAt`. Fixtures both ways. *For the planner to check*: the Aura's stamp is taken at attachment (613.7e as the implementer recalls it — not re-read against the CR this session).
+- **Five duals re-illustrated (Chris)**: Badlands, Bayou, Plateau, Savannah, Scrubland — new art crops and printed faces, ledgered.
 
 ## Live concerns
 Numbers are kept from the old handoff; the dead are dropped. Owner in brackets: **I** the implementer, **P** the planner, **C** Chris.
@@ -94,7 +96,7 @@ Numbers are kept from the old handoff; the dead are dropped. Owner in brackets: 
 - **66 [C]** — pool gaps seen in the slot pass, for the Cube (326 of 360): mill beyond Silt Spirit; a white-black token payoff; control finishers outside the legends; two-drops outside the hybrid cycle; an answer to nonbasic lands and legends.
 
 ## Owed
-- **This session**: nothing of the brief. A second seed on Part 3's seven worklist lists and the six the floor helps (about 25 minutes), if the worklist is to be acted on. A commit and a push, when Chris says.
+- **This session**: nothing of the brief. A second seed on Part 3's seven worklist lists and the six the floor helps (about 25 minutes), if the worklist is to be acted on.
 - **To Chris**: his lists and ports that still lack a rule ground (Volmaw 15, Nightbower 15, Hearthspire 8; `npx tsx analysis/s73/grounds-worklist.mts`); whether Mono-Black Midrange stays now Bodies' table has it ninth of twelve at 40.8.
 - **To the planner**: whether a legend list stays in a table of record (concern 91); concerns 104–108 as candidates for books; the basics cycle's numbers (Part 6); the audit's remainder (68 lists in today's fields; the audit's own count of 69 names 70), rows next session; whether the card rating is rebuilt on pilot 190.
 - **Not this session**: studies for Corontzasol and Abyssalume; the other gate formats (Nothing Small, Nothing Sudden, Half Ground); the mono-colour cycle's design.

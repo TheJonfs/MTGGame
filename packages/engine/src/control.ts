@@ -6,7 +6,7 @@ import { evaluateValueRef, isStackOnlyRef } from "./effect-context.js";
 /**
  * Control layer (ADR-003 slot, ADR-033). Effective control = baseController
  * overridden by control-changing statics ("You control enchanted creature" —
- * Control Magic), latest battlefield timestamp winning. The result is written
+ * Control Magic) and by resolved control effects, in one timestamp order, the latest winning. The result is written
  * back to `obj.controller` so every existing "you control" reader stays a
  * plain field read.
  *
@@ -23,7 +23,12 @@ export function syncControl(ctx: EngineCtx): boolean {
     const obj = getObject(state, id);
     let effective = obj.baseController;
 
-    // Battlefield order is timestamp order; a later control static wins.
+    // Post-S74 (R-087 made exact; CR 613.7): the control Auras and the resolved control effects (a threaten, an
+    // exchange) apply in ONE timestamp order, the latest winning. An Aura stands at the moment it became attached
+    // (`attachedAt`; an object from before that field sorts first, as the old code read it). Until Correspondence
+    // every resolved effect ended with the turn and "resolved always outranks an Aura" only delayed a Control
+    // Magic; an indefinite exchange made it never bite (Chris's report, 2026-12-05).
+    const layer: { at: number; apply: () => void }[] = [];
     for (const srcId of state.battlefield) {
       const src = getObject(state, srcId);
       if (src.attachedTo !== id) continue;
@@ -31,31 +36,28 @@ export function syncControl(ctx: EngineCtx): boolean {
         if (ability.kind !== "static") continue;
         for (const e of ability.effects) {
           if (e.type !== "gainControl" || e.scope !== "attached") continue;
-          // S56 (R-105, Protocol — "you control enchanted creature as long as its power would be 0 or less if you didn't control it"): a
-          // conditional control static is read with the creature under the control it would have WITHOUT this
-          // Aura (the control so far), so the answer does not depend on itself — our own anthem on a creature we
-          // took does not hand it back, and no pair of effects can pass it to and fro within one check.
-          if (ability.condition) {
-            const c = ability.condition, held = obj.controller;
-            obj.controller = effective;
-            const n = isStackOnlyRef(c.value) ? 0 : evaluateValueRef(ctx, c.value, src.controller, srcId);
-            obj.controller = held;
-            if (!(c.atMost !== undefined ? n <= c.atMost : n >= (c.atLeast ?? 0))) continue;
-          }
-          effective = src.controller;
+          layer.push({ at: src.attachedAt ?? 0, apply: () => {
+            // S56 (R-105, Protocol — "you control enchanted creature as long as its power would be 0 or less if you didn't control it"): a
+            // conditional control static is read with the creature under the control it would have WITHOUT this
+            // Aura (the control so far), so the answer does not depend on itself — our own anthem on a creature we
+            // took does not hand it back, and no pair of effects can pass it to and fro within one check.
+            if (ability.condition) {
+              const c = ability.condition, held = obj.controller;
+              obj.controller = effective;
+              const n = isStackOnlyRef(c.value) ? 0 : evaluateValueRef(ctx, c.value, src.controller, srcId);
+              obj.controller = held;
+              if (!(c.atMost !== undefined ? n <= c.atMost : n >= (c.atLeast ?? 0))) return;
+            }
+            effective = src.controller;
+          } });
         }
       }
     }
-
-    // S26 (Lumen — the threaten class): stored gainControl effects (resolved, until end of turn)
-    // apply AFTER the aura statics, in their own timestamp order. Known simplification (R-087):
-    // CR 613.7 orders statics and resolved effects by one shared timestamp; here a resolved steal
-    // always outranks an aura, so a Control Magic cast on an already-threatened creature waits
-    // for cleanup to bite. The reverse (threaten a Control-Magic'd creature) is exact.
-    const stolen = state.continuousEffects
-      .filter((ce) => ce.kind === "gainControl" && ce.objectId === id && ce.controller !== undefined)
-      .sort((a, b) => a.timestamp - b.timestamp);
-    for (const ce of stolen) effective = ce.controller!;
+    for (const ce of state.continuousEffects) {
+      if (ce.kind === "gainControl" && ce.objectId === id && ce.controller !== undefined) layer.push({ at: ce.timestamp, apply: () => { effective = ce.controller!; } });
+    }
+    // A stable sort: equal stamps keep the order above (battlefield order for the Auras, then the resolved effects).
+    for (const l of layer.map((x, k) => ({ ...x, k })).sort((a, b) => a.at - b.at || a.k - b.k)) l.apply();
 
     if (effective !== obj.controller) {
       obj.controller = effective;

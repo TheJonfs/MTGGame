@@ -45,6 +45,9 @@ export interface GameObject {
   deathtouchDamage: boolean;
   summoningSick: boolean;
   attachedTo: string | null;
+  /** Post-S74 (R-087, CR 613.7): the timestamp at which this permanent became attached — where a control Aura
+   * stands among the resolved control effects (an exchange). Absent on anything never attached. */
+  attachedAt?: number;
   counters: Record<string, number>;
   /** A10 (S22): base P/T locked at creation, overriding the def's printed values (Overload's X/X
    * Weird — the printed ruling: set once, never fluctuates). Tokens only today. */
