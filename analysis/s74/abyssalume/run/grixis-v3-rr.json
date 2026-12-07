@@ -1,0 +1,780 @@
+{
+ "name": "open_rr_1",
+ "when": "2026-12-07T18:56:55.359Z",
+ "games": 9100,
+ "table": {
+  "kiln": {
+   "rabble": [
+    21,
+    100
+   ],
+   "br": [
+    29,
+    100
+   ],
+   "writ": [
+    60,
+    100
+   ],
+   "clio": [
+    46,
+    100
+   ],
+   "tempo": [
+    50,
+    100
+   ],
+   "mbclio": [
+    44,
+    100
+   ],
+   "undertow": [
+    68,
+    100
+   ],
+   "massacrats": [
+    48,
+    100
+   ],
+   "mbc": [
+    49,
+    100
+   ],
+   "abyssalume": [
+    35,
+    100
+   ],
+   "tally": [
+    49,
+    100
+   ],
+   "ashen": [
+    41,
+    100
+   ],
+   "kindling": [
+    47,
+    100
+   ]
+  },
+  "rabble": {
+   "kiln": [
+    79,
+    100
+   ],
+   "mbc": [
+    75,
+    100
+   ],
+   "abyssalume": [
+    45,
+    100
+   ],
+   "tally": [
+    85,
+    100
+   ],
+   "ashen": [
+    67,
+    100
+   ],
+   "kindling": [
+    73,
+    100
+   ],
+   "br": [
+    55,
+    100
+   ],
+   "writ": [
+    77,
+    100
+   ],
+   "clio": [
+    75,
+    100
+   ],
+   "tempo": [
+    65,
+    100
+   ],
+   "mbclio": [
+    48,
+    100
+   ],
+   "undertow": [
+    86,
+    100
+   ],
+   "massacrats": [
+    51,
+    100
+   ]
+  },
+  "br": {
+   "kiln": [
+    71,
+    100
+   ],
+   "tempo": [
+    56,
+    100
+   ],
+   "tally": [
+    60,
+    100
+   ],
+   "clio": [
+    48,
+    100
+   ],
+   "undertow": [
+    67,
+    100
+   ],
+   "mbc": [
+    73,
+    100
+   ],
+   "mbclio": [
+    22,
+    100
+   ],
+   "massacrats": [
+    26,
+    100
+   ],
+   "rabble": [
+    44,
+    100
+   ],
+   "kindling": [
+    68,
+    100
+   ],
+   "abyssalume": [
+    32,
+    100
+   ],
+   "writ": [
+    36,
+    100
+   ],
+   "ashen": [
+    51,
+    100
+   ]
+  },
+  "mbc": {
+   "rabble": [
+    25,
+    100
+   ],
+   "ashen": [
+    28,
+    100
+   ],
+   "kindling": [
+    47,
+    100
+   ],
+   "br": [
+    27,
+    100
+   ],
+   "writ": [
+    32,
+    100
+   ],
+   "clio": [
+    30,
+    100
+   ],
+   "kiln": [
+    51,
+    100
+   ],
+   "mbclio": [
+    13,
+    100
+   ],
+   "tempo": [
+    41,
+    100
+   ],
+   "massacrats": [
+    31,
+    100
+   ],
+   "undertow": [
+    62,
+    100
+   ],
+   "abyssalume": [
+    24,
+    100
+   ],
+   "tally": [
+    39,
+    100
+   ]
+  },
+  "abyssalume": {
+   "rabble": [
+    55,
+    100
+   ],
+   "kindling": [
+    73,
+    100
+   ],
+   "mbclio": [
+    58,
+    100
+   ],
+   "massacrats": [
+    65,
+    100
+   ],
+   "writ": [
+    58,
+    100
+   ],
+   "ashen": [
+    61,
+    100
+   ],
+   "kiln": [
+    65,
+    100
+   ],
+   "br": [
+    68,
+    100
+   ],
+   "tempo": [
+    56,
+    100
+   ],
+   "tally": [
+    69,
+    100
+   ],
+   "undertow": [
+    57,
+    100
+   ],
+   "mbc": [
+    76,
+    100
+   ],
+   "clio": [
+    35,
+    100
+   ]
+  },
+  "writ": {
+   "clio": [
+    37,
+    100
+   ],
+   "kiln": [
+    40,
+    100
+   ],
+   "tempo": [
+    49,
+    100
+   ],
+   "mbclio": [
+    32,
+    100
+   ],
+   "undertow": [
+    52,
+    100
+   ],
+   "massacrats": [
+    57,
+    100
+   ],
+   "mbc": [
+    68,
+    100
+   ],
+   "abyssalume": [
+    42,
+    100
+   ],
+   "tally": [
+    39,
+    100
+   ],
+   "rabble": [
+    23,
+    100
+   ],
+   "ashen": [
+    53,
+    100
+   ],
+   "kindling": [
+    52,
+    100
+   ],
+   "br": [
+    64,
+    100
+   ]
+  },
+  "clio": {
+   "writ": [
+    62,
+    100
+   ],
+   "ashen": [
+    64,
+    100
+   ],
+   "kiln": [
+    53,
+    100
+   ],
+   "br": [
+    49,
+    100
+   ],
+   "tempo": [
+    64,
+    100
+   ],
+   "tally": [
+    44,
+    100
+   ],
+   "undertow": [
+    65,
+    100
+   ],
+   "mbc": [
+    69,
+    100
+   ],
+   "rabble": [
+    24,
+    100
+   ],
+   "kindling": [
+    63,
+    100
+   ],
+   "mbclio": [
+    49,
+    100
+   ],
+   "massacrats": [
+    69,
+    100
+   ],
+   "abyssalume": [
+    65,
+    100
+   ]
+  },
+  "tempo": {
+   "kindling": [
+    55,
+    100
+   ],
+   "writ": [
+    51,
+    100
+   ],
+   "br": [
+    43,
+    100
+   ],
+   "kiln": [
+    50,
+    100
+   ],
+   "clio": [
+    34,
+    100
+   ],
+   "mbclio": [
+    51,
+    100
+   ],
+   "undertow": [
+    58,
+    100
+   ],
+   "massacrats": [
+    62,
+    100
+   ],
+   "mbc": [
+    59,
+    100
+   ],
+   "abyssalume": [
+    44,
+    100
+   ],
+   "rabble": [
+    34,
+    100
+   ],
+   "tally": [
+    37,
+    100
+   ],
+   "ashen": [
+    60,
+    100
+   ]
+  },
+  "kindling": {
+   "tempo": [
+    45,
+    100
+   ],
+   "tally": [
+    73,
+    100
+   ],
+   "abyssalume": [
+    27,
+    100
+   ],
+   "undertow": [
+    68,
+    100
+   ],
+   "mbc": [
+    53,
+    100
+   ],
+   "rabble": [
+    24,
+    100
+   ],
+   "br": [
+    31,
+    100
+   ],
+   "clio": [
+    36,
+    100
+   ],
+   "writ": [
+    48,
+    100
+   ],
+   "ashen": [
+    48,
+    100
+   ],
+   "mbclio": [
+    41,
+    100
+   ],
+   "kiln": [
+    53,
+    100
+   ],
+   "massacrats": [
+    35,
+    100
+   ]
+  },
+  "undertow": {
+   "ashen": [
+    31,
+    100
+   ],
+   "kindling": [
+    32,
+    100
+   ],
+   "writ": [
+    48,
+    100
+   ],
+   "br": [
+    33,
+    100
+   ],
+   "kiln": [
+    32,
+    100
+   ],
+   "clio": [
+    35,
+    100
+   ],
+   "tempo": [
+    42,
+    100
+   ],
+   "mbclio": [
+    24,
+    100
+   ],
+   "massacrats": [
+    55,
+    100
+   ],
+   "mbc": [
+    38,
+    100
+   ],
+   "abyssalume": [
+    43,
+    100
+   ],
+   "rabble": [
+    14,
+    100
+   ],
+   "tally": [
+    16,
+    100
+   ]
+  },
+  "ashen": {
+   "undertow": [
+    69,
+    100
+   ],
+   "mbc": [
+    71,
+    100
+   ],
+   "clio": [
+    36,
+    100
+   ],
+   "mbclio": [
+    24,
+    100
+   ],
+   "rabble": [
+    33,
+    100
+   ],
+   "massacrats": [
+    33,
+    100
+   ],
+   "abyssalume": [
+    39,
+    100
+   ],
+   "writ": [
+    47,
+    100
+   ],
+   "kiln": [
+    59,
+    100
+   ],
+   "kindling": [
+    52,
+    100
+   ],
+   "tempo": [
+    40,
+    100
+   ],
+   "tally": [
+    51,
+    100
+   ],
+   "br": [
+    49,
+    100
+   ]
+  },
+  "tally": {
+   "kindling": [
+    27,
+    100
+   ],
+   "rabble": [
+    15,
+    100
+   ],
+   "br": [
+    40,
+    100
+   ],
+   "clio": [
+    55,
+    100
+   ],
+   "mbclio": [
+    46,
+    100
+   ],
+   "writ": [
+    60,
+    100
+   ],
+   "massacrats": [
+    58,
+    100
+   ],
+   "kiln": [
+    50,
+    100
+   ],
+   "abyssalume": [
+    31,
+    100
+   ],
+   "tempo": [
+    62,
+    100
+   ],
+   "undertow": [
+    84,
+    100
+   ],
+   "mbc": [
+    59,
+    100
+   ],
+   "ashen": [
+    48,
+    100
+   ]
+  },
+  "mbclio": {
+   "massacrats": [
+    62,
+    100
+   ],
+   "writ": [
+    68,
+    100
+   ],
+   "ashen": [
+    76,
+    100
+   ],
+   "abyssalume": [
+    42,
+    100
+   ],
+   "kiln": [
+    56,
+    100
+   ],
+   "br": [
+    77,
+    100
+   ],
+   "tempo": [
+    49,
+    100
+   ],
+   "tally": [
+    54,
+    100
+   ],
+   "undertow": [
+    76,
+    100
+   ],
+   "mbc": [
+    87,
+    100
+   ],
+   "clio": [
+    51,
+    100
+   ],
+   "rabble": [
+    51,
+    100
+   ],
+   "kindling": [
+    59,
+    100
+   ]
+  },
+  "massacrats": {
+   "mbclio": [
+    38,
+    100
+   ],
+   "writ": [
+    43,
+    100
+   ],
+   "ashen": [
+    67,
+    100
+   ],
+   "abyssalume": [
+    35,
+    100
+   ],
+   "kiln": [
+    52,
+    100
+   ],
+   "br": [
+    73,
+    100
+   ],
+   "tempo": [
+    38,
+    100
+   ],
+   "tally": [
+    42,
+    100
+   ],
+   "undertow": [
+    45,
+    100
+   ],
+   "mbc": [
+    69,
+    100
+   ],
+   "clio": [
+    30,
+    100
+   ],
+   "rabble": [
+    49,
+    100
+   ],
+   "kindling": [
+    64,
+    100
+   ]
+  }
+ },
+ "means": {
+  "kiln": 45,
+  "rabble": 68,
+  "writ": 47,
+  "tempo": 49,
+  "undertow": 34,
+  "mbc": 35,
+  "tally": 49,
+  "ashen": 46,
+  "kindling": 45,
+  "br": 50,
+  "clio": 57,
+  "mbclio": 62,
+  "massacrats": 50,
+  "abyssalume": 61
+ },
+ "report": "# The Open's round-robin (S46) — 9100 games, master both, 20 life, no entrances; the ROW's win rate\n\n| | kiln | rabble | writ | tempo | undertow | mbc | tally | ashen | kindling | br | clio | mbclio | massacrats | abyssalume | **mean** |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| **kiln** | — | 21 | 60 | 50 | 68 | 49 | 49 | 41 | 47 | 29 | 46 | 44 | 48 | 35 | **45** |\n| **rabble** | 79 | — | 77 | 65 | 86 | 75 | 85 | 67 | 73 | 55 | 75 | 48 | 51 | 45 | **68** |\n| **writ** | 40 | 23 | — | 49 | 52 | 68 | 39 | 53 | 52 | 64 | 37 | 32 | 57 | 42 | **47** |\n| **tempo** | 50 | 34 | 51 | — | 58 | 59 | 37 | 60 | 55 | 43 | 34 | 51 | 62 | 44 | **49** |\n| **undertow** | 32 | 14 | 48 | 42 | — | 38 | 16 | 31 | 32 | 33 | 35 | 24 | 55 | 43 | **34** |\n| **mbc** | 51 | 25 | 32 | 41 | 62 | — | 39 | 28 | 47 | 27 | 30 | 13 | 31 | 24 | **35** |\n| **tally** | 50 | 15 | 60 | 62 | 84 | 59 | — | 48 | 27 | 40 | 55 | 46 | 58 | 31 | **49** |\n| **ashen** | 59 | 33 | 47 | 40 | 69 | 71 | 51 | — | 52 | 49 | 36 | 24 | 33 | 39 | **46** |\n| **kindling** | 53 | 24 | 48 | 45 | 68 | 53 | 73 | 48 | — | 31 | 36 | 41 | 35 | 27 | **45** |\n| **br** | 71 | 44 | 36 | 56 | 67 | 73 | 60 | 51 | 68 | — | 48 | 22 | 26 | 32 | **50** |\n| **clio** | 53 | 24 | 62 | 64 | 65 | 69 | 44 | 64 | 63 | 49 | — | 49 | 69 | 65 | **57** |\n| **mbclio** | 56 | 51 | 68 | 49 | 76 | 87 | 54 | 76 | 59 | 77 | 51 | — | 62 | 42 | **62** |\n| **massacrats** | 52 | 49 | 43 | 38 | 45 | 69 | 42 | 67 | 64 | 73 | 30 | 38 | — | 35 | **50** |\n| **abyssalume** | 65 | 55 | 58 | 56 | 57 | 76 | 69 | 61 | 73 | 68 | 35 | 58 | 65 | — | **61** |\n\nSolvable (a list over 65% against the field): rabble. Under 35%: undertow.\nMuster vs Warband: the Muster 0% (0 games).\nThe Undertow's wins by library: 395 of 443 (89%).\n\n## Staples (ADR-170)\n\nIn more than half of the 14 lists: Vampire Nighthawk (9 lists, 34 copies). The most played: Vampire Nighthawk 9 · Clio, Lady of the Depths 7 · Flametongue Kavu 7 · Drana, Kalastria Bloodchief 7 · Lightning Bolt 6 · Counterspell 6 · The Jet Witch 6 · Tidewall 6.\n\n## Restricted cards — % of the list's games in which it was cast (or, a land, played)\n\n- **kiln**: time_walk 26% · tallyflame_court 31% · black_lotus 31% · mox_sapphire 29% · mox_ruby 29% · library_of_alexandria 29%\n- **rabble**: cairnbrand 25% · tallyflame_court 27% · mox_sapphire 30% · mox_ruby 29% · mox_jet 27% · black_lotus 28%\n- **writ**: library_of_alexandria 36% · black_lotus 29% · mox_jet 29% · mox_sapphire 29% · demonic_tutor 27% · time_walk 35%\n- **tempo**: volmaw 31% · black_lotus 32% · mox_sapphire 32%\n- **undertow**: volmaw 27% · mox_sapphire 26% · mox_jet 24% · black_lotus 27%\n- **mbc**: black_lotus 30% · mox_jet 33% · demonic_tutor 26%\n- **tally**: tallyflame_court 29% · black_lotus 33% · mox_ruby 33% · mox_sapphire 36%\n- **ashen**: cairnbrand 29% · mox_jet 28% · mox_ruby 30% · black_lotus 27% · demonic_tutor 25%\n- **kindling**: mox_ruby 31% · black_lotus 30%\n- **br**: cairnbrand 25%\n- **clio**: library_of_alexandria 34% · cairnbrand 32% · volmaw 33% · tallyflame_court 32% · black_lotus 28% · mox_jet 32% · mox_sapphire 30% · mox_ruby 30% · demonic_tutor 25% · time_walk 31%\n- **mbclio**: black_lotus 34% · mox_jet 30% · mox_ruby 31% · mox_sapphire 32% · demonic_tutor 27% · time_walk 27% · cairnbrand 32% · tallyflame_court 31% · library_of_alexandria 29%\n- **massacrats**: black_lotus 32% · mox_jet 28% · mox_ruby 29% · mox_sapphire 32% · demonic_tutor 24% · cairnbrand 30% · tallyflame_court 30% · library_of_alexandria 30% · time_walk 27%\n- **abyssalume**: time_walk 34% · demonic_tutor 30% · black_lotus 34% · mox_jet 34% · mox_ruby 35% · mox_sapphire 36% · library_of_alexandria 31% · tallyflame_court 32% · cairnbrand 36% · volmaw 34%\n\n## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)\n\n- **kiln**: \n- **rabble**: \n- **writ**: \n- **tempo**: \n- **undertow**: hedron_crab 68% · zinnia_the_undertow 0% · traumatizer 60%\n- **mbc**: \n- **tally**: young_pyromancer 82% · guttersnipe 77% · ponder 61%\n- **ashen**: \n- **kindling**: \n- **br**: \n- **clio**: \n- **mbclio**: \n- **massacrats**: \n- **abyssalume**: \n\n## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play\n\nAssembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00."
+}

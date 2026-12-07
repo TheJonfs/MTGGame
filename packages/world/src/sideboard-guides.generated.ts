@@ -1337,6 +1337,165 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
   "only": true
  },
  {
+  "key": "grixis:abyssalume",
+  "fifteen": [
+   {
+    "cardId": "foxglove_dose",
+    "count": 2
+   },
+   {
+    "cardId": "protocol",
+    "count": 2
+   },
+   {
+    "cardId": "nyxathid",
+    "count": 2
+   },
+   {
+    "cardId": "control_magic",
+    "count": 2
+   },
+   {
+    "cardId": "nekrataal",
+    "count": 2
+   },
+   {
+    "cardId": "flametongue_kavu",
+    "count": 2
+   },
+   {
+    "cardId": "lightning_bolt",
+    "count": 3
+   }
+  ],
+  "rows": [
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "command_of_the_depths",
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nekrataal",
+    "n": 2,
+    "out": [
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "the_jet_witch",
+     "correspondence"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "pyroclasm"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "protocol",
+    "n": 2,
+    "out": [
+     "pyroclasm",
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "control_magic",
+    "n": 2,
+    "out": [
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "tidewall"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nyxathid",
+    "n": 2,
+    "out": [
+     "tidewall",
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   }
+  ]
+ },
+ {
   "key": "jund:dragons",
   "fifteen": [
    {
@@ -2961,6 +3120,7 @@ export const LIST_GUIDES: Record<string, string> = {
  "mardu:witch": "mardu:witch",
  "grixis:mbclio": "grixis:mbclio",
  "grixis:massacrats": "grixis:massacrats",
+ "grixis:abyssalume": "grixis:abyssalume",
  "jund:dragons": "jund:dragons",
  "jeskai:skies": "jeskai:skies",
  "jeskai:minefield": "jeskai:minefield",

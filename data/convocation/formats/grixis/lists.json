@@ -111,6 +111,132 @@
      "wide"
     ]
    }
+  ],
+  "abyssalume": [
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "command_of_the_depths",
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nekrataal",
+    "n": 2,
+    "out": [
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "the_jet_witch",
+     "correspondence"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "pyroclasm"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "protocol",
+    "n": 2,
+    "out": [
+     "pyroclasm",
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "control_magic",
+    "n": 2,
+    "out": [
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "tidewall"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nyxathid",
+    "n": 2,
+    "out": [
+     "tidewall",
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   }
   ]
  },
  "guidesOnly": [
@@ -1399,6 +1525,154 @@
     },
     {
      "cardId": "faerie_formation",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "key": "abyssalume",
+   "name": "Grixis Abyss",
+   "title": "Grixis Abyss (U B r)",
+   "archetype": "midrange",
+   "source": "Post-S74 (Chris's, 2026-12-07): 13–3 in the Swiss and the Umbel in a Grixis Grand Convocation (event 371540; 16–3 in matches; lost to the Rabble twice and the Writ). Clio, Vampire Nighthawk, Tidewall and the Jet Witch under Drana and two Abyssalumes; Command of the Depths, Correspondence, Pyroclasm and the Meathook Massacre; two Odiles. A High Ground legend in a list of record (as Gr Drakonyx in Temur). Chris's changes after the run (2026-12-07): the two Odiles become two Flametongue Kavus (four with the fifteen's two), and the name is shortened. The fifteen as he registered it; the guide written from his swaps in the thirty recorded games — against small or wide creature decks the burn, the Kavus, and Nekrataal for the Jet Witch, Command of the Depths and Correspondence (his own plan also took Abyssalume out for Protocol: measured −3.3 ± 3.2 in matches over 1,600 on two seeds against the four such lists, −7 against the Rabble, and that row dropped); against Clio's decks Protocol, Control Magic, Nyxathid, Foxglove Dose, the Kavus and the Bolts for Pyroclasm, the Massacre, Tidewall and the Command. The general rules run after it.",
+   "poolAt": 326,
+   "decklist": [
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "abyssalume",
+     "count": 2
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 2
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
+    },
+    {
+     "cardId": "tidewall",
+     "count": 3
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 3
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 3
+    },
+    {
+     "cardId": "time_walk",
+     "count": 1
+    },
+    {
+     "cardId": "demonic_tutor",
+     "count": 1
+    },
+    {
+     "cardId": "command_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "black_lotus",
+     "count": 1
+    },
+    {
+     "cardId": "mox_jet",
+     "count": 1
+    },
+    {
+     "cardId": "mox_ruby",
+     "count": 1
+    },
+    {
+     "cardId": "mox_sapphire",
+     "count": 1
+    },
+    {
+     "cardId": "correspondence",
+     "count": 2
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 3
+    },
+    {
+     "cardId": "library_of_alexandria",
+     "count": 1
+    },
+    {
+     "cardId": "tallyflame_court",
+     "count": 1
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "badlands",
+     "count": 4
+    },
+    {
+     "cardId": "volcanic_island",
+     "count": 4
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 4
+    },
+    {
+     "cardId": "lonely_sandbar",
+     "count": 2
+    },
+    {
+     "cardId": "barren_moor",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "foxglove_dose",
+     "count": 2
+    },
+    {
+     "cardId": "protocol",
+     "count": 2
+    },
+    {
+     "cardId": "nyxathid",
+     "count": 2
+    },
+    {
+     "cardId": "control_magic",
+     "count": 2
+    },
+    {
+     "cardId": "nekrataal",
+     "count": 2
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 2
+    },
+    {
+     "cardId": "lightning_bolt",
      "count": 3
     }
    ]
