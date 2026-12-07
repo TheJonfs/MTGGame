@@ -52,6 +52,9 @@ export function stageName(st: ConvocationStage): string { return st.kind === "dr
 const formatTitle = (id: string) => { const n = eventFormat(id).name; return /^the /i.test(n) ? n.replace(/^The /, "the ") : n; };
 export { finishTitle, stageLastRound, eventDifficulty };
 
+/** Post-S74: the last finished event, kept on leaving for the run's export (not the save: `resume` never reads it). */
+export const LAST_EVENT_KEY = "shandalar-convocation-last";
+
 export class ConvocationController {
   event: ConvocationEvent | null = null;
   screen: ConvocationScreen = { kind: "door" };
@@ -464,8 +467,10 @@ export class ConvocationController {
   /** A run as one file (post-S74, Chris — what his console script wrote): the deck and its fifteen, the ledger's line for
    * this event (the last line when no event is saved), the event itself and the whole ledger. Named by the event's
    * format and record. Null when there is neither an event nor a ledger. */
+  private lastEvent(): ConvocationEvent | null { try { const raw = this.storage?.getItem(LAST_EVENT_KEY); return raw ? deserializeEvent(raw) : null; } catch { return null; } }
   runExport(): { name: string; data: Record<string, unknown> } | null {
-    const event = this.event, ledger = this.ledger();
+    const ledger = this.ledger(), kept = this.event ? null : this.lastEvent();
+    const event = this.event ?? (kept && ledger.length && ledger[ledger.length - 1]!.seed === kept.seed && ledger[ledger.length - 1]!.formatId === kept.formatId ? kept : null);
     const last = (event ? [...ledger].reverse().find((l) => l.seed === event.seed && l.formatId === event.formatId) : ledger[ledger.length - 1]) ?? null;
     if (!event && !last) return null;
     const formatId = event?.formatId ?? last!.formatId;
@@ -620,5 +625,11 @@ export class ConvocationController {
     this.emit();
   }
   /** Leave a finished event: the save is cleared (the ledger keeps it). */
-  leave(): void { if (this.event?.phase === "over") this.abandon(); }
+  leave(): void {
+    if (this.event?.phase !== "over") return;
+    // Post-S74 (Chris's Grixis run): the finished event is kept beside the ledger so "download this run" still has its
+    // rounds after leaving. One event only; a full store drops it and nothing else.
+    try { this.storage?.setItem(LAST_EVENT_KEY, serializeEvent(this.event)); } catch { /* the export goes without its rounds */ }
+    this.abandon();
+  }
 }

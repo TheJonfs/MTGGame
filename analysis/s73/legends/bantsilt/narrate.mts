@@ -49,7 +49,8 @@ for (const [gi, g] of games.entries()) {
   const dl: [string[], string[]] = [expandDecklist(g.spec.players[0].decklist), expandDecklist(g.spec.players[1].decklist)];
   const rl = new ArrayLog<Action>();
   game = new Game(pool, dl, new ReplayRng(rngs, rl), rl, source, g.spec.rules);
-  await game.run(g.spec.modifiers ?? []);
+  // A conceded game's log ends before the engine's does: narrate what was played.
+  try { await game.run(g.spec.modifiers ?? []); } catch (err) { if ((err as Error).message !== "log exhausted") throw err; lines.push("", "== THE LOG ENDS HERE (conceded)"); }
   lines.push("", `== END ${JSON.stringify(game.state.result)} ${status()}`, `   P0: ${board(0)}`, `   P1: ${board(1)}`);
   const head = `# game ${gi}: ${g.phase} r${g.round} g${g.game} vs ${g.opponent} (${g.list}) — logged ${JSON.stringify(g.result)}; start P${g.spec.rules.startingPlayer}`;
   writeFileSync(`${outDir}/g${String(gi).padStart(2, "0")}.txt`, [head, ...lines].join("\n") + "\n");

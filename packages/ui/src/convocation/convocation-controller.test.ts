@@ -146,7 +146,8 @@ describe("the Convocation controller (S48)", () => {
     expect(s.getItem(EVENT_SAVE_KEY)).toBeNull();
     expect(s.getItem(LEDGER_KEY)).not.toBeNull();
     expect(c.screen.kind).toBe("door");
-    expect(c.runExport()).toMatchObject({ name: "convocation-sealed-plane-3–0.json", data: { event: null, result: { seed: 7 } } }); // after leaving: from the ledger's line
+    expect(c.runExport()).toMatchObject({ name: "convocation-sealed-plane-3–0.json", data: { event: { seed: 7, phase: "over" }, result: { seed: 7 } } }); // after leaving: the kept event, its rounds with it
+    expect(new ConvocationController(pool, packs, rating, catalog, s).resume()).toBeFalsy(); // the kept event is not a save
     expect((c.runExport()!.data.deck as unknown[]).length).toBeGreaterThan(0);
   }, 180_000);
 
