@@ -1,0 +1,673 @@
+{
+ "name": "open_rr_1",
+ "when": "2026-12-10T02:02:18.606Z",
+ "games": 7800,
+ "table": {
+  "rabble": {
+   "tollgate": [
+    27,
+    100
+   ],
+   "stompy": [
+    58,
+    100
+   ],
+   "snakes": [
+    53,
+    100
+   ],
+   "emeraldsnakes": [
+    55,
+    100
+   ],
+   "muster": [
+    63,
+    100
+   ],
+   "minefield": [
+    33,
+    100
+   ],
+   "warband": [
+    67,
+    100
+   ],
+   "corona": [
+    33,
+    100
+   ],
+   "tokens": [
+    40,
+    100
+   ],
+   "auras": [
+    63,
+    100
+   ],
+   "wurms": [
+    36,
+    100
+   ],
+   "lifegain": [
+    46,
+    100
+   ]
+  },
+  "tollgate": {
+   "rabble": [
+    73,
+    100
+   ],
+   "auras": [
+    28,
+    100
+   ],
+   "wurms": [
+    28,
+    100
+   ],
+   "lifegain": [
+    45,
+    100
+   ],
+   "stompy": [
+    49,
+    100
+   ],
+   "snakes": [
+    51,
+    100
+   ],
+   "emeraldsnakes": [
+    39,
+    100
+   ],
+   "muster": [
+    63,
+    100
+   ],
+   "minefield": [
+    7,
+    100
+   ],
+   "warband": [
+    48,
+    100
+   ],
+   "corona": [
+    8,
+    100
+   ],
+   "tokens": [
+    47,
+    100
+   ]
+  },
+  "stompy": {
+   "rabble": [
+    42,
+    100
+   ],
+   "wurms": [
+    60,
+    100
+   ],
+   "emeraldsnakes": [
+    32,
+    100
+   ],
+   "minefield": [
+    52,
+    100
+   ],
+   "corona": [
+    64,
+    100
+   ],
+   "tollgate": [
+    51,
+    100
+   ],
+   "auras": [
+    58,
+    100
+   ],
+   "lifegain": [
+    42,
+    100
+   ],
+   "snakes": [
+    54,
+    100
+   ],
+   "tokens": [
+    48,
+    100
+   ],
+   "muster": [
+    53,
+    100
+   ],
+   "warband": [
+    48,
+    100
+   ]
+  },
+  "auras": {
+   "tollgate": [
+    72,
+    100
+   ],
+   "wurms": [
+    33,
+    100
+   ],
+   "snakes": [
+    31,
+    100
+   ],
+   "tokens": [
+    24,
+    100
+   ],
+   "lifegain": [
+    52,
+    100
+   ],
+   "muster": [
+    47,
+    100
+   ],
+   "warband": [
+    36,
+    100
+   ],
+   "stompy": [
+    42,
+    100
+   ],
+   "emeraldsnakes": [
+    39,
+    100
+   ],
+   "rabble": [
+    37,
+    100
+   ],
+   "minefield": [
+    51,
+    100
+   ],
+   "corona": [
+    62,
+    100
+   ]
+  },
+  "snakes": {
+   "warband": [
+    39,
+    100
+   ],
+   "corona": [
+    52,
+    100
+   ],
+   "rabble": [
+    46,
+    100
+   ],
+   "tokens": [
+    50,
+    100
+   ],
+   "auras": [
+    69,
+    100
+   ],
+   "wurms": [
+    57,
+    100
+   ],
+   "tollgate": [
+    49,
+    100
+   ],
+   "lifegain": [
+    57,
+    100
+   ],
+   "stompy": [
+    46,
+    100
+   ],
+   "emeraldsnakes": [
+    38,
+    100
+   ],
+   "muster": [
+    50,
+    100
+   ],
+   "minefield": [
+    66,
+    100
+   ]
+  },
+  "warband": {
+   "snakes": [
+    61,
+    100
+   ],
+   "minefield": [
+    52,
+    100
+   ],
+   "muster": [
+    51,
+    100
+   ],
+   "corona": [
+    48,
+    100
+   ],
+   "tokens": [
+    37,
+    100
+   ],
+   "rabble": [
+    33,
+    100
+   ],
+   "auras": [
+    64,
+    100
+   ],
+   "wurms": [
+    66,
+    100
+   ],
+   "lifegain": [
+    56,
+    100
+   ],
+   "tollgate": [
+    52,
+    100
+   ],
+   "stompy": [
+    52,
+    100
+   ],
+   "emeraldsnakes": [
+    45,
+    100
+   ]
+  },
+  "corona": {
+   "snakes": [
+    48,
+    100
+   ],
+   "tokens": [
+    44,
+    100
+   ],
+   "muster": [
+    54,
+    100
+   ],
+   "warband": [
+    52,
+    100
+   ],
+   "stompy": [
+    36,
+    100
+   ],
+   "rabble": [
+    67,
+    100
+   ],
+   "wurms": [
+    47,
+    100
+   ],
+   "emeraldsnakes": [
+    32,
+    100
+   ],
+   "minefield": [
+    41,
+    100
+   ],
+   "tollgate": [
+    92,
+    100
+   ],
+   "auras": [
+    38,
+    100
+   ],
+   "lifegain": [
+    59,
+    100
+   ]
+  },
+  "muster": {
+   "minefield": [
+    31,
+    100
+   ],
+   "warband": [
+    49,
+    100
+   ],
+   "corona": [
+    46,
+    100
+   ],
+   "rabble": [
+    35,
+    100
+   ],
+   "tokens": [
+    59,
+    100
+   ],
+   "auras": [
+    53,
+    100
+   ],
+   "wurms": [
+    64,
+    100
+   ],
+   "tollgate": [
+    37,
+    100
+   ],
+   "lifegain": [
+    46,
+    100
+   ],
+   "stompy": [
+    47,
+    100
+   ],
+   "snakes": [
+    50,
+    100
+   ],
+   "emeraldsnakes": [
+    38,
+    100
+   ]
+  },
+  "minefield": {
+   "muster": [
+    69,
+    100
+   ],
+   "warband": [
+    48,
+    100
+   ],
+   "stompy": [
+    48,
+    100
+   ],
+   "rabble": [
+    67,
+    100
+   ],
+   "wurms": [
+    27,
+    100
+   ],
+   "emeraldsnakes": [
+    32,
+    100
+   ],
+   "tollgate": [
+    93,
+    100
+   ],
+   "auras": [
+    49,
+    100
+   ],
+   "corona": [
+    59,
+    100
+   ],
+   "lifegain": [
+    42,
+    100
+   ],
+   "snakes": [
+    34,
+    100
+   ],
+   "tokens": [
+    43,
+    100
+   ]
+  },
+  "tokens": {
+   "corona": [
+    56,
+    100
+   ],
+   "snakes": [
+    50,
+    100
+   ],
+   "muster": [
+    41,
+    100
+   ],
+   "warband": [
+    63,
+    100
+   ],
+   "auras": [
+    76,
+    100
+   ],
+   "wurms": [
+    44,
+    100
+   ],
+   "rabble": [
+    59,
+    100
+   ],
+   "lifegain": [
+    45,
+    100
+   ],
+   "stompy": [
+    52,
+    100
+   ],
+   "emeraldsnakes": [
+    38,
+    100
+   ],
+   "tollgate": [
+    53,
+    100
+   ],
+   "minefield": [
+    57,
+    100
+   ]
+  },
+  "wurms": {
+   "stompy": [
+    40,
+    100
+   ],
+   "tollgate": [
+    72,
+    100
+   ],
+   "auras": [
+    67,
+    100
+   ],
+   "emeraldsnakes": [
+    27,
+    100
+   ],
+   "minefield": [
+    73,
+    100
+   ],
+   "snakes": [
+    43,
+    100
+   ],
+   "tokens": [
+    56,
+    100
+   ],
+   "corona": [
+    53,
+    100
+   ],
+   "muster": [
+    36,
+    100
+   ],
+   "warband": [
+    34,
+    100
+   ],
+   "rabble": [
+    64,
+    100
+   ],
+   "lifegain": [
+    51,
+    100
+   ]
+  },
+  "emeraldsnakes": {
+   "stompy": [
+    68,
+    100
+   ],
+   "rabble": [
+    45,
+    100
+   ],
+   "wurms": [
+    73,
+    100
+   ],
+   "minefield": [
+    68,
+    100
+   ],
+   "tollgate": [
+    61,
+    100
+   ],
+   "auras": [
+    61,
+    100
+   ],
+   "corona": [
+    68,
+    100
+   ],
+   "lifegain": [
+    73,
+    100
+   ],
+   "snakes": [
+    62,
+    100
+   ],
+   "tokens": [
+    62,
+    100
+   ],
+   "muster": [
+    62,
+    100
+   ],
+   "warband": [
+    55,
+    100
+   ]
+  },
+  "lifegain": {
+   "tollgate": [
+    55,
+    100
+   ],
+   "auras": [
+    48,
+    100
+   ],
+   "snakes": [
+    43,
+    100
+   ],
+   "tokens": [
+    55,
+    100
+   ],
+   "stompy": [
+    58,
+    100
+   ],
+   "muster": [
+    54,
+    100
+   ],
+   "warband": [
+    44,
+    100
+   ],
+   "emeraldsnakes": [
+    27,
+    100
+   ],
+   "minefield": [
+    58,
+    100
+   ],
+   "rabble": [
+    54,
+    100
+   ],
+   "wurms": [
+    49,
+    100
+   ],
+   "corona": [
+    41,
+    100
+   ]
+  }
+ },
+ "means": {
+  "rabble": 48,
+  "tollgate": 41,
+  "snakes": 52,
+  "muster": 46,
+  "warband": 51,
+  "tokens": 53,
+  "auras": 44,
+  "wurms": 51,
+  "lifegain": 49,
+  "stompy": 50,
+  "emeraldsnakes": 63,
+  "minefield": 51,
+  "corona": 51
+ },
+ "report": "# The Open's round-robin (S46) — 7800 games, master both, 20 life, no entrances; the ROW's win rate\n\n| | rabble | tollgate | snakes | muster | warband | tokens | auras | wurms | lifegain | stompy | emeraldsnakes | minefield | corona | **mean** |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| **rabble** | — | 27 | 53 | 63 | 67 | 40 | 63 | 36 | 46 | 58 | 55 | 33 | 33 | **48** |\n| **tollgate** | 73 | — | 51 | 63 | 48 | 47 | 28 | 28 | 45 | 49 | 39 | 7 | 8 | **41** |\n| **snakes** | 46 | 49 | — | 50 | 39 | 50 | 69 | 57 | 57 | 46 | 38 | 66 | 52 | **52** |\n| **muster** | 35 | 37 | 50 | — | 49 | 59 | 53 | 64 | 46 | 47 | 38 | 31 | 46 | **46** |\n| **warband** | 33 | 52 | 61 | 51 | — | 37 | 64 | 66 | 56 | 52 | 45 | 52 | 48 | **51** |\n| **tokens** | 59 | 53 | 50 | 41 | 63 | — | 76 | 44 | 45 | 52 | 38 | 57 | 56 | **53** |\n| **auras** | 37 | 72 | 31 | 47 | 36 | 24 | — | 33 | 52 | 42 | 39 | 51 | 62 | **44** |\n| **wurms** | 64 | 72 | 43 | 36 | 34 | 56 | 67 | — | 51 | 40 | 27 | 73 | 53 | **51** |\n| **lifegain** | 54 | 55 | 43 | 54 | 44 | 55 | 48 | 49 | — | 58 | 27 | 58 | 41 | **49** |\n| **stompy** | 42 | 51 | 54 | 53 | 48 | 48 | 58 | 60 | 42 | — | 32 | 52 | 64 | **50** |\n| **emeraldsnakes** | 45 | 61 | 62 | 62 | 55 | 62 | 61 | 73 | 73 | 68 | — | 68 | 68 | **63** |\n| **minefield** | 67 | 93 | 34 | 69 | 48 | 43 | 49 | 27 | 42 | 48 | 32 | — | 59 | **51** |\n| **corona** | 67 | 92 | 48 | 54 | 52 | 44 | 38 | 47 | 59 | 36 | 32 | 41 | — | **51** |\n\nSolvable (a list over 65% against the field): none. Under 35%: none.\nMuster vs Warband: the Muster 49% (100 games).\n\n## Staples (ADR-170)\n\nIn more than half of the 13 lists: Flametongue Kavu (8 lists, 25 copies); Lightning Bolt (7 lists, 26 copies). The most played: Flametongue Kavu 8 · Lightning Bolt 7 · Sacred Helix 6 · Lumen, the Hearth Fire 5 · Birds of Paradise 4 · Reaper's Forerunner 4 · The Emerald Keeper 4 · Hordeling Outburst 3.\n\n## Restricted cards — % of the list's games in which it was cast (or, a land, played)\n\n- **rabble**: mox_ruby 31% · black_lotus 34%\n- **tollgate**: hearthspire 44% · shevelport 44% · black_lotus 45% · mox_ruby 45% · mox_pearl 45% · mox_emerald 47%\n- **snakes**: black_lotus 27% · mox_pearl 26% · mox_ruby 26% · mox_emerald 28% · shevelport 26%\n- **muster**: hearthspire 27% · black_lotus 28% · mox_pearl 27% · mox_ruby 29%\n- **warband**: hearthspire 27% · black_lotus 27% · mox_ruby 29% · mox_pearl 29%\n- **tokens**: hearthspire 30% · black_lotus 29% · mox_ruby 32% · mox_pearl 29%\n- **auras**: shevelport 26% · black_lotus 24% · mox_emerald 27% · mox_pearl 25%\n- **wurms**: black_lotus 26% · mox_emerald 25%\n- **lifegain**: hearthspire 30% · black_lotus 28% · mox_ruby 31% · mox_pearl 30% · mox_emerald 30%\n- **stompy**: black_lotus 28% · mox_emerald 28% · mox_ruby 26%\n- **emeraldsnakes**: black_lotus 30% · mox_emerald 31% · mox_pearl 31% · mox_ruby 29% · shevelport 29%\n- **minefield**: earthrise 33% · black_lotus 39% · mox_emerald 38% · mox_pearl 38% · mox_ruby 38% · balance 33% · wheel_of_fortune 20% · library_of_alexandria 39% · burnfallow 38% · hearthspire 40% · shevelport 36%\n- **corona**: mox_pearl 32% · mox_ruby 33% · black_lotus 32% · mox_emerald 32% · library_of_alexandria 34% · hearthspire 35% · shevelport 36% · burnfallow 32%\n\n## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)\n\n- **rabble**: \n- **tollgate**: \n- **snakes**: \n- **muster**: glorious_anthem 70% · vitalist 0% · emeria_angel 55%\n- **warband**: siege_gang_commander 40% · goblin_chieftain 68% · goblin_grenade 53%\n- **tokens**: \n- **auras**: \n- **wurms**: \n- **lifegain**: \n- **stompy**: \n- **emeraldsnakes**: \n- **minefield**: \n- **corona**: \n\n## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play\n\nAssembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00."
+}

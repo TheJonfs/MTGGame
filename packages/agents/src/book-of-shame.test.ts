@@ -2903,6 +2903,22 @@ describe("S72 Part 3 (the mulligan read, moxkeep)", () => {
   });
 });
 
+describe("book of shame 191 (fivesource — Chris's Corona finals, game two: Emerald Snakes kept a five with no land and never played a card)", () => {
+  it("book of shame 191: a hand kept only for being five or fewer goes back when it holds no land and no Mox; the Lotus alone is not a lasting source; a land or a Mox keeps", async () => {
+    const a = agent(), old = new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off: ["fivesource"] });
+    const req = { player: 0, purpose: "mulligan", actions: [{ type: "keepHand" }, { type: "mulligan" }] } as unknown as ActionRequest;
+    const hand = (ids: string[], mulls: number) => { const v = mkView({ hand: ids.map((cardId, i) => ({ objectId: `h${i}`, cardId })) }); (v as { mulliganCount: number }).mulliganCount = mulls; return v; };
+    const his = ["rage_cobra", "birds_of_paradise", "flametongue_kavu", "birds_of_paradise", "gaean_wurm", "reapers_forerunner", "artisan_of_kozilek"]; // the seven it kept as five
+    expect(await a.chooseAction(hand(his, 2), req)).toEqual({ type: "mulligan" });
+    expect(await old.chooseAction(hand(his, 2), req)).toEqual({ type: "keepHand" });
+    expect(await a.chooseAction(hand(his, 3), req)).toEqual({ type: "mulligan" }); // and again at four
+    expect(await a.chooseAction(hand(["black_lotus", ...his.slice(1)], 2), req)).toEqual({ type: "mulligan" }); // the Lotus is spent, not a source
+    expect(await a.chooseAction(hand(["taiga", ...his.slice(1)], 2), req)).toEqual({ type: "keepHand" });
+    expect(await a.chooseAction(hand(["mox_emerald", ...his.slice(1)], 2), req)).toEqual({ type: "keepHand" });
+    expect(await a.chooseAction(hand(["mox_ruby", "mox_emerald", ...his.slice(2)], 0), req)).toEqual({ type: "mulligan" }); // seven and six are read as before
+  });
+});
+
 describe("book of shame 170 (post-S72 — Chris's Nothing Dear finals: Reaper's Forerunner flashed in with his Clio on the stack, so two tokens)", () => {
   it("a flash fighter waits for the creature spell it would kill to land; it answers anything else as before; under Clio's counters a deathtouch 1/1 has no power to fight with", () => {
     const fair = agent("midrange"), old = new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off: ["fightwait"] });

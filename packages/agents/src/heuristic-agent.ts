@@ -214,7 +214,12 @@ export class HeuristicAgent implements Agent {
     // back, across 19 runs, and won 35 of those games. Off: "moxkeep". A land is still required; the high bound stays lands only.
     const arts = this.profile.off?.includes("moxkeep") ? 0 : view.hand.filter((c) => { const d = this.def(c.cardId); return !!d && d.types.includes("Artifact") && !d.types.includes("Creature") && (d.abilities ?? []).some((a) => a.kind === "activated" && a.effects.some((e) => e.type === "addMana")); }).length;
     const sources = lands + arts, enough = sources >= 2 && (lands >= 1 || arts === 0);
-    const keepIt = effective <= 5 ? true : effective === 7 ? enough && lands <= 5 : enough;
+    // Book 191 (`fivesource`; Chris, post-S74 — his Corona finals: Emerald Snakes kept a five with no land and never
+    // played a card): the hand the rule would keep because it is small still goes back when it holds no PERMANENT mana
+    // source — a land, or a mana artifact that is not sacrificed for its mana (a Mox; not the Lotus). Off: "fivesource".
+    const lasting = view.hand.filter((c) => { const d = this.def(c.cardId); return !!d && d.types.includes("Artifact") && !d.types.includes("Creature") && (d.abilities ?? []).some((a) => a.kind === "activated" && !a.cost?.sacrifice && a.effects.some((e) => e.type === "addMana")); }).length;
+    const sourceless = !this.profile.off?.includes("fivesource") && lands + lasting === 0;
+    const keepIt = effective <= 5 ? !sourceless : effective === 7 ? enough && lands <= 5 : enough;
     return keepIt ? keep : mull;
   }
 

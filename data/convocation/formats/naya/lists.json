@@ -1353,6 +1353,138 @@
      "count": 2
     }
    ]
+  },
+  {
+   "key": "corona",
+   "name": "Corona Midrange",
+   "title": "Corona Midrange (R W g)",
+   "archetype": "midrange",
+   "source": "Post-S74 (Chris's, 2026-12-09): 15–1 in the Swiss and the Umbel in a Naya Grand Convocation (event 715010; 18–1 in matches, 11–8 in game ones and 25–3 after sideboarding; lost to Emerald Snakes). Corontzasol and Lumen over Storm Shamans, Banishing Clerics and Burnfallow Exuberants; Sacred Helix as removal and finisher, Highland Ritual to pay for it; Powerstone Minefield, Pyroclasm, Swords to Plowshares and Foxglove Dose; four Valakuts in two colours. A High Ground legend in a list of record (as Gr Drakonyx and Grixis Abyss). Registered verbatim at first (the pilot's 52.2 in matches); then, on his word after the study (2026-12-10), the three Walls of Reverence and the three Powerstone Minefields change places between the sixty and the fifteen: game one +6.8 ± 1.0 over 4,800 paired on two seeds, matches 54.1 → 61.9 over 1,440 an arm; it costs only against the Rabble (−9.2 in game one). No guide — the general rules sideboard it.",
+   "poolAt": 326,
+   "decklist": [
+    {
+     "cardId": "corontzasol",
+     "count": 2
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 3
+    },
+    {
+     "cardId": "wall_of_reverence",
+     "count": 3
+    },
+    {
+     "cardId": "lumen_the_hearth_fire",
+     "count": 3
+    },
+    {
+     "cardId": "storm_shaman",
+     "count": 4
+    },
+    {
+     "cardId": "banishing_cleric",
+     "count": 3
+    },
+    {
+     "cardId": "highland_ritual",
+     "count": 4
+    },
+    {
+     "cardId": "foxglove_dose",
+     "count": 2
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 3
+    },
+    {
+     "cardId": "burnfallow_exuberant",
+     "count": 4
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 2
+    },
+    {
+     "cardId": "mox_pearl",
+     "count": 1
+    },
+    {
+     "cardId": "mox_ruby",
+     "count": 1
+    },
+    {
+     "cardId": "black_lotus",
+     "count": 1
+    },
+    {
+     "cardId": "mox_emerald",
+     "count": 1
+    },
+    {
+     "cardId": "library_of_alexandria",
+     "count": 1
+    },
+    {
+     "cardId": "hearthspire",
+     "count": 1
+    },
+    {
+     "cardId": "plateau",
+     "count": 4
+    },
+    {
+     "cardId": "sacred_foundry",
+     "count": 4
+    },
+    {
+     "cardId": "valakut_the_molten_pinnacle",
+     "count": 4
+    },
+    {
+     "cardId": "shevelport",
+     "count": 1
+    },
+    {
+     "cardId": "burnfallow",
+     "count": 1
+    },
+    {
+     "cardId": "taiga",
+     "count": 2
+    },
+    {
+     "cardId": "plains",
+     "count": 1
+    },
+    {
+     "cardId": "mountain",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "pyroclasm",
+     "count": 1
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 3
+    },
+    {
+     "cardId": "powerstone_minefield",
+     "count": 3
+    },
+    {
+     "cardId": "terrain_collapse",
+     "count": 4
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 4
+    }
+   ]
   }
  ]
 }
