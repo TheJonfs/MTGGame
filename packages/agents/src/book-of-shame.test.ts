@@ -2919,6 +2919,41 @@ describe("book of shame 191 (fivesource — Chris's Corona finals, game two: Eme
   });
 });
 
+describe("book of shame 193 (legendkeep — Chris's Hydro Rock run, round 14 game two: the Reeve list returned a second Hydroilaur each turn and kept the older one, so the fight had no source)", () => {
+  it("book of shame 193: under the legend rule the copy that just entered is kept when its enter trigger has it fight; a legend without one keeps the first", () => {
+    const a = agent("control"), old = new HeuristicAgent(1, pool, { ...difficultyProfile("master", "control", []), off: ["legendkeep"] });
+    const two = (cardId: string) => ({ v: mkView({ battlefield: [{ id: "o_old", cardId, controller: 0 as const }, { id: "o_new", cardId, controller: 0 as const }, { id: "o1", cardId: "pelakka_wurm", controller: 1 as const }] }), req: { purpose: "legendRule" as const, player: 0 as const, actions: [{ type: "keepLegend" as const, objectId: "o_old" }, { type: "keepLegend" as const, objectId: "o_new" }] } });
+    const h = two("hydroilaur");
+    expect(a.legendKeepChoice(h.v, h.req as never)).toEqual({ type: "keepLegend", objectId: "o_new" });
+    expect(old.legendKeepChoice(h.v, h.req as never)).toEqual({ type: "keepLegend", objectId: "o_old" }); // the old pilot: the newcomer dies with its trigger pending
+    const r = two("the_reeve");
+    expect(a.legendKeepChoice(r.v, r.req as never)).toEqual({ type: "keepLegend", objectId: "o_old" }); // no enter trigger: as before
+  });
+});
+
+describe("book of shame 192 (selftap — Chris's Hydro Rock run, round 8: the Reeve list tapped Nightbower for mana toward Nightbower's own ability, four turns running)", () => {
+  it("book of shame 192: a hand-paid activation never taps the permanent whose own tap is part of the cost; with too few other sources the engine pays", () => {
+    const a = agent("control"), old = new HeuristicAgent(1, pool, { ...difficultyProfile("master", "control", []), off: ["selftap"] });
+    const land = (id: string, cardId: string) => ({ id, cardId, controller: 0 as const });
+    const board = (trops: number) => [land("sw", "swamp"), land("by", "bayou"), land("nb", "nightbower"), land("wg", "watery_grave"), ...Array.from({ length: trops }, (_, i) => land(`t${i}`, "tropical_island")), { id: "o1", cardId: "the_meathook_massacre", controller: 1 as const }];
+    const act = { type: "activateAbility" as const, objectId: "nb", abilityIndex: 2, targets: [{ kind: "object" as const, id: "o1" }], x: 2 };
+    const two = (id: string, x: string, y: string) => [{ type: "tapForMana" as const, objectId: id, color: x }, { type: "tapForMana" as const, objectId: id, color: y }];
+    const request = (trops: number) => ({ purpose: "priority" as const, player: 0 as const, actions: [{ type: "pass" as const }, act, { type: "tapForMana" as const, objectId: "sw" }, ...two("by", "B", "G"), ...two("nb", "B", "G"), ...two("wg", "U", "B"), ...Array.from({ length: trops }, (_, i) => two(`t${i}`, "G", "U")).flat()] });
+    const paid = (who: HeuristicAgent, trops: number) => {
+      const v = mkView({ hand: [{ objectId: "h_c", cardId: "counterspell" }], battlefield: board(trops) });
+      const first = who.reservePayment(v, request(trops) as never, act) as { objectId: string } | null;
+      const rest = (who as unknown as { pendingPay: { taps: { id: string }[] } | null }).pendingPay?.taps.map((t) => t.id) ?? [];
+      (who as unknown as { pendingPay: null }).pendingPay = null;
+      return first ? [first.objectId, ...rest] : null;
+    };
+    const mine = paid(a, 3)!; // his turn 19: seven lands, {2}{B}{G} for the Massacre, {U}{U} held
+    expect(mine).toHaveLength(4);
+    expect(mine).not.toContain("nb");
+    expect(paid(old, 3)).toContain("nb"); // the old pilot: Nightbower pays for Nightbower, and the activation is gone
+    expect(paid(a, 2)).toBeNull(); // six lands: nothing keeps the counter, so the engine pays
+  });
+});
+
 describe("book of shame 170 (post-S72 — Chris's Nothing Dear finals: Reaper's Forerunner flashed in with his Clio on the stack, so two tokens)", () => {
   it("a flash fighter waits for the creature spell it would kill to land; it answers anything else as before; under Clio's counters a deathtouch 1/1 has no power to fight with", () => {
     const fair = agent("midrange"), old = new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off: ["fightwait"] });

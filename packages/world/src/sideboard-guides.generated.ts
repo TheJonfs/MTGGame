@@ -1757,6 +1757,76 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
   "only": true
  },
  {
+  "key": "sultai:hydrorock",
+  "fifteen": [
+   {
+    "cardId": "dungrove_elder",
+    "count": 4
+   },
+   {
+    "cardId": "putrefy",
+    "count": 2
+   },
+   {
+    "cardId": "the_meathook_massacre",
+    "count": 2
+   },
+   {
+    "cardId": "the_reeve",
+    "count": 1
+   },
+   {
+    "cardId": "drana_kalastria_bloodchief",
+    "count": 1
+   },
+   {
+    "cardId": "tendrils_of_corruption",
+    "count": 1
+   },
+   {
+    "cardId": "poison_tip_archer",
+    "count": 1
+   },
+   {
+    "cardId": "nekrataal",
+    "count": 1
+   },
+   {
+    "cardId": "seraphina_the_initiative",
+    "count": 1
+   },
+   {
+    "cardId": "vampire_nighthawk",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "putrefy",
+    "n": 2,
+    "out": [
+     "seedborn_muse",
+     "mystic_snake"
+    ],
+    "when": [
+     "creatureDeck",
+     "relics"
+    ]
+   },
+   {
+    "in": "tendrils_of_corruption",
+    "n": 1,
+    "out": [
+     "unearth"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
   "key": "abzan:bwmassacrats",
   "fifteen": [
    {
@@ -3125,6 +3195,7 @@ export const LIST_GUIDES: Record<string, string> = {
  "jeskai:skies": "jeskai:skies",
  "jeskai:minefield": "jeskai:minefield",
  "sultai:massocrafts": "sultai:massocrafts",
+ "sultai:hydrorock": "sultai:hydrorock",
  "abzan:levy": "levy",
  "abzan:chancel": "esper:wbcontrol",
  "abzan:bw": "peasant:bw",

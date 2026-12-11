@@ -109,6 +109,8 @@ export class HeuristicAgent implements Agent {
         return this.blockChoice(view, request);
       case "chooseSacrifice":
         return this.sacrificeChoice(view, request);
+      case "legendRule":
+        return this.legendKeepChoice(view, request);
       case "chooseTarget":
         return this.targetChoice(view, request);
       case "optionalTrigger":
@@ -1699,6 +1701,19 @@ export class HeuristicAgent implements Agent {
     return pick;
   }
 
+  /** Book 193 (`legendkeep` — Chris's Hydro Rock run, round 14 game two: the Reeve list returned his second Hydroilaur
+   * beside the first five turns running, kept the OLDER copy, and the newcomer's fight had no source — 701.14b, R-106 —
+   * so his Pelakka Wurm never died and the list took turn after turn without winning): when the legend's enter trigger
+   * has the source itself fight, the copy that just entered is the one kept; its trigger is the reason it was returned.
+   * Anything else keeps the first, as before. Exposed for the book. */
+  legendKeepChoice(view: GameView, request: ActionRequest): Action {
+    const keeps = request.actions.filter((a): a is Extract<Action, { type: "keepLegend" }> => a.type === "keepLegend");
+    if (keeps.length < 2 || this.profile.off?.includes("legendkeep")) return request.actions[0]!;
+    const d = this.def(view.battlefield.find((o) => o.id === keeps[0]!.objectId)?.cardId ?? "");
+    const selfFight = (d?.abilities ?? []).some((a) => a.kind === "triggered" && a.event === "ENTERS_BATTLEFIELD" && [...a.effects, ...(a.modes ?? []).flatMap((m) => m.effects)].some((e) => e.type === "fight" && (e as { self?: boolean }).self === true));
+    return selfFight ? keeps[keeps.length - 1]! : request.actions[0]!;
+  }
+
   private pendingPay: { taps: Tap[]; then: string } | null = null;
   private tapAction(request: ActionRequest, t: Tap): Action | undefined {
     const offers = request.actions.filter((a) => a.type === "tapForMana" && a.objectId === t.id) as { type: "tapForMana"; objectId: string; color?: string }[];
@@ -1775,7 +1790,12 @@ export class HeuristicAgent implements Agent {
     const counter = this.profile.holdTricks === false || this.profile.off?.includes("counter") ? null : this.heldCounter(view, pick.type === "castSpell" ? pick.objectId : undefined);
     const hold = counter ?? this.burstHold(view, pick) ?? this.sacSearchHold(view, pick);
     if (!hold) return null;
-    const taps = reserveTaps(this.manaSources(view), paying.cost, paying.x, hold);
+    // Book 192 (`selftap` — Chris's Hydro Rock run, round 8: the Reeve list tapped Nightbower for {B} toward Nightbower's
+    // own {X}{B}{G},{T} with a Counterspell held, four turns running, and the mana emptied unspent): a permanent whose
+    // ability taps it as part of the cost is not one of the sources that pay that ability.
+    const picked = pick.type === "activateAbility" ? viewAbilityAt(view, this.defs, pick.objectId, pick.abilityIndex) : undefined;
+    const own = pick.type === "activateAbility" && !this.profile.off?.includes("selftap") && picked?.kind === "activated" && picked.cost.tap ? pick.objectId : null;
+    const taps = reserveTaps(this.manaSources(view).filter((s) => s.id !== own), paying.cost, paying.x, hold);
     if (!taps || taps.length === 0) return null;
     const first = this.tapAction(request, taps[0]!);
     if (!first) return null;

@@ -30,10 +30,35 @@
      "shrinks"
     ]
    }
+  ],
+  "hydrorock": [
+   {
+    "in": "putrefy",
+    "n": 2,
+    "out": [
+     "seedborn_muse",
+     "mystic_snake"
+    ],
+    "when": [
+     "creatureDeck",
+     "relics"
+    ]
+   },
+   {
+    "in": "tendrils_of_corruption",
+    "n": 1,
+    "out": [
+     "unearth"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   }
   ]
  },
  "guidesOnly": [
-  "massocrafts"
+  "massocrafts",
+  "hydrorock"
  ],
  "outRules": {},
  "lists": [
@@ -1151,6 +1176,178 @@
     },
     {
      "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "hydrorock",
+   "name": "Hydro Rock",
+   "title": "Hydro Rock (B G u)",
+   "archetype": "midrange",
+   "source": "Post-S74 (Chris's, 2026-12-10): 16–0 in the Swiss and 3–0 in the Umbel in a Sultai Grand Convocation (event 652667; 38–3 in games; the losses to Sultai Reeve twice, one conceded, and to Massocrafts). Order Druid into Hydroilaur, Rampaging Baloths, The Reeve or Seraphina from turn two or three; Hydroilaur returning Time Walk each attack for the turns that remain; Nighthawks, the Jet Witch and the Forerunner beneath. Registered as he revised it after the run, not as he played it: the eight Wurms (four Gaean Wurm, two Baru, Pelakka and Penumbra, sided out in most sideboarded games) leave for Demonic Tutor, four Unearth, Seedborn Muse, a second Baloths and a Mystic Snake as a Druid target. The fifteen as he played it. Guide (Chris's ruling, 2026-12-11: the Druids are the deck and come out against nothing; the general rules took three or four out in every matchup): two Putrefy for Seedborn Muse and Mystic Snake, Tendrils for an Unearth, and nothing else — +1.7 in matches over 1,320 an arm on two seeds, under ADR-168's bar, kept on his word.",
+   "poolAt": 326,
+   "decklist": [
+    {
+     "cardId": "order_druid",
+     "count": 4
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 3
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 3
+    },
+    {
+     "cardId": "hydroilaur",
+     "count": 2
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 2
+    },
+    {
+     "cardId": "the_reeve",
+     "count": 1
+    },
+    {
+     "cardId": "rampaging_baloths",
+     "count": 2
+    },
+    {
+     "cardId": "seedborn_muse",
+     "count": 1
+    },
+    {
+     "cardId": "mystic_snake",
+     "count": 1
+    },
+    {
+     "cardId": "unearth",
+     "count": 4
+    },
+    {
+     "cardId": "demonic_tutor",
+     "count": 1
+    },
+    {
+     "cardId": "time_walk",
+     "count": 1
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "putrefy",
+     "count": 1
+    },
+    {
+     "cardId": "earthrise",
+     "count": 1
+    },
+    {
+     "cardId": "black_lotus",
+     "count": 1
+    },
+    {
+     "cardId": "mox_emerald",
+     "count": 1
+    },
+    {
+     "cardId": "mox_jet",
+     "count": 1
+    },
+    {
+     "cardId": "mox_sapphire",
+     "count": 1
+    },
+    {
+     "cardId": "bayou",
+     "count": 4
+    },
+    {
+     "cardId": "overgrown_tomb",
+     "count": 4
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 4
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "breeding_pool",
+     "count": 2
+    },
+    {
+     "cardId": "forest",
+     "count": 2
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "library_of_alexandria",
+     "count": 1
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "dungrove_elder",
+     "count": 4
+    },
+    {
+     "cardId": "putrefy",
+     "count": 2
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "the_reeve",
+     "count": 1
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    },
+    {
+     "cardId": "tendrils_of_corruption",
+     "count": 1
+    },
+    {
+     "cardId": "poison_tip_archer",
+     "count": 1
+    },
+    {
+     "cardId": "nekrataal",
+     "count": 1
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 1
+    },
+    {
+     "cardId": "vampire_nighthawk",
      "count": 1
     }
    ]
