@@ -48,7 +48,7 @@ describe("Post-S70 fuzz — the five tier-2 creatures (fuzz-before-fixtures)", (
       for (let i = 0; i < lists.length; i++) {
         const me = withFour(...lists[i]!, card, cards, extra), [of, ok] = lists[(i + 1) % lists.length]!, o = FORMAT_FIELD[of]![ok]!;
         expect(me.decklist.reduce((n, e) => n + e.count, 0), me.name).toBe(l60(lists[i]!));
-        for (let seed = 1; seed <= games; seed++) for (const seat of [0, 1] as const) {
+        for (let seed = 1; seed <= games; seed++) for (const seat of [0, 1] as const) { await new Promise((r) => setImmediate(r)); // yield: vitest's worker RPC times out after 60 s of unbroken work
           const a = { name: me.name, decklist: me.decklist, agent: "random" as const }, b = { name: o.name, decklist: o.decklist, agent: "random" as const };
           const c = new Counter(new RandomAgent(seed * 2 + 1 + seat), card);
           const agents: [Agent, Agent] = seat === 0 ? [c, new RandomAgent(seed * 2 + 2)] : [new RandomAgent(seed * 2 + 2), c];

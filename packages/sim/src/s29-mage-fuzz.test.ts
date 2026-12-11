@@ -28,7 +28,7 @@ describe("S29 mage fuzz — the fifteen decks under random play (fuzz-before-fix
       const beast = Object.values(EXPANSION_DECKS)[keys.indexOf(k) % 16]!;
       for (const [refName, ref] of [[other.name, other.decklist], [beast.name, beast.decklist]] as const) {
         for (let seed = 1; seed <= games; seed++) {
-          for (const seat of [0, 1] as const) {
+          for (const seat of [0, 1] as const) { await new Promise((r) => setImmediate(r)); // yield: vitest's worker RPC times out after 60 s of unbroken work
             const players: MatchSpec["players"] = seat === 0
               ? [{ name: mage.name, decklist: mage.decklist, agent: "random" }, { name: refName, decklist: ref, agent: "random" }]
               : [{ name: refName, decklist: ref, agent: "random" }, { name: mage.name, decklist: mage.decklist, agent: "random" }];

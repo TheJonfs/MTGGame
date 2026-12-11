@@ -42,7 +42,7 @@ describe("Post-S70 fuzz — Balance and Wheel of Fortune (fuzz-before-fixtures)"
       let casts = 0;
       for (let i = 0; i < seats.length; i++) {
         const me = withFour(...seats[i]!, card, cards), [of, ok] = seats[(i + 1) % seats.length]!, o = FORMAT_FIELD[of]![ok]!;
-        for (let seed = 1; seed <= games; seed++) for (const seat of [0, 1] as const) {
+        for (let seed = 1; seed <= games; seed++) for (const seat of [0, 1] as const) { await new Promise((r) => setImmediate(r)); // yield: vitest's worker RPC times out after 60 s of unbroken work
           const a = { name: me.name, decklist: me.decklist, agent: "random" as const }, b = { name: o.name, decklist: o.decklist, agent: "random" as const };
           const counter = new CastCounter(new RandomAgent(seed * 2 + 1 + seat), card);
           const agents: [Agent, Agent] = seat === 0 ? [counter, new RandomAgent(seed * 2 + 2)] : [new RandomAgent(seed * 2 + 2), counter];

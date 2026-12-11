@@ -8,6 +8,11 @@
  * errored left the round's promise rejected with nothing catching it. Now the pool BREAKS instead: when workers fail
  * before ever being ready (as many times as there are slots), or none is ready within READY_MS, every waiting job is
  * rejected and later ones are refused — the controller then plays the field on the main thread (the same series).
+ *
+ * Post-S74 (Chris: every round's field played on the main thread): the workers START ONE AT A TIME, the next when the
+ * last says ready. Under the dev server a worker asks for every module of its own (each card a file); eight asking at
+ * once failed every one of them (four failed two, three none — measured in the page), and eight start failures broke
+ * the pool. A worker is ready in about a tenth of a second, and the first takes series while the rest start.
  */
 import type { ConvocationEvent, EntranceKnobs, SeriesState } from "@shandalar/world";
 import type { FieldJob, FieldOut } from "./convocation-worker.js";
@@ -22,12 +27,13 @@ export class FieldPool {
   private nextId = 1;
   private startFailures = 0;
   private everReady = false;
+  private disposed = false;
   private readyTimer: ReturnType<typeof setTimeout> | null = null;
   /** Set when the workers cannot be relied on; every job is then refused (the caller plays on the main thread). */
   broken: string | null = null;
 
   constructor(private readonly size: number, private readonly make: () => Worker, readyMs = READY_MS) {
-    for (let i = 0; i < size; i++) this.slots.push(this.spawn());
+    this.slots.push(this.spawn());
     this.readyTimer = setTimeout(() => { if (!this.everReady) this.breakAll(`no field worker started within ${Math.round(readyMs / 1000)} s`); }, readyMs);
   }
 
@@ -35,7 +41,7 @@ export class FieldPool {
     const slot: Slot = { worker: this.make(), ready: false, job: null };
     slot.worker.onmessage = (ev: MessageEvent<FieldOut>) => {
       const m = ev.data;
-      if (m.type === "ready") { slot.ready = true; this.everReady = true; if (this.readyTimer) { clearTimeout(this.readyTimer); this.readyTimer = null; } return this.dispatch(); }
+      if (m.type === "ready") { slot.ready = true; this.everReady = true; if (this.readyTimer) { clearTimeout(this.readyTimer); this.readyTimer = null; } this.grow(); return this.dispatch(); }
       const job = slot.job; slot.job = null;
       if (job && m.id === job.id) { if (m.type === "done") job.resolve(m.series as never); else if (m.type === "drafted") job.resolve(m.picks as never); else job.reject(new Error(m.message)); }
       this.dispatch();
@@ -43,6 +49,8 @@ export class FieldPool {
     slot.worker.onerror = () => this.replace(slot);
     return slot;
   }
+  /** The next worker, once every one so far is ready (one start at a time). */
+  private grow(): void { if (!this.broken && !this.disposed && this.slots.length < this.size && this.slots.every((s) => s.ready)) this.slots.push(this.spawn()); }
   private replace(slot: Slot): void {
     if (this.broken) return;
     if (!slot.ready && (this.startFailures += 1) >= this.size) return this.breakAll("the field workers could not start (a page from before a deploy? reload)");
@@ -84,7 +92,7 @@ export class FieldPool {
     if (this.broken) return Promise.reject(new Error(this.broken));
     return new Promise((resolve, reject) => { this.queue.push({ kind: "draft", id: this.nextId++, ...job, resolve: resolve as (s: never) => void, reject }); this.dispatch(); });
   }
-  dispose(): void { if (this.readyTimer) clearTimeout(this.readyTimer); for (const s of this.slots) { try { s.worker.terminate(); } catch { /* gone */ } } this.slots = []; this.queue = []; }
+  dispose(): void { this.disposed = true; if (this.readyTimer) clearTimeout(this.readyTimer); for (const s of this.slots) { try { s.worker.terminate(); } catch { /* gone */ } } this.slots = []; this.queue = []; }
 }
 
 /** The page's pool: one worker a core, leaving one for the page; none outside a browser (the tests play on the main thread). */

@@ -549,6 +549,9 @@ export async function playFieldRound(event: ConvocationEvent, deps: SeriesDeps, 
   for (const p of event.pairings) {
     if (p.b === null || p.a === 0 || p.b === 0 || resultOf(e, e.round, p.a)) continue;
     e = recordSeries(e, p.a, p.b, await playSeriesHeadless(e, p.a, p.b, deps, agents));
+    // post-S74: one turn of the event loop a series — a round on the main thread lets the page paint, and a test that
+    // plays whole events no longer holds vitest's worker past its 60 s RPC timeout ("Timeout calling onTaskUpdate")
+    await new Promise<void>((r) => setTimeout(r, 0));
   }
   return e;
 }

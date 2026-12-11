@@ -29,7 +29,7 @@ describe("S55 fuzz — the Usher lists and the loop draw (fuzz-before-fixtures)"
     const cards = loadCardPool(CARDS_DIR).cards, lists = S55_LISTS();
     expect(lists.length).toBeGreaterThanOrEqual(3);
     let n = 0, draws = 0;
-    for (const a of lists) for (const b of lists) for (let seed = 1; seed <= games; seed++) for (const seat of [0, 1] as const) {
+    for (const a of lists) for (const b of lists) for (let seed = 1; seed <= games; seed++) for (const seat of [0, 1] as const) { await new Promise((r) => setImmediate(r)); // yield: vitest's worker RPC times out after 60 s of unbroken work
       const players: MatchSpec["players"] = seat === 0 ? [{ name: a.name, decklist: a.decklist, agent: "x" }, { name: b.name, decklist: b.decklist, agent: "x" }] : [{ name: b.name, decklist: b.decklist, agent: "x" }, { name: a.name, decklist: a.decklist, agent: "x" }];
       const s = seed * 37 + seat + 5500 + n;
       const r = await runMatch({ seed: s, players, rules: RULES, modifiers: [] }, cards, [new RandomAgent(s * 2 + 1), new RandomAgent(s * 2 + 2)]);

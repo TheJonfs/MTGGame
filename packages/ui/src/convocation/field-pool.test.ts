@@ -53,6 +53,23 @@ describe("the field's workers fail safe (post-S53)", () => {
     pool.dispose();
   });
 
+  it("post-S74 — the workers start one at a time (eight asking the dev server at once failed every one): never two starting together, and all of them in the end", async () => {
+    const made: FakeWorker[] = []; let starting = 0, most = 0;
+    const pool = new FieldPool(4, () => {
+      const w = new FakeWorker("silent"); made.push(w); starting += 1; most = Math.max(most, starting);
+      setTimeout(() => { starting -= 1; w.onmessage?.({ data: { type: "ready" } }); }, 5);
+      return asWorker(w);
+    });
+    expect(made).toHaveLength(1);
+    await new Promise((r) => setTimeout(r, 80));
+    expect(made).toHaveLength(4);
+    expect(most).toBe(1);
+    expect(pool.broken).toBeNull();
+    pool.dispose();
+    await new Promise((r) => setTimeout(r, 20));
+    expect(made).toHaveLength(4); // nothing starts after the pool is given up
+  });
+
   it("the controller plays a round whose workers are broken on the main thread, with the same results as without workers", async () => {
     const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../../../..");
     const pool = loadCardPool(join(ROOT, "data/cards")).cards, catalog = loadCatalog(join(ROOT, "data/world"));

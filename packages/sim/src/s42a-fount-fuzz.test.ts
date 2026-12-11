@@ -34,7 +34,7 @@ describe("S42a fuzz — the Cinquefont's tide and Time Walk's extra turns (fuzz-
     expect(FOUNT_DECK.decklist.reduce((n, e) => n + e.count, 0)).toBe(60);
     expect(FOUNT_DECK.decklist.find((e) => e.cardId === "the_cinquefont")?.count).toBe(3);
     expect(FOUNT_DECK.decklist.some((e) => e.cardId === "the_manafleur")).toBe(false);
-    for (const [name, deck] of REFS) for (let seed = 1; seed <= games; seed++) for (const seat of [0, 1] as const) {
+    for (const [name, deck] of REFS) for (let seed = 1; seed <= games; seed++) for (const seat of [0, 1] as const) { await new Promise((r) => setImmediate(r)); // yield: vitest's worker RPC times out after 60 s of unbroken work
       const fount = { name: "The Cinquefont", decklist: FOUNT_DECK.decklist, agent: "random" as const };
       const ref = { name, decklist: deck, agent: "random" as const };
       const r = await runMatch({ seed: seed * 53 + seat + 4200, players: seat === 0 ? [fount, ref] : [ref, fount], rules: RULES, modifiers: fountMods(seat) }, cards, [new RandomAgent(seed * 2 + 1), new RandomAgent(seed * 2 + 2)]);

@@ -160,6 +160,7 @@ export async function fuzz(
   const pool = loadCardPool(cardsDir);
   const pairings: PairingReport[] = [];
   for (const [a, b] of PAIRINGS) {
+    await new Promise<void>((r) => setTimeout(r, 0)); // a turn of the event loop a pairing (vitest's 60 s worker RPC timeout)
     pairings.push(
       await fuzzPairing(pool.cards, a, b, gamesPerPairing, startSeed, (i) => onProgress?.(`${a}-${b}`, i), saveDir, agentPair),
     );

@@ -57,7 +57,7 @@ describe("S70 fuzz — the still-pair High Grounds (fuzz-before-fixtures)", () =
       let fired = 0;
       for (let i = 0; i < seats.length; i++) {
         const me = deckOf(...seats[i]!), other = deckOf(...seats[(i + 1) % seats.length]!);
-        for (let seed = 1; seed <= games; seed++) for (const seat of [0, 1] as const) {
+        for (let seed = 1; seed <= games; seed++) for (const seat of [0, 1] as const) { await new Promise((r) => setImmediate(r)); // yield: vitest's worker RPC times out after 60 s of unbroken work
           const a = { name: me.name, decklist: me.decklist, agent: "random" as const }, b = { name: other.name, decklist: other.decklist, agent: "random" as const };
           const players: MatchSpec["players"] = seat === 0 ? [a, b] : [b, a];
           const agent = new CountingAgent(new RandomAgent(seed * 2 + 1 + seat), ground);

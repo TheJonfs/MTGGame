@@ -27,7 +27,7 @@ describe("Post-S70 — Earthrise (the green restricted card)", () => {
       const out = l.decklist.find((e) => e.cardId === "harmonize")!;
       const me = [...l.decklist.filter((e) => e !== out), { cardId: "harmonize", count: out.count - 3 }, { cardId: study.id, count: 4 }].filter((e) => e.count > 0);
       const o = lists[1 - i]!;
-      for (let seed = 1; seed <= games; seed++) for (const seat of [0, 1] as const) {
+      for (let seed = 1; seed <= games; seed++) for (const seat of [0, 1] as const) { await new Promise((r) => setImmediate(r)); // yield: vitest's worker RPC times out after 60 s of unbroken work
         const inner = new RandomAgent(seed * 2 + 1 + seat);
         const counter: Agent = { async chooseAction(v: GameView, r) { const a = await inner.chooseAction(v, r); if (a.type === "castSpell" && v.hand.find((h) => h.objectId === a.objectId)?.cardId === study.id) casts++; return a; } };
         const a = { name: l.name, decklist: me, agent: "random" as const }, b = { name: o.name, decklist: o.decklist, agent: "random" as const };

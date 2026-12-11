@@ -52,7 +52,7 @@ describe("S40 fuzz — the flood's cards: ten legends, ten golds, five High Grou
       const starter = starters[keys.indexOf(k) % starters.length]!;
       for (const [refName, ref, refKey] of [[other.name, other.decklist, otherKey], [`starter:${starter.id}`, starter.decklist, null]] as const) {
         for (let seed = 1; seed <= games; seed++) {
-          for (const seat of [0, 1] as const) {
+          for (const seat of [0, 1] as const) { await new Promise((r) => setImmediate(r)); // yield: vitest's worker RPC times out after 60 s of unbroken work
             const refSeat = seat === 0 ? 1 : 0;
             const me = { name: deck.name, decklist: deck.decklist, agent: "random" as const };
             const them = { name: refName, decklist: ref, agent: "random" as const };
