@@ -1,0 +1,1 @@
+{"rows": [{"in": "putrefy", "n": 2, "out": ["seedborn_muse", "mystic_snake"], "when": ["creatureDeck", "relics"]}, {"in": "tendrils_of_corruption", "n": 1, "out": ["unearth"], "when": ["creatureDeck"]}], "only": true}

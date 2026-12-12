@@ -93,6 +93,21 @@ export const HALF_GROUND_FORMAT = constructed("half-ground", "Half Ground", "Isa
 /** S72 Part 4 (Chris, 2026-11-14): Nothing Dear bans the Power as Bodies does (the Lotus and the Moxen are mana value
  * zero and would otherwise be the format); the High Grounds stay restricted to one. The door is the brief's line. */
 export const NOTHING_DEAR_FORMAT = constructed("nothing-dear", "Nothing Dear", "Meliyan's gate: nothing that costs more than four. The curve is the deck — and no Power, the High Grounds one each", { ...OPEN_BASE, banned: [...OPEN_BASE.banned, ...POWER_IDS], maxManaValue: 4 });
+/** S75 (Part 3): the five still-pair High Grounds' gates as DRAFT formats — the census's subjects and the rule words'
+ * tests. Not rulings and not on any door (they are not in CONSTRUCTED_FORMATS). The Convocation's reading: the Open's
+ * pool and restricted list, the Power banned as in Bodies and Nothing Dear (the High Grounds one each), and the gate's
+ * own rule on top. The Journey's reading (the Power legal at the gate) is `phaseThreeJourneyRule`. */
+const NO_POWER = { ...OPEN_BASE, banned: [...OPEN_BASE.banned, ...POWER_IDS] };
+export const PHASE_THREE_DRAFTS: readonly (ConstructedFormat & { ground: string; guardian: string })[] = [
+  { ...constructed("ground-burnfallow", "Burnfallow", "Drakonyx's gate (draft): basic lands and the High Grounds, and no other land", { ...NO_POWER, landsWithin: [...HIGH_GROUNDS] }), ground: "burnfallow", guardian: "drakonyx" },
+  { ...constructed("ground-ranksmere", "Ranksmere", "Whelkin's gate (draft): no creature whose power is greater than its toughness", { ...NO_POWER, creatureShape: "powerAtMostToughness" }), ground: "ranksmere", guardian: "whelkin" },
+  { ...constructed("ground-nightbower", "Nightbower", "Hydroilaur's gate (draft): one copy of each card", { ...NO_POWER, copiesByTier: { 1: 1, 2: 1, 3: 1, R: 1 } }), ground: "nightbower", guardian: "hydroilaur" },
+  { ...constructed("ground-hearthspire", "Hearthspire", "Corontzasol's gate (draft): four of a tier-one card, three of a tier-two, two of a tier-three, one of the rest", { ...NO_POWER, copiesByTier: { 1: 4, 2: 3, 3: 2, R: 1 } }), ground: "hearthspire", guardian: "corontzasol" },
+  { ...constructed("ground-volmaw", "Volmaw", "Abyssalume's gate (draft): forty cards or more", { ...NO_POWER, minCards: 40 }), ground: "volmaw", guardian: "abyssalume" },
+];
+/** S75: the Journey's reading of a draft gate — the Power legal (restricted to one, as in the Open), the gate's rule the same. */
+export const phaseThreeJourneyRule = (f: ConstructedFormat): DeckRule => ({ ...f.rule, banned: (f.rule.banned ?? []).filter((id) => !(POWER_IDS as readonly string[]).includes(id)) });
+
 /** Every Constructed format the builder passes its tests for (S52); the door offers the Open, the rest are data. */
 export const CONSTRUCTED_FORMATS: readonly ConstructedFormat[] = [OPEN_FORMAT, PEASANT_FORMAT, NAYA_FORMAT, ESPER_FORMAT, MARDU_FORMAT, GRIXIS_FORMAT, JUND_FORMAT, JESKAI_FORMAT, SULTAI_FORMAT, ABZAN_FORMAT, TEMUR_FORMAT, BANT_FORMAT, PAUPER_FORMAT, BODIES_FORMAT, NOTHING_SMALL_FORMAT, NOTHING_SUDDEN_FORMAT, HALF_GROUND_FORMAT, NOTHING_DEAR_FORMAT];
 

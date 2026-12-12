@@ -1,0 +1,52 @@
+# Session 75 brief — the five grounds' formats, and the Druid audit
+
+*Planner → Implementer. 2026-12-11. Follows handoff.md (after S74 and the work to 2026-12-11; pilot 193, pool 326). One session. Two bodies of work: a census and the deck-rule mechanics for five new formats (phase three's gates), and an audit of what Sultai's lists hold against the Hydroilaur loop. No table of record is re-run and no AI book is asked for; both are next session's. Process rules unchanged: appends to `docs/decision-updates/s75.md`; the handoff in ADR-203's four sections; probe before rule (ADR-167); two seeds under +5 (ADR-202); push only when Chris asks.*
+
+## Part 0 — Rulings and ADR appends
+- **Ratified, S74 and since**: the handoff's new shape; the gate (ladder lists, `cast-census`; the rating table stands by it); books 188–193; the Control Magic timestamp fix; Mono-Black Midrange, Gr Drakonyx, Grixis Abyss, Corona Midrange (with the Walls, on Chris's word and clear of the bar) and Hydro Rock registered; Naya's and Sultai's tables; the run-export button. The implementer's calls stand.
+- **Withdrawn, by S74's rows**: ADR-201 amendments (a) through (d) — taking a ground out cost every list measured, and (c) and (d) named swaps that never existed; **ADR-205** (the four-of floor: −0.6 on the field, −1.9 on the lists that sideboard well). ADR-201 stands as first written.
+- **Concerns closed**: 94, 95, 96 (books 189, 190, 188 — kept; the first two change play and no win rate, as ADR-196 expects); 77–80 (the grounds); 91 (below).
+- **ADR-206 — A legend enters a table of record only inside a list Chris registered.** All five High Ground legends now have one; they stay in their fields' seat draws.
+- **ADR-207 — A contributed list's author may keep a guide that measures level.** Hydro Rock's guide (the Druids stay; +1.7, under the bar) is the record. The planner's builders and guides still answer to ADR-168.
+- **ADR-208 — `protect`**: a list may name cards its built fifteen never takes out. Authored, per list; no rule derives it. Hydro Rock's Order Druid is the first entry. The S74 worklist's seven lists get one only after the owed second seed, which is not this session's.
+- **The Hydroilaur loop (concern 114) — ruled as printed, with an audit** (Chris): the Open is the format where anything goes and already holds the Usher loops; Bodies and Nothing Dear ban Time Walk; so the question is Sultai's, and it is a question of what the field's lists hold (Part 4). Order Druid stays a watch item.
+- **Phase three's shape** (Chris, 2026-12-11): continuous with phase two — the player carries every card and power held at the Cinquefont; the five still-pair High Grounds are five gates, each with its guardian and its own format rule; the phase-two map stays open for cards and manalinks. **The guardians' decks obey their formats** (no extra copies of the signature card); the signature in the opening hand remains available as a duel rule. The capstone is not designed. The five rules below are drafts for the census, not rulings.
+- **The Power in the five** (Chris, 2026-12-11): as in Bodies and Nothing Dear, each of the five **bans the Power in the Convocation** (`POWER_IDS`; the High Grounds one each; the legends stay legal, as the Usher is in Bodies). **In the Journey the Power is legal at the gates**, subject to the gate's own rule — a player may bring Time Walk to a phase-two or phase-three High Ground fight, and not to the same format at a Convocation. So each rule has two readings, and the census is run on the Convocation's.
+- **Owed and scheduled for S76**: the attack planner's blindness to attack triggers (concerns 116, 117 — it undervalues all five legends; a probe first); concerns 104, 107, 110 as probes; the audit's remainder; the second seed on the sideboard worklist; one re-record of every format on the final pilot (book 192's self-tap bug touched every list with a counterspell and a ground; only Sultai and Naya are current); card-rating v1.8 after it.
+- **For the implementer to check**: CR 613.7's clause on an Aura's timestamp at attachment, re-read against the CR file used for R-134; say what it says.
+
+## Part 1 — One deck rule: copies by tier
+`deckRule.copiesByTier: { 1, 2, 3, R }` — the most copies of one card a deck may hold, by the card's tier; prize-only cards read as R; basic lands exempt. It replaces nothing: `maxTier` stays, and Peasant is not migrated this session (say whether it could be, as `{4, 4, 0, 0}`). The legality check, the builder, the repair, the Limited-to-Constructed paths and the deck screen's message all read it. Tests: a legal and an illegal sixty at each tier; the builder never emits an illegal list under it.
+
+## Part 2 — The other three rule words
+- **`landsWithin`**: the lands a deck may play. For Burnfallow's gate: basic lands and the ten High Grounds (the grounds one each, as everywhere).
+- **`creatureShape: "powerAtMostToughness"`**: no creature *card* whose printed power exceeds its printed toughness. A star reads as printed (a \*/\* is legal; a \*/\*+1 is legal; say how each starred card in the pool reads). Tokens are not cards and are not checked.
+- **`minDeck`**: the smallest legal deck, per format (the Convocation's is 60 today; the journey's is 30). No maximum anywhere.
+Each with the same reach as Part 1 (check, builder, repair, deck screen) and the same tests.
+
+## Part 3 — The census of the five (no fields, no tables)
+For each draft, `format:census` in Bodies' and Nothing Dear's pattern: the count of legal cards by colour, tier and type; which registered lists across all fourteen formats are legal unchanged; for the rest, how many cards each must change and which (the list's distance from legal); and what the rule does to the watch list (Flametongue Kavu, Clio, the Jet Witch, the Usher, Dungrove Elder, Powerstone Minefield, Order Druid).
+
+| ground | guardian | the draft rule | the census must also say |
+|---|---|---|---|
+| Burnfallow (RG) | Drakonyx | `landsWithin`: basics and High Grounds | the colours a deck can make by turn four on basics, one ground a pair, and its mana creatures and artifacts; which land-count payoffs gain (the Elder, the Gaean Wurm, Blanchwood Armor, Dread Presence, Tendrils); the landfall and ramp cards that give Burnfallow its turn; Valakut's absence |
+| Ranksmere (WU) | Whelkin | `creatureShape` | how many creatures leave, by colour and tier (the planner expects fewer than the rule sounds — every square creature stays); the token makers legal; what an aggressive list has left |
+| Nightbower (BG) | Hydroilaur | `copiesByTier {1,1,1,1}` | the tutors, the recursion and the card draw legal (a singleton format lives on them); whether the Time Walk loop can still be assembled and by what |
+| Hearthspire (RW) | Corontzasol | `copiesByTier {4,3,2,1}` | the lists furthest from legal (the legend lists: Mardu Control, the Clio lists, the Reeve) and what they lose |
+| Volmaw (UB) | Abyssalume | `minDeck` 40 | a study, not a count: Sultai Mill, the Esper and Grixis Undertow and Bant Silt against a pilot holding a 30-, 40-, 50- and 60-card cut of three field lists — the turn the pilot is decked and the mill list's win rate at each size; and the same field lists against one another at 40 against 60 (how much a smaller deck alone is worth) |
+
+**The census is the Convocation's reading**: the Power banned throughout, the Volmaw study's lists cut without it. **One line a ground for the Journey's reading**: which Power cards the gate's own rule still lets a player bring (all of it under singleton, one copy each; the Library under `landsWithin`?) — a list, no games. **And for all five**: whether the guardian's own registered list (Gr Drakonyx, Bant Silt, Hydro Rock, Corona Midrange, Grixis Abyss) is legal under its ground's rule with the Power out, and its distance if not (Hydro Rock without Time Walk and Demonic Tutor is the one to read closely: the loop is gone, and what is left is the list the guardian would play).
+**Output**: `docs/reference/phase-three-formats-census.md`, one section a ground, the tables first. No list is edited and no format is added to the Convocation's door.
+
+## Part 4 — The Druid audit (Sultai)
+- **The count**, for every registered Sultai list, main and fifteen apart: (a) answers to a 2/2 green creature at three mana or less, instant and sorcery apart; (b) counterspells that can take Time Walk; (c) graveyard exile (Tormod's Crypt, Faerie Macabre, **Reaper's Forerunner** — green, and legal wherever the loop is); (d) answers to Hydroilaur once it is in play.
+- **Whether the pilot uses them**: from saved games of each Sultai list against Hydro Rock (20 matches a pairing), the share of Order Druids that die or are countered before their first untap, what the list held and did not cast when one lived, and whether the fourth sideboard rule (graveyard exile against a plan) fires on Hydro Rock — it has no `plan` today. If it does not fire, say what the plan's `setup`/`start`/`answers` would be; do not write it yet.
+- **The loop's rate** in the pilot's hands on pilot 193: games in which it starts, the turn, and games in which the opponent breaks it and with what.
+- **The worklist for Chris**: the lists that hold nothing in (a) through (c), main or side. He and the implementer choose the additions and where they go; those rows are measured paired against Hydro Rock *and* against the rest of Sultai (ADR-168; an answer that costs the list its field is not an answer). No list is edited before he has seen the count.
+- **The Open gets no audit.** One run only: Hydro Rock, card for card as Sultai's, against the Open's field (100 game ones and 60 matches a pairing, seed 91, not recorded and not registered) — where it lands beside the pillars (Mardu Control, Emerald Snakes, Reaper Clio, the Pall), its row against each, and the loop's rate there.
+
+## Part 5 — Measure
+Parts 1 and 2's tests; the census document; the Volmaw study's tables; the Sultai audit's count, the pilot's use of its answers, the loop's rate, and the worklist; Hydro Rock's row in the Open. Ladder and `cast-census` only if any agent code moved (none is asked for).
+
+## Handoff
+In ADR-203's shape. This session: the four rule words and their reach; the five censuses with the planner's two questions answered; the audit and its worklist; deviations. Live concerns only. Owed — with S76's list from Part 0 carried forward, and what the census says each of the five rules needs before it can have a field.

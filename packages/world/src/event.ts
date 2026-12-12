@@ -13,7 +13,7 @@ import type { CardDef } from "@shandalar/cards";
 import { cardColors, parseManaCost, colourPips } from "@shandalar/cards";
 import { runMatch, type Agent, type MatchSpec, type Modifier } from "@shandalar/engine";
 import type { Decklist, Collection } from "./state.js";
-import { checkDeck, isBasic, type DeckCheck, type DeckRule } from "./legality.js";
+import { checkDeck, copyLimit, isBasic, type DeckCheck, type DeckRule } from "./legality.js";
 import { CONSTRUCTED_FORMATS, DRAFT_PLANE, LIMITED_FORMATS, OPEN_FORMAT, type ConstructedFormat, type Format, type LimitedFormat } from "./formats.js";
 import { SIDEBOARD_SIZE, buildConstructedDeck, buildSideboard, cappedLists, type LibraryList } from "./constructed-builder.js";
 import { draftPick, runDraftPacks } from "./drafter.js";
@@ -187,7 +187,7 @@ function seatSideboard(deck: Decklist, format: ConstructedFormat, deps: Pick<Eve
   const authored = library.find((l) => l.key === from)?.sideboard;
   if (authored && authored.reduce((n, e) => n + e.count, 0) <= SIDEBOARD_SIZE) {
     const merged = mergeLists(deck, authored), rule = format.rule;
-    if (merged.every((e) => isBasic(e.cardId) || e.count <= ((rule.restricted ?? []).includes(e.cardId) ? 1 : 4))) return authored.map((e) => ({ ...e }));
+    if (merged.every((e) => { const d = deps.cards.get(e.cardId); return isBasic(e.cardId) || e.count <= (d ? copyLimit(d, rule) : (rule.restricted ?? []).includes(e.cardId) ? 1 : 4); })) return authored.map((e) => ({ ...e })); // S75: the format's own cap (copiesByTier, singleton)
   }
   return fieldSideboard(deck, format, deps);
 }
@@ -207,7 +207,7 @@ export function checkSideboard(event: ConvocationEvent, deck: Decklist, sideboar
   const n = sideboard.reduce((k, e) => k + e.count, 0), problems: string[] = [];
   if (n > SIDEBOARD_SIZE) problems.push(`the sideboard has ${n} cards; ${format.name} allows ${SIDEBOARD_SIZE}`);
   const r = format.rule;
-  const perCard: DeckRule = { label: r.label, ...(r.restricted ? { restricted: r.restricted } : {}), ...(r.banned ? { banned: r.banned } : {}), ...(r.maxTier !== undefined ? { maxTier: r.maxTier } : {}), ...(r.colorsWithin ? { colorsWithin: r.colorsWithin } : {}), ...(r.maxManaValue !== undefined ? { maxManaValue: r.maxManaValue } : {}), ...(r.minCreaturePower !== undefined ? { minCreaturePower: r.minCreaturePower } : {}), ...(r.bannedTypes ? { bannedTypes: r.bannedTypes } : {}), ...(r.singleton ? { singleton: true } : {}) };
+  const perCard: DeckRule = { label: r.label, ...(r.restricted ? { restricted: r.restricted } : {}), ...(r.banned ? { banned: r.banned } : {}), ...(r.maxTier !== undefined ? { maxTier: r.maxTier } : {}), ...(r.colorsWithin ? { colorsWithin: r.colorsWithin } : {}), ...(r.maxManaValue !== undefined ? { maxManaValue: r.maxManaValue } : {}), ...(r.minCreaturePower !== undefined ? { minCreaturePower: r.minCreaturePower } : {}), ...(r.bannedTypes ? { bannedTypes: r.bannedTypes } : {}), ...(r.singleton ? { singleton: true } : {}), ...(r.copiesByTier ? { copiesByTier: r.copiesByTier } : {}), ...(r.landsWithin ? { landsWithin: r.landsWithin } : {}), ...(r.creatureShape ? { creatureShape: r.creatureShape } : {}) };
   const over = checkDeck(mergeLists(deck, sideboard), null, perCard, cards).problems.filter((p) => !/the floor is/.test(p));
   // a card the sixty already fails on is the deck's problem, not the sideboard's: only what the fifteen adds
   const deckAlone = new Set(checkDeck(deck, null, perCard, cards).problems);

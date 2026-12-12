@@ -54,7 +54,7 @@ describe("the Constructed builder (S52)", () => {
     expect(buildConstructedDeck(OPEN_FORMAT, rating, 7, library, cards)).toEqual(builds[6]);
     void levy;
     // the restricted list holds through repair and noise
-    for (const b of builds) for (const e of b.deck) expect(e.count).toBeLessThanOrEqual(copyCap(e.cardId, OPEN_FORMAT.rule));
+    for (const b of builds) for (const e of b.deck) expect(e.count).toBeLessThanOrEqual(copyCap(cards.get(e.cardId)!, OPEN_FORMAT.rule));
   });
 
   it("post-S52 — the plan rules: a four-of is never swapped out or cut; a swap's card shares an authored list with the card it replaces; the land-down move adds a card the deck already plays; off, the noise is S52's", () => {

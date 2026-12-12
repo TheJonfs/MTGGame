@@ -79,7 +79,7 @@ export function playChoices(pool: Map<string, CardDef>, opts: { revealAll?: bool
 /** What a built deck may hold: every card legal in the Open at its copy cap there (the power at one), basics free. */
 export function buildPool(pool: Map<string, CardDef>): Collection {
   const out: Collection = {};
-  for (const d of pool.values()) if (!isBasic(d.id) && cardLegal(d, OPEN_FORMAT.rule)) out[d.id] = copyCap(d.id, OPEN_FORMAT.rule);
+  for (const d of pool.values()) if (!isBasic(d.id) && cardLegal(d, OPEN_FORMAT.rule)) out[d.id] = copyCap(d, OPEN_FORMAT.rule);
   return out;
 }
 /** A built deck's rule: the Open's limits on a card, forty cards or more (a campaign deck's size is welcome). */

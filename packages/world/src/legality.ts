@@ -45,16 +45,46 @@ export interface DeckRule {
   /** S52 (the tier formats — Pauper): no card above this shop tier; a card without a tier (a prize card) or at tier R
    * is above every bound. Basics are always legal. */
   maxTier?: 1 | 2 | 3;
+  /** S75 (Part 1): the most copies of one card, by the card's shop tier; a prize-only card (and any card without a
+   * tier) reads as R; basic lands are exempt. It stands beside the other caps — the four-copy cap, `restricted`,
+   * `singleton` — and the lowest applies. A tier at 0 is a tier the format does not hold. */
+  copiesByTier?: CopiesByTier;
+  /** S75 (Part 2, Burnfallow's gate): the nonbasic lands a deck may play, by id — every other nonbasic land is out.
+   * Basic lands are always legal. */
+  landsWithin?: string[];
+  /** S75 (Part 2, Ranksmere's gate): `powerAtMostToughness` — no creature CARD whose printed power exceeds its printed
+   * toughness. A star reads as the def encodes it (a star is 0 with a static that sets it: a star/star is 0/0, legal). Tokens
+   * are not cards. */
+  creatureShape?: CreatureShape;
   /** S48 (Limited): the copy cap is the collection itself — the 4-copy cap does not apply (a sealed pool may hold five of a common). */
   poolIsCap?: boolean;
   /** "the Jeskai gate" — shown by the editor and the parley. */
   label: string;
 }
-export const DECK_RULE_FIELDS = ["colorsWithin", "manaWithin", "minCreatures", "maxLands", "maxManaValue", "singleton", "minCards", "minCreaturePower", "minLandFraction", "bannedTypes", "restricted", "banned", "maxTier", "poolIsCap", "label"] as const;
+export type CopiesByTier = { 1: number; 2: number; 3: number; R: number };
+export type CreatureShape = "powerAtMostToughness";
+export const DECK_RULE_FIELDS = ["copiesByTier", "landsWithin", "creatureShape", "colorsWithin", "manaWithin", "minCreatures", "maxLands", "maxManaValue", "singleton", "minCards", "minCreaturePower", "minLandFraction", "bannedTypes", "restricted", "banned", "maxTier", "poolIsCap", "label"] as const;
 const RULE_CARD_TYPES: readonly CardType[] = ["Land", "Creature", "Instant", "Sorcery", "Enchantment", "Artifact"];
 
 /** `failed` (S40): the rule fields that produced a problem, in check order — the door picks its voice by the first. */
 export interface DeckCheck { ok: boolean; problems: string[]; failed?: (keyof DeckRule)[] }
+
+/** S75: the tier a card is counted at by `copiesByTier` — its shop tier; a prize-only card or one without a tier is R. */
+export const tierKey = (d: CardDef): keyof CopiesByTier => (d.prizeOnly || d.shopTier === undefined ? "R" : d.shopTier);
+/** S75: the most copies of a card a rule allows — the lowest of the four-copy cap (lifted when the pool is the cap),
+ * the restricted list, singleton and the tier's cap; basics uncapped. One function: the check, the builder, the repair,
+ * the sideboard and the deck screen all read it. */
+export function copyLimit(d: CardDef, rule?: DeckRule | null): number {
+  if (isBasic(d.id)) return Infinity;
+  let cap = rule?.poolIsCap ? Infinity : COPY_CAP;
+  if (rule?.restricted?.includes(d.id) || rule?.singleton) cap = Math.min(cap, 1);
+  if (rule?.copiesByTier) cap = Math.min(cap, rule.copiesByTier[tierKey(d)]);
+  return cap;
+}
+/** S75: does the card break `creatureShape`? */
+export const offShape = (d: CardDef, shape: CreatureShape): boolean => shape === "powerAtMostToughness" && d.types.includes("Creature") && (d.power ?? 0) > (d.toughness ?? 0);
+/** S75: does the card break `landsWithin`? */
+export const offLands = (d: CardDef, within: readonly string[]): boolean => d.types.includes("Land") && !isBasic(d.id) && !within.includes(d.id);
 
 const deckSize = (deck: Decklist) => deck.reduce((n, e) => n + e.count, 0);
 const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -81,7 +111,7 @@ export function checkDeck(list: Decklist, collection?: Collection | null, rule?:
     }
   }
   if (rule) {
-    const needsPool = rule.maxTier !== undefined || rule.colorsWithin || rule.minCreatures !== undefined || rule.maxLands !== undefined || rule.maxManaValue !== undefined || rule.minCreaturePower !== undefined || rule.minLandFraction !== undefined || rule.bannedTypes !== undefined;
+    const needsPool = rule.copiesByTier !== undefined || rule.landsWithin !== undefined || rule.creatureShape !== undefined || rule.maxTier !== undefined || rule.colorsWithin || rule.minCreatures !== undefined || rule.maxLands !== undefined || rule.maxManaValue !== undefined || rule.minCreaturePower !== undefined || rule.minLandFraction !== undefined || rule.bannedTypes !== undefined;
     if (needsPool && !pool) throw new Error(`checkDeck: the rule "${rule.label}" reads the cards; pass the pool`);
     const def = (id: string) => pool?.get(id);
     const listOf = (ids: { cardId: string; count: number }[]) => ids.map((e) => (e.count > 1 ? `${name(e.cardId)} ×${e.count}` : name(e.cardId))).join(", ");
@@ -163,7 +193,30 @@ export function checkDeck(list: Decklist, collection?: Collection | null, rule?:
       const k = out.reduce((m, e) => m + e.count, 0);
       if (k > 0) problems.push(`${plural(k, "card is", "cards are")} above tier ${max}; ${rule.label} allows none: ${listOf(out)}`);
     }
-    mark("maxTier", at);
+    mark("maxTier", at); at = before();
+    if (rule.copiesByTier) { // S75
+      const caps = rule.copiesByTier;
+      const none = list.filter((e) => { const d = def(e.cardId); return d && !isBasic(e.cardId) ? caps[tierKey(d)] === 0 : false; });
+      if (none.length > 0) problems.push(`${plural(none.reduce((m, e) => m + e.count, 0), "card is", "cards are")} of a tier ${rule.label} does not hold: ${listOf(none)}`);
+      for (const t of [1, 2, 3, "R"] as const) {
+        if (caps[t] === 0) continue;
+        const out = list.filter((e) => { const d = def(e.cardId); return d && !isBasic(e.cardId) && tierKey(d) === t ? e.count > caps[t] : false; });
+        if (out.length > 0) problems.push(`${rule.label} allows ${plural(caps[t], "copy", "copies")} of a ${t === "R" ? "tier-R or prize" : `tier-${t}`} card: ${listOf(out)}`);
+      }
+    }
+    mark("copiesByTier", at); at = before();
+    if (rule.landsWithin) {
+      const out = list.filter((e) => { const d = def(e.cardId); return d ? offLands(d, rule.landsWithin!) : false; });
+      const k = out.reduce((m, e) => m + e.count, 0);
+      if (k > 0) problems.push(`${plural(k, "land is", "lands are")} outside ${rule.label}'s lands: ${listOf(out)}`);
+    }
+    mark("landsWithin", at); at = before();
+    if (rule.creatureShape) {
+      const out = list.filter((e) => { const d = def(e.cardId); return d ? offShape(d, rule.creatureShape!) : false; });
+      const k = out.reduce((m, e) => m + e.count, 0);
+      if (k > 0) problems.push(`${plural(k, "creature has", "creatures have")} power greater than toughness; ${rule.label} allows none: ${listOf(out)}`);
+    }
+    mark("creatureShape", at);
   }
   return { ok: problems.length === 0, problems, ...(failed.length > 0 ? { failed } : {}) };
 }
@@ -183,6 +236,9 @@ export function describeDeckRule(rule: DeckRule): string {
   if (rule.restricted?.length) parts.push(`${rule.restricted.length} cards restricted to one`);
   if (rule.banned?.length) parts.push(`${rule.banned.length} banned`);
   if (rule.maxTier !== undefined) parts.push(`tier ${rule.maxTier} and below`);
+  if (rule.copiesByTier) { const c = rule.copiesByTier; parts.push(c[1] === 1 && c[2] === 1 && c[3] === 1 && c.R === 1 ? "one copy of each card" : `copies by tier: ${c[1]} at tier 1, ${c[2]} at tier 2, ${c[3]} at tier 3, ${c.R} at tier R`); }
+  if (rule.landsWithin) parts.push(`basic lands and ${rule.landsWithin.length} named lands only`);
+  if (rule.creatureShape === "powerAtMostToughness") parts.push("no creature with power greater than toughness");
   if (rule.poolIsCap) parts.push("the pool is the copy cap");
   return parts.join("; ") || "no constraint";
 }
@@ -201,6 +257,12 @@ export function validateDeckRule(rule: unknown, where: string): string[] {
   for (const k of ["minCreatures", "maxLands", "maxManaValue", "minCards", "minCreaturePower"] as const) {
     if (r[k] !== undefined && (!Number.isInteger(r[k]) || (r[k] as number) < 0)) errors.push(`${where}: deckRule.${k} must be a non-negative integer`);
   }
+  if (r.copiesByTier !== undefined) {
+    const c = r.copiesByTier as Record<string, unknown> | null;
+    if (!c || typeof c !== "object" || Object.keys(c).sort().join(",") !== "1,2,3,R" || Object.values(c).some((n) => !Number.isInteger(n) || (n as number) < 0 || (n as number) > COPY_CAP)) errors.push(`${where}: deckRule.copiesByTier must give tiers 1, 2, 3 and R each an integer from 0 to ${COPY_CAP}`);
+  }
+  if (r.landsWithin !== undefined && (!Array.isArray(r.landsWithin) || r.landsWithin.some((x) => typeof x !== "string"))) errors.push(`${where}: deckRule.landsWithin must be an array of card ids`);
+  if (r.creatureShape !== undefined && r.creatureShape !== "powerAtMostToughness") errors.push(`${where}: deckRule.creatureShape must be "powerAtMostToughness"`);
   if (r.singleton !== undefined && typeof r.singleton !== "boolean") errors.push(`${where}: deckRule.singleton must be a boolean`);
   if (r.minLandFraction !== undefined && (typeof r.minLandFraction !== "number" || !(r.minLandFraction > 0 && r.minLandFraction <= 1))) errors.push(`${where}: deckRule.minLandFraction must be a number in (0, 1]`);
   for (const k of ["restricted", "banned"] as const) if (r[k] !== undefined && (!Array.isArray(r[k]) || (r[k] as unknown[]).length === 0 || (r[k] as unknown[]).some((x) => typeof x !== "string"))) errors.push(`${where}: deckRule.${k} must be a non-empty array of card ids`);

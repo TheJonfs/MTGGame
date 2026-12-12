@@ -263,7 +263,7 @@ export class ConvocationController {
   /** ADR-152: the player's pool is the format's whole legal pool — every legal card at its copy cap. */
   private legalPool(): Record<string, number> {
     const rule = eventFormat(this.event!.formatId).rule, out: Record<string, number> = {};
-    for (const d of this.pool.values()) if (!isBasic(d.id) && cardLegal(d, rule)) out[d.id] = copyCap(d.id, rule);
+    for (const d of this.pool.values()) if (!isBasic(d.id) && cardLegal(d, rule)) out[d.id] = copyCap(d, rule);
     return out;
   }
   /** The campaign's saved decks (read from its save, never written), each with the format's verdict. */

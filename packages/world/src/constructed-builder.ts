@@ -21,7 +21,7 @@ import { FORMAT_STRENGTH, OPEN_MEANS } from "./open-matches.generated.js";
 export { OPEN_MEANS };
 import { cardColors, castingColours, castableWith, manaValue, parseManaCost, colourPips, type CardDef } from "@shandalar/cards";
 import type { Decklist } from "./state.js";
-import { BASIC_LANDS, COPY_CAP, checkDeck, isBasic, offColourMana, type DeckCheck, type DeckRule } from "./legality.js";
+import { BASIC_LANDS, COPY_CAP, checkDeck, copyLimit, isBasic, offColourMana, offLands, offShape, tierKey, type DeckCheck, type DeckRule } from "./legality.js";
 import type { ConstructedFormat } from "./formats.js";
 import { FIELD_FORMAT_IDS, LAW_IDS } from "./formats.js";
 import { cardRating, formatView, type CardRatingTable } from "./rating.js";
@@ -87,15 +87,18 @@ export function cardLegal(d: CardDef, rule: DeckRule): boolean {
   if (rule.bannedTypes && rule.bannedTypes.some((t) => d.types.includes(t))) return false;
   if (rule.maxManaValue !== undefined && !d.types.includes("Land") && manaValue(parseManaCost(d.manaCost)) > rule.maxManaValue) return false;
   if (rule.minCreaturePower !== undefined && d.types.includes("Creature") && (d.power ?? 0) < rule.minCreaturePower) return false;
+  if (rule.copiesByTier && rule.copiesByTier[tierKey(d)] === 0) return false; // S75
+  if (rule.landsWithin && offLands(d, rule.landsWithin)) return false;
+  if (rule.creatureShape && offShape(d, rule.creatureShape)) return false;
   return true;
 }
 /** The most copies of a card the format allows (basics uncapped). */
-export const copyCap = (id: string, rule: DeckRule): number => (isBasic(id) ? Infinity : (rule.restricted ?? []).includes(id) || rule.singleton ? 1 : COPY_CAP);
+export const copyCap = (d: CardDef, rule: DeckRule): number => Math.min(copyLimit(d, rule), isBasic(d.id) ? Infinity : COPY_CAP); // S75: one reading (legality.copyLimit)
 
 /** A list's legal share in a format: the copies the rule lets stand ÷ all its copies. */
 export function legalShare(list: Decklist, rule: DeckRule, cards: Map<string, CardDef>): number {
   let ok = 0, all = 0;
-  for (const e of list) { const d = cards.get(e.cardId); all += e.count; if (d && cardLegal(d, rule)) ok += Math.min(e.count, copyCap(e.cardId, rule)); }
+  for (const e of list) { const d = cards.get(e.cardId); all += e.count; if (d && cardLegal(d, rule)) ok += Math.min(e.count, copyCap(d, rule)); }
   return all ? ok / all : 0;
 }
 
@@ -147,7 +150,7 @@ export function buildConstructedDeck(format: ConstructedFormat, rating: CardRati
   // ---- repair ----
   const deck = new Map<string, number>(), cut: Decklist = [], added = new Map<string, number>();
   for (const e of source.decklist) {
-    const keep = cardLegal(def(e.cardId), rule) ? Math.min(e.count, copyCap(e.cardId, rule)) : 0;
+    const keep = cardLegal(def(e.cardId), rule) ? Math.min(e.count, copyCap(def(e.cardId), rule)) : 0;
     if (keep > 0) deck.set(e.cardId, keep);
     if (keep < e.count) cut.push({ cardId: e.cardId, count: e.count - keep });
   }
@@ -161,7 +164,7 @@ export function buildConstructedDeck(format: ConstructedFormat, rating: CardRati
   const inSource = new Set(source.decklist.map((e) => e.cardId));
   const poolOf = (r: Exclude<Role, "land">) => [...cards.values()].filter((d) => !isBasic(d.id) && !d.types.includes("Land") && role(d.id) === r && cardLegal(d, rule) && inColours(d.id) && !answersGraveyards(d)) /* S55: graveyard exile is never mained by the builder */.map((d) => d.id)
     .sort((a, b) => (rate(b) + (inSource.has(b) ? CONSTRUCTED_TERMS.inListBonus : 0)) - (rate(a) + (inSource.has(a) ? CONSTRUCTED_TERMS.inListBonus : 0)) || a.localeCompare(b));
-  const best = (r: Exclude<Role, "land">) => poolOf(r).find((id) => (deck.get(id) ?? 0) < copyCap(id, rule));
+  const best = (r: Exclude<Role, "land">) => poolOf(r).find((id) => (deck.get(id) ?? 0) < copyCap(def(id), rule));
   const basic = () => { // the basic the deck's pips want most, against what it already has
     const pips: Record<string, number> = {}; for (const [id, k] of deck) { if (role(id) === "land") continue; const c = colourPips(parseManaCost(def(id).manaCost)); for (const col of colours) pips[col] = (pips[col] ?? 0) + c[col] * k; }
     const have = (col: string) => [...deck].reduce((n, [id, k]) => n + (id === BASIC_OF[col] ? k : 0), 0);
@@ -205,7 +208,7 @@ export function buildConstructedDeck(format: ConstructedFormat, rating: CardRati
     const outs = [...deck.keys()].filter((id) => role(id) !== "land" && !free(id) && !core(id)).sort();
     if (!outs.length) break;
     const out = outs[rng.int(outs.length)]!, r = role(out) as Exclude<Role, "land">;
-    const ins = poolOf(r).filter((id) => id !== out && !free(id) && (deck.get(id) ?? 0) < copyCap(id, rule) && Math.abs(rate(id) - rate(out)) <= CONSTRUCTED_TERMS.noiseBand && (!together || together(out, id)));
+    const ins = poolOf(r).filter((id) => id !== out && !free(id) && (deck.get(id) ?? 0) < copyCap(def(id), rule) && Math.abs(rate(id) - rate(out)) <= CONSTRUCTED_TERMS.noiseBand && (!together || together(out, id)));
     if (!ins.length) continue;
     const into = ins[rng.int(ins.length)]!;
     const before = new Map(deck);
@@ -215,7 +218,7 @@ export function buildConstructedDeck(format: ConstructedFormat, rating: CardRati
   if (tinker !== "stock") { // a land ±1
     const before = new Map(deck), up = rng.int(2) === 0;
     if (up) { const out = lowest("spell", (id) => !core(id)) ?? lowest("creature", (id) => !core(id)); if (out) { deck.set(out, deck.get(out)! - 1); if (deck.get(out) === 0) deck.delete(out); const b = basic(); deck.set(b, (deck.get(b) ?? 0) + 1); swaps.push({ out, in: b }); } }
-    else { const b = BASIC_LANDS.map((x) => x as string).filter((x) => (deck.get(x) ?? 0) > 0).sort((x, y) => deck.get(y)! - deck.get(x)! || x.localeCompare(y))[0]; const again = plan ? [...deck.keys()].filter((id) => role(id) !== "land" && manaValue(parseManaCost(def(id).manaCost)) > 0 && deck.get(id)! < copyCap(id, rule)).sort((x, y) => rate(y) - rate(x) || x.localeCompare(y))[0] : undefined; // rule 3
+    else { const b = BASIC_LANDS.map((x) => x as string).filter((x) => (deck.get(x) ?? 0) > 0).sort((x, y) => deck.get(y)! - deck.get(x)! || x.localeCompare(y))[0]; const again = plan ? [...deck.keys()].filter((id) => role(id) !== "land" && manaValue(parseManaCost(def(id).manaCost)) > 0 && deck.get(id)! < copyCap(def(id), rule)).sort((x, y) => rate(y) - rate(x) || x.localeCompare(y))[0] : undefined; // rule 3
       const into = again ?? best("creature") ?? best("spell"); if (b && into) { deck.set(b, deck.get(b)! - 1); if (deck.get(b) === 0) deck.delete(b); deck.set(into, (deck.get(into) ?? 0) + 1); swaps.push({ out: b, in: into }); } }
     if (!legalNow()) { deck.clear(); for (const [k, v] of before) deck.set(k, v); swaps.pop(); }
   }
@@ -241,7 +244,7 @@ export function buildSideboard(deck: Decklist, format: ConstructedFormat, rating
   // S73 (concern 59): the colours the deck casts with, not `cardColors` — BR Removal with a {W/B} Revivalist was built a
   // fifteen of white cards it could not cast (the audit's row read −14.8 in matches and −3.3 in game one)
   const colors = castingColours(deck.flatMap((e) => { const d = cards.get(e.cardId); return d && !d.types.includes("Land") ? [d] : []; }));
-  const room = (d: CardDef) => Math.max(0, Math.min(copyCap(d.id, rule), COPY_CAP) - (inDeck.get(d.id) ?? 0));
+  const room = (d: CardDef) => Math.max(0, Math.min(copyCap(d, rule), COPY_CAP) - (inDeck.get(d.id) ?? 0));
   // S55 (ADR-162): graveyard exile is a sideboard card by nature — any deck may register it (it is used for no mana),
   // two of each, in slots of its own; it is never among "the best of the rest"
   const hate = [...cards.values()].filter((d) => cardLegal(d, rule) && answersGraveyards(d) && usableByAnyDeck(d) && room(d) > 0).sort((a, b) => a.id.localeCompare(b.id));

@@ -43,7 +43,7 @@ const colours = [...new Set(list.decklist.filter((e) => role(e.cardId) !== "land
 // the variants: one swap each, distinct, seeded
 const rng = new WorldRng(seed0);
 const outs = list.decklist.filter((e) => role(e.cardId) !== "land" && !free(e.cardId)).map((e) => e.cardId).sort();
-const ins = (out: string) => [...cards.values()].filter((d) => d.id !== out && !d.types.includes("Land") && !free(d.id) && role(d.id) === role(out) && cardLegal(d, rule) && cardColors(d).every((c) => colours.includes(c)) && Math.abs(rate(d.id) - rate(out)) <= BAND && (list.decklist.find((e) => e.cardId === d.id)?.count ?? 0) < copyCap(d.id, rule)).map((d) => d.id).sort();
+const ins = (out: string) => [...cards.values()].filter((d) => d.id !== out && !d.types.includes("Land") && !free(d.id) && role(d.id) === role(out) && cardLegal(d, rule) && cardColors(d).every((c) => colours.includes(c)) && Math.abs(rate(d.id) - rate(out)) <= BAND && (list.decklist.find((e) => e.cardId === d.id)?.count ?? 0) < copyCap(d, rule)).map((d) => d.id).sort();
 const swaps: { out: string; in: string; deck: Deck }[] = [];
 for (let guard = 0; swaps.length < V && guard < V * 40; guard++) {
   const out = outs[rng.int(outs.length)]!, pool = ins(out); if (!pool.length) continue;
