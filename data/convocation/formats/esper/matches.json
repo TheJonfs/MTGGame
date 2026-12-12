@@ -1,60 +1,60 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-05",
+ "when": "2026-12-12",
  "matchesAPairing": 60,
  "byList": {
   "bwtokens": {
-   "matches": 54.6,
-   "gameOne": 53.8,
-   "later": 52.5,
+   "matches": 54,
+   "gameOne": 53.3,
+   "later": 52.2,
    "n": 480
   },
   "levy": {
-   "matches": 47.9,
+   "matches": 47.7,
    "gameOne": 48.1,
-   "later": 49.3,
+   "later": 49.2,
    "n": 480
   },
   "locks": {
    "matches": 53.3,
    "gameOne": 50.6,
-   "later": 52.3,
+   "later": 52.1,
    "n": 480
   },
   "mbc": {
    "matches": 32.9,
    "gameOne": 36.7,
-   "later": 39.3,
+   "later": 39.4,
    "n": 480
   },
   "skies": {
-   "matches": 50.6,
+   "matches": 50.8,
    "gameOne": 49.2,
-   "later": 52.4,
+   "later": 52.5,
    "n": 480
   },
   "tempo": {
-   "matches": 59.4,
-   "gameOne": 56.9,
-   "later": 55.6,
+   "matches": 60.6,
+   "gameOne": 57.5,
+   "later": 56.4,
    "n": 480
   },
   "undertow": {
-   "matches": 46.5,
+   "matches": 46.3,
    "gameOne": 48.8,
-   "later": 46.5,
+   "later": 46.3,
    "n": 480
   },
   "wbcontrol": {
    "matches": 50.4,
-   "gameOne": 52.1,
+   "gameOne": 52.3,
    "later": 49.2,
    "n": 480
   },
   "writ": {
-   "matches": 54.4,
-   "gameOne": 54,
-   "later": 52.9,
+   "matches": 54,
+   "gameOne": 53.5,
+   "later": 52.7,
    "n": 480
   }
  },
@@ -64,7 +64,7 @@
    "n": 60
   },
   "bwtokens|locks": {
-   "w": 39,
+   "w": 38,
    "n": 60
   },
   "bwtokens|mbc": {
@@ -76,7 +76,7 @@
    "n": 60
   },
   "bwtokens|tempo": {
-   "w": 28,
+   "w": 26,
    "n": 60
   },
   "bwtokens|undertow": {
@@ -108,7 +108,7 @@
    "n": 60
   },
   "levy|tempo": {
-   "w": 27,
+   "w": 26,
    "n": 60
   },
   "levy|undertow": {
@@ -124,7 +124,7 @@
    "n": 60
   },
   "locks|bwtokens": {
-   "w": 21,
+   "w": 22,
    "n": 60
   },
   "locks|levy": {
@@ -140,7 +140,7 @@
    "n": 60
   },
   "locks|tempo": {
-   "w": 19,
+   "w": 17,
    "n": 60
   },
   "locks|undertow": {
@@ -152,7 +152,7 @@
    "n": 60
   },
   "locks|writ": {
-   "w": 45,
+   "w": 46,
    "n": 60
   },
   "mbc|bwtokens": {
@@ -204,7 +204,7 @@
    "n": 60
   },
   "skies|tempo": {
-   "w": 29,
+   "w": 30,
    "n": 60
   },
   "skies|undertow": {
@@ -220,15 +220,15 @@
    "n": 60
   },
   "tempo|bwtokens": {
-   "w": 32,
+   "w": 34,
    "n": 60
   },
   "tempo|levy": {
-   "w": 33,
+   "w": 34,
    "n": 60
   },
   "tempo|locks": {
-   "w": 41,
+   "w": 43,
    "n": 60
   },
   "tempo|mbc": {
@@ -236,11 +236,11 @@
    "n": 60
   },
   "tempo|skies": {
-   "w": 31,
+   "w": 30,
    "n": 60
   },
   "tempo|undertow": {
-   "w": 42,
+   "w": 43,
    "n": 60
   },
   "tempo|wbcontrol": {
@@ -248,7 +248,7 @@
    "n": 60
   },
   "tempo|writ": {
-   "w": 37,
+   "w": 38,
    "n": 60
   },
   "undertow|bwtokens": {
@@ -272,7 +272,7 @@
    "n": 60
   },
   "undertow|tempo": {
-   "w": 18,
+   "w": 17,
    "n": 60
   },
   "undertow|wbcontrol": {
@@ -324,7 +324,7 @@
    "n": 60
   },
   "writ|locks": {
-   "w": 15,
+   "w": 14,
    "n": 60
   },
   "writ|mbc": {
@@ -336,7 +336,7 @@
    "n": 60
   },
   "writ|tempo": {
-   "w": 23,
+   "w": 22,
    "n": 60
   },
   "writ|undertow": {

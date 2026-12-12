@@ -37,7 +37,7 @@ async function play(): Promise<void> {
   const swap = arg("swap", "");
   const me = swap ? (() => { const [from, n, to] = swap.split(":") as [string, string, string]; if (!pool.has(to)) throw new Error(`combo-probe: no card ${to}`);
     return { ...listed, decklist: listed.decklist.flatMap((e) => (e.cardId === from ? [{ cardId: from, count: e.count - Number(n) }, { cardId: to, count: Number(n) }].filter((x) => x.count > 0) : [e])) }; })() : listed;
-  const plan = matchPlan(me.decklist, PLANS); if (!plan) throw new Error(`combo-probe: ${key} has no plan`);
+  const plan = matchPlan(me.decklist, PLANS, true); if (!plan) throw new Error(`combo-probe: ${key} has no plan`);
   const PS = planPieces(plan), once = plan.goal === "once";
   const G = Number(arg("games", "60")), seed0 = Number(arg("seed", "9000")), [si, sn] = arg("shard", "0/1").split("/").map(Number) as [number, number];
   const boarded = process.argv.includes("--boarded"), noPlan = process.argv.includes("--no-plan");

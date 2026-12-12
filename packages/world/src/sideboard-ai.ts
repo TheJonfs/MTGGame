@@ -36,7 +36,7 @@ export const AI_SIDEBOARD = { relicsSeen: 3, creaturesSeen: 15, perRule: 2 } as 
 /** `betterOnly`: an answer comes in only for a card it out-rates. A Limited deck's last cards are filler, and any
  * answer beats them; a tuned sixty's lowest-rated card is often what the deck runs on (measured: without it the
  * Levy, the Sweep, the Wurmspeaker and the Warband each lost about three points by sideboarding). */
-export type AiSideboardTerms = { relicsSeen: number; creaturesSeen: number; perRule: number; betterOnly?: boolean; /** S55, rule 4: the opponent's copies of graveyard cards that bring it on, and how many answers come in */ graveyardSeen?: number; graveyardIn?: number; /** S56: rule 3 off, and rules 1–2 never take a counterspell out (measured for Constructed) */ countersStay?: boolean; /** S56, rules 5–8: each present only where the rule runs */ shapes?: SideboardShapes; /** S57 (Part 4): WHAT LEAVES */ outRule?: SideboardOutRule; /** S58: sideboard by the rules even where the fifteen has a guide (the measure beside it) */ noGuide?: boolean; /** S58 (measuring): the guide without the rows that bring these cards in */ guideDrop?: string[]; /** post-S59 (measuring): a whole-plan guide followed by the rules after all */ guideRulesToo?: boolean; /** S59 (a build under test with its own guide): the guides to match a fifteen against, in place of the generated ones */ guides?: readonly SideboardGuide[]; /** S67 (ADR-188): THE guide, named by the caller (by list, not by fifteen); null — none */ guide?: SideboardGuide | null; /** S61 (Part 2): what leaves, by the opponent's shape — `small`: against fifteen or more creatures of toughness two or less, a defensive card (a creature with more toughness than power; anything that makes tokens) never leaves, and a spell leaves before a creature; `graveyard`: against a graveyard deck, rule 4's answers come in for spot removal before anything else */ /** S62 (ADR-176): the `small` and `large` shapes' thresholds, a format's own (sideboardTermsFor); absent: the Open's */ scale?: { small: number; large: number }; /** S61 (measuring): the adopted out-rules off */ noOutRules?: boolean; out61?: { small?: boolean; /** with `small`: a spell leaves before a creature (the brief's second half; measured apart) */ spells?: boolean; graveyard?: boolean }; };
+export type AiSideboardTerms = { relicsSeen: number; creaturesSeen: number; perRule: number; betterOnly?: boolean; /** S55, rule 4: the opponent's copies of graveyard cards that bring it on, and how many answers come in */ graveyardSeen?: number; graveyardIn?: number; /** S56: rule 3 off, and rules 1–2 never take a counterspell out (measured for Constructed) */ countersStay?: boolean; /** S56, rules 5–8: each present only where the rule runs */ shapes?: SideboardShapes; /** S57 (Part 4): WHAT LEAVES */ outRule?: SideboardOutRule; /** S58: sideboard by the rules even where the fifteen has a guide (the measure beside it) */ noGuide?: boolean; /** S58 (measuring): the guide without the rows that bring these cards in */ guideDrop?: string[]; /** post-S59 (measuring): a whole-plan guide followed by the rules after all */ guideRulesToo?: boolean; /** S59 (a build under test with its own guide): the guides to match a fifteen against, in place of the generated ones */ guides?: readonly SideboardGuide[]; /** S67 (ADR-188): THE guide, named by the caller (by list, not by fifteen); null — none */ guide?: SideboardGuide | null; /** S61 (Part 2): what leaves, by the opponent's shape — `small`: against fifteen or more creatures of toughness two or less, a defensive card (a creature with more toughness than power; anything that makes tokens) never leaves, and a spell leaves before a creature; `graveyard`: against a graveyard deck, rule 4's answers come in for spot removal before anything else */ /** S62 (ADR-176): the `small` and `large` shapes' thresholds, a format's own (sideboardTermsFor); absent: the Open's */ scale?: { small: number; large: number }; /** S61 (measuring): the adopted out-rules off */ noOutRules?: boolean; /** S76 (measuring ADR-209): opponent-facing plans are not read */ noFairPlans?: boolean; out61?: { small?: boolean; /** with `small`: a spell leaves before a creature (the brief's second half; measured apart) */ spells?: boolean; graveyard?: boolean }; };
 /** S57 (Part 4 — "what moved a matchup seventeen points was which card left"): `deadFirst` — a card that is dead
  * against this opponent leaves before the lowest-rated one (removal that hits only creatures, sweepers, creature
  * counters, a steal and walls against a list with fewer than `fewCreatures` creatures; walls against any plan);
@@ -156,14 +156,17 @@ export function aiSideboard(deck: Decklist, sideboard: Decklist, opponentDeck: D
   // took their Counterspells out against it): the rules read PLANS. A deck never sideboards out a card of its own plan
   // (its lowest-RATED cards are the plan's — a card that only fills a graveyard rates badly); and against a plan whose
   // answers name counterspells, the counters stay in.
-  const myPlan = matchPlan(deck, PLANS), theirPlan = matchPlan(opponentDeck, PLANS);
+  const myPlan = matchPlan(deck, PLANS, true), theirPlan0 = matchPlan(opponentDeck, PLANS), theirPlan = terms.noFairPlans && theirPlan0?.for === "opponents" ? undefined : theirPlan0;
+  // S76 (ADR-209): an opponent-facing plan (a fair deck's — Hydro Rock) is read for its ANSWERS (rule 4 fires, the
+  // counters stay); what is true only of a combination — walls are dead, spot removal leaves first — is not read from it
+  const theirCombo = theirPlan && theirPlan.for !== "opponents" ? theirPlan : undefined;
   const planCards = new Set(myPlan ? [...planPieces(myPlan), ...myPlan.setup.map((x) => x.card), ...myPlan.start.map((x) => x.card), ...myPlan.dig, ...myPlan.fuel] : []);
   const swaps: AiSideboarding["swaps"] = [];
   // S57 (Part 4): what leaves
   const o = terms.outRule, fourOf = new Set(deck.filter((e) => e.count >= 4).map((e) => e.cardId));
   const fewCreatures = oppCreatures < (o?.fewCreatures ?? 8);
   const creatureOnly = (d: CardDef) => !d.types.includes("Creature") && removes(d) && predicates(d).length > 0 && predicates(d).every((p) => /creature$/i.test(p));
-  const dead = (d: CardDef) => !!o?.deadFirst && ((fewCreatures && (creatureOnly(d) || isSweeper(d) || isCreatureCounter(d) || stealsCreatures(d) || isWall(d))) || (!!theirPlan && isWall(d)));
+  const dead = (d: CardDef) => !!o?.deadFirst && ((fewCreatures && (creatureOnly(d) || isSweeper(d) || isCreatureCounter(d) || stealsCreatures(d) || isWall(d))) || (!!theirCombo && isWall(d)));
   const kept = (id: string) => !!o?.keepFourOfs && fourOf.has(id) && !dead(def(id));
   // S61 (Part 2; the probe: against the Rabble, the Muster and the Warband the rules took out Walls of Blossoms, Typhoid
   // Rats and Sharpshooters for removal — the cards those matchups are held with)
@@ -184,7 +187,7 @@ export function aiSideboard(deck: Decklist, sideboard: Decklist, opponentDeck: D
       creatureDeck: oppCr.length >= terms.creaturesSeen,
       fewLarge: oppCr.length > 0 && oppCr.length <= 10 && oppCr.filter((d) => (d.power ?? 0) >= 3).length * 2 >= oppCr.length,
       control: oppCounters >= 6 || (oppCounters >= 3 && oppCr.length <= 12),
-      plan: !!theirPlan,
+      plan: !!theirCombo,
       counters: oppCounters >= 4,
       graveyard: terms.graveyardSeen !== undefined && oppGraveyard >= terms.graveyardSeen,
       relics: oppRelics >= terms.relicsSeen,
@@ -216,17 +219,19 @@ export function aiSideboard(deck: Decklist, sideboard: Decklist, opponentDeck: D
   }
   const gyOut = new Set<string>();
   // S55 (rule 4), first: its answers come in whatever the deck's colours, for the lowest-rated cards that answer nothing
-  if (terms.graveyardSeen !== undefined && oppGraveyard >= terms.graveyardSeen) {
+  if (terms.graveyardSeen !== undefined && (oppGraveyard >= terms.graveyardSeen || (theirPlan?.for === "opponents" && theirPlan.answers.graveyardExile))) {
     // S56 (the Kiln's hand-tested plan against the Pall: 37% → 60% with four for its Tidewalls; the rule's four for
     // its lowest-rated cards, the Pyromancers, reached 42%): against a PLAN that graveyard exile answers, what leaves
     // first is what only blocks — a wall does not stop a combination. Measured: 35% → 59% (seven in, the three more
     // for the next-lowest cards, measured no better: 55%).
-    const vsPlan = !!theirPlan?.answers.graveyardExile && !!terms.shapes;
-    for (let n = 0; n < (terms.graveyardIn ?? terms.perRule); n++) {
+    const vsPlan = !!theirCombo?.answers.graveyardExile && !!terms.shapes;
+    // S76 (ADR-209): against a fair deck's plan two answers come in (one of each kind) — the full four took every out
+    // the creature rule had (the Reeve list's Walls), and its Doom Blades, the answer to the setup, stayed in the fifteen
+    for (let n = 0; n < (theirPlan?.for === "opponents" ? Math.min(2, terms.graveyardIn ?? terms.perRule) : terms.graveyardIn ?? terms.perRule); n++) {
       const ins = side.filter((id) => answersGraveyards(def(id)) && (usableByAnyDeck(def(id)) || castable(id))).sort((a, b) => a.localeCompare(b));
       const inId = n % 2 === 0 ? ins[0] : ins[ins.length - 1]; // one of each kind in turn (the Crypt on the board, the Macabre in hand)
       // S61 (Part 2, `graveyard`): spot removal first — a combination is not answered one creature at a time
-      const spot = terms.out61?.graveyard ? main.filter((id) => !planCards.has(id) && !def(id).types.includes("Creature") && answersCreatures(def(id)) && !isSweeper(def(id)) && !answersGraveyards(def(id))).sort((a, b) => rate(a) - rate(b) || b.localeCompare(a))[0] : undefined;
+      const spot = terms.out61?.graveyard && theirPlan?.for !== "opponents" ? main.filter((id) => !planCards.has(id) && !def(id).types.includes("Creature") && answersCreatures(def(id)) && !isSweeper(def(id)) && !answersGraveyards(def(id))).sort((a, b) => rate(a) - rate(b) || b.localeCompare(a))[0] : undefined;
       const outId = spot ?? pickOut((d) => !answersCreatures(d) && !answersRelics(d) && !isCounter(d), { wallsFirst: vsPlan });
       if (spot && outId === spot) gyOut.add(spot); // (what left for the hate is not what the creature rule brings back)
       if (!inId || !outId) break;

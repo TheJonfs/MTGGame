@@ -341,7 +341,7 @@ export class PlanPlay {
       const t = ((action as { targets?: ResolvedTarget[] }).targets ?? []).find((x) => x.kind === "stackItem") as { id: string } | undefined;
       const it = t ? view.stack.find((x) => x.id === t.id) : undefined;
       if (!it || it.controller !== opp) return 0;
-      return op.answers.counter.includes(it.cardId) ? 30 : -2;
+      return op.answers.counter.includes(it.cardId) ? 30 : op.for === "opponents" ? 0 : -2; // S76 (ADR-209): a fair deck has other spells worth a counter
     }
     if (effects.some((e) => e.type === "discard") && ((action as { targets?: ResolvedTarget[] }).targets ?? []).some((t) => t.kind === "player" && t.player === opp)) {
       const theirTurns = Math.ceil(view.turn / 2);

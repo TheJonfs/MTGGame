@@ -4,29 +4,29 @@
 
 ## The table of record
 
-20 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/open/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-05; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+20 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/open/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-12; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| Emerald Snakes | Snake Keeper (G R, Moxen) | midrange | 73.4 | 67 | +2.2 | registered |
-| Mardu Control | Usher Control (W B R) | midrange | 71.7 | 64 | +4.5 | registered, guided |
-| Reaper Clio | Four-Colour Snake Control (G B u r) | midrange | 67.2 | 67 | −9.7 | registered |
-| the Pinnacle | Valakut Ramp (R g, Moxen) | midrange | 65.1 | 56 | +2.5 | registered |
-| the Rabble | Mono-Red Goblins (R) | aggro | 58.9 | 55 | −1.2 | registered |
-| Lumen Clio | Four-Colour Clio (W U B r, Moxen) | control | 56.8 | 52 | +5.3 | registered |
-| the Pall | Usher Combo (B w r) | combo | 54.6 | 66 | −19.9 | registered |
-| the Fun Police | Five-Colour Land Destruction (W U B R G, Moxen) | control | 54.5 | 52 | +1.0 | registered |
-| 5C Earthrise | Five-Colour Earthrise (W U B R G, Moxen) | control | 53.3 | 54 | +3.5 | registered |
-| the Minefield | Naya Valakut (R W G, Moxen) | control | 50.4 | 47 | +3.6 | registered |
-| the Warband (Chris's list to test against the Muster) | Boros Goblins (R w) | aggro | 47.5 | 47 | +1.9 | built |
-| the Muster | Boros Weenie (W R) | aggro | 46.0 | 47 | +0.2 | built |
-| the Writ | Dimir Control (U B) | control | 44.4 | 44 | +5.1 | registered |
-| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 43.9 | 45 | −2.2 | registered |
-| the Sweep | Jund Aristocrats (B R G) | midrange | 39.9 | 45 | +1.4 | built |
-| the Tollgate | Naya Minefield Control (R W G) | control | 38.0 | 40 | +2.7 | registered, guided |
-| the Wurmspeaker | Mono-Green Ramp | midrange | 36.5 | 40 | −1.7 | built |
-| the Depths | Sultai Control (U B G) | control | 35.9 | 38 | +0.3 | built |
-| the Levy | Orzhov Landfall (W B) | midrange | 31.5 | 38 | −1.5 | registered, guided |
+| Emerald Snakes | Snake Keeper (G R, Moxen) | midrange | 73.8 | 67 | +2.5 | registered |
+| Mardu Control | Usher Control (W B R) | midrange | 71.7 | 64 | +4.1 | registered, guided |
+| Reaper Clio | Four-Colour Snake Control (G B u r) | midrange | 66.8 | 67 | −9.7 | registered |
+| the Pinnacle | Valakut Ramp (R g, Moxen) | midrange | 65.0 | 56 | +3.2 | registered |
+| the Rabble | Mono-Red Goblins (R) | aggro | 58.9 | 55 | −1.1 | registered |
+| Lumen Clio | Four-Colour Clio (W U B r, Moxen) | control | 56.8 | 52 | +4.9 | registered |
+| the Pall | Usher Combo (B w r) | combo | 54.6 | 66 | −19.8 | registered |
+| the Fun Police | Five-Colour Land Destruction (W U B R G, Moxen) | control | 54.0 | 52 | +0.7 | registered |
+| 5C Earthrise | Five-Colour Earthrise (W U B R G, Moxen) | control | 53.5 | 53 | +3.5 | registered |
+| the Minefield | Naya Valakut (R W G, Moxen) | control | 50.2 | 47 | +3.3 | registered |
+| the Warband (Chris's list to test against the Muster) | Boros Goblins (R w) | aggro | 47.5 | 47 | +1.8 | built |
+| the Muster | Boros Weenie (W R) | aggro | 45.9 | 47 | +0.1 | built |
+| the Writ | Dimir Control (U B) | control | 45.6 | 44 | +5.4 | registered |
+| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 44.4 | 45 | −2.3 | registered |
+| the Sweep | Jund Aristocrats (B R G) | midrange | 40.4 | 45 | +1.6 | built |
+| the Tollgate | Naya Minefield Control (R W G) | control | 37.7 | 40 | +2.6 | registered, guided |
+| the Depths | Sultai Control (U B G) | control | 36.1 | 38 | +0.1 | built |
+| the Wurmspeaker | Mono-Green Ramp | midrange | 35.1 | 40 | −1.2 | built |
+| the Levy | Orzhov Landfall (W B) | midrange | 31.7 | 38 | −1.8 | registered, guided |
 | the Kiln | Izzet Spells (U R) | midrange | 30.6 | 36 | +2.5 | registered |
 
 Archived (kept in the data, out of the field): the Usher's Coin, the Undertow, the Larder, the Tally, the Locks, the Ford, the Enchantress, the Loop, the Hearth, the Cinder, Reaper Control.
@@ -38,15 +38,15 @@ The 10 lists above 50 in matches, counted against one another only. A list that 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
 | 1 | Mardu Control | 67.8 ± 3.9 | 71.7 | −3.9 |
-| 2 | Emerald Snakes | 67.4 ± 4.0 | 73.4 | −6.0 |
+| 2 | Emerald Snakes | 67.4 ± 4.0 | 73.8 | −6.4 |
 | 3 | the Pall | 56.3 ± 4.2 | 54.6 | +1.7 |
-| 4 | Reaper Clio | 53.9 ± 4.2 | 67.2 | −13.3 |
-| 5 | the Pinnacle | 53.7 ± 4.2 | 65.1 | −11.4 |
-| 6 | the Rabble | 48.3 ± 4.2 | 58.9 | −10.6 |
-| 7 | the Fun Police | 45.0 ± 4.2 | 54.5 | −9.5 |
+| 4 | Reaper Clio | 53.9 ± 4.2 | 66.8 | −12.9 |
+| 5 | the Pinnacle | 53.5 ± 4.2 | 65.0 | −11.5 |
+| 6 | the Rabble | 48.5 ± 4.2 | 58.9 | −10.4 |
+| 7 | the Fun Police | 45.0 ± 4.2 | 54.0 | −9.0 |
 | 8 | Lumen Clio | 43.1 ± 4.2 | 56.8 | −13.7 |
-| 9 | 5C Earthrise | 32.4 ± 3.9 | 53.3 | −20.9 |
-| 10 | the Minefield | 32.0 ± 3.9 | 50.4 | −18.4 |
+| 9 | 5C Earthrise | 32.4 ± 3.9 | 53.5 | −21.1 |
+| 10 | the Minefield | 32.0 ± 3.9 | 50.2 | −18.2 |
 
 Head to head (the row list's matches won, %):
 
@@ -56,8 +56,8 @@ Head to head (the row list's matches won, %):
 | **emeraldsnakes** | 60 | — | 72 | 60 | 65 | 48 | 82 | 73 | 70 | 77 |
 | **pall** | 52 | 28 | — | 23 | 63 | 43 | 85 | 58 | 65 | 88 |
 | **reaperclio** | 38 | 40 | 77 | — | 60 | 77 | 62 | 57 | 38 | 37 |
-| **pinnacle** | 32 | 35 | 37 | 40 | — | 32 | 83 | 70 | 82 | 73 |
-| **rabble** | 25 | 52 | 57 | 23 | 68 | — | 43 | 65 | 43 | 58 |
+| **pinnacle** | 32 | 35 | 37 | 40 | — | 30 | 83 | 70 | 82 | 73 |
+| **rabble** | 25 | 52 | 57 | 23 | 70 | — | 43 | 65 | 43 | 58 |
 | **funpolice** | 30 | 18 | 15 | 38 | 17 | 57 | — | 47 | 92 | 92 |
 | **lumenclio** | 33 | 27 | 42 | 43 | 30 | 35 | 53 | — | 67 | 58 |
 | **earthrise** | 13 | 30 | 35 | 62 | 18 | 57 | 8 | 33 | — | 35 |
@@ -71,7 +71,7 @@ The most played: Flametongue Kavu 8 · Birds of Paradise 6 · Clio, Lady of the 
 
 ## Emerald Snakes — Snake Keeper (G R, Moxen)
 
-`emeraldsnakes` · midrange · game one 67 · matches 73.4
+`emeraldsnakes` · midrange · game one 67 · matches 73.8
 
 - **Lands (19):** 2 Bayou · 4 Taiga · 4 Stomping Ground · 1 Tallyflame Court · 1 Wrackroot · 1 Shevelport · 1 Cairnbrand · 4 Tropical Island · 1 Volcanic Island
 - **Creatures (32):** 4 Birds of Paradise · 4 Manaba · 4 Rage Cobra · 4 The Emerald Keeper · 4 Reaper's Forerunner · 4 Flametongue Kavu · 4 Gaean Wurm · 4 Clutch Guard
@@ -108,7 +108,7 @@ The most played: Flametongue Kavu 8 · Birds of Paradise 6 · Clio, Lady of the 
 
 ## Reaper Clio — Four-Colour Snake Control (G B u r)
 
-`reaperclio` · midrange · game one 67 · matches 67.2
+`reaperclio` · midrange · game one 67 · matches 66.8
 
 - **Lands (19):** 4 Taiga · 4 Bayou · 4 Tropical Island · 1 Cairnbrand · 1 Tallyflame Court · 1 Wrackroot · 1 Badlands · 2 Volcanic Island · 1 Underground Sea
 - **Creatures (35):** 4 Reaper's Forerunner · 4 Manaba · 4 Rage Cobra · 3 The Reaper · 4 Clio, Lady of the Depths · 4 Birds of Paradise · 4 Wall of Blossoms · 4 Flametongue Kavu · 3 Mystic Snake · 1 The Reeve
@@ -120,7 +120,7 @@ The most played: Flametongue Kavu 8 · Birds of Paradise 6 · Clio, Lady of the 
 
 ## the Pinnacle — Valakut Ramp (R g, Moxen)
 
-`pinnacle` · midrange · game one 56 · matches 65.1
+`pinnacle` · midrange · game one 56 · matches 65.0
 
 - **Lands (24):** 1 Burnfallow · 1 Hearthspire · 1 Cairnbrand · 1 Tallyflame Court · 4 Taiga · 4 Valakut, the Molten Pinnacle · 4 Stomping Ground · 1 Volcanic Island · 1 Badlands · 1 Plateau · 5 Mountain
 - **Creatures (17):** 2 Drakuseth, Maw of Flames · 2 The Ruby Tyrant · 4 Flametongue Kavu · 4 Seasoned Pyromancer · 4 Burnfallow Exuberant · 1 Yuloke, the Animus
@@ -170,7 +170,7 @@ The most played: Flametongue Kavu 8 · Birds of Paradise 6 · Clio, Lady of the 
 
 ## the Fun Police — Five-Colour Land Destruction (W U B R G, Moxen)
 
-`funpolice` · control · game one 52 · matches 54.5
+`funpolice` · control · game one 52 · matches 54.0
 
 - **Lands (23):** 1 Wrackroot · 1 Volmaw · 1 Tallyflame Court · 1 Shevelport · 1 Obsidian Observatory · 1 Nightbower · 1 Library of Alexandria · 1 Cairnbrand · 1 Hearthspire · 4 Plateau · 4 Badlands · 2 Scrubland · 1 Taiga · 1 Volcanic Island · 1 Ranksmere · 1 Savannah
 - **Creatures (7):** 3 Domain Pouncer · 4 Clio, Lady of the Depths
@@ -182,7 +182,7 @@ The most played: Flametongue Kavu 8 · Birds of Paradise 6 · Clio, Lady of the 
 
 ## 5C Earthrise — Five-Colour Earthrise (W U B R G, Moxen)
 
-`earthrise` · control · game one 54 · matches 53.3
+`earthrise` · control · game one 53 · matches 53.5
 
 - **Lands (23):** 1 Badlands · 1 Cairnbrand · 1 Hearthspire · 1 Library of Alexandria · 1 Nightbower · 1 Obsidian Observatory · 4 Plateau · 3 Savannah · 1 Scrubland · 1 Shevelport · 3 Taiga · 1 Tallyflame Court · 1 Volcanic Island · 1 Volmaw · 1 Wrackroot · 1 Tundra
 - **Creatures (7):** 4 Reaper's Forerunner · 3 Vigil Keeper
@@ -194,7 +194,7 @@ The most played: Flametongue Kavu 8 · Birds of Paradise 6 · Clio, Lady of the 
 
 ## the Minefield — Naya Valakut (R W G, Moxen)
 
-`minefield` · control · game one 47 · matches 50.4
+`minefield` · control · game one 47 · matches 50.2
 
 - **Lands (23):** 1 Library of Alexandria · 1 Burnfallow · 1 Hearthspire · 1 Shevelport · 4 Taiga · 4 Plateau · 1 Sacred Foundry · 1 Stomping Ground · 4 Valakut, the Molten Pinnacle · 1 Savannah · 4 Mountain
 - **Creatures (12):** 4 Burnfallow Exuberant · 4 Wood Elves · 4 Wall of Blossoms
@@ -218,7 +218,7 @@ The most played: Flametongue Kavu 8 · Birds of Paradise 6 · Clio, Lady of the 
 
 ## the Muster — Boros Weenie (W R)
 
-`muster` · aggro · game one 47 · matches 46.0
+`muster` · aggro · game one 47 · matches 45.9
 
 - **Lands (22):** 4 Plateau · 4 Sacred Foundry · 7 Plains · 1 Hearthspire · 4 Mountain · 2 Secluded Steppe
 - **Creatures (21):** 4 Savannah Lions · 4 Soul Warden · 3 Dawnwing Marshal · 3 Emeria Angel · 4 Flametongue Kavu · 3 Vigil Keeper
@@ -232,7 +232,7 @@ The most played: Flametongue Kavu 8 · Birds of Paradise 6 · Clio, Lady of the 
 
 ## the Writ — Dimir Control (U B)
 
-`writ` · control · game one 44 · matches 44.4
+`writ` · control · game one 44 · matches 45.6
 
 - **Lands (20):** 1 Library of Alexandria · 1 Badlands · 1 Bayou · 1 Tallyflame Court · 1 Wrackroot · 4 Underground Sea · 4 Watery Grave · 3 Volcanic Island · 3 Tropical Island · 1 Cairnbrand
 - **Creatures (19):** 3 Arcane Collector · 3 Tidewall · 3 The Jet Witch · 4 Vampire Nighthawk · 4 Clio, Lady of the Depths · 1 Faerie Formation · 1 Drana, Kalastria Bloodchief
@@ -244,7 +244,7 @@ The most played: Flametongue Kavu 8 · Birds of Paradise 6 · Clio, Lady of the 
 
 ## Countersnake — Four-Colour Countersnake (G U w b)
 
-`countersnake` · midrange · game one 45 · matches 43.9
+`countersnake` · midrange · game one 45 · matches 44.4
 
 - **Lands (19):** 4 Bayou · 1 Obsidian Observatory · 4 Savannah · 4 Tropical Island · 4 Underground Sea · 1 Wrackroot · 1 Shevelport
 - **Creatures (26):** 4 Birds of Paradise · 2 Deadly Recluse · 2 Wall of Blossoms · 3 Clio, Lady of the Depths · 4 Reaper's Forerunner · 2 Tidewall · 2 Mystic Snake · 4 Restoration Angel · 3 The Sower
@@ -256,7 +256,7 @@ The most played: Flametongue Kavu 8 · Birds of Paradise 6 · Clio, Lady of the 
 
 ## the Sweep — Jund Aristocrats (B R G)
 
-`sweep` · midrange · game one 45 · matches 39.9
+`sweep` · midrange · game one 45 · matches 40.4
 
 - **Lands (18):** 1 Cairnbrand · 4 Badlands · 4 Bayou · 4 Taiga · 1 Tallyflame Court · 1 Obsidian Observatory · 1 Shevelport · 1 Underground Sea · 1 Savannah
 - **Creatures (25):** 4 The Reaper · 3 Meliyan, the Torment · 4 Blood Artist · 4 Birds of Paradise · 4 Shocking Sharpshooter · 2 Seasoned Pyromancer · 2 Vampire Nighthawk · 2 Voracious Cobra
@@ -267,7 +267,7 @@ The most played: Flametongue Kavu 8 · Birds of Paradise 6 · Clio, Lady of the 
 
 ## the Tollgate — Naya Minefield Control (R W G)
 
-`tollgate` · control · game one 40 · matches 38.0
+`tollgate` · control · game one 40 · matches 37.7
 
 - **Lands (24):** 4 Plateau · 4 Taiga · 4 Savannah · 2 Sacred Foundry · 2 Stomping Ground · 2 Temple Garden · 2 Plains · 1 Hearthspire · 1 Mountain · 1 Forest · 1 Shevelport
 - **Creatures (14):** 4 The Fordkeeper · 4 Wall of Blossoms · 4 Flametongue Kavu · 2 Reaper's Forerunner
@@ -282,9 +282,20 @@ The most played: Flametongue Kavu 8 · Birds of Paradise 6 · Clio, Lady of the 
 - **History:**
   - contributed — The planner's overhaul of the Ford (2026-10-10), promoted by Chris in its place: Powerstone Minefield and the Fordkeeper behind Walls, Kavus and sweepers, Sacred Helix to close. Measured in the Ford's seat before it was registered; mana creatures, tried at Chris's suggestion, measured worse. The planner's name. S73a (ADR-201, the High Grounds): 1 hearthspire for 1 mountain.
 
+## the Depths — Sultai Control (U B G)
+
+`depths` · control · game one 38 · matches 36.1
+
+- **Lands (16):** 1 Library of Alexandria · 1 Wrackroot · 4 Bayou · 4 Tropical Island · 4 Underground Sea · 1 Watery Grave · 1 Breeding Pool
+- **Creatures (22):** 4 Clio, Lady of the Depths · 4 Tidewall · 1 Seraphina, the Initiative · 1 The Reeve · 1 Faerie Formation · 2 Traumatizer · 1 Drana, Kalastria Bloodchief · 1 Mystic Snake · 1 Zinnia, the Undertow · 1 Wall of Blossoms · 4 Birds of Paradise · 1 Arcane Collector
+- **Other (22):** 4 Counterspell · 2 Undermine · 1 Demonic Tutor · 1 Boomerang · 2 Control Magic · 2 Temporal Spring · 1 Putrefy · 1 Zombify · 1 Time Walk · 1 Black Lotus · 1 Mox Emerald · 1 Mox Sapphire · 1 Mox Jet · 1 Mox Pearl · 1 Mox Ruby · 1 Brainstorm
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — Chris's Convocation, seed 186842, 2026-10-03 — 16–0 in the Swiss and the Umbel (19–0; 32–3 in Swiss games), the Open on both Constructed days
+
 ## the Wurmspeaker — Mono-Green Ramp
 
-`wurmspeaker` · midrange · game one 40 · matches 36.5
+`wurmspeaker` · midrange · game one 40 · matches 35.1
 
 - **Lands (22):** 20 Forest · 2 Tranquil Thicket
 - **Creatures (34):** 4 Llanowar Elves · 4 Birds of Paradise · 4 Wood Elves · 4 Seedborn Muse · 3 Gaean Wurm · 2 Pelakka Wurm · 3 Baru, Wurmspeaker · 2 Treetop Snarespinner · 2 The Emerald Keeper · 4 Order Druid · 2 Rampaging Baloths
@@ -294,20 +305,9 @@ The most played: Flametongue Kavu 8 · Birds of Paradise 6 · Clio, Lady of the 
   - a planner's seed list (2026-09-30)
   - S46 and after: −1 Pelakka Wurm −1 Gaean Wurm → +2 Rampaging Baloths
 
-## the Depths — Sultai Control (U B G)
-
-`depths` · control · game one 38 · matches 35.9
-
-- **Lands (16):** 1 Library of Alexandria · 1 Wrackroot · 4 Bayou · 4 Tropical Island · 4 Underground Sea · 1 Watery Grave · 1 Breeding Pool
-- **Creatures (22):** 4 Clio, Lady of the Depths · 4 Tidewall · 1 Seraphina, the Initiative · 1 The Reeve · 1 Faerie Formation · 2 Traumatizer · 1 Drana, Kalastria Bloodchief · 1 Mystic Snake · 1 Zinnia, the Undertow · 1 Wall of Blossoms · 4 Birds of Paradise · 1 Arcane Collector
-- **Other (22):** 4 Counterspell · 2 Undermine · 1 Demonic Tutor · 1 Boomerang · 2 Control Magic · 2 Temporal Spring · 1 Putrefy · 1 Zombify · 1 Time Walk · 1 Black Lotus · 1 Mox Emerald · 1 Mox Sapphire · 1 Mox Jet · 1 Mox Pearl · 1 Mox Ruby · 1 Brainstorm
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — Chris's Convocation, seed 186842, 2026-10-03 — 16–0 in the Swiss and the Umbel (19–0; 32–3 in Swiss games), the Open on both Constructed days
-
 ## the Levy — Orzhov Landfall (W B)
 
-`levy` · midrange · game one 38 · matches 31.5
+`levy` · midrange · game one 38 · matches 31.7
 
 - **Lands (24):** 4 Scrubland · 4 Godless Shrine · 5 Plains · 5 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers · 1 Obsidian Observatory
 - **Creatures (15):** 4 Emeria Angel · 4 Dread Presence · 4 Soul Warden · 1 Vampire Nighthawk · 2 Isaura, the Levy

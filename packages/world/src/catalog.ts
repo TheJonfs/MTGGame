@@ -187,7 +187,7 @@ export interface DoorTextPack {
    * (the courts' shape gates); the colour gate and any field without a line keep `refused`. */
   /** S41: a line per SITE id (the five courts' own words, numbers included) — preferred over the field's fallback. */
   bySite?: Record<string, string>;
-  byRule?: Partial<Record<"minCreatures" | "minCreaturePower" | "bannedTypes" | "minLandFraction" | "maxManaValue" | "maxLands" | "singleton" | "minCards" | "colorsWithin", string>>;
+  byRule?: Partial<Record<"minCreatures" | "minCreaturePower" | "bannedTypes" | "minLandFraction" | "maxManaValue" | "maxLands" | "singleton" | "minCards" | "maxCards" | "colorsWithin", string>>;
 }
 export interface CorollaTextPack {
   doorOpen: string; doorLocked: string; vaultOpen: string; vaultLocked: string;

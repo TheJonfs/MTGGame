@@ -1,0 +1,821 @@
+{
+ "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
+ "when": "2026-12-12",
+ "matchesAPairing": 60,
+ "byList": {
+  "abyssalume": {
+   "matches": 45.4,
+   "gameOne": 46.4,
+   "later": 46.9,
+   "n": 780
+  },
+  "abzantokens": {
+   "matches": 49.7,
+   "gameOne": 46.6,
+   "later": 51.6,
+   "n": 780
+  },
+  "corona": {
+   "matches": 39.7,
+   "gameOne": 43.6,
+   "later": 43.2,
+   "n": 780
+  },
+  "countersnake": {
+   "matches": 47.6,
+   "gameOne": 46,
+   "later": 50.1,
+   "n": 780
+  },
+  "drakonyx": {
+   "matches": 54.9,
+   "gameOne": 55.3,
+   "later": 51.6,
+   "n": 780
+  },
+  "hydrorock": {
+   "matches": 50,
+   "gameOne": 51.2,
+   "later": 48.5,
+   "n": 780
+  },
+  "marducontrol": {
+   "matches": 64.9,
+   "gameOne": 60.9,
+   "later": 60.2,
+   "n": 780
+  },
+  "massocrafts": {
+   "matches": 52.1,
+   "gameOne": 55,
+   "later": 48.7,
+   "n": 780
+  },
+  "pall": {
+   "matches": 64.1,
+   "gameOne": 61.2,
+   "later": 59.4,
+   "n": 780
+  },
+  "rabble": {
+   "matches": 74.2,
+   "gameOne": 66.2,
+   "later": 66.5,
+   "n": 780
+  },
+  "reeve": {
+   "matches": 53.5,
+   "gameOne": 52.9,
+   "later": 52.9,
+   "n": 780
+  },
+  "silt": {
+   "matches": 36.4,
+   "gameOne": 34.6,
+   "later": 43.8,
+   "n": 780
+  },
+  "undertow": {
+   "matches": 35.5,
+   "gameOne": 40,
+   "later": 40.1,
+   "n": 780
+  },
+  "wurmspeaker": {
+   "matches": 32.1,
+   "gameOne": 40.2,
+   "later": 37,
+   "n": 780
+  }
+ },
+ "byPair": {
+  "abyssalume|abzantokens": {
+   "w": 36,
+   "n": 60
+  },
+  "abyssalume|corona": {
+   "w": 27,
+   "n": 60
+  },
+  "abyssalume|countersnake": {
+   "w": 30,
+   "n": 60
+  },
+  "abyssalume|drakonyx": {
+   "w": 34,
+   "n": 60
+  },
+  "abyssalume|hydrorock": {
+   "w": 27,
+   "n": 60
+  },
+  "abyssalume|marducontrol": {
+   "w": 9,
+   "n": 60
+  },
+  "abyssalume|massocrafts": {
+   "w": 28,
+   "n": 60
+  },
+  "abyssalume|pall": {
+   "w": 9,
+   "n": 60
+  },
+  "abyssalume|rabble": {
+   "w": 15,
+   "n": 60
+  },
+  "abyssalume|reeve": {
+   "w": 23,
+   "n": 60
+  },
+  "abyssalume|silt": {
+   "w": 35,
+   "n": 60
+  },
+  "abyssalume|undertow": {
+   "w": 32,
+   "n": 60
+  },
+  "abyssalume|wurmspeaker": {
+   "w": 49,
+   "n": 60
+  },
+  "abzantokens|abyssalume": {
+   "w": 24,
+   "n": 60
+  },
+  "abzantokens|corona": {
+   "w": 34,
+   "n": 60
+  },
+  "abzantokens|countersnake": {
+   "w": 29,
+   "n": 60
+  },
+  "abzantokens|drakonyx": {
+   "w": 21,
+   "n": 60
+  },
+  "abzantokens|hydrorock": {
+   "w": 42,
+   "n": 60
+  },
+  "abzantokens|marducontrol": {
+   "w": 31,
+   "n": 60
+  },
+  "abzantokens|massocrafts": {
+   "w": 27,
+   "n": 60
+  },
+  "abzantokens|pall": {
+   "w": 20,
+   "n": 60
+  },
+  "abzantokens|rabble": {
+   "w": 17,
+   "n": 60
+  },
+  "abzantokens|reeve": {
+   "w": 37,
+   "n": 60
+  },
+  "abzantokens|silt": {
+   "w": 36,
+   "n": 60
+  },
+  "abzantokens|undertow": {
+   "w": 39,
+   "n": 60
+  },
+  "abzantokens|wurmspeaker": {
+   "w": 31,
+   "n": 60
+  },
+  "corona|abyssalume": {
+   "w": 33,
+   "n": 60
+  },
+  "corona|abzantokens": {
+   "w": 26,
+   "n": 60
+  },
+  "corona|countersnake": {
+   "w": 32,
+   "n": 60
+  },
+  "corona|drakonyx": {
+   "w": 16,
+   "n": 60
+  },
+  "corona|hydrorock": {
+   "w": 22,
+   "n": 60
+  },
+  "corona|marducontrol": {
+   "w": 10,
+   "n": 60
+  },
+  "corona|massocrafts": {
+   "w": 37,
+   "n": 60
+  },
+  "corona|pall": {
+   "w": 3,
+   "n": 60
+  },
+  "corona|rabble": {
+   "w": 27,
+   "n": 60
+  },
+  "corona|reeve": {
+   "w": 19,
+   "n": 60
+  },
+  "corona|silt": {
+   "w": 21,
+   "n": 60
+  },
+  "corona|undertow": {
+   "w": 20,
+   "n": 60
+  },
+  "corona|wurmspeaker": {
+   "w": 44,
+   "n": 60
+  },
+  "countersnake|abyssalume": {
+   "w": 30,
+   "n": 60
+  },
+  "countersnake|abzantokens": {
+   "w": 31,
+   "n": 60
+  },
+  "countersnake|corona": {
+   "w": 28,
+   "n": 60
+  },
+  "countersnake|drakonyx": {
+   "w": 15,
+   "n": 60
+  },
+  "countersnake|hydrorock": {
+   "w": 21,
+   "n": 60
+  },
+  "countersnake|marducontrol": {
+   "w": 25,
+   "n": 60
+  },
+  "countersnake|massocrafts": {
+   "w": 32,
+   "n": 60
+  },
+  "countersnake|pall": {
+   "w": 37,
+   "n": 60
+  },
+  "countersnake|rabble": {
+   "w": 20.5,
+   "n": 60
+  },
+  "countersnake|reeve": {
+   "w": 28.5,
+   "n": 60
+  },
+  "countersnake|silt": {
+   "w": 24,
+   "n": 60
+  },
+  "countersnake|undertow": {
+   "w": 31,
+   "n": 60
+  },
+  "countersnake|wurmspeaker": {
+   "w": 48,
+   "n": 60
+  },
+  "drakonyx|abyssalume": {
+   "w": 26,
+   "n": 60
+  },
+  "drakonyx|abzantokens": {
+   "w": 39,
+   "n": 60
+  },
+  "drakonyx|corona": {
+   "w": 44,
+   "n": 60
+  },
+  "drakonyx|countersnake": {
+   "w": 45,
+   "n": 60
+  },
+  "drakonyx|hydrorock": {
+   "w": 36,
+   "n": 60
+  },
+  "drakonyx|marducontrol": {
+   "w": 26,
+   "n": 60
+  },
+  "drakonyx|massocrafts": {
+   "w": 26,
+   "n": 60
+  },
+  "drakonyx|pall": {
+   "w": 29,
+   "n": 60
+  },
+  "drakonyx|rabble": {
+   "w": 10,
+   "n": 60
+  },
+  "drakonyx|reeve": {
+   "w": 36,
+   "n": 60
+  },
+  "drakonyx|silt": {
+   "w": 37,
+   "n": 60
+  },
+  "drakonyx|undertow": {
+   "w": 42,
+   "n": 60
+  },
+  "drakonyx|wurmspeaker": {
+   "w": 32,
+   "n": 60
+  },
+  "hydrorock|abyssalume": {
+   "w": 33,
+   "n": 60
+  },
+  "hydrorock|abzantokens": {
+   "w": 18,
+   "n": 60
+  },
+  "hydrorock|corona": {
+   "w": 38,
+   "n": 60
+  },
+  "hydrorock|countersnake": {
+   "w": 39,
+   "n": 60
+  },
+  "hydrorock|drakonyx": {
+   "w": 24,
+   "n": 60
+  },
+  "hydrorock|marducontrol": {
+   "w": 21,
+   "n": 60
+  },
+  "hydrorock|massocrafts": {
+   "w": 29,
+   "n": 60
+  },
+  "hydrorock|pall": {
+   "w": 10,
+   "n": 60
+  },
+  "hydrorock|rabble": {
+   "w": 7,
+   "n": 60
+  },
+  "hydrorock|reeve": {
+   "w": 30,
+   "n": 60
+  },
+  "hydrorock|silt": {
+   "w": 43,
+   "n": 60
+  },
+  "hydrorock|undertow": {
+   "w": 52,
+   "n": 60
+  },
+  "hydrorock|wurmspeaker": {
+   "w": 46,
+   "n": 60
+  },
+  "marducontrol|abyssalume": {
+   "w": 51,
+   "n": 60
+  },
+  "marducontrol|abzantokens": {
+   "w": 29,
+   "n": 60
+  },
+  "marducontrol|corona": {
+   "w": 50,
+   "n": 60
+  },
+  "marducontrol|countersnake": {
+   "w": 35,
+   "n": 60
+  },
+  "marducontrol|drakonyx": {
+   "w": 34,
+   "n": 60
+  },
+  "marducontrol|hydrorock": {
+   "w": 39,
+   "n": 60
+  },
+  "marducontrol|massocrafts": {
+   "w": 35,
+   "n": 60
+  },
+  "marducontrol|pall": {
+   "w": 25,
+   "n": 60
+  },
+  "marducontrol|rabble": {
+   "w": 22,
+   "n": 60
+  },
+  "marducontrol|reeve": {
+   "w": 36,
+   "n": 60
+  },
+  "marducontrol|silt": {
+   "w": 52,
+   "n": 60
+  },
+  "marducontrol|undertow": {
+   "w": 50,
+   "n": 60
+  },
+  "marducontrol|wurmspeaker": {
+   "w": 48,
+   "n": 60
+  },
+  "massocrafts|abyssalume": {
+   "w": 32,
+   "n": 60
+  },
+  "massocrafts|abzantokens": {
+   "w": 33,
+   "n": 60
+  },
+  "massocrafts|corona": {
+   "w": 23,
+   "n": 60
+  },
+  "massocrafts|countersnake": {
+   "w": 28,
+   "n": 60
+  },
+  "massocrafts|drakonyx": {
+   "w": 34,
+   "n": 60
+  },
+  "massocrafts|hydrorock": {
+   "w": 31,
+   "n": 60
+  },
+  "massocrafts|marducontrol": {
+   "w": 25,
+   "n": 60
+  },
+  "massocrafts|pall": {
+   "w": 27,
+   "n": 60
+  },
+  "massocrafts|rabble": {
+   "w": 30,
+   "n": 60
+  },
+  "massocrafts|reeve": {
+   "w": 24,
+   "n": 60
+  },
+  "massocrafts|silt": {
+   "w": 42,
+   "n": 60
+  },
+  "massocrafts|undertow": {
+   "w": 30,
+   "n": 60
+  },
+  "massocrafts|wurmspeaker": {
+   "w": 47,
+   "n": 60
+  },
+  "pall|abyssalume": {
+   "w": 51,
+   "n": 60
+  },
+  "pall|abzantokens": {
+   "w": 40,
+   "n": 60
+  },
+  "pall|corona": {
+   "w": 57,
+   "n": 60
+  },
+  "pall|countersnake": {
+   "w": 23,
+   "n": 60
+  },
+  "pall|drakonyx": {
+   "w": 31,
+   "n": 60
+  },
+  "pall|hydrorock": {
+   "w": 50,
+   "n": 60
+  },
+  "pall|marducontrol": {
+   "w": 35,
+   "n": 60
+  },
+  "pall|massocrafts": {
+   "w": 33,
+   "n": 60
+  },
+  "pall|rabble": {
+   "w": 21,
+   "n": 60
+  },
+  "pall|reeve": {
+   "w": 35,
+   "n": 60
+  },
+  "pall|silt": {
+   "w": 53,
+   "n": 60
+  },
+  "pall|undertow": {
+   "w": 40,
+   "n": 60
+  },
+  "pall|wurmspeaker": {
+   "w": 31,
+   "n": 60
+  },
+  "rabble|abyssalume": {
+   "w": 45,
+   "n": 60
+  },
+  "rabble|abzantokens": {
+   "w": 43,
+   "n": 60
+  },
+  "rabble|corona": {
+   "w": 33,
+   "n": 60
+  },
+  "rabble|countersnake": {
+   "w": 39.5,
+   "n": 60
+  },
+  "rabble|drakonyx": {
+   "w": 50,
+   "n": 60
+  },
+  "rabble|hydrorock": {
+   "w": 53,
+   "n": 60
+  },
+  "rabble|marducontrol": {
+   "w": 38,
+   "n": 60
+  },
+  "rabble|massocrafts": {
+   "w": 30,
+   "n": 60
+  },
+  "rabble|pall": {
+   "w": 39,
+   "n": 60
+  },
+  "rabble|reeve": {
+   "w": 50.5,
+   "n": 60
+  },
+  "rabble|silt": {
+   "w": 57,
+   "n": 60
+  },
+  "rabble|undertow": {
+   "w": 57,
+   "n": 60
+  },
+  "rabble|wurmspeaker": {
+   "w": 43.5,
+   "n": 60
+  },
+  "reeve|abyssalume": {
+   "w": 37,
+   "n": 60
+  },
+  "reeve|abzantokens": {
+   "w": 23,
+   "n": 60
+  },
+  "reeve|corona": {
+   "w": 41,
+   "n": 60
+  },
+  "reeve|countersnake": {
+   "w": 31.5,
+   "n": 60
+  },
+  "reeve|drakonyx": {
+   "w": 24,
+   "n": 60
+  },
+  "reeve|hydrorock": {
+   "w": 30,
+   "n": 60
+  },
+  "reeve|marducontrol": {
+   "w": 24,
+   "n": 60
+  },
+  "reeve|massocrafts": {
+   "w": 36,
+   "n": 60
+  },
+  "reeve|pall": {
+   "w": 25,
+   "n": 60
+  },
+  "reeve|rabble": {
+   "w": 9.5,
+   "n": 60
+  },
+  "reeve|silt": {
+   "w": 35,
+   "n": 60
+  },
+  "reeve|undertow": {
+   "w": 48,
+   "n": 60
+  },
+  "reeve|wurmspeaker": {
+   "w": 53,
+   "n": 60
+  },
+  "silt|abyssalume": {
+   "w": 25,
+   "n": 60
+  },
+  "silt|abzantokens": {
+   "w": 24,
+   "n": 60
+  },
+  "silt|corona": {
+   "w": 39,
+   "n": 60
+  },
+  "silt|countersnake": {
+   "w": 36,
+   "n": 60
+  },
+  "silt|drakonyx": {
+   "w": 23,
+   "n": 60
+  },
+  "silt|hydrorock": {
+   "w": 17,
+   "n": 60
+  },
+  "silt|marducontrol": {
+   "w": 8,
+   "n": 60
+  },
+  "silt|massocrafts": {
+   "w": 18,
+   "n": 60
+  },
+  "silt|pall": {
+   "w": 7,
+   "n": 60
+  },
+  "silt|rabble": {
+   "w": 3,
+   "n": 60
+  },
+  "silt|reeve": {
+   "w": 25,
+   "n": 60
+  },
+  "silt|undertow": {
+   "w": 39,
+   "n": 60
+  },
+  "silt|wurmspeaker": {
+   "w": 20,
+   "n": 60
+  },
+  "undertow|abyssalume": {
+   "w": 28,
+   "n": 60
+  },
+  "undertow|abzantokens": {
+   "w": 21,
+   "n": 60
+  },
+  "undertow|corona": {
+   "w": 40,
+   "n": 60
+  },
+  "undertow|countersnake": {
+   "w": 29,
+   "n": 60
+  },
+  "undertow|drakonyx": {
+   "w": 18,
+   "n": 60
+  },
+  "undertow|hydrorock": {
+   "w": 8,
+   "n": 60
+  },
+  "undertow|marducontrol": {
+   "w": 10,
+   "n": 60
+  },
+  "undertow|massocrafts": {
+   "w": 30,
+   "n": 60
+  },
+  "undertow|pall": {
+   "w": 20,
+   "n": 60
+  },
+  "undertow|rabble": {
+   "w": 3,
+   "n": 60
+  },
+  "undertow|reeve": {
+   "w": 12,
+   "n": 60
+  },
+  "undertow|silt": {
+   "w": 21,
+   "n": 60
+  },
+  "undertow|wurmspeaker": {
+   "w": 37,
+   "n": 60
+  },
+  "wurmspeaker|abyssalume": {
+   "w": 11,
+   "n": 60
+  },
+  "wurmspeaker|abzantokens": {
+   "w": 29,
+   "n": 60
+  },
+  "wurmspeaker|corona": {
+   "w": 16,
+   "n": 60
+  },
+  "wurmspeaker|countersnake": {
+   "w": 12,
+   "n": 60
+  },
+  "wurmspeaker|drakonyx": {
+   "w": 28,
+   "n": 60
+  },
+  "wurmspeaker|hydrorock": {
+   "w": 14,
+   "n": 60
+  },
+  "wurmspeaker|marducontrol": {
+   "w": 12,
+   "n": 60
+  },
+  "wurmspeaker|massocrafts": {
+   "w": 13,
+   "n": 60
+  },
+  "wurmspeaker|pall": {
+   "w": 29,
+   "n": 60
+  },
+  "wurmspeaker|rabble": {
+   "w": 16.5,
+   "n": 60
+  },
+  "wurmspeaker|reeve": {
+   "w": 7,
+   "n": 60
+  },
+  "wurmspeaker|silt": {
+   "w": 40,
+   "n": 60
+  },
+  "wurmspeaker|undertow": {
+   "w": 23,
+   "n": 60
+  }
+ }
+}

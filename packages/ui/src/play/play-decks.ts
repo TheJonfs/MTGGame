@@ -1,6 +1,6 @@
 import type { CardDef } from "@shandalar/cards";
 import { FORMAT_FIELD, OPEN_FIELD } from "@shandalar/sim/open-decks";
-import { EVENT_SAVE_KEY, OPEN_FORMAT, cardLegal, copyCap, deserializeEvent, isBasic, type Collection, type Decklist } from "@shandalar/world";
+import { EVENT_SAVE_KEY, FIELD_FORMAT_IDS, OPEN_FORMAT, cardLegal, copyCap, deserializeEvent, isBasic, type Collection, type Decklist } from "@shandalar/world";
 import type { LabDeck } from "../lab/lab-decks.js";
 import { playRoster } from "./play-roster.js";
 import { deckUnlocked, readUnlocked } from "../seen.js";
@@ -72,7 +72,7 @@ export function playChoices(pool: Map<string, CardDef>, opts: { revealAll?: bool
   const open: PlayChoice[] = Object.values(OPEN_FIELD).map((l) => ({ key: `open:${l.key}`, group: "open", name: l.name, label: `${l.name} — ${l.title}`, archetype: l.archetype, decklist: l.decklist.map((e) => ({ ...e })), ...(l.sideboard?.length ? { sideboard: l.sideboard.map((e) => ({ ...e })) } : {}) }));
   const rest: PlayChoice[] = playRoster(pool, { ...opts, storage }).map((d: LabDeck) => ({ key: d.key, group: d.group, name: d.name, label: d.label, archetype: d.archetype, decklist: d.decklist.map((e) => ({ ...e })), ...(d.portrait ? { portrait: d.portrait } : {}) }));
   // S62 (ADR-176): the other formats' fields (Peasant) — every list (no prize card is tier two or below)
-  const fields: PlayChoice[] = Object.entries(FORMAT_FIELD).filter(([f]) => f !== "open").flatMap(([f, ls]) => Object.values(ls).map((l) => ({ key: `${f}:${l.key}`, group: f, name: l.name, label: `${l.name} — ${l.title}`, archetype: l.archetype, decklist: l.decklist.map((e) => ({ ...e })), ...(l.sideboard?.length ? { sideboard: l.sideboard.map((e) => ({ ...e })) } : {}) })));
+  const fields: PlayChoice[] = Object.entries(FORMAT_FIELD).filter(([f]) => f !== "open" && (FIELD_FORMAT_IDS as readonly string[]).includes(f)).flatMap(([f, ls]) => Object.values(ls).map((l) => ({ key: `${f}:${l.key}`, group: f, name: l.name, label: `${l.name} — ${l.title}`, archetype: l.archetype, decklist: l.decklist.map((e) => ({ ...e })), ...(l.sideboard?.length ? { sideboard: l.sideboard.map((e) => ({ ...e })) } : {}) })));
   return [...built, ...open, ...fields, ...rest];
 }
 

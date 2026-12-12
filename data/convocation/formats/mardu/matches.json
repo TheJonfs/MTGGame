@@ -1,11 +1,11 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-05",
+ "when": "2026-12-12",
  "matchesAPairing": 60,
  "byList": {
   "brremoval": {
    "matches": 35.8,
-   "gameOne": 42.3,
+   "gameOne": 42.1,
    "later": 39.8,
    "n": 660
   },
@@ -17,8 +17,8 @@
   },
   "chancel": {
    "matches": 55.4,
-   "gameOne": 54.9,
-   "later": 52,
+   "gameOne": 55.1,
+   "later": 51.9,
    "n": 660
   },
   "levy": {

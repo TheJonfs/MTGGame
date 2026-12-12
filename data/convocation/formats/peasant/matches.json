@@ -1,12 +1,12 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-05",
+ "when": "2026-12-12",
  "matchesAPairing": 60,
  "byList": {
   "br": {
-   "matches": 59.3,
-   "gameOne": 57.1,
-   "later": 56.1,
+   "matches": 59.5,
+   "gameOne": 57,
+   "later": 56.3,
    "n": 840
   },
   "brdjinn": {
@@ -40,15 +40,15 @@
    "n": 840
   },
   "naya": {
-   "matches": 40.9,
-   "gameOne": 44.9,
+   "matches": 40.8,
+   "gameOne": 44.6,
    "later": 43.3,
    "n": 840
   },
   "rabble": {
-   "matches": 50.5,
-   "gameOne": 48.3,
-   "later": 50.9,
+   "matches": 50.4,
+   "gameOne": 48.6,
+   "later": 50.8,
    "n": 840
   },
   "skies": {
@@ -82,9 +82,9 @@
    "n": 840
   },
   "wbbasilisk": {
-   "matches": 25.6,
-   "gameOne": 35.4,
-   "later": 29.6,
+   "matches": 25.7,
+   "gameOne": 35.5,
+   "later": 29.7,
    "n": 840
   },
   "wskies": {
@@ -184,7 +184,7 @@
    "n": 60
   },
   "br|skieswall": {
-   "w": 34,
+   "w": 35,
    "n": 60
   },
   "br|stompy": {
@@ -480,7 +480,7 @@
    "n": 60
   },
   "naya|wbbasilisk": {
-   "w": 48,
+   "w": 47,
    "n": 60
   },
   "naya|wskies": {
@@ -520,7 +520,7 @@
    "n": 60
   },
   "rabble|skieswall": {
-   "w": 43,
+   "w": 42,
    "n": 60
   },
   "rabble|stompy": {
@@ -544,7 +544,7 @@
    "n": 60
   },
   "skieswall|br": {
-   "w": 26,
+   "w": 25,
    "n": 60
   },
   "skieswall|brdjinn": {
@@ -572,7 +572,7 @@
    "n": 60
   },
   "skieswall|rabble": {
-   "w": 17,
+   "w": 18,
    "n": 60
   },
   "skieswall|skies": {
@@ -848,7 +848,7 @@
    "n": 60
   },
   "wbbasilisk|naya": {
-   "w": 12,
+   "w": 13,
    "n": 60
   },
   "wbbasilisk|rabble": {

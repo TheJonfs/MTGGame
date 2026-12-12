@@ -4,25 +4,25 @@
 
 ## The table of record
 
-15 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/peasant/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-05; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+15 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/peasant/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-12; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
 | Dungrove Auras | Mono-Green Auras (G) | midrange | 66.4 | 62 | +1.3 | built |
 | White Skies | Mono-White Lifegain Skies (W) | midrange | 64.5 | 62 | −6.3 | registered, guided |
-| BR Removal | Rakdos Removal (B R) | midrange | 59.3 | 57 | −1.0 | built |
+| BR Removal | Rakdos Removal (B R) | midrange | 59.5 | 57 | −0.7 | built |
 | Mono-Black Removal | Mono-Black Removal (B) | midrange | 59.2 | 55 | +2.2 | built |
 | UW Skies | Azorius Skies (W U) | midrange | 59.0 | 54 | +6.1 | registered, guided |
 | BR Djinn | Rakdos Removal, Djinn and Char (B R) | midrange | 57.3 | 57 | −0.1 | built |
 | RW Tokens | Boros Tokens (W R) | aggro | 55.3 | 51 | +4.2 | built |
 | BW Aristocrats | Orzhov Aristocrats (W B) | midrange | 54.0 | 56 | −5.9 | registered, guided |
-| the Rabble (Peasant) | Mono-Red Goblins (R) | aggro | 50.5 | 47 | +2.6 | built |
+| the Rabble (Peasant) | Mono-Red Goblins (R) | aggro | 50.4 | 47 | +2.2 | built |
 | UW Skies, walls | Azorius Skies with walls (W U) | midrange | 46.7 | 46 | −3.3 | registered, guided |
 | RG Stompy | Gruul Stompy (R G) | aggro | 43.5 | 45 | +3.1 | built |
-| Naya Flash Snakes | Naya Flash (R G W) | midrange | 40.9 | 46 | −1.6 | built |
+| Naya Flash Snakes | Naya Flash (R G W) | midrange | 40.8 | 46 | −1.3 | built |
 | the Muster (Peasant) | Boros Weenie (W R) | aggro | 39.6 | 45 | −1.1 | registered, guided |
 | UR Pyroclasm Control | Izzet Control (U R) | control | 28.3 | 32 | +3.9 | built |
-| WB Basilisk | Orzhov Basilisk (W B) | midrange | 25.6 | 35 | −5.8 | registered |
+| WB Basilisk | Orzhov Basilisk (W B) | midrange | 25.7 | 35 | −5.8 | registered |
 
 Archived (kept in the data, out of the field): UB Mill, WB Wave Control.
 
@@ -36,11 +36,11 @@ The 9 lists above 50 in matches, counted against one another only. A list that g
 | 2 | White Skies | 60.1 ± 4.4 | 64.5 | −4.4 |
 | 3 | UW Skies | 52.1 ± 4.5 | 59.0 | −6.9 |
 | 4 | RW Tokens | 51.5 ± 4.5 | 55.3 | −3.8 |
-| 5 | BR Removal | 48.2 ± 4.5 | 59.3 | −11.1 |
+| 5 | BR Removal | 48.2 ± 4.5 | 59.5 | −11.3 |
 | 6 | BR Djinn | 47.7 ± 4.5 | 57.3 | −9.6 |
 | 7 | BW Aristocrats | 46.5 ± 4.5 | 54.0 | −7.5 |
 | 8 | Mono-Black Removal | 42.5 ± 4.4 | 59.2 | −16.7 |
-| 9 | the Rabble (Peasant) | 40.8 ± 4.4 | 50.5 | −9.7 |
+| 9 | the Rabble (Peasant) | 40.8 ± 4.4 | 50.4 | −9.6 |
 
 Head to head (the row list's matches won, %):
 
@@ -88,7 +88,7 @@ The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 �
 
 ## BR Removal — Rakdos Removal (B R)
 
-`br` · midrange · game one 57 · matches 59.3
+`br` · midrange · game one 57 · matches 59.5
 
 - **Lands (23):** 4 Blood Crypt · 12 Swamp · 7 Mountain
 - **Creatures (28):** 4 Typhoid Rats · 4 Blood Artist · 4 Child of Night · 4 Vampire Nighthawk · 4 Nekrataal · 4 Flametongue Kavu · 2 Reassembling Skeleton · 2 Gravedigger
@@ -158,7 +158,7 @@ The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 �
 
 ## the Rabble (Peasant) — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 47 · matches 50.5
+`rabble` · aggro · game one 47 · matches 50.4
 
 - **Lands (20):** 20 Mountain
 - **Creatures (20):** 4 Raging Goblin · 4 Goblin Chieftain · 4 Flametongue Kavu · 4 Goblin Matron · 2 Boggart Brute · 2 Goblin Piker
@@ -193,7 +193,7 @@ The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 �
 
 ## Naya Flash Snakes — Naya Flash (R G W)
 
-`naya` · midrange · game one 46 · matches 40.9
+`naya` · midrange · game one 46 · matches 40.8
 
 - **Lands (20):** 4 Stomping Ground · 4 Temple Garden · 4 Sacred Foundry · 6 Forest · 1 Mountain · 1 Plains
 - **Creatures (33):** 4 Manaba · 4 Birds of Paradise · 2 Llanowar Elves · 4 Rage Cobra · 4 Reaper's Forerunner · 3 Little Bear · 4 Restoration Angel · 4 Flametongue Kavu · 4 Wall of Blossoms
@@ -228,7 +228,7 @@ The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 �
 
 ## WB Basilisk — Orzhov Basilisk (W B)
 
-`wbbasilisk` · midrange · game one 35 · matches 25.6
+`wbbasilisk` · midrange · game one 35 · matches 25.7
 
 - **Lands (24):** 4 Godless Shrine · 4 Evolving Wilds · 2 Barren Moor · 2 Secluded Steppe · 7 Plains · 5 Swamp
 - **Creatures (28):** 4 Blood Artist · 4 Soul Warden · 4 Fencing Ace · 4 Longbow Archer · 4 Shevelport Quartermaster · 4 Vampire Nighthawk · 4 Karmic Mentor

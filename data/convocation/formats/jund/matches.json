@@ -1,36 +1,36 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-05",
+ "when": "2026-12-12",
  "matchesAPairing": 60,
  "byList": {
   "ashen": {
-   "matches": 55.7,
-   "gameOne": 60,
-   "later": 51.6,
+   "matches": 55.5,
+   "gameOne": 60.2,
+   "later": 51.5,
    "n": 600
   },
   "auras": {
-   "matches": 55.2,
+   "matches": 55.8,
    "gameOne": 53.7,
-   "later": 54,
+   "later": 54.6,
    "n": 600
   },
   "bfh": {
-   "matches": 32.8,
-   "gameOne": 36.7,
-   "later": 38.4,
+   "matches": 32.4,
+   "gameOne": 36.5,
+   "later": 38.1,
    "n": 600
   },
   "dragons": {
-   "matches": 43.3,
+   "matches": 43.1,
    "gameOne": 43.5,
-   "later": 46.5,
+   "later": 46.3,
    "n": 600
   },
   "emeraldsnakes": {
-   "matches": 62.9,
-   "gameOne": 62.7,
-   "later": 55.2,
+   "matches": 62.6,
+   "gameOne": 63,
+   "later": 54.9,
    "n": 600
   },
   "kindling": {
@@ -46,27 +46,27 @@
    "n": 600
   },
   "reaper": {
-   "matches": 65.8,
-   "gameOne": 61.3,
-   "later": 61.6,
+   "matches": 65.9,
+   "gameOne": 61.2,
+   "later": 61.7,
    "n": 600
   },
   "stompy": {
-   "matches": 52.2,
-   "gameOne": 46.3,
-   "later": 53.6,
+   "matches": 52.7,
+   "gameOne": 46.8,
+   "later": 54,
    "n": 600
   },
   "sweep": {
-   "matches": 46.5,
-   "gameOne": 45.1,
+   "matches": 46.7,
+   "gameOne": 45.3,
    "later": 48.7,
    "n": 600
   },
   "wurmspeaker": {
-   "matches": 38.7,
-   "gameOne": 47.2,
-   "later": 40.4,
+   "matches": 38.3,
+   "gameOne": 46.3,
+   "later": 40.3,
    "n": 600
   }
  },
@@ -108,7 +108,7 @@
    "n": 60
   },
   "ashen|wurmspeaker": {
-   "w": 48,
+   "w": 47,
    "n": 60
   },
   "auras|ashen": {
@@ -148,7 +148,7 @@
    "n": 60
   },
   "auras|wurmspeaker": {
-   "w": 28,
+   "w": 32,
    "n": 60
   },
   "bfh|ashen": {
@@ -176,7 +176,7 @@
    "n": 60
   },
   "bfh|reaper": {
-   "w": 12,
+   "w": 11.5,
    "n": 60
   },
   "bfh|stompy": {
@@ -188,7 +188,7 @@
    "n": 60
   },
   "bfh|wurmspeaker": {
-   "w": 23,
+   "w": 21,
    "n": 60
   },
   "dragons|ashen": {
@@ -228,7 +228,7 @@
    "n": 60
   },
   "dragons|wurmspeaker": {
-   "w": 36,
+   "w": 35,
    "n": 60
   },
   "emeraldsnakes|ashen": {
@@ -268,7 +268,7 @@
    "n": 60
   },
   "emeraldsnakes|wurmspeaker": {
-   "w": 48,
+   "w": 46,
    "n": 60
   },
   "kindling|ashen": {
@@ -360,7 +360,7 @@
    "n": 60
   },
   "reaper|bfh": {
-   "w": 48,
+   "w": 48.5,
    "n": 60
   },
   "reaper|dragons": {
@@ -428,7 +428,7 @@
    "n": 60
   },
   "stompy|wurmspeaker": {
-   "w": 32,
+   "w": 35,
    "n": 60
   },
   "sweep|ashen": {
@@ -468,27 +468,27 @@
    "n": 60
   },
   "sweep|wurmspeaker": {
-   "w": 32,
+   "w": 33,
    "n": 60
   },
   "wurmspeaker|ashen": {
-   "w": 12,
+   "w": 13,
    "n": 60
   },
   "wurmspeaker|auras": {
-   "w": 32,
+   "w": 28,
    "n": 60
   },
   "wurmspeaker|bfh": {
-   "w": 37,
+   "w": 39,
    "n": 60
   },
   "wurmspeaker|dragons": {
-   "w": 24,
+   "w": 25,
    "n": 60
   },
   "wurmspeaker|emeraldsnakes": {
-   "w": 12,
+   "w": 14,
    "n": 60
   },
   "wurmspeaker|kindling": {
@@ -504,11 +504,11 @@
    "n": 60
   },
   "wurmspeaker|stompy": {
-   "w": 28,
+   "w": 25,
    "n": 60
   },
   "wurmspeaker|sweep": {
-   "w": 28,
+   "w": 27,
    "n": 60
   }
  }

@@ -4,21 +4,21 @@
 
 ## The table of record
 
-11 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/jund/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-05; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+11 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/jund/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-12; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| Reaper Control | Jund Snake Control (G R b) | midrange | 65.8 | 60 | +0.3 | registered |
+| Reaper Control | Jund Snake Control (G R b) | midrange | 65.9 | 61 | +0.5 | registered |
 | the Rabble (Mardu) | Mono-Red Goblins (R) | aggro | 63.8 | 58 | +6.3 | registered |
-| Emerald Snakes | Snake Keeper (G R) | midrange | 62.9 | 59 | −7.5 | registered |
-| the Ashen | Rakdos Removal (B R) | midrange | 55.7 | 58 | −8.4 | built |
-| Dungrove Auras | Mono-Green Auras (G) | midrange | 55.2 | 52 | +0.3 | built |
-| the Stampede | Gruul Stompy (R G) | aggro | 52.2 | 44 | +7.3 | built |
-| the Sweep | Jund Aristocrats (B R G) | midrange | 46.5 | 50 | +3.6 | built |
-| Jund Dragons | Jund Dragons (R g b) | midrange | 43.3 | 48 | +3.0 | registered, guided |
-| the Wurmspeaker | Mono-Green Ramp | midrange | 38.7 | 45 | −6.8 | built |
+| Emerald Snakes | Snake Keeper (G R) | midrange | 62.6 | 60 | −8.1 | registered |
+| Dungrove Auras | Mono-Green Auras (G) | midrange | 55.8 | 52 | +0.9 | built |
+| the Ashen | Rakdos Removal (B R) | midrange | 55.5 | 58 | −8.7 | built |
+| the Stampede | Gruul Stompy (R G) | aggro | 52.7 | 45 | +7.2 | built |
+| the Sweep | Jund Aristocrats (B R G) | midrange | 46.7 | 50 | +3.4 | built |
+| Jund Dragons | Jund Dragons (R g b) | midrange | 43.1 | 48 | +2.8 | registered, guided |
+| the Wurmspeaker | Mono-Green Ramp | midrange | 38.3 | 43 | −6.0 | built |
 | the Kindling | Mono-Red Spells (R) | aggro | 33.2 | 37 | −0.2 | built |
-| Black Forest Ham | Golgari Auras (B G) | midrange | 32.8 | 38 | +1.7 | registered |
+| Black Forest Ham | Golgari Auras (B G) | midrange | 32.4 | 38 | +1.6 | registered |
 
 Archived (kept in the data, out of the field): Jund Coin (working name).
 
@@ -28,12 +28,12 @@ The 6 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | Reaper Control | 57.3 ± 5.6 | 65.8 | −8.5 |
+| 1 | Reaper Control | 57.3 ± 5.6 | 65.9 | −8.6 |
 | 2 | the Rabble (Mardu) | 54.5 ± 5.6 | 63.8 | −9.3 |
-| 3 | Emerald Snakes | 53.8 ± 5.6 | 62.9 | −9.1 |
-| 4 | Dungrove Auras | 48.8 ± 5.7 | 55.2 | −6.4 |
-| 5 | the Ashen | 43.0 ± 5.6 | 55.7 | −12.7 |
-| 6 | the Stampede | 42.5 ± 5.6 | 52.2 | −9.7 |
+| 3 | Emerald Snakes | 53.8 ± 5.6 | 62.6 | −8.8 |
+| 4 | Dungrove Auras | 48.8 ± 5.7 | 55.8 | −7.0 |
+| 5 | the Ashen | 43.0 ± 5.6 | 55.5 | −12.5 |
+| 6 | the Stampede | 42.5 ± 5.6 | 52.7 | −10.2 |
 
 Head to head (the row list's matches won, %):
 
@@ -54,7 +54,7 @@ The most played: Flametongue Kavu 6 · Reaper's Forerunner 6 · Lightning Bolt 6
 
 ## Reaper Control — Jund Snake Control (G R b)
 
-`reaper` · midrange · game one 60 · matches 65.8
+`reaper` · midrange · game one 61 · matches 65.9
 
 - **Lands (18):** 4 Taiga · 4 Stomping Ground · 1 Cairnbrand · 4 Bayou · 4 Badlands · 1 Forest
 - **Creatures (31):** 4 Manaba · 3 Moss Viper · 4 Rage Cobra · 4 Wall of Blossoms · 3 Seasoned Pyromancer · 4 Reaper's Forerunner · 4 Flametongue Kavu · 2 Voracious Cobra · 3 The Reaper
@@ -78,7 +78,7 @@ The most played: Flametongue Kavu 6 · Reaper's Forerunner 6 · Lightning Bolt 6
 
 ## Emerald Snakes — Snake Keeper (G R)
 
-`emeraldsnakes` · midrange · game one 59 · matches 62.9
+`emeraldsnakes` · midrange · game one 60 · matches 62.6
 
 - **Lands (21):** 4 Taiga · 4 Stomping Ground · 4 Bayou · 9 Forest
 - **Creatures (32):** 4 Birds of Paradise · 4 Manaba · 4 Rage Cobra · 4 The Emerald Keeper · 4 Reaper's Forerunner · 4 Flametongue Kavu · 4 Gaean Wurm · 4 Elvish Visionary
@@ -88,20 +88,9 @@ The most played: Flametongue Kavu 6 · Reaper's Forerunner 6 · Lightning Bolt 6
 - **History:**
   - contributed — S67 seed (the planner's): Naya's Emerald Snakes (Chris's), its white mana swapped: Mox Pearl for Mox Jet, Shevelport and four Temple Gardens for five Forests, four Savannahs for four Bayous.
 
-## the Ashen — Rakdos Removal (B R)
-
-`ashen` · midrange · game one 58 · matches 55.7
-
-- **Lands (17):** 4 Blood Crypt · 4 Badlands · 1 Cairnbrand · 6 Swamp · 2 Mountain
-- **Creatures (27):** 4 Typhoid Rats · 4 Blood Artist · 4 Hypnotic Specter · 4 Vampire Nighthawk · 4 Nekrataal · 4 Flametongue Kavu · 2 Dread Presence · 1 Drana, Kalastria Bloodchief
-- **Other (16):** 1 Mox Jet · 1 Mox Ruby · 1 Black Lotus · 4 Doom Blade · 4 Lightning Bolt · 2 Hymn to Tourach · 1 Demonic Tutor · 2 Char
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S67 seed (the planner's): Mardu's Ashen whole.
-
 ## Dungrove Auras — Mono-Green Auras (G)
 
-`auras` · midrange · game one 52 · matches 55.2
+`auras` · midrange · game one 52 · matches 55.8
 
 - **Lands (22):** 22 Forest
 - **Creatures (27):** 4 Dungrove Elder · 2 Penumbra Wurm · 4 Llanowar Elves · 4 Gladecover Scout · 4 Wall of Blossoms · 4 Gaean Wurm · 2 Centaur Courser · 3 Reaper's Forerunner
@@ -110,9 +99,20 @@ The most played: Flametongue Kavu 6 · Reaper's Forerunner 6 · Lightning Bolt 6
 - **History:**
   - contributed — S67 seed (the planner's): Peasant's Dungrove Auras for the Thicket (Chris's ruling: the Thicket is white).
 
+## the Ashen — Rakdos Removal (B R)
+
+`ashen` · midrange · game one 58 · matches 55.5
+
+- **Lands (17):** 4 Blood Crypt · 4 Badlands · 1 Cairnbrand · 6 Swamp · 2 Mountain
+- **Creatures (27):** 4 Typhoid Rats · 4 Blood Artist · 4 Hypnotic Specter · 4 Vampire Nighthawk · 4 Nekrataal · 4 Flametongue Kavu · 2 Dread Presence · 1 Drana, Kalastria Bloodchief
+- **Other (16):** 1 Mox Jet · 1 Mox Ruby · 1 Black Lotus · 4 Doom Blade · 4 Lightning Bolt · 2 Hymn to Tourach · 1 Demonic Tutor · 2 Char
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S67 seed (the planner's): Mardu's Ashen whole.
+
 ## the Stampede — Gruul Stompy (R G)
 
-`stompy` · aggro · game one 44 · matches 52.2
+`stompy` · aggro · game one 45 · matches 52.7
 
 - **Lands (19):** 4 Stomping Ground · 4 Taiga · 9 Forest · 2 Mountain
 - **Creatures (30):** 4 Llanowar Elves · 2 Birds of Paradise · 4 Dungrove Elder · 4 Centaur Courser · 4 Rumbling Baloth · 3 Gaean Wurm · 4 Flametongue Kavu · 3 Reaper's Forerunner · 2 Baru, Wurmspeaker
@@ -123,7 +123,7 @@ The most played: Flametongue Kavu 6 · Reaper's Forerunner 6 · Lightning Bolt 6
 
 ## the Sweep — Jund Aristocrats (B R G)
 
-`sweep` · midrange · game one 50 · matches 46.5
+`sweep` · midrange · game one 50 · matches 46.7
 
 - **Lands (20):** 1 Cairnbrand · 4 Badlands · 4 Bayou · 4 Taiga · 2 Blood Crypt · 2 Overgrown Tomb · 2 Forest · 1 Stomping Ground
 - **Creatures (25):** 4 The Reaper · 3 Meliyan, the Torment · 4 Blood Artist · 4 Birds of Paradise · 4 Shocking Sharpshooter · 2 Seasoned Pyromancer · 2 Vampire Nighthawk · 2 Voracious Cobra
@@ -134,7 +134,7 @@ The most played: Flametongue Kavu 6 · Reaper's Forerunner 6 · Lightning Bolt 6
 
 ## Jund Dragons — Jund Dragons (R g b)
 
-`dragons` · midrange · game one 48 · matches 43.3
+`dragons` · midrange · game one 48 · matches 43.1
 
 - **Lands (23):** 4 Badlands · 4 Bayou · 4 Taiga · 1 Cairnbrand · 1 Library of Alexandria · 4 Stomping Ground · 4 Overgrown Tomb · 1 Blood Crypt
 - **Creatures (32):** 3 Drakuseth, Maw of Flames · 2 The Ruby Tyrant · 4 Flametongue Kavu · 4 Reaper's Forerunner · 3 The Jet Witch · 4 Vampire Nighthawk · 4 Shocking Sharpshooter · 4 Manaba · 4 Birds of Paradise
@@ -150,7 +150,7 @@ The most played: Flametongue Kavu 6 · Reaper's Forerunner 6 · Lightning Bolt 6
 
 ## the Wurmspeaker — Mono-Green Ramp
 
-`wurmspeaker` · midrange · game one 45 · matches 38.7
+`wurmspeaker` · midrange · game one 43 · matches 38.3
 
 - **Lands (22):** 20 Forest · 2 Tranquil Thicket
 - **Creatures (34):** 4 Llanowar Elves · 4 Birds of Paradise · 4 Wood Elves · 4 Seedborn Muse · 3 Gaean Wurm · 2 Pelakka Wurm · 3 Baru, Wurmspeaker · 2 Treetop Snarespinner · 2 The Emerald Keeper · 4 Order Druid · 2 Rampaging Baloths
@@ -172,7 +172,7 @@ The most played: Flametongue Kavu 6 · Reaper's Forerunner 6 · Lightning Bolt 6
 
 ## Black Forest Ham — Golgari Auras (B G)
 
-`bfh` · midrange · game one 38 · matches 32.8
+`bfh` · midrange · game one 38 · matches 32.4
 
 - **Lands (22):** 4 Overgrown Tomb · 4 Evolving Wilds · 9 Forest · 5 Swamp
 - **Creatures (22):** 4 Dungrove Elder · 4 Vampire Nighthawk · 4 Reaper's Forerunner · 4 Gaean Wurm · 2 Deadly Recluse · 4 Elvish Visionary

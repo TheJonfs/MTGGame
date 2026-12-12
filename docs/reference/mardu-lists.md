@@ -4,14 +4,14 @@
 
 ## The table of record
 
-12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/mardu/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-05; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/mardu/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-12; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
 | Mardu Control | Usher Control (W B R) | midrange | 69.5 | 57 | +7.1 | registered |
 | the Watch (Mardu) | Boros Tokens (W R) | aggro | 62.0 | 54 | +7.6 | built |
 | the Rabble (Mardu) | Mono-Red Goblins (R) | aggro | 60.8 | 55 | +5.4 | registered |
-| the Chancel (Mardu) | Orzhov Control (W B) | midrange | 55.4 | 53 | −2.9 | built |
+| the Chancel (Mardu) | Orzhov Control (W B) | midrange | 55.4 | 53 | −3.2 | built |
 | the Pall | Usher Combo (B w r) | combo | 52.4 | 64 | −14.2 | registered |
 | the Witch | Witch Presence (B w r) | midrange | 50.0 | 49 | −9.8 | registered, guided |
 | the Warband (Mardu) | Boros Goblins (R w) | aggro | 48.0 | 47 | +0.1 | built |
@@ -19,7 +19,7 @@
 | the Kindling | Mono-Red Spells (R) | aggro | 40.9 | 41 | +6.1 | built |
 | the Levy | Orzhov Landfall (W B) | midrange | 40.1 | 41 | +0.2 | registered |
 | the Roll (Mardu) | Orzhov Tokens (W B) | aggro | 40.0 | 46 | +0.6 | built |
-| the Ashen | Rakdos Removal (B R) | midrange | 35.8 | 43 | −2.5 | built |
+| the Ashen | Rakdos Removal (B R) | midrange | 35.8 | 43 | −2.3 | built |
 
 Archived (kept in the data, out of the field): none.
 

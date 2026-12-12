@@ -1,0 +1,1980 @@
+{
+ "_comment": "The Open without the Power's field (S76 Part 4): seeds by the builder's repair of registered lists (pnpm gate:seeds); each list's source line says what the repair did.",
+ "_shapeScale_note": "Frozen at seeding (ADR-186): the counts at the 36th and 79th percentile ranks of this field, never below 2.",
+ "shapeScale": {
+  "small": 14,
+  "large": 8
+ },
+ "archived": {},
+ "guides": {
+  "hydrorock": [
+   {
+    "in": "putrefy",
+    "n": 2,
+    "out": [
+     "seedborn_muse",
+     "mystic_snake"
+    ],
+    "when": [
+     "creatureDeck",
+     "relics"
+    ]
+   },
+   {
+    "in": "tendrils_of_corruption",
+    "n": 1,
+    "out": [
+     "unearth"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   }
+  ],
+  "marducontrol": [
+   {
+    "in": "tormods_crypt",
+    "n": 3,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "faerie_macabre",
+    "n": 2,
+    "out": [
+     "the_usher"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "faerie_macabre",
+    "n": 1,
+    "out": [
+     "vindicate"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "pyroclasm",
+    "n": 3,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate"
+    ],
+    "when": [
+     "large"
+    ],
+    "unless": [
+     "small"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "vindicate"
+    ],
+    "when": [
+     "large"
+    ],
+    "unless": [
+     "small"
+    ]
+   },
+   {
+    "in": "pyroclasm",
+    "n": 3,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   }
+  ],
+  "massocrafts": [
+   {
+    "in": "protocol",
+    "n": 4,
+    "out": [
+     "birds_of_paradise",
+     "manaba"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "the_meathook_massacre",
+    "n": 2,
+    "out": [
+     "the_jet_witch",
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   }
+  ],
+  "abyssalume": [
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "command_of_the_depths",
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nekrataal",
+    "n": 2,
+    "out": [
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "the_jet_witch",
+     "correspondence"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "pyroclasm"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "protocol",
+    "n": 2,
+    "out": [
+     "pyroclasm",
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "control_magic",
+    "n": 2,
+    "out": [
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "tidewall"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nyxathid",
+    "n": 2,
+    "out": [
+     "tidewall",
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   }
+  ],
+  "drakonyx": [
+   {
+    "in": "pyroclasm",
+    "n": 4,
+    "out": [
+     "birds_of_paradise"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "voracious_cobra",
+    "n": 4,
+    "out": [
+     "manaba"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 3,
+    "out": [
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
+  ]
+ },
+ "guidesOnly": [
+  "hydrorock",
+  "marducontrol",
+  "massocrafts",
+  "drakonyx"
+ ],
+ "outRules": {},
+ "lists": [
+  {
+   "key": "silt",
+   "name": "Bant Silt",
+   "title": "Bant Mill Walls (U w g)",
+   "archetype": "control",
+   "source": "S76 seed: bant's Bant Silt, the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Time Walk; +1 Island, 2 Control Magic, 4 Absorb. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "bant:silt",
+   "decklist": [
+    {
+     "cardId": "breeding_pool",
+     "count": 4
+    },
+    {
+     "cardId": "island",
+     "count": 1
+    },
+    {
+     "cardId": "ranksmere",
+     "count": 1
+    },
+    {
+     "cardId": "savannah",
+     "count": 4
+    },
+    {
+     "cardId": "shevelport",
+     "count": 1
+    },
+    {
+     "cardId": "temple_garden",
+     "count": 4
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 4
+    },
+    {
+     "cardId": "tundra",
+     "count": 2
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
+    },
+    {
+     "cardId": "arcane_collector",
+     "count": 3
+    },
+    {
+     "cardId": "birds_of_paradise",
+     "count": 4
+    },
+    {
+     "cardId": "hedron_crab",
+     "count": 4
+    },
+    {
+     "cardId": "manaba",
+     "count": 3
+    },
+    {
+     "cardId": "silt_spirit",
+     "count": 4
+    },
+    {
+     "cardId": "the_sower",
+     "count": 1
+    },
+    {
+     "cardId": "tidewall",
+     "count": 4
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 4
+    },
+    {
+     "cardId": "wall_of_reverence",
+     "count": 2
+    },
+    {
+     "cardId": "whelkin",
+     "count": 3
+    },
+    {
+     "cardId": "absorb",
+     "count": 4
+    },
+    {
+     "cardId": "control_magic",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "wave_of_reckoning",
+     "count": 4
+    },
+    {
+     "cardId": "control_magic",
+     "count": 4
+    },
+    {
+     "cardId": "banishing_cleric",
+     "count": 4
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "key": "hydrorock",
+   "name": "Hydro Rock",
+   "title": "Hydro Rock (B G u)",
+   "archetype": "midrange",
+   "source": "S76 seed: sultai's Hydro Rock, the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Swamp, 3 Putrefy, 4 Undermine. The fifteen: carried whole. Its plan is not carried (a piece, the setup or the start left).",
+   "poolAt": 326,
+   "portOf": "sultai:hydrorock",
+   "decklist": [
+    {
+     "cardId": "bayou",
+     "count": 4
+    },
+    {
+     "cardId": "breeding_pool",
+     "count": 2
+    },
+    {
+     "cardId": "forest",
+     "count": 2
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "overgrown_tomb",
+     "count": 4
+    },
+    {
+     "cardId": "swamp",
+     "count": 1
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 4
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
+    },
+    {
+     "cardId": "hydroilaur",
+     "count": 2
+    },
+    {
+     "cardId": "mystic_snake",
+     "count": 1
+    },
+    {
+     "cardId": "order_druid",
+     "count": 4
+    },
+    {
+     "cardId": "rampaging_baloths",
+     "count": 2
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 3
+    },
+    {
+     "cardId": "seedborn_muse",
+     "count": 1
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 2
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 3
+    },
+    {
+     "cardId": "the_reeve",
+     "count": 1
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
+    },
+    {
+     "cardId": "putrefy",
+     "count": 4
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "undermine",
+     "count": 4
+    },
+    {
+     "cardId": "unearth",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "dungrove_elder",
+     "count": 4
+    },
+    {
+     "cardId": "putrefy",
+     "count": 2
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "the_reeve",
+     "count": 1
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    },
+    {
+     "cardId": "tendrils_of_corruption",
+     "count": 1
+    },
+    {
+     "cardId": "poison_tip_archer",
+     "count": 1
+    },
+    {
+     "cardId": "nekrataal",
+     "count": 1
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 1
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "corona",
+   "name": "Corona Midrange",
+   "title": "Corona Midrange (R W g)",
+   "archetype": "midrange",
+   "source": "S76 seed: naya's Corona Midrange, the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby; +1 Mountain, 1 Sacred Helix, 3 Powerstone Minefield. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "naya:corona",
+   "decklist": [
+    {
+     "cardId": "burnfallow",
+     "count": 1
+    },
+    {
+     "cardId": "hearthspire",
+     "count": 1
+    },
+    {
+     "cardId": "mountain",
+     "count": 5
+    },
+    {
+     "cardId": "plains",
+     "count": 1
+    },
+    {
+     "cardId": "plateau",
+     "count": 4
+    },
+    {
+     "cardId": "sacred_foundry",
+     "count": 4
+    },
+    {
+     "cardId": "shevelport",
+     "count": 1
+    },
+    {
+     "cardId": "taiga",
+     "count": 2
+    },
+    {
+     "cardId": "valakut_the_molten_pinnacle",
+     "count": 4
+    },
+    {
+     "cardId": "banishing_cleric",
+     "count": 3
+    },
+    {
+     "cardId": "burnfallow_exuberant",
+     "count": 4
+    },
+    {
+     "cardId": "corontzasol",
+     "count": 2
+    },
+    {
+     "cardId": "lumen_the_hearth_fire",
+     "count": 3
+    },
+    {
+     "cardId": "storm_shaman",
+     "count": 4
+    },
+    {
+     "cardId": "wall_of_reverence",
+     "count": 3
+    },
+    {
+     "cardId": "foxglove_dose",
+     "count": 2
+    },
+    {
+     "cardId": "highland_ritual",
+     "count": 4
+    },
+    {
+     "cardId": "powerstone_minefield",
+     "count": 3
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 3
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 4
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "pyroclasm",
+     "count": 1
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 3
+    },
+    {
+     "cardId": "powerstone_minefield",
+     "count": 3
+    },
+    {
+     "cardId": "terrain_collapse",
+     "count": 4
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "key": "reeve",
+   "name": "Sultai Reeve (working name)",
+   "title": "Sultai Control (U B g)",
+   "archetype": "control",
+   "source": "S76 seed: sultai's Sultai Reeve (working name), the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Control Magic, 1 Island, 2 Glimpse the Unthinkable, 3 Undermine. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "sultai:reeve",
+   "decklist": [
+    {
+     "cardId": "bayou",
+     "count": 4
+    },
+    {
+     "cardId": "island",
+     "count": 2
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "overgrown_tomb",
+     "count": 2
+    },
+    {
+     "cardId": "swamp",
+     "count": 1
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 4
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 2
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 4
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 2
+    },
+    {
+     "cardId": "the_reeve",
+     "count": 2
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 4
+    },
+    {
+     "cardId": "control_magic",
+     "count": 4
+    },
+    {
+     "cardId": "counterspell",
+     "count": 4
+    },
+    {
+     "cardId": "glimpse_the_unthinkable",
+     "count": 2
+    },
+    {
+     "cardId": "harmonize",
+     "count": 1
+    },
+    {
+     "cardId": "protocol",
+     "count": 3
+    },
+    {
+     "cardId": "putrefy",
+     "count": 4
+    },
+    {
+     "cardId": "undermine",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tormods_crypt",
+     "count": 3
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 3
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 3
+    },
+    {
+     "cardId": "duress",
+     "count": 3
+    },
+    {
+     "cardId": "doom_blade",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "key": "marducontrol",
+   "name": "Mardu Control",
+   "title": "Usher Control (W B R)",
+   "archetype": "midrange",
+   "source": "S76 seed: open's Mardu Control, the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby; +2 Phyrexian Purge, 3 Sacred Helix. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "open:marducontrol",
+   "decklist": [
+    {
+     "cardId": "badlands",
+     "count": 4
+    },
+    {
+     "cardId": "blood_crypt",
+     "count": 1
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "godless_shrine",
+     "count": 4
+    },
+    {
+     "cardId": "obsidian_observatory",
+     "count": 1
+    },
+    {
+     "cardId": "plateau",
+     "count": 4
+    },
+    {
+     "cardId": "sacred_foundry",
+     "count": 1
+    },
+    {
+     "cardId": "scrubland",
+     "count": 4
+    },
+    {
+     "cardId": "blood_artist",
+     "count": 4
+    },
+    {
+     "cardId": "lumen_the_hearth_fire",
+     "count": 3
+    },
+    {
+     "cardId": "restoration_angel",
+     "count": 3
+    },
+    {
+     "cardId": "soul_warden",
+     "count": 4
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 3
+    },
+    {
+     "cardId": "the_usher",
+     "count": 3
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 4
+    },
+    {
+     "cardId": "phyrexian_purge",
+     "count": 4
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 4
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 2
+    },
+    {
+     "cardId": "vindicate",
+     "count": 4
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tormods_crypt",
+     "count": 3
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 3
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 3
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 2
+    },
+    {
+     "cardId": "phyrexian_purge",
+     "count": 1
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 1
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": "pall",
+   "name": "the Pall",
+   "title": "Usher Combo (B w r)",
+   "archetype": "combo",
+   "source": "S76 seed: open's the Pall, the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby; +1 Vindicate, 4 Sacred Helix. The fifteen: carried whole. Its plan is carried, less the cards that left.",
+   "poolAt": 326,
+   "portOf": "open:pall",
+   "decklist": [
+    {
+     "cardId": "badlands",
+     "count": 4
+    },
+    {
+     "cardId": "blood_crypt",
+     "count": 4
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "godless_shrine",
+     "count": 4
+    },
+    {
+     "cardId": "scrubland",
+     "count": 4
+    },
+    {
+     "cardId": "swamp",
+     "count": 4
+    },
+    {
+     "cardId": "blood_artist",
+     "count": 4
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 4
+    },
+    {
+     "cardId": "the_usher",
+     "count": 4
+    },
+    {
+     "cardId": "typhoid_rats",
+     "count": 4
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 4
+    },
+    {
+     "cardId": "buried_alive",
+     "count": 4
+    },
+    {
+     "cardId": "dark_ritual",
+     "count": 4
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 4
+    },
+    {
+     "cardId": "tendrils_of_corruption",
+     "count": 2
+    },
+    {
+     "cardId": "vindicate",
+     "count": 1
+    },
+    {
+     "cardId": "zombify",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tendrils_of_corruption",
+     "count": 2
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    },
+    {
+     "cardId": "nekrataal",
+     "count": 1
+    },
+    {
+     "cardId": "hymn_to_tourach",
+     "count": 4
+    },
+    {
+     "cardId": "indulgent_aristocrat",
+     "count": 4
+    },
+    {
+     "cardId": "hypnotic_specter",
+     "count": 3
+    }
+   ],
+   "plan": {
+    "piece": "the_usher",
+    "setup": [
+     {
+      "card": "buried_alive",
+      "bury": [
+       {
+        "card": "the_usher",
+        "count": 3
+       }
+      ]
+     }
+    ],
+    "start": [
+     {
+      "card": "zombify",
+      "on": "the_usher"
+     },
+     {
+      "card": "the_usher",
+      "on": "the_usher"
+     },
+     {
+      "card": "cairnbrand",
+      "on": "the_usher"
+     }
+    ],
+    "dig": [
+     "the_jet_witch"
+    ],
+    "fuel": [
+     "dark_ritual"
+    ],
+    "answers": {
+     "counter": [
+      "buried_alive",
+      "zombify"
+     ],
+     "graveyardExile": true,
+     "discardBeforeTurn": 3
+    }
+   }
+  },
+  {
+   "key": "massocrafts",
+   "name": "Massocrafts",
+   "title": "Sultai Massacre Snakes (G B u)",
+   "archetype": "midrange",
+   "source": "S76 seed: sultai's Massocrafts, the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Swamp, 2 Undermine, 4 Putrefy. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "sultai:massocrafts",
+   "decklist": [
+    {
+     "cardId": "bayou",
+     "count": 4
+    },
+    {
+     "cardId": "breeding_pool",
+     "count": 3
+    },
+    {
+     "cardId": "overgrown_tomb",
+     "count": 4
+    },
+    {
+     "cardId": "swamp",
+     "count": 1
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 4
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 2
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
+    },
+    {
+     "cardId": "birds_of_paradise",
+     "count": 4
+    },
+    {
+     "cardId": "blood_artist",
+     "count": 4
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "manaba",
+     "count": 4
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 4
+    },
+    {
+     "cardId": "the_emerald_keeper",
+     "count": 4
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 1
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 4
+    },
+    {
+     "cardId": "putrefy",
+     "count": 4
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "undermine",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "protocol",
+     "count": 4
+    },
+    {
+     "cardId": "mystic_snake",
+     "count": 4
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 2
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 2
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "countersnake",
+   "name": "Countersnake",
+   "title": "Four-Colour Countersnake (G U w b)",
+   "archetype": "midrange",
+   "source": "S76 seed: open's Countersnake, the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Time Walk; +3 Absorb, 3 Putrefy. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "open:countersnake",
+   "decklist": [
+    {
+     "cardId": "bayou",
+     "count": 4
+    },
+    {
+     "cardId": "obsidian_observatory",
+     "count": 1
+    },
+    {
+     "cardId": "savannah",
+     "count": 4
+    },
+    {
+     "cardId": "shevelport",
+     "count": 1
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 4
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
+    },
+    {
+     "cardId": "birds_of_paradise",
+     "count": 4
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 3
+    },
+    {
+     "cardId": "deadly_recluse",
+     "count": 2
+    },
+    {
+     "cardId": "mystic_snake",
+     "count": 2
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 4
+    },
+    {
+     "cardId": "restoration_angel",
+     "count": 4
+    },
+    {
+     "cardId": "the_sower",
+     "count": 3
+    },
+    {
+     "cardId": "tidewall",
+     "count": 2
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 2
+    },
+    {
+     "cardId": "absorb",
+     "count": 4
+    },
+    {
+     "cardId": "counterspell",
+     "count": 4
+    },
+    {
+     "cardId": "putrefy",
+     "count": 3
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tormods_crypt",
+     "count": 2
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 2
+    },
+    {
+     "cardId": "tidewall",
+     "count": 1
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 1
+    },
+    {
+     "cardId": "deadly_recluse",
+     "count": 1
+    },
+    {
+     "cardId": "treetop_snarespinner",
+     "count": 1
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    },
+    {
+     "cardId": "temporal_spring",
+     "count": 2
+    },
+    {
+     "cardId": "protocol",
+     "count": 2
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": "undertow",
+   "name": "the Undertow",
+   "title": "Dimir Mill (U B)",
+   "archetype": "control",
+   "source": "S76 seed: esper's the Undertow, the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +1 Control Magic, 2 Undermine. The fifteen: none registered (the field builds one).",
+   "poolAt": 326,
+   "portOf": "esper:undertow",
+   "decklist": [
+    {
+     "cardId": "evolving_wilds",
+     "count": 4
+    },
+    {
+     "cardId": "island",
+     "count": 6
+    },
+    {
+     "cardId": "swamp",
+     "count": 3
+    },
+    {
+     "cardId": "thawing_glaciers",
+     "count": 1
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 3
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 4
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "hedron_crab",
+     "count": 4
+    },
+    {
+     "cardId": "tidewall",
+     "count": 4
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 4
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
+    },
+    {
+     "cardId": "control_magic",
+     "count": 4
+    },
+    {
+     "cardId": "counterspell",
+     "count": 3
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 2
+    },
+    {
+     "cardId": "glimpse_the_unthinkable",
+     "count": 4
+    },
+    {
+     "cardId": "tome_scour",
+     "count": 4
+    },
+    {
+     "cardId": "undermine",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": "wurmspeaker",
+   "name": "the Wurmspeaker",
+   "title": "Mono-Green Ramp",
+   "archetype": "midrange",
+   "source": "S76 seed: open's the Wurmspeaker, the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Mox Emerald; +2 Terrain Collapse. The fifteen: none registered (the field builds one).",
+   "poolAt": 326,
+   "portOf": "open:wurmspeaker",
+   "decklist": [
+    {
+     "cardId": "forest",
+     "count": 20
+    },
+    {
+     "cardId": "tranquil_thicket",
+     "count": 2
+    },
+    {
+     "cardId": "baru_wurmspeaker",
+     "count": 3
+    },
+    {
+     "cardId": "birds_of_paradise",
+     "count": 4
+    },
+    {
+     "cardId": "gaean_wurm",
+     "count": 3
+    },
+    {
+     "cardId": "llanowar_elves",
+     "count": 4
+    },
+    {
+     "cardId": "order_druid",
+     "count": 4
+    },
+    {
+     "cardId": "pelakka_wurm",
+     "count": 2
+    },
+    {
+     "cardId": "rampaging_baloths",
+     "count": 2
+    },
+    {
+     "cardId": "seedborn_muse",
+     "count": 4
+    },
+    {
+     "cardId": "the_emerald_keeper",
+     "count": 2
+    },
+    {
+     "cardId": "treetop_snarespinner",
+     "count": 2
+    },
+    {
+     "cardId": "wood_elves",
+     "count": 4
+    },
+    {
+     "cardId": "prey_upon",
+     "count": 2
+    },
+    {
+     "cardId": "terrain_collapse",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": "abyssalume",
+   "name": "Grixis Abyss",
+   "title": "Grixis Abyss (U B r)",
+   "archetype": "midrange",
+   "source": "S76 seed: grixis's Grixis Abyss, the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 Time Walk; +1 Swamp, 2 Phyrexian Purge, 4 Undermine. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "grixis:abyssalume",
+   "decklist": [
+    {
+     "cardId": "badlands",
+     "count": 4
+    },
+    {
+     "cardId": "barren_moor",
+     "count": 2
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "lonely_sandbar",
+     "count": 2
+    },
+    {
+     "cardId": "swamp",
+     "count": 1
+    },
+    {
+     "cardId": "tallyflame_court",
+     "count": 1
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "volcanic_island",
+     "count": 4
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 4
+    },
+    {
+     "cardId": "abyssalume",
+     "count": 2
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 2
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 3
+    },
+    {
+     "cardId": "tidewall",
+     "count": 3
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
+    },
+    {
+     "cardId": "command_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "correspondence",
+     "count": 2
+    },
+    {
+     "cardId": "phyrexian_purge",
+     "count": 2
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 3
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 3
+    },
+    {
+     "cardId": "undermine",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "foxglove_dose",
+     "count": 2
+    },
+    {
+     "cardId": "protocol",
+     "count": 2
+    },
+    {
+     "cardId": "nyxathid",
+     "count": 2
+    },
+    {
+     "cardId": "control_magic",
+     "count": 2
+    },
+    {
+     "cardId": "nekrataal",
+     "count": 2
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 2
+    },
+    {
+     "cardId": "lightning_bolt",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "key": "drakonyx",
+   "name": "Gr Drakonyx",
+   "title": "Gr Drakonyx (G R)",
+   "archetype": "midrange",
+   "source": "S76 seed: temur's Gr Drakonyx, the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby; +4 Savage Twister. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "temur:drakonyx",
+   "decklist": [
+    {
+     "cardId": "burnfallow",
+     "count": 1
+    },
+    {
+     "cardId": "forest",
+     "count": 4
+    },
+    {
+     "cardId": "mountain",
+     "count": 6
+    },
+    {
+     "cardId": "stomping_ground",
+     "count": 4
+    },
+    {
+     "cardId": "taiga",
+     "count": 4
+    },
+    {
+     "cardId": "valakut_the_molten_pinnacle",
+     "count": 4
+    },
+    {
+     "cardId": "birds_of_paradise",
+     "count": 4
+    },
+    {
+     "cardId": "burnfallow_exuberant",
+     "count": 4
+    },
+    {
+     "cardId": "drakonyx",
+     "count": 4
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 4
+    },
+    {
+     "cardId": "manaba",
+     "count": 4
+    },
+    {
+     "cardId": "order_druid",
+     "count": 4
+    },
+    {
+     "cardId": "pelakka_wurm",
+     "count": 1
+    },
+    {
+     "cardId": "rampaging_baloths",
+     "count": 1
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 4
+    },
+    {
+     "cardId": "the_emerald_keeper",
+     "count": 3
+    },
+    {
+     "cardId": "savage_twister",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "voracious_cobra",
+     "count": 4
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 4
+    },
+    {
+     "cardId": "seasoned_pyromancer",
+     "count": 4
+    },
+    {
+     "cardId": "the_ruby_tyrant",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "key": "rabble",
+   "name": "the Rabble",
+   "title": "Mono-Red Goblins (R)",
+   "archetype": "aggro",
+   "source": "S76 seed: open's the Rabble, the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire; +4 Correspondence. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "open:rabble",
+   "decklist": [
+    {
+     "cardId": "badlands",
+     "count": 4
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "mountain",
+     "count": 8
+    },
+    {
+     "cardId": "tallyflame_court",
+     "count": 1
+    },
+    {
+     "cardId": "volcanic_island",
+     "count": 4
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 4
+    },
+    {
+     "cardId": "goblin_chieftain",
+     "count": 4
+    },
+    {
+     "cardId": "raging_goblin",
+     "count": 4
+    },
+    {
+     "cardId": "seasoned_pyromancer",
+     "count": 4
+    },
+    {
+     "cardId": "siege_gang_commander",
+     "count": 2
+    },
+    {
+     "cardId": "char",
+     "count": 4
+    },
+    {
+     "cardId": "correspondence",
+     "count": 4
+    },
+    {
+     "cardId": "dragon_fodder",
+     "count": 4
+    },
+    {
+     "cardId": "goblin_grenade",
+     "count": 4
+    },
+    {
+     "cardId": "hordeling_outburst",
+     "count": 4
+    },
+    {
+     "cardId": "lightning_bolt",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "the_ruby_tyrant",
+     "count": 4
+    },
+    {
+     "cardId": "abrade",
+     "count": 3
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 4
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "key": "abzantokens",
+   "name": "Abzan Tokens (working name)",
+   "title": "Abzan Tokens (W b g)",
+   "archetype": "aggro",
+   "source": "S76 seed: abzan's Abzan Tokens (working name), the builder's repair under The Open without the Power's rule. The sixty: −1 Black Lotus, 1 Mox Emerald, 1 Mox Pearl; +1 Shadow Summoning, 2 Putrefy. The fifteen: none registered (the field builds one).",
+   "poolAt": 326,
+   "portOf": "abzan:abzantokens",
+   "decklist": [
+    {
+     "cardId": "bayou",
+     "count": 2
+    },
+    {
+     "cardId": "godless_shrine",
+     "count": 4
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "obsidian_observatory",
+     "count": 1
+    },
+    {
+     "cardId": "plains",
+     "count": 4
+    },
+    {
+     "cardId": "savannah",
+     "count": 2
+    },
+    {
+     "cardId": "scrubland",
+     "count": 4
+    },
+    {
+     "cardId": "swamp",
+     "count": 1
+    },
+    {
+     "cardId": "temple_garden",
+     "count": 2
+    },
+    {
+     "cardId": "captain_of_the_watch",
+     "count": 3
+    },
+    {
+     "cardId": "emeria_angel",
+     "count": 3
+    },
+    {
+     "cardId": "isaura_the_levy",
+     "count": 2
+    },
+    {
+     "cardId": "karmic_mentor",
+     "count": 2
+    },
+    {
+     "cardId": "rampaging_baloths",
+     "count": 2
+    },
+    {
+     "cardId": "soul_warden",
+     "count": 4
+    },
+    {
+     "cardId": "bitterblossom",
+     "count": 4
+    },
+    {
+     "cardId": "glorious_anthem",
+     "count": 4
+    },
+    {
+     "cardId": "harmonize",
+     "count": 2
+    },
+    {
+     "cardId": "putrefy",
+     "count": 2
+    },
+    {
+     "cardId": "raise_the_alarm",
+     "count": 4
+    },
+    {
+     "cardId": "shadow_summoning",
+     "count": 4
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 3
+    }
+   ]
+  }
+ ]
+}

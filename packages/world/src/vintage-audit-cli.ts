@@ -14,7 +14,7 @@ import { fileURLToPath } from "node:url";
 import type { CardDef } from "@shandalar/cards";
 import { loadCardPool } from "@shandalar/cards/loader";
 import { FORMAT_DECKS } from "@shandalar/sim/open-decks";
-import { CONSTRUCTED_FORMATS, FIELD_FORMAT_IDS } from "./formats.js";
+import { CONSTRUCTED_FORMATS, FIELD_FORMAT_IDS, GATE_FIELD_IDS } from "./formats.js";
 import { coloursOf, curveTop, deltaFor, listColours, mv, readAt, type ListMeta, type PoolHistory } from "./vintage.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../../..");
@@ -27,7 +27,8 @@ const rating = (JSON.parse(readFileSync(join(ROOT, "data/convocation/card-rating
 export function loadMetas(root: string): Record<string, ListMeta> {
   const metas: Record<string, ListMeta> = {};
   const read = (f: string) => JSON.parse(readFileSync(join(root, "data/convocation/formats", f), "utf8")) as { archived?: Record<string, string>; lists?: (ListMeta & { key: string })[]; seeds?: (ListMeta & { key: string })[] };
-  for (const id of FIELD_FORMAT_IDS) {
+  // S76: a gate's seeds carry their vintage too (each a port of the list it was repaired from)
+  for (const id of [...FIELD_FORMAT_IDS, ...GATE_FIELD_IDS.filter((g) => existsSync(join(root, "data/convocation/formats", g, "lists.json")))]) {
     const files = id === "open" ? [read("open/seeds.json"), read("open/contributed.json")] : [read(`${id}/lists.json`)];
     const archived = Object.assign({}, ...files.map((f) => f.archived ?? {})) as Record<string, string>;
     for (const f of files) for (const l of f.lists ?? f.seeds ?? []) metas[`${id}:${l.key}`] = { poolAt: l.poolAt, portOf: l.portOf, source: l.source, name: l.name, groundExempt: l.groundExempt, archived: !!archived[l.key] };

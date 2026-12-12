@@ -1,0 +1,5 @@
+## sultai:wurmspeaker forerunner (treetop_snarespinner:2:reapers_forerunner;prey_upon:2:reapers_forerunner) seed 91
+matches 26.2 -> 29.4  +3.2 +/- 2.1   | game one 37.6 -> 40.1  +2.4 +/- 1.7   | later 30.6 -> 33.1  +2.5 +/- 2.6 (unpaired)   | n 1760
+by opponent: mbc 37->45 (+8), undertow 36->44 (+8), bfh 52->60 (+8), writ 11->16 (+5), auras 49->54 (+5), mill 26->31 (+4), hydrorock 14->18 (+4), depths 15->16 (+1), reeve 2->2 (+1), massocrafts 21->18 (-3), tempo 24->20 (-4)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +3.2, lower bound +1.2); second seed owed

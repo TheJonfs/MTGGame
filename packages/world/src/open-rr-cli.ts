@@ -49,12 +49,12 @@ import { loadCardPool } from "@shandalar/cards/loader";
 import { runMatch, type Action, type ActionRequest, type Agent, type GameView, type MatchSpec } from "@shandalar/engine";
 import { HeuristicAgent, difficultyProfile } from "@shandalar/agents";
 import { FORMAT_DECKS, FORMAT_FIELD } from "@shandalar/sim/open-decks";
-import { CONSTRUCTED_FORMATS } from "./formats.js";
+import { fieldFormat } from "./formats.js";
 // S62 (ADR-176): `--format <id>` (default open) — the lists, the rule a built fifteen obeys, the shapes' scale and the
 // recorded matches table are that format's. The names below are the Open's from when it was the only one.
 const FORMAT_ID = process.argv.includes("--format") ? process.argv[process.argv.indexOf("--format") + 1]! : "open";
 if (!FORMAT_DECKS[FORMAT_ID]) throw new Error(`open:rr --format: no format ${FORMAT_ID} (${Object.keys(FORMAT_DECKS).join(", ")})`);
-const OPEN_FORMAT = CONSTRUCTED_FORMATS.find((f) => f.id === FORMAT_ID)!, OPEN_DECKS = FORMAT_DECKS[FORMAT_ID]!, OPEN_FIELD = FORMAT_FIELD[FORMAT_ID]!;
+const OPEN_FORMAT = fieldFormat(FORMAT_ID)!, OPEN_DECKS = FORMAT_DECKS[FORMAT_ID]!, OPEN_FIELD = FORMAT_FIELD[FORMAT_ID]!;
 import { variantDef } from "./card-variants.js";
 import { MatchSeries } from "./series.js";
 import { mostPlayed, staples } from "./open-reference.js";
@@ -170,7 +170,7 @@ async function run(): Promise<void> {
     if (!fifteen.has(me.key)) fifteen.set(me.key, me.sideboard && !builtFor.has(me.key) ? [...me.sideboard] : buildSideboard(me.decklist, OPEN_FORMAT, rating, pool, answersRelics, answersCreatures, !!terms.shapes));
     return aiSideboard(me.decklist, fifteen.get(me.key)!, them.decklist, pool, rating, (() => { const { outRule: keptOut, ...rest0 } = terms;
       const out = keepFours.has(me.key) ? { outRule: { ...(keptOut ?? {}), keepFourOfs: true } } : outArg === null ? (keptOut ? { outRule: keptOut } : {}) : outArg === "none" ? {} : { outRule: { deadFirst: outArg.includes("dead"), keepFourOfs: outArg.includes("four"), deadOut: outArg.includes("rule9") ? 3 : 0 } };
-      return { ...rest0, ...out, ...(process.argv.includes("--counters-stay") ? { countersStay: true } : {}), ...(process.argv.includes("--no-guide") ? { noGuide: true } : {}), ...(process.argv.includes("--no-out-rules") ? { noOutRules: true } : {}), ...(process.argv.includes("--guide-rules-too") ? { guideRulesToo: true } : {}), ...({ guide: guideOf(me.key) }), ...(arg("guide-drop", "") ? { guideDrop: arg("guide-drop", "").split(",") } : {}), ...(out61.length && (out61For.size === 0 || out61For.has(me.key)) ? { out61: { small: out61.includes("small"), spells: out61.includes("spells"), graveyard: out61.includes("graveyard") } } : {}) }; })()).deck;
+      return { ...rest0, ...out, ...(process.argv.includes("--counters-stay") ? { countersStay: true } : {}), ...(process.argv.includes("--no-guide") ? { noGuide: true } : {}), ...(process.argv.includes("--no-fair-plans") ? { noFairPlans: true } : {}), ...(process.argv.includes("--no-out-rules") ? { noOutRules: true } : {}), ...(process.argv.includes("--guide-rules-too") ? { guideRulesToo: true } : {}), ...({ guide: guideOf(me.key) }), ...(arg("guide-drop", "") ? { guideDrop: arg("guide-drop", "").split(",") } : {}), ...(out61.length && (out61For.size === 0 || out61For.has(me.key)) ? { out61: { small: out61.includes("small"), spells: out61.includes("spells"), graveyard: out61.includes("graveyard") } } : {}) }; })()).deck;
   };
   const swapArg = arg("swap", "");
   // S58 (a new build tried in a list's seat): `--deck key:file.json[:archetype]` — the file is a decklist ([{cardId, count}], sixty)
@@ -208,7 +208,10 @@ async function run(): Promise<void> {
   const only = arg("only", ""), journeyman = new Set(arg("journeyman", "").split(",").filter(Boolean));
   const trial = arg("trial", "").split(",").filter(Boolean), trialFor = new Set(arg("trial-for", "").split(",").filter(Boolean)); // S58: a rule on trial for those lists
   const off = arg("off", "").split(",").filter(Boolean), offFor = new Set(arg("off-for", "").split(",").filter(Boolean));
-  const profile = (d: (typeof OPEN_DECKS)[string], o: (typeof OPEN_DECKS)[string]) => ({ ...difficultyProfile(pilot(d.key), d.archetype, [...o.decklist], [...d.decklist]), ...(off.length && (offFor.size === 0 || offFor.has(d.key)) ? { off } : {}), ...(trial.length && (trialFor.size === 0 || trialFor.has(d.key)) ? { trial } : {}) });
+  // S76 (measuring ADR-209): `--no-fair-plans` — no agent and no sideboard rule reads a plan `for: "opponents"`
+  const noFair = process.argv.includes("--no-fair-plans");
+  const base = (d: (typeof OPEN_DECKS)[string], o: (typeof OPEN_DECKS)[string]) => { const p = difficultyProfile(pilot(d.key), d.archetype, [...o.decklist], [...d.decklist]); if (noFair && p.opponentPlan?.for === "opponents") delete p.opponentPlan; return p; };
+  const profile = (d: (typeof OPEN_DECKS)[string], o: (typeof OPEN_DECKS)[string]) => ({ ...base(d, o), ...(off.length && (offFor.size === 0 || offFor.has(d.key)) ? { off } : {}), ...(trial.length && (trialFor.size === 0 || trialFor.has(d.key)) ? { trial } : {}) });
   const pilot = (key: string) => (journeyman.has(key) ? "journeyman" : "master");
   const pairs: [string, string][] = [];
   for (let i = 0; i < KEYS.length; i++) for (let j = i + 1; j < KEYS.length; j++) pairs.push([KEYS[i]!, KEYS[j]!]);

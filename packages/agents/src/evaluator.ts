@@ -101,7 +101,7 @@ export function difficultyProfile(
   ownDecklist?: { cardId: string; count: number }[],
 ): AiProfile {
   const deckArchetype: Archetype = declared === "combo" ? "midrange" : declared;
-  const plan = matchPlan(ownDecklist, PLANS), opponentPlan = matchPlan(opponentDecklist, PLANS);
+  const plan = matchPlan(ownDecklist, PLANS, true), opponentPlan = matchPlan(opponentDecklist, PLANS);
   const base = baseProfile(difficulty, deckArchetype, opponentDecklist);
   return { ...base, ...(plan && difficulty !== "apprentice" ? { plan } : {}), ...(opponentPlan && difficulty !== "apprentice" ? { opponentPlan } : {}), ...(ownDecklist ? { decklist: ownDecklist } : {}) };
 }

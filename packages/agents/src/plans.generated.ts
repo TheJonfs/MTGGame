@@ -237,5 +237,250 @@ export const PLANS: readonly ComboPlan[] = [
       "graveyardExile": true,
       "discardBeforeTurn": 3
     }
+  },
+  {
+    "key": "sultai:hydrorock",
+    "for": "opponents",
+    "piece": "time_walk",
+    "setup": [
+      {
+        "card": "order_druid",
+        "bury": []
+      }
+    ],
+    "start": [
+      {
+        "card": "hydroilaur",
+        "on": "time_walk"
+      }
+    ],
+    "dig": [
+      "demonic_tutor"
+    ],
+    "fuel": [],
+    "answers": {
+      "counter": [
+        "time_walk",
+        "order_druid",
+        "hydroilaur"
+      ],
+      "graveyardExile": true,
+      "discardBeforeTurn": 4
+    }
+  },
+  {
+    "key": "ranksmere:pall",
+    "piece": "the_usher",
+    "setup": [
+      {
+        "card": "buried_alive",
+        "bury": [
+          {
+            "card": "the_usher",
+            "count": 3
+          }
+        ]
+      }
+    ],
+    "start": [
+      {
+        "card": "zombify",
+        "on": "the_usher"
+      },
+      {
+        "card": "the_usher",
+        "on": "the_usher"
+      },
+      {
+        "card": "cairnbrand",
+        "on": "the_usher"
+      }
+    ],
+    "dig": [
+      "the_jet_witch"
+    ],
+    "fuel": [
+      "dark_ritual"
+    ],
+    "answers": {
+      "counter": [
+        "buried_alive",
+        "zombify"
+      ],
+      "graveyardExile": true,
+      "discardBeforeTurn": 3
+    }
+  },
+  {
+    "key": "hearthspire:pall",
+    "piece": "the_usher",
+    "setup": [
+      {
+        "card": "buried_alive",
+        "bury": [
+          {
+            "card": "the_usher",
+            "count": 3
+          }
+        ]
+      }
+    ],
+    "start": [
+      {
+        "card": "zombify",
+        "on": "the_usher"
+      },
+      {
+        "card": "the_usher",
+        "on": "the_usher"
+      },
+      {
+        "card": "cairnbrand",
+        "on": "the_usher"
+      }
+    ],
+    "dig": [
+      "the_jet_witch"
+    ],
+    "fuel": [
+      "dark_ritual"
+    ],
+    "answers": {
+      "counter": [
+        "buried_alive",
+        "zombify"
+      ],
+      "graveyardExile": true,
+      "discardBeforeTurn": 3
+    }
+  },
+  {
+    "key": "burnfallow:pall",
+    "piece": "the_usher",
+    "setup": [
+      {
+        "card": "buried_alive",
+        "bury": [
+          {
+            "card": "the_usher",
+            "count": 3
+          }
+        ]
+      }
+    ],
+    "start": [
+      {
+        "card": "zombify",
+        "on": "the_usher"
+      },
+      {
+        "card": "the_usher",
+        "on": "the_usher"
+      },
+      {
+        "card": "cairnbrand",
+        "on": "the_usher"
+      }
+    ],
+    "dig": [
+      "the_jet_witch"
+    ],
+    "fuel": [
+      "dark_ritual"
+    ],
+    "answers": {
+      "counter": [
+        "buried_alive",
+        "zombify"
+      ],
+      "graveyardExile": true,
+      "discardBeforeTurn": 3
+    }
+  },
+  {
+    "key": "nightbower:pall",
+    "piece": "the_usher",
+    "setup": [
+      {
+        "card": "buried_alive",
+        "bury": [
+          {
+            "card": "the_usher",
+            "count": 3
+          }
+        ]
+      }
+    ],
+    "start": [
+      {
+        "card": "zombify",
+        "on": "the_usher"
+      },
+      {
+        "card": "the_usher",
+        "on": "the_usher"
+      },
+      {
+        "card": "cairnbrand",
+        "on": "the_usher"
+      }
+    ],
+    "dig": [
+      "the_jet_witch"
+    ],
+    "fuel": [
+      "dark_ritual"
+    ],
+    "answers": {
+      "counter": [
+        "buried_alive",
+        "zombify"
+      ],
+      "graveyardExile": true,
+      "discardBeforeTurn": 3
+    }
+  },
+  {
+    "key": "open-no-power:pall",
+    "piece": "the_usher",
+    "setup": [
+      {
+        "card": "buried_alive",
+        "bury": [
+          {
+            "card": "the_usher",
+            "count": 3
+          }
+        ]
+      }
+    ],
+    "start": [
+      {
+        "card": "zombify",
+        "on": "the_usher"
+      },
+      {
+        "card": "the_usher",
+        "on": "the_usher"
+      },
+      {
+        "card": "cairnbrand",
+        "on": "the_usher"
+      }
+    ],
+    "dig": [
+      "the_jet_witch"
+    ],
+    "fuel": [
+      "dark_ritual"
+    ],
+    "answers": {
+      "counter": [
+        "buried_alive",
+        "zombify"
+      ],
+      "graveyardExile": true,
+      "discardBeforeTurn": 3
+    }
   }
 ];

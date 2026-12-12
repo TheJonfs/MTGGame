@@ -23,7 +23,7 @@ import { cardColors, castingColours, castableWith, manaValue, parseManaCost, col
 import type { Decklist } from "./state.js";
 import { BASIC_LANDS, COPY_CAP, checkDeck, copyLimit, isBasic, offColourMana, offLands, offShape, tierKey, type DeckCheck, type DeckRule } from "./legality.js";
 import type { ConstructedFormat } from "./formats.js";
-import { FIELD_FORMAT_IDS, LAW_IDS } from "./formats.js";
+import { FIELD_FORMAT_IDS, GATE_FIELD_IDS, LAW_IDS } from "./formats.js";
 import { cardRating, formatView, type CardRatingTable } from "./rating.js";
 import { WorldRng } from "./rng.js";
 import { answersGraveyards, blocksFliers, isCreatureCounter, isSweeper, isWall, stealsCreatures, usableByAnyDeck } from "./sideboard-ai.js";
@@ -60,7 +60,7 @@ export const LIST_DRAW_SCALE = 10;
 export const openStrength = (key: string): number | undefined => FORMAT_STRENGTH[key];
 /** S62 (ADR-176): the formats whose lists are a field of their own — a list of one is never a candidate in another. A
  * format without a field (Pauper, the gates) draws on the Open's. */
-const FIELD_GROUPS: readonly string[] = FIELD_FORMAT_IDS;
+const FIELD_GROUPS: readonly string[] = [...FIELD_FORMAT_IDS, ...GATE_FIELD_IDS]; // S76: a gate's seeds are its own field's, never the Open's
 export const fieldGroupOf = (formatId: string): string => (FIELD_GROUPS.includes(formatId) ? formatId : "open");
 export const candidateCount = (formatId = "open"): number => Math.max(CONSTRUCTED_TERMS.candidates, Object.keys(OPEN_MEANS).filter((k) => k.startsWith(`${fieldGroupOf(formatId)}:`)).length);
 /** Post-S52 (Chris: "the Larder and the Undertow repair badly" — the noise was blind to a list's plan). The PLAN rules,
@@ -123,6 +123,21 @@ export function selectCandidates(format: ConstructedFormat, rating: CardRatingTa
   return rank(library.filter((l) => !l.archived && !(FIELD_GROUPS.includes(groupOf(l.key)) && groupOf(l.key) !== mine))).slice(0, candidateCount(format.id));
 }
 
+/** S75's scaled cut (S76: the builder's own, for a format with a ceiling): every card keeps its share — count × n ÷ total,
+ * the largest remainders rounded up, lands and nonland apart. No card is chosen; only the size changes. */
+export function scaledTo(deck: Decklist, n: number, cards: Map<string, CardDef>): Decklist {
+  const isLand = (id: string) => !!cards.get(id)?.types.includes("Land"), size = (l: Decklist) => l.reduce((k, e) => k + e.count, 0);
+  const total = size(deck), lands = deck.reduce((k, e) => k + (isLand(e.cardId) ? e.count : 0), 0), landsN = Math.round((n * lands) / total);
+  const part = (land: boolean, target: number): Decklist => {
+    const es = deck.filter((e) => isLand(e.cardId) === land), sum = size(es) || 1;
+    const raw = es.map((e) => ({ id: e.cardId, x: (e.count * target) / sum })), out = raw.map((r) => ({ cardId: r.id, count: Math.floor(r.x) }));
+    let left = target - size(out);
+    for (const r of [...raw].sort((a, b) => (b.x - Math.floor(b.x)) - (a.x - Math.floor(a.x)) || a.id.localeCompare(b.id))) { if (left <= 0) break; out.find((o) => o.cardId === r.id)!.count += 1; left -= 1; }
+    return out.filter((o) => o.count > 0);
+  };
+  return [...part(true, landsN), ...part(false, n - landsN)];
+}
+
 export function buildConstructedDeck(format: ConstructedFormat, rating: CardRatingTable, seed: number, library: readonly LibraryList[], cards: Map<string, CardDef>, opts: { /** Force the tinker level (the tinker study); default: rolled from the seed. */ tinker?: Tinker; /** Force the source list. */ from?: string; /** S55 (ADR-158 amended): the seat's list draw — `top` leans to the lists that measure strong, `low` to those that measure weak. */ lists?: ListDraw; /** Post-S58 (the cap): lists this seat may not draw — those already at the field's cap. */ exclude?: ReadonlySet<string> } = {}): ConstructedBuild {
   rating = formatView(rating, format.id); // S62: the format's own score where it has one
   const rule = format.rule, rng = new WorldRng(seed);
@@ -180,6 +195,8 @@ export function buildConstructedDeck(format: ConstructedFormat, rating: CardRati
     const id = short === "land" ? basic() : best(short) ?? best(short === "creature" ? "spell" : "creature") ?? basic();
     add(id);
   }
+  // S76 (`maxCards`, Volmaw): a deck over the format's ceiling is scaled down to it — every card keeps its share
+  if (rule.maxCards !== undefined && deckSize() > rule.maxCards) { const cut = scaledTo([...deck].map(([cardId, count]) => ({ cardId, count })), rule.maxCards, cards); deck.clear(); for (const e of cut) deck.set(e.cardId, e.count); }
   // the floors
   const lowest = (r: Role, keep: (id: string) => boolean = () => true) => [...deck.keys()].filter((id) => role(id) === r && keep(id)).sort((a, b) => rate(a) - rate(b) || b.localeCompare(a))[0];
   for (let guard = 0; rule.minCreatures !== undefined && count("creature") < rule.minCreatures && guard < 200; guard++) { const out = lowest("spell"), into = best("creature"); if (!out || !into) break; remove(out); add(into); }

@@ -32,6 +32,8 @@ export interface DeckRule {
   /** At most one of each non-basic. */
   singleton?: boolean;
   minCards?: number;
+  /** S76 (Volmaw's gate): the largest legal deck. With `minCards` equal, the deck is exactly that size. */
+  maxCards?: number;
   /** S40 (ADR-128, the Wrackroot gate — a stat predicate): every creature card's printed power ≥ N. */
   minCreaturePower?: number;
   /** S40 (the Observatory gate — a fraction): land cards ÷ all cards ≥ N (0 < N ≤ 1). */
@@ -63,7 +65,9 @@ export interface DeckRule {
 }
 export type CopiesByTier = { 1: number; 2: number; 3: number; R: number };
 export type CreatureShape = "powerAtMostToughness";
-export const DECK_RULE_FIELDS = ["copiesByTier", "landsWithin", "creatureShape", "colorsWithin", "manaWithin", "minCreatures", "maxLands", "maxManaValue", "singleton", "minCards", "minCreaturePower", "minLandFraction", "bannedTypes", "restricted", "banned", "maxTier", "poolIsCap", "label"] as const;
+/** A rule with no size bounds (a seventy-five is checked for its cards, not its size). */
+export const unsized = (rule: DeckRule): DeckRule => { const { maxCards: _max, ...rest } = rule; return { ...rest, minCards: 0 }; };
+export const DECK_RULE_FIELDS = ["copiesByTier", "landsWithin", "creatureShape", "colorsWithin", "manaWithin", "minCreatures", "maxLands", "maxManaValue", "singleton", "maxCards", "minCards", "minCreaturePower", "minLandFraction", "bannedTypes", "restricted", "banned", "maxTier", "poolIsCap", "label"] as const;
 const RULE_CARD_TYPES: readonly CardType[] = ["Land", "Creature", "Instant", "Sorcery", "Enchantment", "Artifact"];
 
 /** `failed` (S40): the rule fields that produced a problem, in check order — the door picks its voice by the first. */
@@ -120,6 +124,8 @@ export function checkDeck(list: Decklist, collection?: Collection | null, rule?:
     let at = before();
     if (rule.minCards !== undefined && n < rule.minCards) problems.push(`${n} cards; ${rule.label} asks ${rule.minCards}`);
     mark("minCards", at); at = before();
+    if (rule.maxCards !== undefined && n > rule.maxCards) problems.push(`${n} cards; ${rule.label} allows ${rule.maxCards} at most`);
+    mark("maxCards", at); at = before();
     if (rule.colorsWithin) {
       const allowed = new Set(rule.colorsWithin);
       const out = list.filter((e) => { const d = def(e.cardId); return d ? cardColors(d).some((c) => !allowed.has(c)) : false; });
@@ -229,7 +235,8 @@ export function describeDeckRule(rule: DeckRule): string {
   if (rule.maxLands !== undefined) parts.push(`≤ ${rule.maxLands} lands`);
   if (rule.maxManaValue !== undefined) parts.push(`mana value ≤ ${rule.maxManaValue}`);
   if (rule.singleton) parts.push("singleton");
-  if (rule.minCards !== undefined) parts.push(`≥ ${rule.minCards} cards`);
+  if (rule.minCards !== undefined && rule.minCards === rule.maxCards) parts.push(`exactly ${rule.minCards} cards`);
+  else { if (rule.minCards !== undefined) parts.push(`≥ ${rule.minCards} cards`); if (rule.maxCards !== undefined) parts.push(`≤ ${rule.maxCards} cards`); }
   if (rule.minCreaturePower !== undefined) parts.push(`every creature's power ≥ ${rule.minCreaturePower}`);
   if (rule.minLandFraction !== undefined) parts.push(`lands ≥ ${rule.minLandFraction === 0.5 ? "half" : `${Math.round(rule.minLandFraction * 100)}%`} of the deck`);
   if (rule.bannedTypes) parts.push(`no ${rule.bannedTypes.map((t) => `${t.toLowerCase()}s`).join(" or ")}`);
@@ -254,7 +261,8 @@ export function validateDeckRule(rule: unknown, where: string): string[] {
     if (!Array.isArray(r.colorsWithin) || r.colorsWithin.length === 0 || r.colorsWithin.some((c) => !["W", "U", "B", "R", "G"].includes(c as string)) || new Set(r.colorsWithin).size !== r.colorsWithin.length) errors.push(`${where}: deckRule.colorsWithin must be a non-empty array of distinct WUBRG letters`);
   }
   if (r.manaWithin !== undefined && (typeof r.manaWithin !== "boolean" || r.colorsWithin === undefined)) errors.push(`${where}: deckRule.manaWithin must be a boolean, beside colorsWithin`);
-  for (const k of ["minCreatures", "maxLands", "maxManaValue", "minCards", "minCreaturePower"] as const) {
+  if (typeof r.minCards === "number" && typeof r.maxCards === "number" && r.maxCards < r.minCards) errors.push(`${where}: deckRule.maxCards is below minCards`);
+  for (const k of ["minCreatures", "maxLands", "maxManaValue", "minCards", "maxCards", "minCreaturePower"] as const) {
     if (r[k] !== undefined && (!Number.isInteger(r[k]) || (r[k] as number) < 0)) errors.push(`${where}: deckRule.${k} must be a non-negative integer`);
   }
   if (r.copiesByTier !== undefined) {

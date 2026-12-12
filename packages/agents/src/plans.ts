@@ -8,6 +8,10 @@
 export interface ComboPlan {
   /** The list it was authored with. */
   key: string;
+  /** S76 (ADR-209): `"opponents"` — a plan its opponents read and its own pilot does not. The field's sideboard rules
+   * and its counter, removal and graveyard-exile aim read `setup`/`start`/`answers`; the list's archetype and piloting
+   * are untouched (it is never matched as a deck's OWN plan). Absent: a combo list's plan, read by both sides. */
+  for?: "opponents";
   /** The loop's piece: the card the plan puts in a graveyard and returns (The Usher). */
   piece: string;
   /** S57 (ADR-165, the Larder — the vocabulary's second customer): what the plan is after. `loop` (the default): the
@@ -47,7 +51,8 @@ type Decklist = readonly { cardId: string; count: number }[];
 const copies = (deck: Decklist, id: string) => deck.reduce((n, e) => n + (e.cardId === id ? e.count : 0), 0);
 
 /** The plan a decklist follows: it holds a setup card, a start card, and at least two of the piece. */
-export function matchPlan(deck: Decklist | undefined, plans: readonly ComboPlan[]): ComboPlan | undefined {
+export function matchPlan(deck: Decklist | undefined, plans: readonly ComboPlan[], /** S76 (ADR-209): matching a deck's OWN plan — an opponent-facing plan is never one */ own = false): ComboPlan | undefined {
   if (!deck) return undefined;
-  return plans.find((p) => planPieces(p).reduce((n, id) => n + copies(deck, id), 0) >= 2 && p.setup.some((s) => copies(deck, s.card) > 0) && p.start.some((s) => copies(deck, s.card) > 0));
+  // an opponent-facing plan describes a fair deck: one copy of its piece is the plan (Hydro Rock's one Time Walk)
+  return plans.find((p) => !(own && p.for === "opponents") && planPieces(p).reduce((n, id) => n + copies(deck, id), 0) >= (p.for === "opponents" ? 1 : 2) && p.setup.some((s) => copies(deck, s.card) > 0) && p.start.some((s) => copies(deck, s.card) > 0));
 }

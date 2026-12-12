@@ -1,0 +1,5 @@
+## sultai:mill command (control_magic:3:command_of_the_depths) seed 91
+matches 53.1 -> 44.3  -8.8 +/- 2.5   | game one 50.1 -> 44.7  -5.5 +/- 1.8   | later 52.6 -> 46.9  -5.7 +/- 2.7 (unpaired)   | n 1760
+by opponent: tempo 55->54 (-1), bfh 54->50 (-4), mbc 44->38 (-6), hydrorock 19->12 (-7), massocrafts 64->57 (-8), depths 70->62 (-8), auras 35->27 (-8), undertow 78->66 (-11), wurmspeaker 74->60 (-14), reeve 38->24 (-14), writ 54->38 (-17)
+pairings lost clear of error: auras -8+/-8, hydrorock -7+/-6, reeve -14+/-8, undertow -11+/-8, writ -17+/-9, wurmspeaker -14+/-8
+ADR-168: below (estimate -8.8, lower bound -11.3)

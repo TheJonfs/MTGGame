@@ -113,13 +113,21 @@ describe("S75 Part 2 — landsWithin, creatureShape, and forty cards", () => {
     expect(validateDeckRule({ label: "x", creatureShape: "square" }, "t")).toHaveLength(1);
   });
 
-  it("forty cards: Volmaw takes a forty and refuses a thirty-nine; the Open still asks sixty; nothing sets a maximum", () => {
+  it("forty cards (S76, Chris's ruling: exactly forty): Volmaw takes a forty and refuses a thirty-nine and a forty-one; the Open still asks sixty; the Journey's reading is forty at most over its own floor", () => {
     const rule = draft("volmaw").rule;
     expect(rule.minCards).toBe(40);
     expect(checkDeck(sixty({ [T1]: 4 }, 40), null, rule, cards).ok).toBe(true);
     expect(checkDeck(sixty({ [T1]: 4 }, 39), null, rule, cards).problems).toEqual(["39 cards; Volmaw asks 40"]);
     expect(checkDeck(sixty({ [T1]: 4 }, 40), null, OPEN_FORMAT.rule, cards).ok).toBe(false);
-    expect(checkDeck(sixty({ [T1]: 4 }, 250), null, rule, cards).ok).toBe(true);
+    expect(rule.maxCards).toBe(40);
+    expect(checkDeck(sixty({ [T1]: 4 }, 41), null, rule, cards).problems).toEqual(["41 cards; Volmaw allows 40 at most"]);
+    expect(describeDeckRule(rule)).toContain("exactly 40 cards");
+    const journey = phaseThreeJourneyRule(draft("volmaw"));
+    expect(journey.minCards).toBeUndefined();
+    expect(journey.maxCards).toBe(40);
+    expect(checkDeck(sixty({ [T1]: 4 }, 30), null, journey, cards).ok).toBe(true);
+    expect(checkDeck(sixty({ [T1]: 4 }, 41), null, journey, cards).ok).toBe(false);
+    expect(validateDeckRule({ label: "x", minCards: 40, maxCards: 30 }, "t")).toHaveLength(1);
   });
 });
 

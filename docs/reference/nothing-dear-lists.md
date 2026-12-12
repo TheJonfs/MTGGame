@@ -4,23 +4,23 @@
 
 ## The table of record
 
-13 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/nothing-dear/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-05; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+13 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/nothing-dear/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-12; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| Emerald Snakes | Snake Keeper (G R) | midrange | 68.6 | 61 | −0.6 | registered |
+| Emerald Snakes | Snake Keeper (G R) | midrange | 68.8 | 61 | −0.5 | registered |
 | the Minefield | Naya Valakut (R W G) | control | 65.1 | 60 | +0.1 | registered |
-| Bant Auras (working name) | Bant Hexproof Auras (G w u) | aggro | 56.3 | 53 | +6.8 | registered |
+| Bant Auras (working name) | Bant Hexproof Auras (G w u) | aggro | 56.3 | 53 | +6.6 | registered |
 | Mardu Control | Usher Midrange (W B R) | midrange | 55.3 | 49 | +4.6 | registered, guided |
 | the Muster | Boros Weenie (W R) | aggro | 54.4 | 53 | +1.3 | built |
-| the Rabble | Mono-Red Goblins (R) | aggro | 52.4 | 52 | −0.7 | registered |
+| the Rabble | Mono-Red Goblins (R) | aggro | 52.3 | 52 | −0.6 | registered |
 | Mono-Black Clio | Mono-Black Clio (B u r) | midrange | 51.8 | 52 | +0.8 | registered, guided |
 | BR Removal | Rakdos Removal (B R) | midrange | 47.0 | 50 | −2.6 | built |
-| Massocrafts | Sultai Massacre Snakes (G B u) | midrange | 46.9 | 49 | −6.0 | registered, guided |
-| the Thicket | Selesnya Auras (G W) | aggro | 46.9 | 46 | +7.7 | built |
-| the Tally | Izzet Sparks (U R) | aggro | 36.6 | 42 | −6.4 | built |
-| the Levy | Orzhov Landfall (W B) | midrange | 34.7 | 43 | −3.6 | registered, guided |
-| the Undertow | Dimir Mill (U B) | control | 33.8 | 39 | −1.5 | built |
+| Massocrafts | Sultai Massacre Snakes (G B u) | midrange | 46.9 | 49 | −5.7 | registered, guided |
+| the Thicket | Selesnya Auras (G W) | aggro | 46.8 | 46 | +7.7 | built |
+| the Tally | Izzet Sparks (U R) | aggro | 36.4 | 42 | −6.5 | built |
+| the Levy | Orzhov Landfall (W B) | midrange | 34.9 | 43 | −3.5 | registered, guided |
+| the Undertow | Dimir Mill (U B) | control | 33.9 | 39 | −1.8 | built |
 
 Archived (kept in the data, out of the field): none.
 
@@ -30,24 +30,24 @@ The 7 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | Emerald Snakes | 65.6 ± 4.9 | 68.6 | −3.0 |
+| 1 | Emerald Snakes | 65.8 ± 4.9 | 68.8 | −3.0 |
 | 2 | the Minefield | 65.0 ± 4.9 | 65.1 | −0.1 |
 | 3 | Mono-Black Clio | 46.7 ± 5.2 | 51.8 | −5.1 |
 | 4 | Mardu Control | 45.6 ± 5.1 | 55.3 | −9.7 |
 | 5 | the Muster | 45.3 ± 5.1 | 54.4 | −9.1 |
-| 6 | Bant Auras (working name) | 44.6 ± 5.1 | 56.3 | −11.7 |
-| 7 | the Rabble | 37.4 ± 5.0 | 52.4 | −15.0 |
+| 6 | Bant Auras (working name) | 44.3 ± 5.1 | 56.3 | −12.0 |
+| 7 | the Rabble | 37.4 ± 5.0 | 52.3 | −14.9 |
 
 Head to head (the row list's matches won, %):
 
 | | emeraldsnakes | minefield | mbclio | marducontrol | muster | hexaura | rabble |
 |---|---|---|---|---|---|---|---|
-| **emeraldsnakes** | — | 73 | 68 | 65 | 68 | 53 | 65 |
+| **emeraldsnakes** | — | 73 | 68 | 65 | 68 | 55 | 65 |
 | **minefield** | 27 | — | 83 | 58 | 87 | 65 | 70 |
 | **mbclio** | 32 | 17 | — | 40 | 58 | 62 | 72 |
 | **marducontrol** | 35 | 42 | 60 | — | 35 | 40 | 62 |
 | **muster** | 32 | 13 | 42 | 65 | — | 53 | 67 |
-| **hexaura** | 47 | 35 | 38 | 60 | 47 | — | 41 |
+| **hexaura** | 45 | 35 | 38 | 60 | 47 | — | 41 |
 | **rabble** | 35 | 30 | 28 | 38 | 33 | 59 | — |
 
 ## Staples (ADR-170)
@@ -58,7 +58,7 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 
 ## Emerald Snakes — Snake Keeper (G R)
 
-`emeraldsnakes` · midrange · game one 61 · matches 68.6
+`emeraldsnakes` · midrange · game one 61 · matches 68.8
 
 - **Lands (21):** 2 Bayou · 4 Taiga · 4 Stomping Ground · 1 Tallyflame Court · 1 Wrackroot · 1 Shevelport · 1 Cairnbrand · 4 Tropical Island · 1 Volcanic Island · 2 Forest
 - **Creatures (32):** 4 Birds of Paradise · 4 Manaba · 4 Rage Cobra · 4 The Emerald Keeper · 4 Reaper's Forerunner · 4 Flametongue Kavu · 4 Gaean Wurm · 4 Clutch Guard
@@ -130,7 +130,7 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 
 ## the Rabble — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 52 · matches 52.4
+`rabble` · aggro · game one 52 · matches 52.3
 
 - **Lands (20):** 1 Cairnbrand · 4 Badlands · 1 Tallyflame Court · 4 Volcanic Island · 10 Mountain
 - **Creatures (20):** 4 Raging Goblin · 4 Goblin Chieftain · 4 Seasoned Pyromancer · 4 Flametongue Kavu · 4 Boggart Brute
@@ -184,7 +184,7 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 
 ## the Thicket — Selesnya Auras (G W)
 
-`thicket` · aggro · game one 46 · matches 46.9
+`thicket` · aggro · game one 46 · matches 46.8
 
 - **Lands (23):** 4 Savannah · 4 Temple Garden · 9 Forest · 5 Plains · 1 Shevelport
 - **Creatures (18):** 4 Gladecover Scout · 4 Blurred Mongoose · 4 Ovna, the Enchantress · 4 Dungrove Elder · 2 The Emerald Keeper
@@ -195,7 +195,7 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 
 ## the Tally — Izzet Sparks (U R)
 
-`tally` · aggro · game one 42 · matches 36.6
+`tally` · aggro · game one 42 · matches 36.4
 
 - **Lands (23):** 4 Volcanic Island · 4 Steam Vents · 9 Mountain · 4 Island · 1 Tallyflame Court · 1 Forgotten Cave
 - **Creatures (12):** 4 Young Pyromancer · 4 Guttersnipe · 4 Flametongue Kavu
@@ -206,7 +206,7 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 
 ## the Levy — Orzhov Landfall (W B)
 
-`levy` · midrange · game one 43 · matches 34.7
+`levy` · midrange · game one 43 · matches 34.9
 
 - **Lands (25):** 4 Scrubland · 4 Godless Shrine · 6 Plains · 5 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers · 1 Obsidian Observatory
 - **Creatures (16):** 4 Emeria Angel · 4 Dread Presence · 4 Soul Warden · 2 Vampire Nighthawk · 2 Isaura, the Levy
@@ -221,7 +221,7 @@ The most played: Flametongue Kavu 6 · Vampire Nighthawk 6 · Lightning Bolt 5 �
 
 ## the Undertow — Dimir Mill (U B)
 
-`undertow` · control · game one 39 · matches 33.8
+`undertow` · control · game one 39 · matches 33.9
 
 - **Lands (23):** 3 Underground Sea · 1 Volmaw · 4 Watery Grave · 7 Island · 3 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers
 - **Creatures (19):** 4 Hedron Crab · 4 Traumatizer · 4 Tidewall · 4 Clio, Lady of the Depths · 3 Vampire Nighthawk

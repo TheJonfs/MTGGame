@@ -1265,7 +1265,8 @@ export class HeuristicAgent implements Agent {
         if (!(touch ? pow > 0 : pow >= o.toughness - o.damage) || o.keywords.includes("indestructible")) continue;
         const weDie = o.power >= tough || (o.power > 0 && o.keywords.includes("deathtouch"));
         const v = objectValue(this.defs, o, this.C);
-        if (v >= (weDie ? FIGHT_FLOOR : 0.5)) fight = Math.max(fight, v);
+        if (this.windowClosing(view, o)) fight = Math.max(fight, v, FIGHT_FLOOR); // book 195: a trade for it is the answer in time
+        else if (v >= (weDie ? FIGHT_FLOOR : 0.5)) fight = Math.max(fight, v);
       }
     }
     return { yard, fight, modal: true, two: modes.every((m) => m.label.includes("; ")) };
@@ -1386,7 +1387,7 @@ export class HeuristicAgent implements Agent {
   entersModesHeld(view: GameView, action: Action): boolean {
     if (action.type !== "castSpell" || this.profile.off?.includes("yardhold")) return false;
     const op = this.profile.opponentPlan;
-    if (!op || !op.answers.graveyardExile) return false;
+    if (!op || !op.answers.graveyardExile || op.for === "opponents") return false; // S76 (ADR-209): against a fair deck the snake is a body too
     const d = this.def(view.hand.find((c) => c.objectId === action.objectId)?.cardId ?? "");
     const hasYard = (d?.abilities ?? []).some((a) => a.kind === "triggered" && a.event === "ENTERS_BATTLEFIELD" && (a.modes ?? []).some((m) => m.effects.some((e) => e.type === "exileGraveyard")));
     return hasYard && this.plans.yardExileWorth(view) === 0;
@@ -1986,6 +1987,114 @@ export class HeuristicAgent implements Agent {
     return null;
   }
 
+  /**
+   * Book 194 (`off: ["attacktrigger"]` — concerns 116, 117; the S76 probe: across 3,400 saved games the five legends were
+   * held back on 564 of 2,489 turns they could attack, every one priced at zero or less, 53 of Hydroilaur's with Time
+   * Walk in the graveyard): the attack simulator read keywords and never the attacker's own "whenever this attacks,
+   * choose one" trigger. The trigger is now resolved in the simulation before blocks, by the mode books 178–182 would
+   * pick on this board:
+   *  - the fight (178): the best creature it kills leaves before blocks, its damage stays on our attacker (which dies of
+   *    it when it must); the return instead when an extra-turn spell lies in our graveyard and we can pay for it after the
+   *    attack — the attack is then SAFE (we untap before they swing: no deterrence paid, no crack-back read); else a card.
+   *  - the pump (179) when it makes the declared attack lethal — the team a point larger with the keyword; else a land.
+   *  - the untap (180) when two tap abilities are bought again — every attacker stands to block: SAFE; else the tokens.
+   *  - the damage (181) at the best creature it kills, which leaves before blocks; else the counters, on the attacker.
+   *  - the sweep (182) — every other creature smaller, the dead removed on both sides; or the bounce, its target gone.
+   * A creature the trigger kills is scored as any combat death is; a card, a land, a token and a bounce at flat rates.
+   * Keyed on the trigger's shape (the same shapes `pairedModeChoice` reads), never the card. Exposed for the book.
+   */
+  attackTriggerRead(view: GameView, creatures: SimObject[], me: PlayerId, attackers: string[]): { creatures: SimObject[]; dead: Set<string>; lifted: Set<string>; bonus: number; safe: boolean } | null {
+    const opp = (1 - me) as PlayerId;
+    let cs = creatures, bonus = 0, safe = false, any = false;
+    const dead = new Set<string>(), lifted = new Set<string>();
+    const bf = (id: string) => view.battlefield.find((b) => b.id === id);
+    const val = (id: string) => { const o = bf(id); return o ? objectValue(this.defs, o, this.C) : 1; };
+    const ownLoss = { aggro: 0.6, midrange: 0.85, control: 1.0 }[this.profile.archetype];
+    const CARD = 1.0, LAND = 0.6, TOKEN = 0.5, REBUY = 0.75, EXTRA_TURN = 2.0;
+    const standing = () => cs.filter((c) => !dead.has(c.id) && !lifted.has(c.id));
+    for (const id of attackers) {
+      const o = bf(id), d = o ? this.def(o.cardId) : undefined;
+      const ab = (d?.abilities ?? []).find((a) => a.kind === "triggered" && a.event === "ATTACKS" && a.condition?.source === "self" && (a.modes ?? []).length > 0);
+      if (!o || !d || !ab || ab.kind !== "triggered" || o.controller !== me || dead.has(id)) continue;
+      const modes = ab.modes ?? [];
+      const has = (test: (e: Effect) => boolean) => modes.find((m) => m.effects.some(test));
+      const self = cs.find((c) => c.id === id);
+      if (!self) continue;
+      const theirs = () => standing().filter((c) => c.controller === opp);
+      const sturdy = (c: SimObject) => c.keywords.includes("indestructible");
+
+      const yard = has((e) => e.type === "returnFromGraveyard" && e.to === "hand" && e.target !== undefined), fight = has((e) => e.type === "fight" && !!e.self);
+      if (yard && fight) {
+        any = true;
+        const extra = view.graveyardObjects[me].map((g) => this.def(g.cardId)).find((g) => (g?.spellEffect ?? []).some((e) => e.type === "extraTurn"));
+        if (extra) {
+          // after the attack: our untapped mana, less nothing (attackers make none of it unless they are lands that walk)
+          const mana = view.battlefield.filter((b) => b.controller === me && !b.tapped && !attackers.includes(b.id) && (this.def(b.cardId)?.types.includes("Land") || (this.def(b.cardId)?.abilities ?? []).some((a) => a.kind === "activated" && a.effects.some((e) => e.type === "addMana")))).length + Object.values(view.manaPool ?? {}).reduce((n, v) => n + (v ?? 0), 0);
+          if (mana >= manaValue(parseManaCost(extra.manaCost ?? ""))) { safe = true; bonus += EXTRA_TURN; } else bonus += CARD;
+          continue;
+        }
+        const touch = self.keywords.includes("deathtouch") && self.power > 0;
+        const kills = theirs().filter((c) => !sturdy(c) && (touch || self.power >= c.toughness - c.damage));
+        const selfDies = (c: SimObject) => !sturdy(self) && c.power > 0 && (c.keywords.includes("deathtouch") || c.power >= self.toughness - self.damage);
+        const net = (c: SimObject) => val(c.id) - (selfDies(c) ? ownLoss * val(id) : 0);
+        const best = [...kills].sort((a, b) => net(b) - net(a) || a.id.localeCompare(b.id))[0];
+        if (best && this.entersModesRead(view, d.id).fight > 0 && net(best) > 0) {
+          dead.add(best.id);
+          if (selfDies(best)) dead.add(id);
+          else cs = cs.map((c) => (c.id === id ? { ...c, damage: c.damage + Math.max(0, best.power) } : c));
+        } else if (view.graveyards[me].length > 0) bonus += CARD;
+        continue;
+      }
+      const land = has((e) => e.type === "searchLibrary" && e.to === "battlefield" && (e.predicate === "landCard" || e.predicate === "basicLand"));
+      const pump = has((e) => e.type === "modifyPT" && e.scope === "creaturesYouControl" && e.duration === "UNTIL_END_OF_TURN" && typeof e.power === "number" && e.power > 0);
+      if (land && pump) {
+        any = true;
+        const each = pump.effects.reduce((n, e) => n + (e.type === "modifyPT" && typeof e.power === "number" ? e.power : 0), 0);
+        const kws = pump.effects.flatMap((e) => (e.type === "grantKeyword" && e.scope === "creaturesYouControl" ? [e.keyword as string] : []));
+        const swing = attackers.reduce((n, a) => n + Math.max(0, cs.find((c) => c.id === a)?.power ?? 0) + each, 0);
+        if (swing >= view.life[opp]) cs = cs.map((c) => (c.controller === me ? { ...c, power: c.power + each, keywords: [...new Set([...c.keywords, ...kws])] } : c));
+        else if ((view.librarySizes[me] ?? 0) > 0) bonus += LAND;
+        continue;
+      }
+      const tokens = has((e) => e.type === "createToken"), untap = has((e) => e.type === "untapTarget" && e.scope === "creaturesYouControl");
+      if (tokens && untap) {
+        any = true;
+        const rebuys = this.tapRebuys(view, id, true);
+        if (rebuys >= 2) { safe = true; bonus += REBUY * rebuys; }
+        else bonus += TOKEN * tokens.effects.reduce((n, e) => n + (e.type === "createToken" && typeof e.count === "number" ? e.count : 0), 0);
+        continue;
+      }
+      const counters = has((e) => e.type === "addCounters" && e.scope === "self"), dmg = has((e) => e.type === "damage" && typeof e.amount === "object" && (e.amount as { ref?: string }).ref === "sourcePower" && e.target !== undefined);
+      if (counters && dmg) {
+        any = true;
+        const kill = theirs().filter((c) => !sturdy(c) && c.toughness - c.damage <= Math.max(0, self.power) && val(c.id) >= 1).sort((a, b) => val(b.id) - val(a.id) || a.id.localeCompare(b.id))[0];
+        if (kill) dead.add(kill.id);
+        else {
+          const n = counters.effects.reduce((m, e) => m + (e.type === "addCounters" && typeof e.count === "number" ? e.count : 0), 0);
+          cs = cs.map((c) => (c.id === id ? { ...c, power: c.power + n, toughness: c.toughness + n } : c));
+          bonus += TOKEN * n;
+        }
+        continue;
+      }
+      const sweep = has((e) => e.type === "modifyPT" && e.scope === "allCreatures" && typeof e.toughness === "number" && e.toughness < 0), bounce = has((e) => e.type === "bounce" && e.target !== undefined);
+      if (sweep && bounce) {
+        any = true;
+        const n = -sweep.effects.reduce((m, e) => m + (e.type === "modifyPT" && typeof e.toughness === "number" ? e.toughness : 0), 0);
+        const dn = -sweep.effects.reduce((m, e) => m + (e.type === "modifyPT" && typeof e.power === "number" ? e.power : 0), 0);
+        const dies = (c: SimObject) => c.id !== id && c.toughness - c.damage <= n;
+        const net = standing().reduce((t, c) => t + (dies(c) ? (c.controller === opp ? val(c.id) : -val(c.id)) : 0), 0);
+        const liftable = view.battlefield.filter((b) => b.controller === opp && !(this.def(b.cardId)?.types.includes("Land") ?? false) && !dead.has(b.id) && !lifted.has(b.id)).map((b) => ({ b, w: val(b.id) * ((b as { token?: boolean }).token ? 1 : 0.6) })).sort((x, y) => y.w - x.w || x.b.id.localeCompare(y.b.id))[0];
+        const doSweep = () => { for (const c of standing()) if (dies(c)) dead.add(c.id); cs = cs.map((c) => (c.id === id ? c : { ...c, power: c.power - dn, toughness: c.toughness - n })); };
+        if (net >= 1 && net >= (liftable?.w ?? 0)) doSweep();
+        else if (liftable && liftable.w > 0) { if ((liftable.b as { token?: boolean }).token) dead.add(liftable.b.id); else { lifted.add(liftable.b.id); bonus += liftable.w; } }
+        else if (net >= 0) doSweep();
+        continue;
+      }
+    }
+    if (!any) return null;
+    return { creatures: standing(), dead, lifted, bonus, safe };
+  }
+
   async scoreAttackSet(
     view: GameView,
     creatures: SimObject[],
@@ -2022,11 +2131,13 @@ export class HeuristicAgent implements Agent {
     if (hit !== undefined) return hit;
     const opp = (me === 0 ? 1 : 0) as PlayerId;
     // S68 (Part 1): the defender's ATTACKS triggers hit each attacker as it is declared; one they kill deals nothing
-    const atk = this.charged(view, creatures, attackers, "ATTACKS"), live = attackers.filter((id) => !atk.dead.has(id));
+    // Book 194: our attackers' own attack triggers resolve first — what they kill or lift is gone before blocks
+    const trig = this.profile.off?.includes("attacktrigger") ? null : this.attackTriggerRead(view, creatures, me, attackers);
+    const atk = this.charged(view, trig?.creatures ?? creatures, attackers, "ATTACKS"), live = attackers.filter((id) => !atk.dead.has(id) && !trig?.dead.has(id));
     const blocks = this.greedyBlocks(view, atk.creatures, live, opp, /*lethalChumps*/ false);
     const blk = this.charged(view, atk.creatures, blocks.map((b) => b.blocker), "BLOCKS");
     const outcome = await simulateCombat(blk.creatures, me, live, blocks, [view.life[0], view.life[1]]);
-    for (const id of [...atk.dead, ...blk.dead]) outcome.dead.add(id);
+    for (const id of [...atk.dead, ...blk.dead, ...(trig?.dead ?? [])]) outcome.dead.add(id);
     // S45 (the Tidewall): an attack its block trigger meets costs us the card it hands back.
     const handedBack = blocks.reduce((n, b) => n + this.blockReturnValue(view, b.blocker), 0);
     const valueOf = (id: string) => {
@@ -2043,7 +2154,7 @@ export class HeuristicAgent implements Agent {
     // comes first — identical to the old fixed 10 at 20-life games, and no
     // longer all-in from turn one when world life starts at 10.
     if (view.life[opp] <= Math.max(8, view.startingLife / 2)) dmgWeight *= 1.5;
-    let score = 0;
+    let score = trig?.bonus ?? 0;
     for (const id of outcome.dead) {
       const c = creatures.find((s) => s.id === id);
       if (!c) continue;
@@ -2089,7 +2200,7 @@ export class HeuristicAgent implements Agent {
     const untapsForTheirTurn = view.battlefield.some((b) => b.controller === me && (this.def(b.cardId)?.abilities ?? []).some((a) => a.kind === "static" && a.effects.some((e) => e.type === "untapDuringOthersUntap")));
     for (const id of attackers) {
       const o = view.battlefield.find((b) => b.id === id);
-      if (!o || o.keywords.includes("vigilance") || untapsForTheirTurn) continue;
+      if (!o || o.keywords.includes("vigilance") || untapsForTheirTurn || trig?.safe) continue; // book 194: an extra turn, or the team untapped
       // Only a SAFE attacker (no single block can kill it) trades its deterrence for race risk; a
       // fragile trader (the deathtouch 1/1 of book-of-shame's deterrence pin) keeps the full deduction.
       const safe = (o.toughness ?? 0) > maxOppPower && !oppDeathtouch;
@@ -2122,7 +2233,7 @@ export class HeuristicAgent implements Agent {
     // Nighthawk, into his 13/13 Cobra; the Writ's at 7 its only 1/1 into exactly seven power): an attack that does
     // not win, after which the opponent's swing back through what we keep home is lethal — where staying home was not
     // — is all but refused. Deterrence (ADR-060.1) prices blocking value; it cannot see the last chump. Off: "crackback".
-    else if (!this.profile.off?.includes("crackback") && this.crackbackLethal(view, attackers, outcome) && !this.crackbackLethal(view, [], null)) score -= 500;
+    else if (!trig?.safe && !this.profile.off?.includes("crackback") && this.crackbackLethal(view, attackers, trig?.lifted.size ? { ...outcome, dead: new Set([...outcome.dead, ...trig.lifted]) } : outcome) && !this.crackbackLethal(view, [], null)) score -= 500;
     this.simMemo.set(memoKey, score);
     return score;
   }
@@ -2924,6 +3035,8 @@ export class HeuristicAgent implements Agent {
     const d = card ? this.def(card.cardId) : undefined;
     if (!d || !d.types.includes("Creature") || !(d.keywords ?? []).includes("flash")) return false;
     if (this.fightWaitGated(view, card!.cardId)) return true; // book 170: the creature spell it would fight lands first
+    // book 195: a fight that answers a creature whose window is closing is cast at any time the stack is empty
+    if (view.stack.length === 0 && (d.abilities ?? []).some((a) => a.kind === "triggered" && a.event === "ENTERS_BATTLEFIELD" && (a.modes ?? []).some((m) => m.effects.some((e) => e.type === "fight" && e.self))) && view.battlefield.some((o) => this.windowClosing(view, o) && !o.keywords.includes("indestructible") && ((d.keywords ?? []).includes("deathtouch") ? (d.power ?? 0) > 0 : (d.power ?? 0) >= (o.toughness ?? 0) - o.damage))) return false;
     if (view.stack.some((it) => it.controller !== view.you)) return this.protectionHeld(view, card!.cardId) && !view.battlefield.some((o) => o.controller === view.you && o.power !== null && this.creatureIsDoomed(view, o.id)); // in response to THEIRS: fine (S34, as the cantrip gate); book 130: a held protector answers only a threat to one of ours
     if (this.entersModesRead(view, card!.cardId).yard > 0) return false; // book 114: their graveyard is worth exiling now
     if (view.activePlayer !== view.you) return view.step !== "END" || this.protectionHeld(view, card!.cardId);
@@ -3555,6 +3668,26 @@ export class HeuristicAgent implements Agent {
    * whose effect destroys or exiles its one target) is held for a creature worth REMOVAL_FLOOR or more. Not held when
    * the opponent's list has nothing better to wait for, when we are under the gun (their power on the board is half
    * our life or more, or the target attacks us at eight life or less), or when the hand is full. Exposed. */
+  /**
+   * Book 195 (`off: ["heldanswer"]` — concern 123; the S76 probe: 169 of 599 Order Druids that lived to their
+   * controller's next turn had an instant-speed answer castable at them in between, and the holder passed 638 times —
+   * book 117's hold gated Doom Blade and Putrefy at a 2/2, book 114's floor kept the Forerunner's fight for a creature
+   * worth more). A creature whose answer has a WINDOW: it leaves by its own tap ability (a tap-and-sacrifice search — once
+   * it untaps the ability is used, in response if need be, and there is nothing left to answer), or the opponent's plan
+   * names it and it holds a tap ability. The window is open while it cannot yet tap — summoning-sick, or tapped. Such a
+   * creature is worth the removal now: the hold does not apply, a flash fighter is not kept for the end step, and the
+   * fight's floor does not apply. Keyed on the ability's shape and the plan's words, never the card. Exposed.
+   */
+  windowClosing(view: GameView, o: GameView["battlefield"][number] | undefined): boolean {
+    if (!o || o.controller === view.you || o.power === null || this.profile.off?.includes("heldanswer")) return false;
+    if (!o.summoningSick && !o.tapped) return false; // it has had its untap: a removal is answered by the ability
+    const d = this.def(o.cardId);
+    const taps = (d?.abilities ?? []).filter((a) => a.kind === "activated" && !!a.cost.tap && !a.effects.every((e) => e.type === "addMana"));
+    if (taps.some((a) => a.kind === "activated" && a.cost.sacrifice?.predicate === "self")) return true;
+    const op = this.profile.opponentPlan;
+    return taps.length > 0 && !!op && (op.setup.some((x) => x.card === o.cardId) || op.start.some((x) => x.card === o.cardId));
+  }
+
   removalHoldGated(view: GameView, action: Action): boolean {
     if (action.type !== "castSpell" || this.profile.off?.includes("removalhold")) return false;
     const me = view.you, matchup = !this.profile.off?.includes("removalmatchup");
@@ -3563,6 +3696,7 @@ export class HeuristicAgent implements Agent {
     const t = ((action as { targets?: ResolvedTarget[] }).targets ?? [])[0];
     const o = t && t.kind === "object" ? view.battlefield.find((b) => b.id === t.id) : undefined;
     if (!o || o.controller === me || o.power === null) return false;
+    if (this.windowClosing(view, o)) return false; // book 195: its window closes at its controller's untap
     if (objectValue(this.defs, o, this.C) >= (matchup ? this.matchupFloor() : this.profile.trial?.includes("removalfloor3") ? 3 : REMOVAL_FLOOR)) return false; // S59 (Part 0): a floor of three on trial; book 129: the opponent's list sets it
     if (view.hand.length >= 7) return false;
     const theirPower = view.battlefield.filter((b) => b.controller !== me && b.power !== null).reduce((n, b) => n + Math.max(0, b.power ?? 0), 0);

@@ -7,7 +7,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadCardPool } from "@shandalar/cards/loader";
 import { FORMAT_DECKS, FORMAT_FIELD } from "@shandalar/sim/open-decks";
-import { CONSTRUCTED_FORMATS } from "./formats.js";
+import { fieldFormat } from "./formats.js";
 import { buildSideboard } from "./constructed-builder.js";
 import { aiSideboard, answersCreatures, answersRelics, sideboardTermsFor, type AiSideboardTerms } from "./sideboard-ai.js";
 import { formatView, type CardRatingTable } from "./rating.js";
@@ -18,7 +18,7 @@ const pool = loadCardPool(join(ROOT, "data/cards")).cards;
 // S73a: `--rating <file>` — another rating table (as open:rr's), to see what a rebuild changed in a fifteen
 const rating0 = JSON.parse(readFileSync(arg("rating", "") || join(ROOT, "data/convocation/card-rating.json"), "utf8")) as CardRatingTable;
 // S62 (ADR-176): `--format <id>` — that format's lists, rule and shape scale (default: the Open)
-const FORMAT_ID = arg("format", "open"), rating = formatView(rating0, arg("format", "open")), OPEN_FORMAT = CONSTRUCTED_FORMATS.find((f) => f.id === FORMAT_ID)!, OPEN_DECKS = FORMAT_DECKS[FORMAT_ID]!, OPEN_FIELD = FORMAT_FIELD[FORMAT_ID]!;
+const FORMAT_ID = arg("format", "open"), rating = formatView(rating0, arg("format", "open")), OPEN_FORMAT = fieldFormat(FORMAT_ID)!, OPEN_DECKS = FORMAT_DECKS[FORMAT_ID]!, OPEN_FIELD = FORMAT_FIELD[FORMAT_ID]!;
 if (!OPEN_DECKS) throw new Error(`sideboard:show --format: no format ${FORMAT_ID}`);
 const FORMAT_TERMS = sideboardTermsFor(FORMAT_ID), { shapes: _s, ...s55 } = FORMAT_TERMS, terms0: AiSideboardTerms = arg("shapes", "all") === "none" ? s55 : FORMAT_TERMS;
 // S61: `--out61 small,graveyard` — the out-rule on trial

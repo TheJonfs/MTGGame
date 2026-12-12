@@ -1,12 +1,12 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-05",
+ "when": "2026-12-12",
  "matchesAPairing": 60,
  "byList": {
   "abzantokens": {
-   "matches": 44,
-   "gameOne": 50.3,
-   "later": 43.3,
+   "matches": 43.8,
+   "gameOne": 50.2,
+   "later": 43.1,
    "n": 600
   },
   "auras": {
@@ -22,14 +22,14 @@
    "n": 600
   },
   "bw": {
-   "matches": 46.5,
+   "matches": 46.7,
    "gameOne": 43.8,
-   "later": 49.8,
+   "later": 50,
    "n": 600
   },
   "bwmassacrats": {
    "matches": 52,
-   "gameOne": 49.3,
+   "gameOne": 49.5,
    "later": 53.4,
    "n": 600
   },
@@ -80,7 +80,7 @@
    "n": 60
   },
   "abzantokens|bw": {
-   "w": 25,
+   "w": 24,
    "n": 60
   },
   "abzantokens|bwmassacrats": {
@@ -232,7 +232,7 @@
    "n": 60
   },
   "bw|abzantokens": {
-   "w": 35,
+   "w": 36,
    "n": 60
   },
   "bw|auras": {

@@ -1,0 +1,5 @@
+## sultai:undertow command-nh (vampire_nighthawk:3:command_of_the_depths;tidewall:1:command_of_the_depths) seed 91
+matches 38.5 -> 36.6  -1.9 +/- 2.7   | game one 40.5 -> 38.7  -1.8 +/- 2.1   | later 43.5 -> 42.0  -1.5 +/- 2.7 (unpaired)   | n 1760
+by opponent: mbc 32->43 (+11), reeve 20->24 (+4), depths 38->42 (+4), writ 42->44 (+1), mill 22->23 (+1), bfh 50->51 (+1), hydrorock 12->10 (-2), massocrafts 52->49 (-3), wurmspeaker 64->56 (-8), tempo 48->33 (-14), auras 44->28 (-16)
+pairings lost clear of error: auras -16+/-9, tempo -14+/-10
+ADR-168: below (estimate -1.9, lower bound -4.6)

@@ -4,60 +4,62 @@
 
 ## The table of record
 
-12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/sultai/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-11; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/sultai/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-12; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| Sultai Reeve (working name) | Sultai Control (U B g) | control | 76.1 | 68 | +1.3 | registered |
-| Hydro Rock | Hydro Rock (B G u) | midrange | 70.9 | 66 | −4.6 | registered, guided |
-| the Writ | Dimir Control (U B) | control | 56.1 | 54 | +3.5 | registered |
-| the Eddy | Blue Tempo, splash Clio (U b) | midrange | 54.5 | 55 | −0.2 | built |
-| Sultai Mill (working name) | Sultai Mill (U B g) | control | 53.5 | 52 | +5.8 | built |
-| the Depths | Sultai Control (U B G) | control | 52.0 | 51 | +3.6 | built |
-| Dungrove Auras | Mono-Green Auras (G) | midrange | 51.8 | 48 | −0.4 | built |
-| Massocrafts | Sultai Massacre Snakes (G B u) | midrange | 48.0 | 49 | −2.5 | registered, guided |
-| the Undertow | Dimir Mill (U B) | control | 38.2 | 42 | +0.4 | built |
-| the Barrow | Mono-Black Control (B) | control | 36.7 | 44 | +2.2 | built |
-| Black Forest Ham | Golgari Auras (B G) | midrange | 32.3 | 37 | −0.3 | registered |
-| the Wurmspeaker | Mono-Green Ramp | midrange | 30.0 | 34 | −7.5 | built |
+| Sultai Reeve (working name) | Sultai Control (U B g) | control | 75.9 | 69 | +1.3 | registered |
+| Hydro Rock | Hydro Rock (B G u) | midrange | 71.2 | 66 | −5.4 | registered, guided |
+| the Writ | Dimir Control (U B) | control | 55.5 | 54 | +4.4 | registered |
+| the Eddy | Blue Tempo, splash Clio (U b) | midrange | 55.3 | 54 | +2.1 | built |
+| Sultai Mill (working name) | Sultai Mill (U B g) | control | 53.6 | 52 | +2.9 | built |
+| Dungrove Auras | Mono-Green Auras (G) | midrange | 52.9 | 48 | +2.2 | built |
+| the Depths | Sultai Control (U B G) | control | 51.2 | 50 | −0.7 | built |
+| Massocrafts | Sultai Massacre Snakes (G B u) | midrange | 50.4 | 49 | −0.2 | registered, guided |
+| the Undertow | Dimir Mill (U B) | control | 37.6 | 43 | +0.0 | built |
+| the Barrow | Mono-Black Control (B) | control | 36.7 | 43 | +3.8 | built |
+| Black Forest Ham | Golgari Auras (B G) | midrange | 33.5 | 36 | −1.0 | registered |
+| the Wurmspeaker | Mono-Green Ramp | midrange | 26.4 | 38 | −9.1 | built |
 
 Archived (kept in the data, out of the field): none.
 
 ## Among the lists above 50 (S71a — a reading lens, not the draw)
 
-The 7 lists above 50 in matches, counted against one another only. A list that gains most of its record from the bottom of the field falls here; the field's seat draw still reads the whole table.
+The 8 lists above 50 in matches, counted against one another only. A list that gains most of its record from the bottom of the field falls here; the field's seat draw still reads the whole table.
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | Hydro Rock | 69.2 ± 4.8 | 70.9 | −1.7 |
-| 2 | Sultai Reeve (working name) | 67.2 ± 4.8 | 76.1 | −8.9 |
-| 3 | Dungrove Auras | 49.7 ± 5.2 | 51.8 | −2.1 |
-| 4 | the Eddy | 45.8 ± 5.1 | 54.5 | −8.7 |
-| 5 | Sultai Mill (working name) | 43.1 ± 5.1 | 53.5 | −10.4 |
-| 6 | the Writ | 40.6 ± 5.1 | 56.1 | −15.5 |
-| 7 | the Depths | 34.4 ± 4.9 | 52.0 | −17.6 |
+| 1 | Sultai Reeve (working name) | 68.3 ± 4.4 | 75.9 | −7.6 |
+| 2 | Hydro Rock | 65.7 ± 4.5 | 71.2 | −5.5 |
+| 3 | Dungrove Auras | 50.5 ± 4.8 | 52.9 | −2.4 |
+| 4 | Sultai Mill (working name) | 49.2 ± 4.8 | 53.6 | −4.4 |
+| 5 | the Eddy | 49.0 ± 4.8 | 55.3 | −6.3 |
+| 6 | the Writ | 42.1 ± 4.7 | 55.5 | −13.4 |
+| 7 | the Depths | 38.3 ± 4.6 | 51.2 | −12.9 |
+| 8 | Massocrafts | 36.8 ± 4.6 | 50.4 | −13.6 |
 
 Head to head (the row list's matches won, %):
 
-| | hydrorock | reeve | auras | tempo | mill | writ | depths |
-|---|---|---|---|---|---|---|---|
-| **hydrorock** | — | 57 | 53 | 62 | 85 | 77 | 82 |
-| **reeve** | 43 | — | 58 | 70 | 67 | 82 | 83 |
-| **auras** | 47 | 42 | — | 55 | 65 | 47 | 43 |
-| **tempo** | 38 | 30 | 45 | — | 47 | 57 | 58 |
-| **mill** | 15 | 33 | 35 | 53 | — | 50 | 72 |
-| **writ** | 23 | 18 | 53 | 43 | 50 | — | 55 |
-| **depths** | 18 | 17 | 57 | 42 | 28 | 45 | — |
+| | reeve | hydrorock | auras | mill | tempo | writ | depths | massocrafts |
+|---|---|---|---|---|---|---|---|---|
+| **reeve** | — | 43 | 58 | 67 | 70 | 82 | 85 | 73 |
+| **hydrorock** | 57 | — | 52 | 90 | 62 | 77 | 70 | 53 |
+| **auras** | 42 | 48 | — | 65 | 55 | 47 | 45 | 52 |
+| **mill** | 33 | 10 | 35 | — | 53 | 50 | 84 | 78 |
+| **tempo** | 30 | 38 | 45 | 47 | — | 57 | 48 | 78 |
+| **writ** | 18 | 23 | 53 | 50 | 43 | — | 47 | 60 |
+| **depths** | 15 | 30 | 55 | 16 | 52 | 53 | — | 48 |
+| **massocrafts** | 27 | 47 | 48 | 22 | 22 | 40 | 53 | — |
 
 ## Staples (ADR-170)
 
 Nonland cards outside the restricted list that more than half of the 12 active lists play: Clio, Lady of the Depths (7 lists, 27 copies).
 
-The most played: Clio, Lady of the Depths 7 · Counterspell 6 · Vampire Nighthawk 6 · Reaper's Forerunner 5 · Tidewall 5 · Control Magic 5 · Traumatizer 4 · The Jet Witch 4.
+The most played: Clio, Lady of the Depths 7 · Counterspell 6 · Reaper's Forerunner 6 · Vampire Nighthawk 6 · Tidewall 5 · Control Magic 5 · Traumatizer 4 · The Jet Witch 4.
 
 ## Sultai Reeve (working name) — Sultai Control (U B g)
 
-`reeve` · control · game one 68 · matches 76.1
+`reeve` · control · game one 69 · matches 75.9
 
 - **Lands (22):** 4 Underground Sea · 4 Bayou · 4 Tropical Island · 2 Watery Grave · 2 Overgrown Tomb · 1 Wrackroot · 1 Library of Alexandria · 1 Volmaw · 1 Island · 1 Swamp · 1 Nightbower
 - **Creatures (16):** 2 The Reeve · 4 Clio, Lady of the Depths · 4 Reaper's Forerunner · 2 Seraphina, the Initiative · 4 Wall of Blossoms
@@ -69,7 +71,7 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 6 · Vampire Nightha
 
 ## Hydro Rock — Hydro Rock (B G u)
 
-`hydrorock` · midrange · game one 66 · matches 70.9
+`hydrorock` · midrange · game one 66 · matches 71.2
 
 - **Lands (24):** 4 Bayou · 4 Overgrown Tomb · 4 Tropical Island · 4 Underground Sea · 2 Breeding Pool · 2 Forest · 1 Nightbower · 1 Wrackroot · 1 Volmaw · 1 Library of Alexandria
 - **Creatures (22):** 4 Order Druid · 3 Vampire Nighthawk · 3 The Jet Witch · 3 Reaper's Forerunner · 2 Hydroilaur · 2 Seraphina, the Initiative · 1 The Reeve · 2 Rampaging Baloths · 1 Seedborn Muse · 1 Mystic Snake
@@ -83,7 +85,7 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 6 · Vampire Nightha
 
 ## the Writ — Dimir Control (U B)
 
-`writ` · control · game one 54 · matches 56.1
+`writ` · control · game one 54 · matches 55.5
 
 - **Lands (20):** 1 Library of Alexandria · 4 Underground Sea · 4 Watery Grave · 6 Island · 5 Swamp
 - **Creatures (19):** 3 Arcane Collector · 3 Tidewall · 3 The Jet Witch · 4 Vampire Nighthawk · 4 Clio, Lady of the Depths · 1 Faerie Formation · 1 Drana, Kalastria Bloodchief
@@ -95,7 +97,7 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 6 · Vampire Nightha
 
 ## the Eddy — Blue Tempo, splash Clio (U b)
 
-`tempo` · midrange · game one 55 · matches 54.5
+`tempo` · midrange · game one 54 · matches 55.3
 
 - **Lands (24):** 4 Underground Sea · 4 Watery Grave · 1 Volmaw · 15 Island
 - **Creatures (22):** 4 Man-o'-War · 4 Aether Channeler · 4 Plumecreed Escort · 3 Tidewall · 3 Clio, Lady of the Depths · 4 Traumatizer
@@ -106,7 +108,7 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 6 · Vampire Nightha
 
 ## Sultai Mill (working name) — Sultai Mill (U B g)
 
-`mill` · control · game one 52 · matches 53.5
+`mill` · control · game one 52 · matches 53.6
 
 - **Lands (22):** 3 Underground Sea · 1 Volmaw · 4 Watery Grave · 1 Wrackroot · 5 Island · 1 Nightbower · 2 Swamp · 2 Tropical Island · 2 Bayou · 1 Thawing Glaciers
 - **Creatures (23):** 4 Hedron Crab · 4 Traumatizer · 4 Silt Spirit · 4 Tidewall · 4 Clio, Lady of the Depths · 3 Zinnia, the Undertow
@@ -115,20 +117,9 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 6 · Vampire Nightha
 - **History:**
   - contributed — S69 seed (the planner's): built by the implementer from Esper's Undertow — Sultai mill (the brief: the Undertow with Tome Scour and Clio, both already in it): its three Nighthawks for three Zinnias (a creature of theirs leaving mills its power), its four Evolving Wilds for two Bayous and two Tropical Islands. Post-S71 (Part 3, the triad read; ADR-168): Volmaw for an Underground Sea — +5.6 ± 1.3 in matches (160 a pairing, paired). S73a (the vintage audit): 4 silt_spirit for tome_scour. S73a (ADR-201, the High Grounds): 1 wrackroot for 1 island; 1 nightbower for 1 swamp.
 
-## the Depths — Sultai Control (U B G)
-
-`depths` · control · game one 51 · matches 52.0
-
-- **Lands (18):** 1 Library of Alexandria · 1 Wrackroot · 4 Bayou · 4 Tropical Island · 4 Underground Sea · 1 Island · 1 Swamp · 1 Watery Grave · 1 Breeding Pool
-- **Creatures (22):** 4 Clio, Lady of the Depths · 4 Tidewall · 1 Seraphina, the Initiative · 1 The Reeve · 1 Faerie Formation · 2 Traumatizer · 1 Drana, Kalastria Bloodchief · 1 Mystic Snake · 1 Zinnia, the Undertow · 1 Wall of Blossoms · 4 Birds of Paradise · 1 Arcane Collector
-- **Other (20):** 4 Counterspell · 2 Undermine · 1 Demonic Tutor · 1 Boomerang · 2 Control Magic · 2 Temporal Spring · 1 Putrefy · 1 Zombify · 1 Time Walk · 1 Black Lotus · 1 Mox Emerald · 1 Mox Sapphire · 1 Mox Jet · 1 Brainstorm
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S69 seed (the planner's) (Chris's ruling): the Open's Depths — Sultai already; its Mox Pearl and Mox Ruby for an Island and a Swamp.
-
 ## Dungrove Auras — Mono-Green Auras (G)
 
-`auras` · midrange · game one 48 · matches 51.8
+`auras` · midrange · game one 48 · matches 52.9
 
 - **Lands (22):** 22 Forest
 - **Creatures (27):** 4 Dungrove Elder · 2 Penumbra Wurm · 4 Llanowar Elves · 4 Gladecover Scout · 4 Wall of Blossoms · 4 Gaean Wurm · 2 Centaur Courser · 3 Reaper's Forerunner
@@ -137,9 +128,20 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 6 · Vampire Nightha
 - **History:**
   - contributed — S69 seed (the planner's): Peasant's Dungrove Auras whole.
 
+## the Depths — Sultai Control (U B G)
+
+`depths` · control · game one 50 · matches 51.2
+
+- **Lands (18):** 1 Library of Alexandria · 1 Wrackroot · 4 Bayou · 4 Tropical Island · 4 Underground Sea · 1 Island · 1 Swamp · 1 Watery Grave · 1 Breeding Pool
+- **Creatures (22):** 4 Clio, Lady of the Depths · 4 Tidewall · 1 Seraphina, the Initiative · 1 The Reeve · 1 Faerie Formation · 2 Traumatizer · 1 Drana, Kalastria Bloodchief · 1 Mystic Snake · 1 Zinnia, the Undertow · 1 Wall of Blossoms · 4 Birds of Paradise · 1 Arcane Collector
+- **Other (20):** 4 Counterspell · 2 Undermine · 1 Demonic Tutor · 2 Control Magic · 1 Putrefy · 1 Zombify · 1 Time Walk · 1 Black Lotus · 1 Mox Emerald · 1 Mox Sapphire · 1 Mox Jet · 1 Brainstorm · 3 Command of the Depths
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S69 seed (the planner's) (Chris's ruling): the Open's Depths — Sultai already; its Mox Pearl and Mox Ruby for an Island and a Swamp. S76 Part 3 (ADR-168, Chris's word): 3 Command of the Depths for the Boomerang and the two Temporal Springs (+2.5 ± 1.6 in matches on two seeds pooled; against Hydro Rock +12.3 ± 5.9).
+
 ## Massocrafts — Sultai Massacre Snakes (G B u)
 
-`massocrafts` · midrange · game one 49 · matches 48.0
+`massocrafts` · midrange · game one 49 · matches 50.4
 
 - **Lands (23):** 4 Bayou · 4 Overgrown Tomb · 4 Underground Sea · 4 Tropical Island · 1 Library of Alexandria · 1 Wrackroot · 3 Breeding Pool · 2 Watery Grave
 - **Creatures (29):** 4 Birds of Paradise · 4 Manaba · 4 Blood Artist · 4 Clio, Lady of the Depths · 4 Reaper's Forerunner · 4 Vampire Nighthawk · 4 The Emerald Keeper · 1 The Jet Witch
@@ -153,7 +155,7 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 6 · Vampire Nightha
 
 ## the Undertow — Dimir Mill (U B)
 
-`undertow` · control · game one 42 · matches 38.2
+`undertow` · control · game one 43 · matches 37.6
 
 - **Lands (22):** 4 Underground Sea · 4 Watery Grave · 1 Volmaw · 5 Island · 3 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers
 - **Creatures (19):** 4 Hedron Crab · 4 Traumatizer · 4 Tidewall · 4 Clio, Lady of the Depths · 3 Vampire Nighthawk
@@ -164,7 +166,7 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 6 · Vampire Nightha
 
 ## the Barrow — Mono-Black Control (B)
 
-`mbc` · control · game one 44 · matches 36.7
+`mbc` · control · game one 43 · matches 36.7
 
 - **Lands (24):** 22 Swamp · 2 Barren Moor
 - **Creatures (20):** 4 The Jet Witch · 2 Drana, Kalastria Bloodchief · 4 Vampire Nighthawk · 4 Hypnotic Specter · 4 Nekrataal · 2 Gravedigger
@@ -175,7 +177,7 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 6 · Vampire Nightha
 
 ## Black Forest Ham — Golgari Auras (B G)
 
-`bfh` · midrange · game one 37 · matches 32.3
+`bfh` · midrange · game one 36 · matches 33.5
 
 - **Lands (22):** 4 Overgrown Tomb · 4 Evolving Wilds · 9 Forest · 5 Swamp
 - **Creatures (22):** 4 Dungrove Elder · 4 Vampire Nighthawk · 4 Reaper's Forerunner · 4 Gaean Wurm · 2 Deadly Recluse · 4 Elvish Visionary
@@ -187,12 +189,12 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 6 · Vampire Nightha
 
 ## the Wurmspeaker — Mono-Green Ramp
 
-`wurmspeaker` · midrange · game one 34 · matches 30.0
+`wurmspeaker` · midrange · game one 38 · matches 26.4
 
 - **Lands (22):** 20 Forest · 2 Tranquil Thicket
-- **Creatures (34):** 4 Llanowar Elves · 4 Birds of Paradise · 4 Wood Elves · 4 Seedborn Muse · 3 Gaean Wurm · 2 Pelakka Wurm · 3 Baru, Wurmspeaker · 2 Treetop Snarespinner · 2 The Emerald Keeper · 4 Order Druid · 2 Rampaging Baloths
-- **Other (4):** 1 Black Lotus · 1 Mox Emerald · 2 Prey Upon
+- **Creatures (36):** 4 Llanowar Elves · 4 Birds of Paradise · 4 Wood Elves · 4 Seedborn Muse · 3 Gaean Wurm · 2 Pelakka Wurm · 3 Baru, Wurmspeaker · 2 The Emerald Keeper · 4 Order Druid · 2 Rampaging Baloths · 4 Reaper's Forerunner
+- **Other (2):** 1 Black Lotus · 1 Mox Emerald
 - **Its fifteen:** built by the field's builder for each seat (none registered).
 - **History:**
-  - contributed — S69 seed (the planner's): the Open's Wurmspeaker whole. S73a (the vintage audit): 4 order_druid for rampant_growth.
+  - contributed — S69 seed (the planner's): the Open's Wurmspeaker whole. S73a (the vintage audit): 4 order_druid for rampant_growth. S76 Part 3 (ADR-168, Chris's word): 4 Reaper's Forerunner for the two Treetop Snarespinners and the two Prey Upons (+2.3 ± 1.4 in matches on two seeds pooled).
 

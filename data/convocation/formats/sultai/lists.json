@@ -372,20 +372,12 @@
      "count": 1
     },
     {
-     "cardId": "boomerang",
-     "count": 1
-    },
-    {
      "cardId": "control_magic",
      "count": 2
     },
     {
      "cardId": "seraphina_the_initiative",
      "count": 1
-    },
-    {
-     "cardId": "temporal_spring",
-     "count": 2
     },
     {
      "cardId": "putrefy",
@@ -490,9 +482,13 @@
     {
      "cardId": "breeding_pool",
      "count": 1
+    },
+    {
+     "cardId": "command_of_the_depths",
+     "count": 3
     }
    ],
-   "source": "S69 seed (the planner's) (Chris's ruling): the Open's Depths — Sultai already; its Mox Pearl and Mox Ruby for an Island and a Swamp.",
+   "source": "S69 seed (the planner's) (Chris's ruling): the Open's Depths — Sultai already; its Mox Pearl and Mox Ruby for an Island and a Swamp. S76 Part 3 (ADR-168, Chris's word): 3 Command of the Depths for the Boomerang and the two Temporal Springs (+2.5 ± 1.6 in matches on two seeds pooled; against Hydro Rock +12.3 ± 5.9).",
    "poolAt": 287,
    "portOf": "open:depths"
   },
@@ -606,10 +602,6 @@
      "count": 3
     },
     {
-     "cardId": "treetop_snarespinner",
-     "count": 2
-    },
-    {
      "cardId": "the_emerald_keeper",
      "count": 2
     },
@@ -618,15 +610,15 @@
      "count": 4
     },
     {
-     "cardId": "prey_upon",
+     "cardId": "rampaging_baloths",
      "count": 2
     },
     {
-     "cardId": "rampaging_baloths",
-     "count": 2
+     "cardId": "reapers_forerunner",
+     "count": 4
     }
    ],
-   "source": "S69 seed (the planner's): the Open's Wurmspeaker whole. S73a (the vintage audit): 4 order_druid for rampant_growth.",
+   "source": "S69 seed (the planner's): the Open's Wurmspeaker whole. S73a (the vintage audit): 4 order_druid for rampant_growth. S76 Part 3 (ADR-168, Chris's word): 4 Reaper's Forerunner for the two Treetop Snarespinners and the two Prey Upons (+2.3 ± 1.4 in matches on two seeds pooled).",
    "poolAt": 287,
    "portOf": "open:wurmspeaker"
   },
@@ -1350,7 +1342,36 @@
      "cardId": "vampire_nighthawk",
      "count": 1
     }
-   ]
+   ],
+   "plan": {
+    "for": "opponents",
+    "piece": "time_walk",
+    "setup": [
+     {
+      "card": "order_druid",
+      "bury": []
+     }
+    ],
+    "start": [
+     {
+      "card": "hydroilaur",
+      "on": "time_walk"
+     }
+    ],
+    "dig": [
+     "demonic_tutor"
+    ],
+    "fuel": [],
+    "answers": {
+     "counter": [
+      "time_walk",
+      "order_druid",
+      "hydroilaur"
+     ],
+     "graveyardExile": true,
+     "discardBeforeTurn": 4
+    }
+   }
   }
  ]
 }

@@ -3289,3 +3289,108 @@ describe("books of shame 178–182 (post-S73a — the five High Ground legends' 
     expect(mode(a, mkView({ battlefield: [ab, ...elves(0, 3), ...elves(1, 1), { id: "sa", cardId: "serra_angel", controller: 1 }] }), "abyssalume")).toBe(1);
   });
 });
+
+describe("book of shame 194 (attacktrigger — concerns 116 and 117: the Reeve list held Hydroilaur with Time Walk in its graveyard against 13 life; the S76 probe found 564 held turns in 2,489, each priced at zero or less)", () => {
+  const lands = (n: number, tapped = false): Obj[] => Array.from({ length: n }, (_, i) => ({ id: `l${i}`, cardId: "island", controller: 0 as const, tapped }));
+  const walk = (v: GameView): GameView => ({ ...v, graveyardObjects: [[{ objectId: "g_tw", cardId: "time_walk" }], []], graveyards: [["time_walk"], []] });
+  const score = (a: HeuristicAgent, v: GameView, ids: string[]) => a.scoreAttackSet(v, viewCreatures(v), 0, ids);
+  const offAgent = (off: string, archetype: "aggro" | "midrange" | "control" = "midrange") => new HeuristicAgent(1, pool, { archetype, opponentDecklist: [{ cardId: "swamp", count: 17 }], temperature: 0.35, off: [off] });
+
+  it("book of shame 194: an attack whose trigger returns an extra-turn spell we can pay for is safe — no deterrence, no crack-back; without the mana it is a card", async () => {
+    const a = agent("control"), off = offAgent("attacktrigger", "control");
+    // concern 116's board: the loop in hand's reach, 13 life opposite, two untapped blockers
+    const bf: Obj[] = [{ id: "hy", cardId: "hydroilaur", controller: 0 }, { id: "rv", cardId: "the_reeve", controller: 0 }, ...lands(4), { id: "b1", cardId: "rampaging_baloths", controller: 1 }, { id: "b2", cardId: "seedborn_muse", controller: 1 }];
+    const v = walk(mkView({ battlefield: bf, life: [9, 13], step: "DECLARE_ATTACKERS" }));
+    expect(await score(off, v, ["hy"])).toBeLessThanOrEqual(0);
+    expect(await score(a, v, ["hy"])).toBeGreaterThan(0);
+    const r = a.attackTriggerRead(v, viewCreatures(v), 0, ["hy"])!;
+    expect(r.safe).toBe(true);
+    const req = { player: 0, purpose: "declareAttacker", actions: [{ type: "declareAttacker", objectId: "hy" }, { type: "doneDeclaringAttackers" }] };
+    expect((await off.attackChoice(v, req as never)).type).toBe("doneDeclaringAttackers");
+    expect(await a.attackChoice(v, req as never)).toEqual({ type: "declareAttacker", objectId: "hy" });
+    // every land tapped: the Walk comes back and cannot be cast this turn — a card, and the attack is not safe
+    const dry = walk(mkView({ battlefield: bf.map((o) => (o.cardId === "island" ? { ...o, tapped: true } : o)), life: [9, 13], step: "DECLARE_ATTACKERS" }));
+    expect(a.attackTriggerRead(dry, viewCreatures(dry), 0, ["hy"])!.safe).toBe(false);
+    expect(await score(agent("control"), dry, ["hy"])).toBeLessThan(await score(a, v, ["hy"])); // a fresh agent: the simulation is memoised by turn
+  });
+
+  it("book of shame 194: the fight takes a creature before blocks and the attack is paid for it; no trigger, no reading", async () => {
+    const a = agent(), off = offAgent("attacktrigger");
+    const v = mkView({ battlefield: [{ id: "hy", cardId: "hydroilaur", controller: 0 }, { id: "gb", cardId: "grizzly_bears", controller: 1 }], life: [6, 14], step: "DECLARE_ATTACKERS" });
+    const bears = objectValue(pool, v.battlefield.find((o) => o.id === "gb")!);
+    expect((await score(a, v, ["hy"])) - (await score(off, v, ["hy"]))).toBeCloseTo(bears, 5); // the Bears die in the fight
+    expect([...a.attackTriggerRead(v, viewCreatures(v), 0, ["hy"])!.dead]).toEqual(["gb"]);
+    // a creature that is not attacking reads nothing; a creature with no trigger reads nothing
+    expect(a.attackTriggerRead(v, viewCreatures(v), 0, [])).toBeNull();
+    const plain = mkView({ battlefield: [{ id: "sa", cardId: "serra_angel", controller: 0 }, { id: "gb", cardId: "grizzly_bears", controller: 1 }] });
+    expect(a.attackTriggerRead(plain, viewCreatures(plain), 0, ["sa"])).toBeNull();
+    expect(await score(a, plain, ["sa"])).toBe(await score(off, plain, ["sa"]));
+  });
+
+  it("book of shame 194: the other four shapes — damage at what it kills, the pump when it is lethal, the sweep's dead on both sides, tokens at a flat rate", async () => {
+    const a = agent();
+    // 181: Corontzasol's five damage kills the Angel (4/4) before blocks; with nothing to kill it grows by its counters
+    const cz = mkView({ battlefield: [{ id: "cz", cardId: "corontzasol", controller: 0 }, { id: "sa", cardId: "serra_angel", controller: 1 }] });
+    expect([...a.attackTriggerRead(cz, viewCreatures(cz), 0, ["cz"])!.dead]).toEqual(["sa"]);
+    const czAlone = mkView({ battlefield: [{ id: "cz", cardId: "corontzasol", controller: 0 }] });
+    expect(a.attackTriggerRead(czAlone, viewCreatures(czAlone), 0, ["cz"])!.creatures.find((c) => c.id === "cz")!.power).toBe(7);
+    // 179: Drakonyx and a Bears into 8 life — 5 + 2 + a point each is lethal: the team is a point larger with trample
+    const dk = (life: number) => mkView({ battlefield: [{ id: "dk", cardId: "drakonyx", controller: 0 }, { id: "gb", cardId: "grizzly_bears", controller: 0 }], life: [20, life] });
+    const lethal = a.attackTriggerRead(dk(9), viewCreatures(dk(9)), 0, ["dk", "gb"])!;
+    expect(lethal.creatures.find((c) => c.id === "gb")!.power).toBe(3);
+    expect(lethal.creatures.find((c) => c.id === "dk")!.keywords).toContain("trample");
+    const land = a.attackTriggerRead(dk(20), viewCreatures(dk(20)), 0, ["dk", "gb"])!;
+    expect(land.creatures.find((c) => c.id === "gb")!.power).toBe(2);
+    expect(land.bonus).toBeGreaterThan(0);
+    // 182: Abyssalume's -1/-1 kills three Elves opposite — they are gone before blocks
+    const elves: Obj[] = [0, 1, 2].map((i) => ({ id: `e${i}`, cardId: "llanowar_elves", controller: 1 as const }));
+    const ab = mkView({ battlefield: [{ id: "ab", cardId: "abyssalume", controller: 0 }, ...elves] });
+    expect(a.attackTriggerRead(ab, viewCreatures(ab), 0, ["ab"])!.dead.size).toBe(3);
+    // 180: Whelkin with nothing to untap makes its tokens
+    const wk = mkView({ battlefield: [{ id: "wk", cardId: "whelkin", controller: 0 }] });
+    const w = a.attackTriggerRead(wk, viewCreatures(wk), 0, ["wk"])!;
+    expect(w.safe).toBe(false);
+    expect(w.bonus).toBe(1);
+  });
+});
+
+describe("book of shame 195 (heldanswer — concern 123: 169 of 599 Order Druids lived past an instant-speed answer the holder could pay for; it passed 638 times)", () => {
+  const mk = (off: string[] = [], plan?: unknown) => new HeuristicAgent(1, pool, { archetype: "midrange", opponentDecklist: [{ cardId: "order_druid", count: 4 }, { cardId: "rampaging_baloths", count: 2 }, { cardId: "hydroilaur", count: 2 }], temperature: 0.35, off, ...(plan ? { opponentPlan: plan } : {}) } as never);
+  const sick = (v: GameView, id: string): GameView => ({ ...v, battlefield: v.battlefield.map((o) => (o.id === id ? { ...o, summoningSick: true } : o)) });
+  const swamps: Obj[] = [0, 1, 2].map((i) => ({ id: `s${i}`, cardId: i < 2 ? "swamp" : "forest", controller: 0 as const }));
+
+  it("book of shame 195: one-for-one removal is not held from a creature that leaves by its own tap ability while it cannot yet tap; once it has untapped the hold stands", () => {
+    const a = mk(), off = mk(["heldanswer"]);
+    const base = mkView({ hand: [{ objectId: "h", cardId: "doom_blade" }], battlefield: [...swamps, { id: "od", cardId: "order_druid", controller: 1 }] });
+    const cast = { type: "castSpell", objectId: "h", targets: [{ kind: "object", id: "od" }] } as never;
+    const fresh = sick(base, "od");
+    expect(a.windowClosing(fresh, fresh.battlefield.find((o) => o.id === "od"))).toBe(true);
+    expect(off.removalHoldGated(fresh, cast)).toBe(true); // book 117 as it stood: a 2/2 is not worth the Blade
+    expect(a.removalHoldGated(fresh, cast)).toBe(false);
+    expect(a.scorePriorityAction(fresh, cast)).toBeGreaterThan(a.scorePriorityAction(fresh, { type: "passPriority" } as never));
+    expect(a.removalHoldGated(base, cast)).toBe(true); // untapped and ready: the Blade would be answered by the search
+    // a creature with no such ability is held for as before
+    const bears = sick(mkView({ hand: [{ objectId: "h", cardId: "doom_blade" }], battlefield: [...swamps, { id: "gb", cardId: "grizzly_bears", controller: 1 }] }), "gb");
+    expect(a.removalHoldGated(bears, { type: "castSpell", objectId: "h", targets: [{ kind: "object", id: "gb" }] } as never)).toBe(true);
+  });
+
+  it("book of shame 195: a flash fighter is cast in our own main phase at such a creature, and its trigger fights it", () => {
+    const a = mk(), off = mk(["heldanswer"]);
+    const v = sick(mkView({ hand: [{ objectId: "h", cardId: "reapers_forerunner" }], battlefield: [...swamps, { id: "od", cardId: "order_druid", controller: 1 }] }), "od");
+    const cast = { type: "castSpell", objectId: "h", targets: [] } as never;
+    expect(off.flashTimingGated(v, cast)).toBe(true); // book 115: never on our own turn
+    expect(a.flashTimingGated(v, cast)).toBe(false);
+    const after = { ...v, hand: [], battlefield: [...v.battlefield, { ...mkView({ battlefield: [{ id: "rf", cardId: "reapers_forerunner", controller: 0 }] }).battlefield[0]! }] } as GameView;
+    const req = { player: 0, purpose: "chooseMode", source: { cardId: "reapers_forerunner", effects: [] }, actions: [0, 1, 2].map((m) => ({ type: "chooseMode", mode: m, label: pool.get("reapers_forerunner")!.abilities!.flatMap((x) => (x.kind === "triggered" ? x.modes ?? [] : []))[m]!.label })) };
+    expect((a.modeChoice(after, req as never) as { mode: number }).mode).toBe(0); // the fight
+  });
+
+  it("book of shame 195: a creature the opponent's plan names is one too, when it holds a tap ability", () => {
+    const plan = { key: "t", piece: "time_walk", setup: [{ card: "arcane_collector", bury: [] }], start: [], dig: [], fuel: [], answers: { counter: [], graveyardExile: false, discardBeforeTurn: 0 } };
+    const v = sick(mkView({ battlefield: [{ id: "ac", cardId: "arcane_collector", controller: 1 }, { id: "hy", cardId: "hydroilaur", controller: 1 }] }), "ac");
+    const ac = v.battlefield.find((o) => o.id === "ac"), hy = { ...v.battlefield.find((o) => o.id === "hy")!, summoningSick: true };
+    expect(mk().windowClosing(v, ac)).toBe(false); // no plan names it
+    expect(mk([], plan).windowClosing(v, ac)).toBe(true);
+    expect(mk([], { ...plan, setup: [{ card: "hydroilaur", bury: [] }] }).windowClosing(v, hy)).toBe(false); // named, but no tap ability: no window
+  });
+});

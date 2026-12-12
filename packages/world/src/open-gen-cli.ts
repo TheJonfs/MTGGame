@@ -10,9 +10,9 @@ import { loadCardPool } from "@shandalar/cards/loader";
 import { buildLoop, seedLists, OPEN_AMENDMENTS, OPEN_REVISIONS, type OpenSeed } from "@shandalar/sim/open-lists";
 import { renderOpenListsReference } from "./open-reference.js";
 import { formatReferenceText, openReferenceExtras } from "./open-reference-build.js";
-import { checkDeck } from "./legality.js";
+import { checkDeck, unsized } from "./legality.js";
 import { GUIDE_SHAPES, guideFor, type SideboardGuide } from "./sideboard-ai.js";
-import { CONSTRUCTED_FORMATS, FIELD_FORMAT_IDS, OPEN_FORMAT } from "./formats.js";
+import { FIELD_FORMAT_IDS, GATE_FIELD_IDS, OPEN_FORMAT, fieldFormat } from "./formats.js";
 import type { ComboPlan } from "@shandalar/agents";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../../..");
@@ -35,7 +35,7 @@ const contributed = (JSON.parse(readFileSync(join(ROOT, "data/convocation/format
 function checkSideboardList(deck: { cardId: string; count: number }[], side: { cardId: string; count: number }[], rule: typeof OPEN_FORMAT.rule, cards: typeof pool): string | null {
   const n = side.reduce((a, e) => a + e.count, 0); if (n > 15) return `${n} cards`;
   const both = [...deck, ...side.filter((e) => !["plains", "island", "swamp", "mountain", "forest"].includes(e.cardId))];
-  const c = checkDeck(both, null, { ...rule, minCards: 0 } as typeof rule, cards);
+  const c = checkDeck(both, null, unsized(rule), cards);
   return c.ok ? null : c.problems.join("; ");
 }
 const plans: ComboPlan[] = [];
@@ -83,9 +83,11 @@ for (const l of lists) {
 type ExtraList = { key: string; name: string; title: string; archetype: "aggro" | "midrange" | "control" | "combo"; source?: string; decklist: { cardId: string; count: number }[]; sideboard?: { cardId: string; count: number }[]; archived?: true; plan?: Omit<ComboPlan, "key"> };
 type ExtraFile = { archived?: Record<string, string>; guides?: Record<string, { in: string; n: number; out?: string[]; when: string[]; unless?: string[] }[]>; guidesOnly?: string[]; outRules?: Record<string, string[]>; lists: ExtraList[] };
 const extras: { id: string; name: string; file: ExtraFile; lists: ExtraList[] }[] = [];
-for (const id of FIELD_FORMAT_IDS) {
+// S76: a gate's field is read as a door format's is, once its lists.json exists
+const ALL_FIELD_IDS: readonly string[] = [...FIELD_FORMAT_IDS, ...GATE_FIELD_IDS.filter((g) => existsSync(join(ROOT, `data/convocation/formats/${g}/lists.json`)))];
+for (const id of ALL_FIELD_IDS) {
   if (id === "open") continue;
-  const format = CONSTRUCTED_FORMATS.find((f) => f.id === id); if (!format) throw new Error(`open:gen — no format ${id}`);
+  const format = fieldFormat(id); if (!format) throw new Error(`open:gen — no format ${id}`);
   const file = JSON.parse(readFileSync(join(ROOT, `data/convocation/formats/${id}/lists.json`), "utf8")) as ExtraFile;
   const seen = new Set<string>();
   for (const l of file.lists) {
@@ -93,9 +95,11 @@ for (const id of FIELD_FORMAT_IDS) {
     for (const e of [...l.decklist, ...(l.sideboard ?? [])]) if (!pool.has(e.cardId)) throw new Error(`open:gen — ${id}:${l.key} names ${e.cardId}, not in the pool`);
     // S63 (Part 2): plans are a parameter — a combo list of any format carries its plan, checked as the Open's are; the
     // plan is keyed "<format>:<list>" (plans are matched to a deck by its cards, so the key only has to be unique)
-    if ((l.archetype === "combo") !== !!l.plan) throw new Error(`open:gen — ${id}:${l.key}: a combo list carries a plan, and only a combo list does`);
+    // S76 (ADR-209): a list of any archetype may carry a plan `for: "opponents"` — read by the field, not by its pilot
+    if (l.plan?.for === "opponents" ? l.archetype === "combo" : (l.archetype === "combo") !== !!l.plan) throw new Error(`open:gen — ${id}:${l.key}: a combo list carries a plan, and only a combo list does (a plan for its opponents belongs to a list that is not combo)`);
     if (l.plan) { checkPlan(`${id}:${l.key}`, l.plan, l.decklist); plans.push({ key: `${id}:${l.key}`, ...l.plan }); }
-    const n = l.decklist.reduce((a, e) => a + e.count, 0); if (n !== 60) throw new Error(`open:gen — ${id}:${l.key} has ${n} cards`);
+    // S76: a format with a ceiling (Volmaw: exactly forty) sets its own size; every other list is a sixty
+    const n = l.decklist.reduce((a, e) => a + e.count, 0); if (format.rule.maxCards === undefined && n !== 60) throw new Error(`open:gen — ${id}:${l.key} has ${n} cards`);
     const c = checkDeck(l.decklist, null, format.rule, pool); if (!c.ok) throw new Error(`open:gen — ${id}:${l.key} fails ${format.name}: ${c.problems.join("; ")}`);
     if (l.sideboard) { const sc = checkSideboardList(l.decklist, l.sideboard, format.rule as typeof OPEN_FORMAT.rule, pool); if (sc) throw new Error(`open:gen — ${id}:${l.key}'s fifteen: ${sc}`); }
     if (file.archived?.[l.key]) l.archived = true;
@@ -205,7 +209,7 @@ export const LIST_GUIDES: Record<string, string> = ${JSON.stringify(listGuides, 
 // S63 (Part 2): and the game-one means beside them (formats/<id>/means.json) — no longer a hand-edited table
 const gameOneMeans: Record<string, number> = {};
 { const means: Record<string, number> = {}; const whens: string[] = [], g1whens: string[] = [];
-  for (const id of FIELD_FORMAT_IDS) {
+  for (const id of ALL_FIELD_IDS) {
     const f = join(ROOT, `data/convocation/formats/${id}/matches.json`);
     if (existsSync(f)) {
       const rec = JSON.parse(readFileSync(f, "utf8")) as { when: string; byList: Record<string, { matches: number }> };

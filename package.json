@@ -65,6 +65,7 @@
     "format:census": "tsx packages/world/src/format-census-cli.ts",
     "bodies:census": "tsx packages/world/src/bodies-census-cli.ts",
     "nothingdear:census": "tsx packages/world/src/nothing-dear-census-cli.ts",
+    "gate:seeds": "tsx packages/world/src/gate-seeds-cli.ts",
     "grounds:census": "tsx packages/world/src/phase-three-census-cli.ts",
     "volmaw:study": "tsx packages/world/src/volmaw-study-cli.ts",
     "format:rr": "tsx packages/world/src/format-rr-cli.ts",

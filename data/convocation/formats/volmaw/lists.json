@@ -1,0 +1,1574 @@
+{
+ "_comment": "Volmaw's field (S76 Part 4): seeds by the builder's repair of registered lists (pnpm gate:seeds); each list's source line says what the repair did.",
+ "_shapeScale_note": "Frozen at seeding (ADR-186): the counts at the 36th and 79th percentile ranks of this field, never below 2.",
+ "shapeScale": {
+  "small": 8,
+  "large": 5
+ },
+ "archived": {},
+ "guides": {
+  "abyssalume": [
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "command_of_the_depths",
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nekrataal",
+    "n": 2,
+    "out": [
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "the_jet_witch",
+     "correspondence"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "pyroclasm"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "protocol",
+    "n": 2,
+    "out": [
+     "pyroclasm",
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "control_magic",
+    "n": 2,
+    "out": [
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "tidewall"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nyxathid",
+    "n": 2,
+    "out": [
+     "tidewall",
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   }
+  ],
+  "drakonyx": [
+   {
+    "in": "pyroclasm",
+    "n": 4,
+    "out": [
+     "birds_of_paradise"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "voracious_cobra",
+    "n": 4,
+    "out": [
+     "manaba"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 3,
+    "out": [
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
+  ],
+  "hydrorock": [
+   {
+    "in": "putrefy",
+    "n": 2,
+    "out": [
+     "seedborn_muse",
+     "mystic_snake"
+    ],
+    "when": [
+     "creatureDeck",
+     "relics"
+    ]
+   },
+   {
+    "in": "tendrils_of_corruption",
+    "n": 1,
+    "out": [
+     "unearth"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   }
+  ]
+ },
+ "guidesOnly": [
+  "drakonyx",
+  "hydrorock"
+ ],
+ "outRules": {},
+ "lists": [
+  {
+   "key": "mill",
+   "name": "Sultai Mill (working name)",
+   "title": "Sultai Mill (U B g)",
+   "archetype": "control",
+   "source": "S76 seed: sultai's Sultai Mill (working name), the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +1 Control Magic, 2 Putrefy. The fifteen: none registered (the field builds one).",
+   "poolAt": 326,
+   "portOf": "sultai:mill",
+   "decklist": [
+    {
+     "cardId": "bayou",
+     "count": 1
+    },
+    {
+     "cardId": "island",
+     "count": 3
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "swamp",
+     "count": 1
+    },
+    {
+     "cardId": "thawing_glaciers",
+     "count": 1
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 1
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 2
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 3
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 3
+    },
+    {
+     "cardId": "hedron_crab",
+     "count": 3
+    },
+    {
+     "cardId": "silt_spirit",
+     "count": 3
+    },
+    {
+     "cardId": "tidewall",
+     "count": 2
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 2
+    },
+    {
+     "cardId": "zinnia_the_undertow",
+     "count": 2
+    },
+    {
+     "cardId": "control_magic",
+     "count": 3
+    },
+    {
+     "cardId": "counterspell",
+     "count": 2
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 1
+    },
+    {
+     "cardId": "glimpse_the_unthinkable",
+     "count": 3
+    },
+    {
+     "cardId": "putrefy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "undertow",
+   "name": "the Undertow",
+   "title": "Dimir Mill (U B)",
+   "archetype": "control",
+   "source": "S76 seed: esper's the Undertow, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +1 Control Magic, 2 Undermine. The fifteen: none registered (the field builds one).",
+   "poolAt": 326,
+   "portOf": "esper:undertow",
+   "decklist": [
+    {
+     "cardId": "evolving_wilds",
+     "count": 3
+    },
+    {
+     "cardId": "island",
+     "count": 4
+    },
+    {
+     "cardId": "swamp",
+     "count": 2
+    },
+    {
+     "cardId": "thawing_glaciers",
+     "count": 1
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 2
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 3
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 3
+    },
+    {
+     "cardId": "hedron_crab",
+     "count": 3
+    },
+    {
+     "cardId": "tidewall",
+     "count": 3
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 2
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 2
+    },
+    {
+     "cardId": "control_magic",
+     "count": 3
+    },
+    {
+     "cardId": "counterspell",
+     "count": 2
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 1
+    },
+    {
+     "cardId": "glimpse_the_unthinkable",
+     "count": 3
+    },
+    {
+     "cardId": "tome_scour",
+     "count": 2
+    },
+    {
+     "cardId": "undermine",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "undertowg",
+   "name": "the Undertow",
+   "title": "Dimir Mill (U B)",
+   "archetype": "control",
+   "source": "S76 seed: sultai's the Undertow, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +1 Control Magic, 2 Undermine. The fifteen: none registered (the field builds one).",
+   "poolAt": 326,
+   "portOf": "sultai:undertow",
+   "decklist": [
+    {
+     "cardId": "evolving_wilds",
+     "count": 3
+    },
+    {
+     "cardId": "island",
+     "count": 3
+    },
+    {
+     "cardId": "swamp",
+     "count": 2
+    },
+    {
+     "cardId": "thawing_glaciers",
+     "count": 1
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 3
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 3
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 3
+    },
+    {
+     "cardId": "hedron_crab",
+     "count": 3
+    },
+    {
+     "cardId": "tidewall",
+     "count": 3
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 2
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 2
+    },
+    {
+     "cardId": "control_magic",
+     "count": 3
+    },
+    {
+     "cardId": "counterspell",
+     "count": 2
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 1
+    },
+    {
+     "cardId": "glimpse_the_unthinkable",
+     "count": 3
+    },
+    {
+     "cardId": "tome_scour",
+     "count": 2
+    },
+    {
+     "cardId": "undermine",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "ubmill",
+   "name": "UB Mill",
+   "title": "Dimir Mill (U B)",
+   "archetype": "control",
+   "source": "S76 seed: peasant's UB Mill, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: nothing. The fifteen: none registered (the field builds one).",
+   "poolAt": 326,
+   "portOf": "peasant:ubmill",
+   "decklist": [
+    {
+     "cardId": "island",
+     "count": 6
+    },
+    {
+     "cardId": "swamp",
+     "count": 6
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 3
+    },
+    {
+     "cardId": "hedron_crab",
+     "count": 3
+    },
+    {
+     "cardId": "moaning_wall",
+     "count": 3
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 2
+    },
+    {
+     "cardId": "typhoid_rats",
+     "count": 2
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 2
+    },
+    {
+     "cardId": "counterspell",
+     "count": 3
+    },
+    {
+     "cardId": "doom_blade",
+     "count": 3
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 1
+    },
+    {
+     "cardId": "thought_scour",
+     "count": 3
+    },
+    {
+     "cardId": "tome_scour",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "key": "abyssalume",
+   "name": "Grixis Abyss",
+   "title": "Grixis Abyss (U B r)",
+   "archetype": "midrange",
+   "source": "S76 seed: grixis's Grixis Abyss, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 Time Walk; +1 Swamp, 2 Phyrexian Purge, 4 Undermine. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "grixis:abyssalume",
+   "decklist": [
+    {
+     "cardId": "badlands",
+     "count": 3
+    },
+    {
+     "cardId": "barren_moor",
+     "count": 1
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "lonely_sandbar",
+     "count": 1
+    },
+    {
+     "cardId": "swamp",
+     "count": 1
+    },
+    {
+     "cardId": "tallyflame_court",
+     "count": 1
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 3
+    },
+    {
+     "cardId": "volcanic_island",
+     "count": 2
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 2
+    },
+    {
+     "cardId": "abyssalume",
+     "count": 1
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 3
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 1
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 2
+    },
+    {
+     "cardId": "tidewall",
+     "count": 2
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 2
+    },
+    {
+     "cardId": "command_of_the_depths",
+     "count": 3
+    },
+    {
+     "cardId": "correspondence",
+     "count": 1
+    },
+    {
+     "cardId": "phyrexian_purge",
+     "count": 1
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 2
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "undermine",
+     "count": 3
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "foxglove_dose",
+     "count": 2
+    },
+    {
+     "cardId": "protocol",
+     "count": 2
+    },
+    {
+     "cardId": "nyxathid",
+     "count": 2
+    },
+    {
+     "cardId": "control_magic",
+     "count": 2
+    },
+    {
+     "cardId": "nekrataal",
+     "count": 2
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 2
+    },
+    {
+     "cardId": "lightning_bolt",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "key": "rabble",
+   "name": "the Rabble",
+   "title": "Mono-Red Goblins (R)",
+   "archetype": "aggro",
+   "source": "S76 seed: open's the Rabble, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire; +4 Correspondence. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "open:rabble",
+   "decklist": [
+    {
+     "cardId": "badlands",
+     "count": 3
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "mountain",
+     "count": 5
+    },
+    {
+     "cardId": "tallyflame_court",
+     "count": 1
+    },
+    {
+     "cardId": "volcanic_island",
+     "count": 2
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 3
+    },
+    {
+     "cardId": "goblin_chieftain",
+     "count": 3
+    },
+    {
+     "cardId": "raging_goblin",
+     "count": 2
+    },
+    {
+     "cardId": "seasoned_pyromancer",
+     "count": 2
+    },
+    {
+     "cardId": "siege_gang_commander",
+     "count": 1
+    },
+    {
+     "cardId": "char",
+     "count": 3
+    },
+    {
+     "cardId": "correspondence",
+     "count": 3
+    },
+    {
+     "cardId": "dragon_fodder",
+     "count": 3
+    },
+    {
+     "cardId": "goblin_grenade",
+     "count": 3
+    },
+    {
+     "cardId": "hordeling_outburst",
+     "count": 3
+    },
+    {
+     "cardId": "lightning_bolt",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "the_ruby_tyrant",
+     "count": 4
+    },
+    {
+     "cardId": "abrade",
+     "count": 3
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 4
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "key": "stompy",
+   "name": "the Stampede",
+   "title": "Gruul Stompy (R G)",
+   "archetype": "aggro",
+   "source": "S76 seed: jund's the Stampede, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Emerald, 1 Mox Ruby; +3 Savage Twister. The fifteen: none registered (the field builds one).",
+   "poolAt": 326,
+   "portOf": "jund:stompy",
+   "decklist": [
+    {
+     "cardId": "forest",
+     "count": 6
+    },
+    {
+     "cardId": "mountain",
+     "count": 1
+    },
+    {
+     "cardId": "stomping_ground",
+     "count": 3
+    },
+    {
+     "cardId": "taiga",
+     "count": 3
+    },
+    {
+     "cardId": "baru_wurmspeaker",
+     "count": 1
+    },
+    {
+     "cardId": "birds_of_paradise",
+     "count": 1
+    },
+    {
+     "cardId": "centaur_courser",
+     "count": 3
+    },
+    {
+     "cardId": "dungrove_elder",
+     "count": 3
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 3
+    },
+    {
+     "cardId": "gaean_wurm",
+     "count": 2
+    },
+    {
+     "cardId": "llanowar_elves",
+     "count": 3
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 2
+    },
+    {
+     "cardId": "rumbling_baloth",
+     "count": 2
+    },
+    {
+     "cardId": "lightning_bolt",
+     "count": 3
+    },
+    {
+     "cardId": "rancor",
+     "count": 2
+    },
+    {
+     "cardId": "savage_twister",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": "kindling",
+   "name": "the Kindling",
+   "title": "Mono-Red Spells (R)",
+   "archetype": "aggro",
+   "source": "S76 seed: grixis's the Kindling, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Ruby; +2 Correspondence. The fifteen: none registered (the field builds one).",
+   "poolAt": 326,
+   "portOf": "grixis:kindling",
+   "decklist": [
+    {
+     "cardId": "mountain",
+     "count": 14
+    },
+    {
+     "cardId": "arc_mage",
+     "count": 1
+    },
+    {
+     "cardId": "furnace_whelp",
+     "count": 1
+    },
+    {
+     "cardId": "guttersnipe",
+     "count": 3
+    },
+    {
+     "cardId": "seasoned_pyromancer",
+     "count": 2
+    },
+    {
+     "cardId": "the_ruby_tyrant",
+     "count": 1
+    },
+    {
+     "cardId": "young_pyromancer",
+     "count": 3
+    },
+    {
+     "cardId": "abrade",
+     "count": 1
+    },
+    {
+     "cardId": "blaze",
+     "count": 2
+    },
+    {
+     "cardId": "char",
+     "count": 3
+    },
+    {
+     "cardId": "correspondence",
+     "count": 1
+    },
+    {
+     "cardId": "hordeling_outburst",
+     "count": 1
+    },
+    {
+     "cardId": "lightning_bolt",
+     "count": 3
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 1
+    },
+    {
+     "cardId": "shock",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "key": "corona",
+   "name": "Corona Midrange",
+   "title": "Corona Midrange (R W g)",
+   "archetype": "midrange",
+   "source": "S76 seed: naya's Corona Midrange, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby; +1 Mountain, 1 Sacred Helix, 3 Powerstone Minefield. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "naya:corona",
+   "decklist": [
+    {
+     "cardId": "burnfallow",
+     "count": 1
+    },
+    {
+     "cardId": "hearthspire",
+     "count": 1
+    },
+    {
+     "cardId": "mountain",
+     "count": 3
+    },
+    {
+     "cardId": "plains",
+     "count": 1
+    },
+    {
+     "cardId": "plateau",
+     "count": 3
+    },
+    {
+     "cardId": "sacred_foundry",
+     "count": 2
+    },
+    {
+     "cardId": "shevelport",
+     "count": 1
+    },
+    {
+     "cardId": "taiga",
+     "count": 1
+    },
+    {
+     "cardId": "valakut_the_molten_pinnacle",
+     "count": 2
+    },
+    {
+     "cardId": "banishing_cleric",
+     "count": 2
+    },
+    {
+     "cardId": "burnfallow_exuberant",
+     "count": 3
+    },
+    {
+     "cardId": "corontzasol",
+     "count": 1
+    },
+    {
+     "cardId": "lumen_the_hearth_fire",
+     "count": 2
+    },
+    {
+     "cardId": "storm_shaman",
+     "count": 3
+    },
+    {
+     "cardId": "wall_of_reverence",
+     "count": 2
+    },
+    {
+     "cardId": "foxglove_dose",
+     "count": 1
+    },
+    {
+     "cardId": "highland_ritual",
+     "count": 3
+    },
+    {
+     "cardId": "powerstone_minefield",
+     "count": 2
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 2
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 3
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 1
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "pyroclasm",
+     "count": 1
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 3
+    },
+    {
+     "cardId": "powerstone_minefield",
+     "count": 3
+    },
+    {
+     "cardId": "terrain_collapse",
+     "count": 4
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "key": "drakonyx",
+   "name": "Gr Drakonyx",
+   "title": "Gr Drakonyx (G R)",
+   "archetype": "midrange",
+   "source": "S76 seed: temur's Gr Drakonyx, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby; +4 Savage Twister. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "temur:drakonyx",
+   "decklist": [
+    {
+     "cardId": "burnfallow",
+     "count": 1
+    },
+    {
+     "cardId": "forest",
+     "count": 3
+    },
+    {
+     "cardId": "mountain",
+     "count": 4
+    },
+    {
+     "cardId": "stomping_ground",
+     "count": 3
+    },
+    {
+     "cardId": "taiga",
+     "count": 2
+    },
+    {
+     "cardId": "valakut_the_molten_pinnacle",
+     "count": 2
+    },
+    {
+     "cardId": "birds_of_paradise",
+     "count": 3
+    },
+    {
+     "cardId": "burnfallow_exuberant",
+     "count": 3
+    },
+    {
+     "cardId": "drakonyx",
+     "count": 3
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 3
+    },
+    {
+     "cardId": "manaba",
+     "count": 3
+    },
+    {
+     "cardId": "order_druid",
+     "count": 3
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 3
+    },
+    {
+     "cardId": "the_emerald_keeper",
+     "count": 2
+    },
+    {
+     "cardId": "savage_twister",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "voracious_cobra",
+     "count": 4
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 4
+    },
+    {
+     "cardId": "seasoned_pyromancer",
+     "count": 4
+    },
+    {
+     "cardId": "the_ruby_tyrant",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "key": "hydrorock",
+   "name": "Hydro Rock",
+   "title": "Hydro Rock (B G u)",
+   "archetype": "midrange",
+   "source": "S76 seed: sultai's Hydro Rock, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Swamp, 3 Putrefy, 4 Undermine. The fifteen: carried whole. Its plan is not carried (a piece, the setup or the start left).",
+   "poolAt": 326,
+   "portOf": "sultai:hydrorock",
+   "decklist": [
+    {
+     "cardId": "bayou",
+     "count": 3
+    },
+    {
+     "cardId": "breeding_pool",
+     "count": 1
+    },
+    {
+     "cardId": "forest",
+     "count": 1
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "overgrown_tomb",
+     "count": 3
+    },
+    {
+     "cardId": "swamp",
+     "count": 1
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 2
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 2
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
+    },
+    {
+     "cardId": "hydroilaur",
+     "count": 1
+    },
+    {
+     "cardId": "mystic_snake",
+     "count": 1
+    },
+    {
+     "cardId": "order_druid",
+     "count": 3
+    },
+    {
+     "cardId": "rampaging_baloths",
+     "count": 1
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 2
+    },
+    {
+     "cardId": "seedborn_muse",
+     "count": 1
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 1
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 2
+    },
+    {
+     "cardId": "the_reeve",
+     "count": 1
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 2
+    },
+    {
+     "cardId": "putrefy",
+     "count": 3
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 1
+    },
+    {
+     "cardId": "undermine",
+     "count": 3
+    },
+    {
+     "cardId": "unearth",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "dungrove_elder",
+     "count": 4
+    },
+    {
+     "cardId": "putrefy",
+     "count": 2
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "the_reeve",
+     "count": 1
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    },
+    {
+     "cardId": "tendrils_of_corruption",
+     "count": 1
+    },
+    {
+     "cardId": "poison_tip_archer",
+     "count": 1
+    },
+    {
+     "cardId": "nekrataal",
+     "count": 1
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 1
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "countersnake",
+   "name": "Countersnake",
+   "title": "Four-Colour Countersnake (G U w b)",
+   "archetype": "midrange",
+   "source": "S76 seed: open's Countersnake, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Time Walk; +3 Absorb, 3 Putrefy. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "open:countersnake",
+   "decklist": [
+    {
+     "cardId": "bayou",
+     "count": 3
+    },
+    {
+     "cardId": "obsidian_observatory",
+     "count": 1
+    },
+    {
+     "cardId": "savannah",
+     "count": 3
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 3
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 3
+    },
+    {
+     "cardId": "birds_of_paradise",
+     "count": 3
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 2
+    },
+    {
+     "cardId": "deadly_recluse",
+     "count": 1
+    },
+    {
+     "cardId": "mystic_snake",
+     "count": 1
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 3
+    },
+    {
+     "cardId": "restoration_angel",
+     "count": 3
+    },
+    {
+     "cardId": "the_sower",
+     "count": 2
+    },
+    {
+     "cardId": "tidewall",
+     "count": 1
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 1
+    },
+    {
+     "cardId": "absorb",
+     "count": 3
+    },
+    {
+     "cardId": "counterspell",
+     "count": 3
+    },
+    {
+     "cardId": "putrefy",
+     "count": 2
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tormods_crypt",
+     "count": 2
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 2
+    },
+    {
+     "cardId": "tidewall",
+     "count": 1
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 1
+    },
+    {
+     "cardId": "deadly_recluse",
+     "count": 1
+    },
+    {
+     "cardId": "treetop_snarespinner",
+     "count": 1
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    },
+    {
+     "cardId": "temporal_spring",
+     "count": 2
+    },
+    {
+     "cardId": "protocol",
+     "count": 2
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": "writ",
+   "name": "the Writ",
+   "title": "Dimir Control (U B)",
+   "archetype": "control",
+   "source": "S76 seed: sultai's the Writ, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Control Magic, 1 Island, 4 Glimpse the Unthinkable. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "sultai:writ",
+   "decklist": [
+    {
+     "cardId": "island",
+     "count": 4
+    },
+    {
+     "cardId": "swamp",
+     "count": 3
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 3
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 3
+    },
+    {
+     "cardId": "arcane_collector",
+     "count": 2
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 3
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 2
+    },
+    {
+     "cardId": "tidewall",
+     "count": 2
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
+    },
+    {
+     "cardId": "control_magic",
+     "count": 1
+    },
+    {
+     "cardId": "counterspell",
+     "count": 3
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 2
+    },
+    {
+     "cardId": "glimpse_the_unthinkable",
+     "count": 3
+    },
+    {
+     "cardId": "protocol",
+     "count": 3
+    },
+    {
+     "cardId": "undermine",
+     "count": 3
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tormods_crypt",
+     "count": 4
+    },
+    {
+     "cardId": "doom_blade",
+     "count": 4
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 4
+    },
+    {
+     "cardId": "control_magic",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "key": "reeve",
+   "name": "Sultai Reeve (working name)",
+   "title": "Sultai Control (U B g)",
+   "archetype": "control",
+   "source": "S76 seed: sultai's Sultai Reeve (working name), the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Control Magic, 1 Island, 2 Glimpse the Unthinkable, 3 Undermine. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "sultai:reeve",
+   "decklist": [
+    {
+     "cardId": "bayou",
+     "count": 3
+    },
+    {
+     "cardId": "island",
+     "count": 1
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "overgrown_tomb",
+     "count": 1
+    },
+    {
+     "cardId": "swamp",
+     "count": 1
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 3
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 3
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 1
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 3
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 3
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 1
+    },
+    {
+     "cardId": "the_reeve",
+     "count": 1
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 2
+    },
+    {
+     "cardId": "control_magic",
+     "count": 3
+    },
+    {
+     "cardId": "counterspell",
+     "count": 3
+    },
+    {
+     "cardId": "glimpse_the_unthinkable",
+     "count": 1
+    },
+    {
+     "cardId": "harmonize",
+     "count": 1
+    },
+    {
+     "cardId": "protocol",
+     "count": 2
+    },
+    {
+     "cardId": "putrefy",
+     "count": 3
+    },
+    {
+     "cardId": "undermine",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tormods_crypt",
+     "count": 3
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 3
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 3
+    },
+    {
+     "cardId": "duress",
+     "count": 3
+    },
+    {
+     "cardId": "doom_blade",
+     "count": 3
+    }
+   ]
+  }
+ ]
+}

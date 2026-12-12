@@ -4,24 +4,24 @@
 
 ## The table of record
 
-14 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/grixis/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-07; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+14 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/grixis/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-12; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| the Rabble | Mono-Red Goblins (R) | aggro | 72.1 | 68 | −1.6 | registered |
-| Grixis Abyss | Grixis Abyss (U B r) | midrange | 69.0 | 61 | +5.8 | registered, guided |
-| Mono-Black Clio | Mono-Black Clio (B u r) | midrange | 65.8 | 62 | −4.3 | registered, guided |
-| Grixis Clio (working name) | Grixis Control (U B r) | control | 60.1 | 57 | +1.6 | registered |
-| Massacrats | Massacre Aristocrats (B u r) | midrange | 52.6 | 50 | +7.7 | registered, guided |
-| BR Removal | Rakdos Removal (B R) | midrange | 52.1 | 50 | −1.9 | built |
-| the Writ | Dimir Control (U B) | control | 48.8 | 47 | −0.5 | registered |
-| the Tally | Izzet Sparks (U R) | aggro | 48.7 | 49 | −0.8 | built |
-| the Kiln | Izzet Spells (U R) | midrange | 46.0 | 45 | −1.1 | registered |
+| the Rabble | Mono-Red Goblins (R) | aggro | 71.6 | 68 | −2.0 | registered |
+| Grixis Abyss | Grixis Abyss (U B r) | midrange | 71.2 | 63 | +6.2 | registered, guided |
+| Mono-Black Clio | Mono-Black Clio (B u r) | midrange | 65.2 | 62 | −4.2 | registered, guided |
+| Grixis Clio (working name) | Grixis Control (U B r) | control | 59.5 | 57 | +0.7 | registered |
+| Massacrats | Massacre Aristocrats (B u r) | midrange | 52.4 | 49 | +7.8 | registered, guided |
+| BR Removal | Rakdos Removal (B R) | midrange | 51.9 | 50 | −1.9 | built |
+| the Tally | Izzet Sparks (U R) | aggro | 48.7 | 49 | −0.5 | built |
+| the Writ | Dimir Control (U B) | control | 48.5 | 47 | −0.8 | registered |
+| the Kiln | Izzet Spells (U R) | midrange | 46.4 | 45 | −0.9 | registered |
+| the Eddy | Blue Tempo, splash Clio (U b) | midrange | 44.7 | 49 | −4.1 | built |
 | the Ashen | Rakdos Removal (B R) | midrange | 44.7 | 46 | −0.7 | built |
-| the Eddy | Blue Tempo, splash Clio (U b) | midrange | 44.2 | 49 | −3.9 | built |
-| the Kindling | Mono-Red Spells (R) | aggro | 43.3 | 45 | +1.6 | built |
-| the Barrow | Mono-Black Control (B) | control | 27.7 | 35 | −1.1 | built |
-| the Undertow | Dimir Mill (U B) | control | 24.9 | 34 | −1.2 | built |
+| the Kindling | Mono-Red Spells (R) | aggro | 43.2 | 45 | +1.6 | built |
+| the Barrow | Mono-Black Control (B) | control | 27.6 | 34 | −0.7 | built |
+| the Undertow | Dimir Mill (U B) | control | 24.5 | 33 | −1.3 | built |
 
 Archived (kept in the data, out of the field): none.
 
@@ -31,23 +31,23 @@ The 6 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | Grixis Abyss | 60.3 ± 5.5 | 69.0 | −8.7 |
-| 2 | Mono-Black Clio | 57.7 ± 5.6 | 65.8 | −8.1 |
-| 3 | the Rabble | 57.2 ± 5.6 | 72.1 | −14.9 |
-| 4 | Grixis Clio (working name) | 46.2 ± 5.6 | 60.1 | −13.9 |
-| 5 | Massacrats | 46.0 ± 5.6 | 52.6 | −6.6 |
-| 6 | BR Removal | 32.7 ± 5.3 | 52.1 | −19.4 |
+| 1 | Grixis Abyss | 64.3 ± 5.4 | 71.2 | −6.9 |
+| 2 | Mono-Black Clio | 56.7 ± 5.6 | 65.2 | −8.5 |
+| 3 | the Rabble | 56.2 ± 5.6 | 71.6 | −15.4 |
+| 4 | Grixis Clio (working name) | 45.5 ± 5.6 | 59.5 | −14.0 |
+| 5 | Massacrats | 45.3 ± 5.6 | 52.4 | −7.1 |
+| 6 | BR Removal | 32.0 ± 5.3 | 51.9 | −19.9 |
 
 Head to head (the row list's matches won, %):
 
 | | abyssalume | mbclio | rabble | clio | massacrats | br |
 |---|---|---|---|---|---|---|
-| **abyssalume** | — | 60 | 53 | 52 | 68 | 68 |
-| **mbclio** | 40 | — | 50 | 57 | 68 | 73 |
-| **rabble** | 47 | 50 | — | 73 | 45 | 71 |
-| **clio** | 48 | 43 | 27 | — | 62 | 51 |
-| **massacrats** | 32 | 32 | 55 | 38 | — | 73 |
-| **br** | 32 | 27 | 29 | 49 | 27 | — |
+| **abyssalume** | — | 67 | 58 | 53 | 72 | 72 |
+| **mbclio** | 33 | — | 50 | 58 | 68 | 73 |
+| **rabble** | 42 | 50 | — | 73 | 45 | 71 |
+| **clio** | 47 | 42 | 27 | — | 62 | 51 |
+| **massacrats** | 28 | 32 | 55 | 38 | — | 73 |
+| **br** | 28 | 27 | 29 | 49 | 27 | — |
 
 ## Staples (ADR-170)
 
@@ -57,7 +57,7 @@ The most played: Vampire Nighthawk 9 · Clio, Lady of the Depths 7 · Flametongu
 
 ## the Rabble — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 68 · matches 72.1
+`rabble` · aggro · game one 68 · matches 71.6
 
 - **Lands (18):** 1 Cairnbrand · 4 Badlands · 1 Tallyflame Court · 4 Volcanic Island · 8 Mountain
 - **Creatures (18):** 4 Raging Goblin · 4 Goblin Chieftain · 4 Seasoned Pyromancer · 4 Flametongue Kavu · 2 Siege-Gang Commander
@@ -69,7 +69,7 @@ The most played: Vampire Nighthawk 9 · Clio, Lady of the Depths 7 · Flametongu
 
 ## Grixis Abyss — Grixis Abyss (U B r)
 
-`abyssalume` · midrange · game one 61 · matches 69.0
+`abyssalume` · midrange · game one 63 · matches 71.2
 
 - **Lands (24):** 1 Library of Alexandria · 1 Tallyflame Court · 1 Cairnbrand · 1 Volmaw · 4 Underground Sea · 4 Badlands · 4 Volcanic Island · 4 Watery Grave · 2 Lonely Sandbar · 2 Barren Moor
 - **Creatures (18):** 4 Clio, Lady of the Depths · 2 Abyssalume · 1 Drana, Kalastria Bloodchief · 2 Flametongue Kavu · 3 Vampire Nighthawk · 3 Tidewall · 3 The Jet Witch
@@ -91,7 +91,7 @@ The most played: Vampire Nighthawk 9 · Clio, Lady of the Depths 7 · Flametongu
 
 ## Mono-Black Clio — Mono-Black Clio (B u r)
 
-`mbclio` · midrange · game one 62 · matches 65.8
+`mbclio` · midrange · game one 62 · matches 65.2
 
 - **Lands (23):** 1 Cairnbrand · 1 Tallyflame Court · 4 Badlands · 4 Blood Crypt · 4 Underground Sea · 4 Watery Grave · 1 Library of Alexandria · 4 Swamp
 - **Creatures (23):** 3 Drana, Kalastria Bloodchief · 4 Vampire Nighthawk · 4 The Jet Witch · 4 Hypnotic Specter · 4 Clio, Lady of the Depths · 4 Dread Presence
@@ -108,7 +108,7 @@ The most played: Vampire Nighthawk 9 · Clio, Lady of the Depths 7 · Flametongu
 
 ## Grixis Clio (working name) — Grixis Control (U B r)
 
-`clio` · control · game one 57 · matches 60.1
+`clio` · control · game one 57 · matches 59.5
 
 - **Lands (20):** 1 Library of Alexandria · 4 Underground Sea · 2 Watery Grave · 4 Volcanic Island · 1 Cairnbrand · 1 Volmaw · 1 Tallyflame Court · 2 Island · 4 Swamp
 - **Creatures (19):** 3 Flametongue Kavu · 3 Tidewall · 3 The Jet Witch · 4 Vampire Nighthawk · 4 Clio, Lady of the Depths · 1 Faerie Formation · 1 Drana, Kalastria Bloodchief
@@ -120,7 +120,7 @@ The most played: Vampire Nighthawk 9 · Clio, Lady of the Depths 7 · Flametongu
 
 ## Massacrats — Massacre Aristocrats (B u r)
 
-`massacrats` · midrange · game one 50 · matches 52.6
+`massacrats` · midrange · game one 49 · matches 52.4
 
 - **Lands (22):** 1 Cairnbrand · 1 Tallyflame Court · 1 Library of Alexandria · 4 Badlands · 4 Blood Crypt · 4 Underground Sea · 4 Watery Grave · 3 Swamp
 - **Creatures (27):** 4 Blood Artist · 4 Clio, Lady of the Depths · 3 The Jet Witch · 4 Vampire Nighthawk · 4 Meliyan, the Torment · 2 Drana, Kalastria Bloodchief · 4 Indulgent Aristocrat · 2 Child of Night
@@ -135,7 +135,7 @@ The most played: Vampire Nighthawk 9 · Clio, Lady of the Depths 7 · Flametongu
 
 ## BR Removal — Rakdos Removal (B R)
 
-`br` · midrange · game one 50 · matches 52.1
+`br` · midrange · game one 50 · matches 51.9
 
 - **Lands (23):** 4 Blood Crypt · 1 Cairnbrand · 11 Swamp · 7 Mountain
 - **Creatures (28):** 4 Typhoid Rats · 4 Blood Artist · 4 Daunting Terror · 4 Vampire Nighthawk · 4 Nekrataal · 4 Flametongue Kavu · 2 Reassembling Skeleton · 2 Gravedigger
@@ -143,18 +143,6 @@ The most played: Vampire Nighthawk 9 · Clio, Lady of the Depths 7 · Flametongu
 - **Its fifteen:** built by the field's builder for each seat (none registered).
 - **History:**
   - contributed — S67 seed (the planner's): Peasant's BR Removal, the Ashen's source (Chris's ruling: the brief's "the Ashen, BR Removal"). S73a (the vintage audit): 4 daunting_terror for child_of_night. S73a (ADR-201, the High Grounds): 1 cairnbrand for 1 swamp (its row cleared).
-
-## the Writ — Dimir Control (U B)
-
-`writ` · control · game one 47 · matches 48.8
-
-- **Lands (20):** 1 Library of Alexandria · 4 Underground Sea · 4 Watery Grave · 6 Island · 5 Swamp
-- **Creatures (19):** 3 Arcane Collector · 3 Tidewall · 3 The Jet Witch · 4 Vampire Nighthawk · 4 Clio, Lady of the Depths · 1 Faerie Formation · 1 Drana, Kalastria Bloodchief
-- **Other (21):** 1 Black Lotus · 1 Mox Jet · 1 Mox Sapphire · 1 Demonic Tutor · 4 Counterspell · 3 Essence Scatter · 4 Protocol · 1 Time Walk · 4 Undermine · 1 Gravitational Shift
-- **Its fifteen (registered):** 4 Tormod's Crypt · 4 Doom Blade · 4 Faerie Macabre · 3 Control Magic
-- **Its sideboard guide:** none — the general rules sideboard it.
-- **History:**
-  - contributed — S67 seed (the planner's): Esper's Writ whole (the Open's needs its green lands swapped).
 
 ## the Tally — Izzet Sparks (U R)
 
@@ -167,9 +155,21 @@ The most played: Vampire Nighthawk 9 · Clio, Lady of the Depths 7 · Flametongu
 - **History:**
   - contributed — S67 seed (the planner's): the Open's Tally, archived there, revived here whole.
 
+## the Writ — Dimir Control (U B)
+
+`writ` · control · game one 47 · matches 48.5
+
+- **Lands (20):** 1 Library of Alexandria · 4 Underground Sea · 4 Watery Grave · 6 Island · 5 Swamp
+- **Creatures (19):** 3 Arcane Collector · 3 Tidewall · 3 The Jet Witch · 4 Vampire Nighthawk · 4 Clio, Lady of the Depths · 1 Faerie Formation · 1 Drana, Kalastria Bloodchief
+- **Other (21):** 1 Black Lotus · 1 Mox Jet · 1 Mox Sapphire · 1 Demonic Tutor · 4 Counterspell · 3 Essence Scatter · 4 Protocol · 1 Time Walk · 4 Undermine · 1 Gravitational Shift
+- **Its fifteen (registered):** 4 Tormod's Crypt · 4 Doom Blade · 4 Faerie Macabre · 3 Control Magic
+- **Its sideboard guide:** none — the general rules sideboard it.
+- **History:**
+  - contributed — S67 seed (the planner's): Esper's Writ whole (the Open's needs its green lands swapped).
+
 ## the Kiln — Izzet Spells (U R)
 
-`kiln` · midrange · game one 45 · matches 46.0
+`kiln` · midrange · game one 45 · matches 46.4
 
 - **Lands (19):** 1 Tallyflame Court · 4 Volcanic Island · 4 Steam Vents · 1 Library of Alexandria · 5 Mountain · 4 Island
 - **Creatures (21):** 3 Flametongue Kavu · 4 Tidewall · 3 Odile, the Tallyflame · 3 The Ruby Tyrant · 4 Guttersnipe · 4 Young Pyromancer
@@ -178,6 +178,17 @@ The most played: Vampire Nighthawk 9 · Clio, Lady of the Depths 7 · Flametongu
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **History:**
   - contributed — S67 seed (the planner's): the Open's Kiln whole.
+
+## the Eddy — Blue Tempo, splash Clio (U b)
+
+`tempo` · midrange · game one 49 · matches 44.7
+
+- **Lands (24):** 4 Underground Sea · 4 Watery Grave · 1 Volmaw · 15 Island
+- **Creatures (22):** 4 Man-o'-War · 4 Aether Channeler · 4 Plumecreed Escort · 3 Tidewall · 3 Clio, Lady of the Depths · 4 Traumatizer
+- **Other (14):** 1 Black Lotus · 1 Mox Sapphire · 3 Control Magic · 4 Counterspell · 3 Boomerang · 2 Essence Scatter
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S67 seed (the planner's): Esper's Eddy whole. S73a (ADR-201, the High Grounds): 1 volmaw for 1 island.
 
 ## the Ashen — Rakdos Removal (B R)
 
@@ -190,20 +201,9 @@ The most played: Vampire Nighthawk 9 · Clio, Lady of the Depths 7 · Flametongu
 - **History:**
   - contributed — S67 seed (the planner's): Mardu's Ashen whole.
 
-## the Eddy — Blue Tempo, splash Clio (U b)
-
-`tempo` · midrange · game one 49 · matches 44.2
-
-- **Lands (24):** 4 Underground Sea · 4 Watery Grave · 1 Volmaw · 15 Island
-- **Creatures (22):** 4 Man-o'-War · 4 Aether Channeler · 4 Plumecreed Escort · 3 Tidewall · 3 Clio, Lady of the Depths · 4 Traumatizer
-- **Other (14):** 1 Black Lotus · 1 Mox Sapphire · 3 Control Magic · 4 Counterspell · 3 Boomerang · 2 Essence Scatter
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S67 seed (the planner's): Esper's Eddy whole. S73a (ADR-201, the High Grounds): 1 volmaw for 1 island.
-
 ## the Kindling — Mono-Red Spells (R)
 
-`kindling` · aggro · game one 45 · matches 43.3
+`kindling` · aggro · game one 45 · matches 43.2
 
 - **Lands (21):** 21 Mountain
 - **Creatures (16):** 4 Guttersnipe · 4 Young Pyromancer · 3 Seasoned Pyromancer · 2 Arc Mage · 1 The Ruby Tyrant · 2 Furnace Whelp
@@ -214,7 +214,7 @@ The most played: Vampire Nighthawk 9 · Clio, Lady of the Depths 7 · Flametongu
 
 ## the Barrow — Mono-Black Control (B)
 
-`mbc` · control · game one 35 · matches 27.7
+`mbc` · control · game one 34 · matches 27.6
 
 - **Lands (24):** 22 Swamp · 2 Barren Moor
 - **Creatures (20):** 4 The Jet Witch · 2 Drana, Kalastria Bloodchief · 4 Vampire Nighthawk · 4 Hypnotic Specter · 4 Nekrataal · 2 Gravedigger
@@ -225,7 +225,7 @@ The most played: Vampire Nighthawk 9 · Clio, Lady of the Depths 7 · Flametongu
 
 ## the Undertow — Dimir Mill (U B)
 
-`undertow` · control · game one 34 · matches 24.9
+`undertow` · control · game one 33 · matches 24.5
 
 - **Lands (22):** 3 Underground Sea · 1 Volmaw · 4 Watery Grave · 6 Island · 3 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers
 - **Creatures (19):** 4 Hedron Crab · 4 Traumatizer · 4 Tidewall · 4 Clio, Lady of the Depths · 3 Vampire Nighthawk

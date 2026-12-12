@@ -2843,12 +2843,2599 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
    }
   ],
   "only": true
+ },
+ {
+  "key": "ranksmere:hydrorock",
+  "fifteen": [
+   {
+    "cardId": "dungrove_elder",
+    "count": 4
+   },
+   {
+    "cardId": "putrefy",
+    "count": 2
+   },
+   {
+    "cardId": "the_meathook_massacre",
+    "count": 2
+   },
+   {
+    "cardId": "the_reeve",
+    "count": 1
+   },
+   {
+    "cardId": "drana_kalastria_bloodchief",
+    "count": 1
+   },
+   {
+    "cardId": "tendrils_of_corruption",
+    "count": 1
+   },
+   {
+    "cardId": "poison_tip_archer",
+    "count": 1
+   },
+   {
+    "cardId": "seraphina_the_initiative",
+    "count": 1
+   },
+   {
+    "cardId": "vampire_nighthawk",
+    "count": 1
+   },
+   {
+    "cardId": "airship_crash",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "putrefy",
+    "n": 2,
+    "out": [
+     "seedborn_muse",
+     "mystic_snake"
+    ],
+    "when": [
+     "creatureDeck",
+     "relics"
+    ]
+   },
+   {
+    "in": "tendrils_of_corruption",
+    "n": 1,
+    "out": [
+     "unearth"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "ranksmere:massocrafts",
+  "fifteen": [
+   {
+    "cardId": "the_meathook_massacre",
+    "count": 2
+   },
+   {
+    "cardId": "protocol",
+    "count": 4
+   },
+   {
+    "cardId": "mystic_snake",
+    "count": 4
+   },
+   {
+    "cardId": "seraphina_the_initiative",
+    "count": 2
+   },
+   {
+    "cardId": "the_jet_witch",
+    "count": 2
+   },
+   {
+    "cardId": "drana_kalastria_bloodchief",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "protocol",
+    "n": 4,
+    "out": [
+     "birds_of_paradise",
+     "manaba"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "the_meathook_massacre",
+    "n": 2,
+    "out": [
+     "the_jet_witch",
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "ranksmere:drakonyx",
+  "fifteen": [
+   {
+    "cardId": "voracious_cobra",
+    "count": 4
+   },
+   {
+    "cardId": "pyroclasm",
+    "count": 4
+   },
+   {
+    "cardId": "seasoned_pyromancer",
+    "count": 4
+   },
+   {
+    "cardId": "the_ruby_tyrant",
+    "count": 3
+   }
+  ],
+  "rows": [
+   {
+    "in": "pyroclasm",
+    "n": 4,
+    "out": [
+     "birds_of_paradise"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "voracious_cobra",
+    "n": 4,
+    "out": [
+     "manaba"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 3,
+    "out": [
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "volmaw:abyssalume",
+  "fifteen": [
+   {
+    "cardId": "foxglove_dose",
+    "count": 2
+   },
+   {
+    "cardId": "protocol",
+    "count": 2
+   },
+   {
+    "cardId": "nyxathid",
+    "count": 2
+   },
+   {
+    "cardId": "control_magic",
+    "count": 2
+   },
+   {
+    "cardId": "nekrataal",
+    "count": 2
+   },
+   {
+    "cardId": "flametongue_kavu",
+    "count": 2
+   },
+   {
+    "cardId": "lightning_bolt",
+    "count": 3
+   }
+  ],
+  "rows": [
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "command_of_the_depths",
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nekrataal",
+    "n": 2,
+    "out": [
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "the_jet_witch",
+     "correspondence"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "pyroclasm"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "protocol",
+    "n": 2,
+    "out": [
+     "pyroclasm",
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "control_magic",
+    "n": 2,
+    "out": [
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "tidewall"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nyxathid",
+    "n": 2,
+    "out": [
+     "tidewall",
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "volmaw:drakonyx",
+  "fifteen": [
+   {
+    "cardId": "voracious_cobra",
+    "count": 4
+   },
+   {
+    "cardId": "pyroclasm",
+    "count": 4
+   },
+   {
+    "cardId": "seasoned_pyromancer",
+    "count": 4
+   },
+   {
+    "cardId": "the_ruby_tyrant",
+    "count": 3
+   }
+  ],
+  "rows": [
+   {
+    "in": "pyroclasm",
+    "n": 4,
+    "out": [
+     "birds_of_paradise"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "voracious_cobra",
+    "n": 4,
+    "out": [
+     "manaba"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 3,
+    "out": [
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "volmaw:hydrorock",
+  "fifteen": [
+   {
+    "cardId": "dungrove_elder",
+    "count": 4
+   },
+   {
+    "cardId": "putrefy",
+    "count": 2
+   },
+   {
+    "cardId": "the_meathook_massacre",
+    "count": 2
+   },
+   {
+    "cardId": "the_reeve",
+    "count": 1
+   },
+   {
+    "cardId": "drana_kalastria_bloodchief",
+    "count": 1
+   },
+   {
+    "cardId": "tendrils_of_corruption",
+    "count": 1
+   },
+   {
+    "cardId": "poison_tip_archer",
+    "count": 1
+   },
+   {
+    "cardId": "nekrataal",
+    "count": 1
+   },
+   {
+    "cardId": "seraphina_the_initiative",
+    "count": 1
+   },
+   {
+    "cardId": "vampire_nighthawk",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "putrefy",
+    "n": 2,
+    "out": [
+     "seedborn_muse",
+     "mystic_snake"
+    ],
+    "when": [
+     "creatureDeck",
+     "relics"
+    ]
+   },
+   {
+    "in": "tendrils_of_corruption",
+    "n": 1,
+    "out": [
+     "unearth"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "hearthspire:drakonyx",
+  "fifteen": [
+   {
+    "cardId": "voracious_cobra",
+    "count": 1
+   },
+   {
+    "cardId": "pyroclasm",
+    "count": 3
+   },
+   {
+    "cardId": "seasoned_pyromancer",
+    "count": 2
+   },
+   {
+    "cardId": "the_ruby_tyrant",
+    "count": 1
+   },
+   {
+    "cardId": "airship_crash",
+    "count": 2
+   },
+   {
+    "cardId": "faerie_macabre",
+    "count": 2
+   },
+   {
+    "cardId": "foxglove_dose",
+    "count": 3
+   },
+   {
+    "cardId": "tormods_crypt",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "pyroclasm",
+    "n": 4,
+    "out": [
+     "birds_of_paradise"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "voracious_cobra",
+    "n": 4,
+    "out": [
+     "manaba"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 3,
+    "out": [
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "hearthspire:hydrorock",
+  "fifteen": [
+   {
+    "cardId": "dungrove_elder",
+    "count": 3
+   },
+   {
+    "cardId": "putrefy",
+    "count": 1
+   },
+   {
+    "cardId": "the_meathook_massacre",
+    "count": 2
+   },
+   {
+    "cardId": "the_reeve",
+    "count": 1
+   },
+   {
+    "cardId": "drana_kalastria_bloodchief",
+    "count": 1
+   },
+   {
+    "cardId": "tendrils_of_corruption",
+    "count": 1
+   },
+   {
+    "cardId": "poison_tip_archer",
+    "count": 1
+   },
+   {
+    "cardId": "nekrataal",
+    "count": 1
+   },
+   {
+    "cardId": "seraphina_the_initiative",
+    "count": 1
+   },
+   {
+    "cardId": "vampire_nighthawk",
+    "count": 1
+   },
+   {
+    "cardId": "airship_crash",
+    "count": 2
+   }
+  ],
+  "rows": [
+   {
+    "in": "putrefy",
+    "n": 2,
+    "out": [
+     "seedborn_muse",
+     "mystic_snake"
+    ],
+    "when": [
+     "creatureDeck",
+     "relics"
+    ]
+   },
+   {
+    "in": "tendrils_of_corruption",
+    "n": 1,
+    "out": [
+     "unearth"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "hearthspire:abyssalume",
+  "fifteen": [
+   {
+    "cardId": "foxglove_dose",
+    "count": 2
+   },
+   {
+    "cardId": "protocol",
+    "count": 2
+   },
+   {
+    "cardId": "nyxathid",
+    "count": 2
+   },
+   {
+    "cardId": "control_magic",
+    "count": 2
+   },
+   {
+    "cardId": "nekrataal",
+    "count": 2
+   },
+   {
+    "cardId": "flametongue_kavu",
+    "count": 2
+   },
+   {
+    "cardId": "lightning_bolt",
+    "count": 3
+   }
+  ],
+  "rows": [
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "command_of_the_depths",
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nekrataal",
+    "n": 2,
+    "out": [
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "the_jet_witch",
+     "correspondence"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "pyroclasm"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "protocol",
+    "n": 2,
+    "out": [
+     "pyroclasm",
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "control_magic",
+    "n": 2,
+    "out": [
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "tidewall"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nyxathid",
+    "n": 2,
+    "out": [
+     "tidewall",
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "hearthspire:marducontrol",
+  "fifteen": [
+   {
+    "cardId": "tormods_crypt",
+    "count": 3
+   },
+   {
+    "cardId": "faerie_macabre",
+    "count": 3
+   },
+   {
+    "cardId": "pyroclasm",
+    "count": 3
+   },
+   {
+    "cardId": "flametongue_kavu",
+    "count": 2
+   },
+   {
+    "cardId": "phyrexian_purge",
+    "count": 1
+   },
+   {
+    "cardId": "sacred_helix",
+    "count": 1
+   },
+   {
+    "cardId": "wrath_of_god",
+    "count": 2
+   }
+  ],
+  "rows": [
+   {
+    "in": "tormods_crypt",
+    "n": 3,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "faerie_macabre",
+    "n": 2,
+    "out": [
+     "the_usher"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "faerie_macabre",
+    "n": 1,
+    "out": [
+     "vindicate"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "pyroclasm",
+    "n": 3,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate"
+    ],
+    "when": [
+     "large"
+    ],
+    "unless": [
+     "small"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "vindicate"
+    ],
+    "when": [
+     "large"
+    ],
+    "unless": [
+     "small"
+    ]
+   },
+   {
+    "in": "pyroclasm",
+    "n": 3,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "burnfallow:drakonyx",
+  "fifteen": [
+   {
+    "cardId": "voracious_cobra",
+    "count": 4
+   },
+   {
+    "cardId": "pyroclasm",
+    "count": 4
+   },
+   {
+    "cardId": "seasoned_pyromancer",
+    "count": 4
+   },
+   {
+    "cardId": "the_ruby_tyrant",
+    "count": 3
+   }
+  ],
+  "rows": [
+   {
+    "in": "pyroclasm",
+    "n": 4,
+    "out": [
+     "birds_of_paradise"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "voracious_cobra",
+    "n": 4,
+    "out": [
+     "manaba"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 3,
+    "out": [
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "burnfallow:hydrorock",
+  "fifteen": [
+   {
+    "cardId": "dungrove_elder",
+    "count": 4
+   },
+   {
+    "cardId": "putrefy",
+    "count": 2
+   },
+   {
+    "cardId": "the_meathook_massacre",
+    "count": 2
+   },
+   {
+    "cardId": "the_reeve",
+    "count": 1
+   },
+   {
+    "cardId": "drana_kalastria_bloodchief",
+    "count": 1
+   },
+   {
+    "cardId": "tendrils_of_corruption",
+    "count": 1
+   },
+   {
+    "cardId": "poison_tip_archer",
+    "count": 1
+   },
+   {
+    "cardId": "nekrataal",
+    "count": 1
+   },
+   {
+    "cardId": "seraphina_the_initiative",
+    "count": 1
+   },
+   {
+    "cardId": "vampire_nighthawk",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "putrefy",
+    "n": 2,
+    "out": [
+     "seedborn_muse",
+     "mystic_snake"
+    ],
+    "when": [
+     "creatureDeck",
+     "relics"
+    ]
+   },
+   {
+    "in": "tendrils_of_corruption",
+    "n": 1,
+    "out": [
+     "unearth"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "burnfallow:abyssalume",
+  "fifteen": [
+   {
+    "cardId": "foxglove_dose",
+    "count": 2
+   },
+   {
+    "cardId": "protocol",
+    "count": 2
+   },
+   {
+    "cardId": "nyxathid",
+    "count": 2
+   },
+   {
+    "cardId": "control_magic",
+    "count": 2
+   },
+   {
+    "cardId": "nekrataal",
+    "count": 2
+   },
+   {
+    "cardId": "flametongue_kavu",
+    "count": 2
+   },
+   {
+    "cardId": "lightning_bolt",
+    "count": 3
+   }
+  ],
+  "rows": [
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "command_of_the_depths",
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nekrataal",
+    "n": 2,
+    "out": [
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "the_jet_witch",
+     "correspondence"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "pyroclasm"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "protocol",
+    "n": 2,
+    "out": [
+     "pyroclasm",
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "control_magic",
+    "n": 2,
+    "out": [
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "tidewall"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nyxathid",
+    "n": 2,
+    "out": [
+     "tidewall",
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "burnfallow:marducontrol",
+  "fifteen": [
+   {
+    "cardId": "tormods_crypt",
+    "count": 3
+   },
+   {
+    "cardId": "faerie_macabre",
+    "count": 3
+   },
+   {
+    "cardId": "pyroclasm",
+    "count": 3
+   },
+   {
+    "cardId": "flametongue_kavu",
+    "count": 2
+   },
+   {
+    "cardId": "phyrexian_purge",
+    "count": 1
+   },
+   {
+    "cardId": "sacred_helix",
+    "count": 1
+   },
+   {
+    "cardId": "wrath_of_god",
+    "count": 2
+   }
+  ],
+  "rows": [
+   {
+    "in": "tormods_crypt",
+    "n": 3,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "faerie_macabre",
+    "n": 2,
+    "out": [
+     "the_usher"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "faerie_macabre",
+    "n": 1,
+    "out": [
+     "vindicate"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "pyroclasm",
+    "n": 3,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate"
+    ],
+    "when": [
+     "large"
+    ],
+    "unless": [
+     "small"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "vindicate"
+    ],
+    "when": [
+     "large"
+    ],
+    "unless": [
+     "small"
+    ]
+   },
+   {
+    "in": "pyroclasm",
+    "n": 3,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "nightbower:drakonyx",
+  "fifteen": [
+   {
+    "cardId": "voracious_cobra",
+    "count": 1
+   },
+   {
+    "cardId": "pyroclasm",
+    "count": 1
+   },
+   {
+    "cardId": "seasoned_pyromancer",
+    "count": 1
+   },
+   {
+    "cardId": "the_ruby_tyrant",
+    "count": 1
+   },
+   {
+    "cardId": "airship_crash",
+    "count": 1
+   },
+   {
+    "cardId": "char",
+    "count": 1
+   },
+   {
+    "cardId": "faerie_macabre",
+    "count": 1
+   },
+   {
+    "cardId": "foxglove_dose",
+    "count": 1
+   },
+   {
+    "cardId": "goblin_grenade",
+    "count": 1
+   },
+   {
+    "cardId": "harmonize",
+    "count": 1
+   },
+   {
+    "cardId": "lightning_bolt",
+    "count": 1
+   },
+   {
+    "cardId": "loxodon_warhammer",
+    "count": 1
+   },
+   {
+    "cardId": "molten_rain",
+    "count": 1
+   },
+   {
+    "cardId": "rancor",
+    "count": 1
+   },
+   {
+    "cardId": "shocking_sharpshooter",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "pyroclasm",
+    "n": 4,
+    "out": [
+     "birds_of_paradise"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "voracious_cobra",
+    "n": 4,
+    "out": [
+     "manaba"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 3,
+    "out": [
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "nightbower:hydrorock",
+  "fifteen": [
+   {
+    "cardId": "dungrove_elder",
+    "count": 1
+   },
+   {
+    "cardId": "putrefy",
+    "count": 1
+   },
+   {
+    "cardId": "the_meathook_massacre",
+    "count": 1
+   },
+   {
+    "cardId": "the_reeve",
+    "count": 1
+   },
+   {
+    "cardId": "drana_kalastria_bloodchief",
+    "count": 1
+   },
+   {
+    "cardId": "tendrils_of_corruption",
+    "count": 1
+   },
+   {
+    "cardId": "poison_tip_archer",
+    "count": 1
+   },
+   {
+    "cardId": "nekrataal",
+    "count": 1
+   },
+   {
+    "cardId": "seraphina_the_initiative",
+    "count": 1
+   },
+   {
+    "cardId": "vampire_nighthawk",
+    "count": 1
+   },
+   {
+    "cardId": "airship_crash",
+    "count": 1
+   },
+   {
+    "cardId": "arcanis_the_omnipotent",
+    "count": 1
+   },
+   {
+    "cardId": "doom_blade",
+    "count": 1
+   },
+   {
+    "cardId": "essence_scatter",
+    "count": 1
+   },
+   {
+    "cardId": "faerie_formation",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "putrefy",
+    "n": 2,
+    "out": [
+     "seedborn_muse",
+     "mystic_snake"
+    ],
+    "when": [
+     "creatureDeck",
+     "relics"
+    ]
+   },
+   {
+    "in": "tendrils_of_corruption",
+    "n": 1,
+    "out": [
+     "unearth"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "nightbower:abyssalume",
+  "fifteen": [
+   {
+    "cardId": "foxglove_dose",
+    "count": 1
+   },
+   {
+    "cardId": "protocol",
+    "count": 1
+   },
+   {
+    "cardId": "nyxathid",
+    "count": 1
+   },
+   {
+    "cardId": "control_magic",
+    "count": 1
+   },
+   {
+    "cardId": "nekrataal",
+    "count": 1
+   },
+   {
+    "cardId": "flametongue_kavu",
+    "count": 1
+   },
+   {
+    "cardId": "lightning_bolt",
+    "count": 1
+   },
+   {
+    "cardId": "arcanis_the_omnipotent",
+    "count": 1
+   },
+   {
+    "cardId": "burnfallow_exuberant",
+    "count": 1
+   },
+   {
+    "cardId": "essence_scatter",
+    "count": 1
+   },
+   {
+    "cardId": "faerie_macabre",
+    "count": 1
+   },
+   {
+    "cardId": "hypnotic_specter",
+    "count": 1
+   },
+   {
+    "cardId": "odile_the_tallyflame",
+    "count": 1
+   },
+   {
+    "cardId": "rage_cobra",
+    "count": 1
+   },
+   {
+    "cardId": "seasoned_pyromancer",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "command_of_the_depths",
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nekrataal",
+    "n": 2,
+    "out": [
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "the_jet_witch",
+     "correspondence"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "pyroclasm"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "protocol",
+    "n": 2,
+    "out": [
+     "pyroclasm",
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "control_magic",
+    "n": 2,
+    "out": [
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "tidewall"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nyxathid",
+    "n": 2,
+    "out": [
+     "tidewall",
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "nightbower:marducontrol",
+  "fifteen": [
+   {
+    "cardId": "tormods_crypt",
+    "count": 1
+   },
+   {
+    "cardId": "faerie_macabre",
+    "count": 1
+   },
+   {
+    "cardId": "pyroclasm",
+    "count": 1
+   },
+   {
+    "cardId": "flametongue_kavu",
+    "count": 1
+   },
+   {
+    "cardId": "phyrexian_purge",
+    "count": 1
+   },
+   {
+    "cardId": "sacred_helix",
+    "count": 1
+   },
+   {
+    "cardId": "wrath_of_god",
+    "count": 1
+   },
+   {
+    "cardId": "burnfallow_exuberant",
+    "count": 1
+   },
+   {
+    "cardId": "disenchant",
+    "count": 1
+   },
+   {
+    "cardId": "foxglove_dose",
+    "count": 1
+   },
+   {
+    "cardId": "hymn_to_tourach",
+    "count": 1
+   },
+   {
+    "cardId": "hypnotic_specter",
+    "count": 1
+   },
+   {
+    "cardId": "lightning_bolt",
+    "count": 1
+   },
+   {
+    "cardId": "reya_dawnbringer",
+    "count": 1
+   },
+   {
+    "cardId": "tendrils_of_corruption",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "tormods_crypt",
+    "n": 3,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "faerie_macabre",
+    "n": 2,
+    "out": [
+     "the_usher"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "faerie_macabre",
+    "n": 1,
+    "out": [
+     "vindicate"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "pyroclasm",
+    "n": 3,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate"
+    ],
+    "when": [
+     "large"
+    ],
+    "unless": [
+     "small"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "vindicate"
+    ],
+    "when": [
+     "large"
+    ],
+    "unless": [
+     "small"
+    ]
+   },
+   {
+    "in": "pyroclasm",
+    "n": 3,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "open-no-power:hydrorock",
+  "fifteen": [
+   {
+    "cardId": "dungrove_elder",
+    "count": 4
+   },
+   {
+    "cardId": "putrefy",
+    "count": 2
+   },
+   {
+    "cardId": "the_meathook_massacre",
+    "count": 2
+   },
+   {
+    "cardId": "the_reeve",
+    "count": 1
+   },
+   {
+    "cardId": "drana_kalastria_bloodchief",
+    "count": 1
+   },
+   {
+    "cardId": "tendrils_of_corruption",
+    "count": 1
+   },
+   {
+    "cardId": "poison_tip_archer",
+    "count": 1
+   },
+   {
+    "cardId": "nekrataal",
+    "count": 1
+   },
+   {
+    "cardId": "seraphina_the_initiative",
+    "count": 1
+   },
+   {
+    "cardId": "vampire_nighthawk",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "putrefy",
+    "n": 2,
+    "out": [
+     "seedborn_muse",
+     "mystic_snake"
+    ],
+    "when": [
+     "creatureDeck",
+     "relics"
+    ]
+   },
+   {
+    "in": "tendrils_of_corruption",
+    "n": 1,
+    "out": [
+     "unearth"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "open-no-power:marducontrol",
+  "fifteen": [
+   {
+    "cardId": "tormods_crypt",
+    "count": 3
+   },
+   {
+    "cardId": "faerie_macabre",
+    "count": 3
+   },
+   {
+    "cardId": "pyroclasm",
+    "count": 3
+   },
+   {
+    "cardId": "flametongue_kavu",
+    "count": 2
+   },
+   {
+    "cardId": "phyrexian_purge",
+    "count": 1
+   },
+   {
+    "cardId": "sacred_helix",
+    "count": 1
+   },
+   {
+    "cardId": "wrath_of_god",
+    "count": 2
+   }
+  ],
+  "rows": [
+   {
+    "in": "tormods_crypt",
+    "n": 3,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "faerie_macabre",
+    "n": 2,
+    "out": [
+     "the_usher"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "faerie_macabre",
+    "n": 1,
+    "out": [
+     "vindicate"
+    ],
+    "when": [
+     "graveyard"
+    ]
+   },
+   {
+    "in": "pyroclasm",
+    "n": 3,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate",
+     "phyrexian_purge"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "large"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "swords_to_plowshares",
+     "vindicate"
+    ],
+    "when": [
+     "large"
+    ],
+    "unless": [
+     "small"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "vindicate"
+    ],
+    "when": [
+     "large"
+    ],
+    "unless": [
+     "small"
+    ]
+   },
+   {
+    "in": "pyroclasm",
+    "n": 3,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "sacred_helix",
+    "n": 1,
+    "out": [
+     "soul_warden",
+     "blood_artist"
+    ],
+    "when": [
+     "small"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "open-no-power:massocrafts",
+  "fifteen": [
+   {
+    "cardId": "the_meathook_massacre",
+    "count": 2
+   },
+   {
+    "cardId": "protocol",
+    "count": 4
+   },
+   {
+    "cardId": "mystic_snake",
+    "count": 4
+   },
+   {
+    "cardId": "seraphina_the_initiative",
+    "count": 2
+   },
+   {
+    "cardId": "the_jet_witch",
+    "count": 2
+   },
+   {
+    "cardId": "drana_kalastria_bloodchief",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "protocol",
+    "n": 4,
+    "out": [
+     "birds_of_paradise",
+     "manaba"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "the_meathook_massacre",
+    "n": 2,
+    "out": [
+     "the_jet_witch",
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "open-no-power:abyssalume",
+  "fifteen": [
+   {
+    "cardId": "foxglove_dose",
+    "count": 2
+   },
+   {
+    "cardId": "protocol",
+    "count": 2
+   },
+   {
+    "cardId": "nyxathid",
+    "count": 2
+   },
+   {
+    "cardId": "control_magic",
+    "count": 2
+   },
+   {
+    "cardId": "nekrataal",
+    "count": 2
+   },
+   {
+    "cardId": "flametongue_kavu",
+    "count": 2
+   },
+   {
+    "cardId": "lightning_bolt",
+    "count": 3
+   }
+  ],
+  "rows": [
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "command_of_the_depths",
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nekrataal",
+    "n": 2,
+    "out": [
+     "the_jet_witch"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "the_jet_witch",
+     "correspondence"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "pyroclasm"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "protocol",
+    "n": 2,
+    "out": [
+     "pyroclasm",
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "control_magic",
+    "n": 2,
+    "out": [
+     "the_meathook_massacre"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "tidewall"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "nyxathid",
+    "n": 2,
+    "out": [
+     "tidewall",
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "lightning_bolt",
+    "n": 3,
+    "out": [
+     "command_of_the_depths"
+    ],
+    "when": [
+     "shrinks"
+    ],
+    "unless": [
+     "small",
+     "wide"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "open-no-power:drakonyx",
+  "fifteen": [
+   {
+    "cardId": "voracious_cobra",
+    "count": 4
+   },
+   {
+    "cardId": "pyroclasm",
+    "count": 4
+   },
+   {
+    "cardId": "seasoned_pyromancer",
+    "count": 4
+   },
+   {
+    "cardId": "the_ruby_tyrant",
+    "count": 3
+   }
+  ],
+  "rows": [
+   {
+    "in": "pyroclasm",
+    "n": 4,
+    "out": [
+     "birds_of_paradise"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "voracious_cobra",
+    "n": 4,
+    "out": [
+     "manaba"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 3,
+    "out": [
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
+  ],
+  "only": true
  }
 ];
 
 /** S62 (ADR-176): the `small` and `large` shapes' thresholds by format — the Open's as measured since S59; another
  * format's the counts at the same ranks of its own field (sideboard-ai.SHAPE_RANKS). */
-export const SHAPE_SCALES: Record<string, { small: number; large: number }> = {"open":{"small":15,"large":8},"peasant":{"small":20,"large":4},"naya":{"small":18,"large":3},"esper":{"small":10,"large":8},"mardu":{"small":18,"large":3},"grixis":{"small":15,"large":3},"jund":{"small":20,"large":3},"jeskai":{"small":12,"large":3},"sultai":{"small":14,"large":8},"abzan":{"small":18,"large":8},"temur":{"small":18,"large":2},"bant":{"small":16,"large":7},"bodies":{"small":22,"large":6},"nothing-dear":{"small":18,"large":2}};
+export const SHAPE_SCALES: Record<string, { small: number; large: number }> = {"open":{"small":15,"large":8},"peasant":{"small":20,"large":4},"naya":{"small":18,"large":3},"esper":{"small":10,"large":8},"mardu":{"small":18,"large":3},"grixis":{"small":15,"large":3},"jund":{"small":20,"large":3},"jeskai":{"small":12,"large":3},"sultai":{"small":14,"large":8},"abzan":{"small":18,"large":8},"temur":{"small":18,"large":2},"bant":{"small":16,"large":7},"bodies":{"small":22,"large":6},"nothing-dear":{"small":18,"large":2},"ranksmere":{"small":14,"large":8},"volmaw":{"small":8,"large":5},"hearthspire":{"small":14,"large":9},"burnfallow":{"small":14,"large":8},"nightbower":{"small":10,"large":11},"open-no-power":{"small":14,"large":8}};
 
 /** S61 (Part 2): the out-rule adopted per list (matched by its sixty), where it measured a gain. */
 export const SIDEBOARD_OUT_RULES: readonly { key: string; sixty: { cardId: string; count: number }[]; out61: { small?: boolean; spells?: boolean; graveyard?: boolean } }[] = [
@@ -3213,5 +5800,28 @@ export const LIST_GUIDES: Record<string, string> = {
  "nothing-dear:levy": "nothing-dear:levy",
  "nothing-dear:massocrafts": "nothing-dear:massocrafts",
  "nothing-dear:mbclio": "grixis:mbclio",
- "nothing-dear:marducontrol": "marducontrol"
+ "nothing-dear:marducontrol": "marducontrol",
+ "ranksmere:hydrorock": "ranksmere:hydrorock",
+ "ranksmere:massocrafts": "sultai:massocrafts",
+ "ranksmere:drakonyx": "temur:drakonyx",
+ "volmaw:abyssalume": "grixis:abyssalume",
+ "volmaw:drakonyx": "temur:drakonyx",
+ "volmaw:hydrorock": "sultai:hydrorock",
+ "hearthspire:drakonyx": "hearthspire:drakonyx",
+ "hearthspire:hydrorock": "hearthspire:hydrorock",
+ "hearthspire:abyssalume": "grixis:abyssalume",
+ "hearthspire:marducontrol": "marducontrol",
+ "burnfallow:drakonyx": "temur:drakonyx",
+ "burnfallow:hydrorock": "sultai:hydrorock",
+ "burnfallow:abyssalume": "grixis:abyssalume",
+ "burnfallow:marducontrol": "marducontrol",
+ "nightbower:drakonyx": "nightbower:drakonyx",
+ "nightbower:hydrorock": "nightbower:hydrorock",
+ "nightbower:abyssalume": "nightbower:abyssalume",
+ "nightbower:marducontrol": "nightbower:marducontrol",
+ "open-no-power:hydrorock": "sultai:hydrorock",
+ "open-no-power:marducontrol": "marducontrol",
+ "open-no-power:massocrafts": "sultai:massocrafts",
+ "open-no-power:abyssalume": "grixis:abyssalume",
+ "open-no-power:drakonyx": "temur:drakonyx"
 };

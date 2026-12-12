@@ -1,0 +1,5 @@
+## sultai:depths command (boomerang:1:command_of_the_depths;temporal_spring:2:command_of_the_depths) seed 92
+matches 48.6 -> 52.0  +3.4 +/- 2.3   | game one 48.8 -> 50.0  +1.2 +/- 1.8   | later 49.1 -> 51.8  +2.7 +/- 2.7 (unpaired)   | n 1760
+by opponent: bfh 67->82 (+16), hydrorock 17->28 (+11), auras 49->56 (+8), reeve 11->18 (+6), tempo 41->42 (+2), wurmspeaker 86->86 (+1), writ 51->52 (+1), mill 31->31 (-1), massocrafts 52->51 (-1), mbc 76->75 (-1), undertow 54->51 (-4)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +3.4, lower bound +1.1); second seed owed

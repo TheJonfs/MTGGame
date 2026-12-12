@@ -4,20 +4,20 @@
 
 ## The table of record
 
-11 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/abzan/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-05; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+11 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/abzan/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-12; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
 | the Chancel | Orzhov Control (W B) | midrange | 61.7 | 61 | +0.0 | registered |
 | the Roll | Orzhov Tokens (W B) | aggro | 58.3 | 57 | −2.7 | built |
 | the Levy | Orzhov Landfall (W B) | midrange | 54.3 | 51 | +2.3 | registered |
-| BW Massacrats | Orzhov Massacrats (W B) | midrange | 52.0 | 49 | +4.1 | registered, guided |
+| BW Massacrats | Orzhov Massacrats (W B) | midrange | 52.0 | 49 | +3.9 | registered, guided |
 | Dungrove Auras | Mono-Green Auras (G) | midrange | 51.2 | 47 | +4.5 | built |
 | Abzan Warden (working name) | Abzan Lifegain (W b g) | midrange | 50.5 | 56 | −4.5 | registered |
 | White Skies | Mono-White Lifegain Skies (W) | midrange | 48.8 | 50 | −0.2 | registered |
-| BW Aristocrats | Orzhov Aristocrats (W B) | midrange | 46.5 | 45 | +6.0 | registered |
+| BW Aristocrats | Orzhov Aristocrats (W B) | midrange | 46.7 | 45 | +6.2 | registered |
 | the Thicket | Selesnya Auras (G W) | aggro | 44.2 | 43 | −2.0 | built |
-| Abzan Tokens (working name) | Abzan Tokens (W b g) | aggro | 44.0 | 51 | −7.0 | built |
+| Abzan Tokens (working name) | Abzan Tokens (W b g) | aggro | 43.8 | 51 | −7.1 | built |
 | Black Forest Ham | Golgari Auras (B G) | midrange | 38.5 | 41 | −0.1 | registered |
 
 Archived (kept in the data, out of the field): none.
@@ -141,7 +141,7 @@ The most played: Soul Warden 8 · Swords to Plowshares 7 · Vampire Nighthawk 6 
 
 ## BW Aristocrats — Orzhov Aristocrats (W B)
 
-`bw` · midrange · game one 45 · matches 46.5
+`bw` · midrange · game one 45 · matches 46.7
 
 - **Lands (23):** 4 Godless Shrine · 9 Plains · 10 Swamp
 - **Creatures (29):** 4 Soul Warden · 4 Blood Artist · 4 Child of Night · 4 Vampire Nighthawk · 4 Nekrataal · 4 Restoration Angel · 3 Vitalist · 2 Captain of the Watch
@@ -164,7 +164,7 @@ The most played: Soul Warden 8 · Swords to Plowshares 7 · Vampire Nighthawk 6 
 
 ## Abzan Tokens (working name) — Abzan Tokens (W b g)
 
-`abzantokens` · aggro · game one 51 · matches 44.0
+`abzantokens` · aggro · game one 51 · matches 43.8
 
 - **Lands (21):** 4 Scrubland · 4 Godless Shrine · 1 Obsidian Observatory · 4 Plains · 2 Temple Garden · 1 Nightbower · 1 Swamp · 2 Bayou · 2 Savannah
 - **Creatures (16):** 3 Captain of the Watch · 2 Isaura, the Levy · 3 Emeria Angel · 2 Rampaging Baloths · 4 Soul Warden · 2 Karmic Mentor

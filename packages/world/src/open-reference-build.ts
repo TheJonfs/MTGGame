@@ -6,7 +6,7 @@ import { PLANS } from "@shandalar/agents";
 import { FORMAT_DECKS, OPEN_DECKS } from "@shandalar/sim/open-decks";
 import { OPEN_AMENDMENTS, OPEN_REVISIONS } from "@shandalar/sim/open-lists";
 import { OPEN_MEANS } from "./constructed-builder.js";
-import { CONSTRUCTED_FORMATS, OPEN_FORMAT } from "./formats.js";
+import { fieldFormat, OPEN_FORMAT } from "./formats.js";
 import { existsSync } from "node:fs";
 import { renderOpenListsReference, type OpenReferenceInput } from "./open-reference.js";
 import type { OpenList } from "@shandalar/sim/open-lists";
@@ -30,7 +30,7 @@ export function buildOpenReference(root: string): string {
  * generator passes its own, in-process. */
 export function formatReferenceText(root: string, id: string, given: { lists?: readonly OpenList[]; plans?: OpenReferenceInput["plans"]; guides?: OpenReferenceInput["guides"]; means?: Record<string, number> } = {}): string {
   const pool = loadCardPool(join(root, "data/cards")).cards;
-  const format = CONSTRUCTED_FORMATS.find((f) => f.id === id); if (!format) throw new Error(`no format ${id}`);
+  const format = fieldFormat(id); if (!format) throw new Error(`no format ${id}`);
   const file = JSON.parse(readFileSync(join(root, `data/convocation/formats/${id}/lists.json`), "utf8")) as { archived?: Record<string, string>; lists: { key: string; source?: string; revisions?: { session: string; note: string }[] }[] };
   const m = join(root, `data/convocation/formats/${id}/matches.json`);
   return renderOpenListsReference({
