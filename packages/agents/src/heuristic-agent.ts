@@ -335,6 +335,7 @@ export class HeuristicAgent implements Agent {
     if (this.threatenGated(view, action)) return -Infinity; // S26: Lumen's steal only where the swing cashes
     if (this.tapperGated(view, action)) return -Infinity; // S26 r3: hold the tapper for the opponent's turn
     if (this.legendDuplicateGated(view, action)) return -Infinity; // S27 r2: never cast a second copy of a legend we control
+    if (this.secondMainHeld(view, action)) return -Infinity; // book 198: a body that changes nothing about this combat waits for it
     if (this.cantripTimingGated(view, action)) return -Infinity; // S28: Brainstorm at the opponent's end step or in response
     if (this.ownerBlinkTimingGated(view, action)) return -Infinity; // book 167: Discontinuous Flash — a cantrip unless the moment is now
     if (this.flashAuraHeld(view, action)) return -Infinity; // book 168: the flash keyword Aura waits for blocks
@@ -429,6 +430,60 @@ export class HeuristicAgent implements Agent {
       if (d?.types.includes("Creature") && ((d.keywords ?? []).includes("lifelink") || (d.abilities ?? []).some((a) => a.kind === "triggered" && a.effects.some((e) => e.type === "gainLife" && e.who === "you")))) bonus += 0.6;
     }
     return sign * bonus;
+  }
+
+  /** Book 198 (`secondmain` — Chris, after the Bant Flash Snakes run: "the default most players learn is to do it after
+   * combat so that the opponent makes choices in ignorance of what you have in hand"; the pilot made 246 of 250 own-turn
+   * casts in its first main phase, 60 of 63 on turns it attacked, some forty of them bodies that changed nothing about
+   * the attack): in our first main phase, on an empty stack, with a creature of ours ready to attack, a creature card
+   * that cannot change this combat is not cast yet — the same cast is offered again in the second main phase, and the
+   * opponent blocks without having seen it or the mana it took. A creature CAN change this combat, and is cast first,
+   * when it has haste; an enters trigger; a trigger on anything that happens in combat or as we play on (only upkeep,
+   * end-step, draw and its OWN blocking or damage are inert — it is summoning sick); a static ability that
+   * reaches past itself; an activated ability it can use at once (no {T} in the cost); or a subtype a permanent of
+   * ours taps for mana (a Snake beside the Manaba). Nor is it held when its cost needs a creature's mana. The attack is then read with the held bodies standing (see
+   * `withHeldBodies`), so holding them does not make it timid. Off: "secondmain". Exposed for the book. */
+  secondMainHeld(view: GameView, action: Action): boolean {
+    if (action.type !== "castSpell" || this.profile.off?.includes("secondmain")) return false;
+    if (view.activePlayer !== view.you || view.step !== "MAIN1" || view.stack.length !== 0) return false;
+    const card = view.hand.find((c) => c.objectId === action.objectId), d = card ? this.def(card.cardId) : undefined;
+    if (!card || !d || !d.types.includes("Creature") || d.modes || (d.targets?.length ?? 0) > 0) return false;
+    const me = view.you;
+    const attacker = view.battlefield.some((o) => o.controller === me && this.canActNow(o) && !o.cantAttack && (o.power ?? 0) > 0 && !o.keywords.includes("defender"));
+    if (!attacker) return false;
+    const kw = (d.keywords ?? []).map((k) => String(k).toLowerCase());
+    if (kw.includes("haste") || kw.includes("flash")) return false; // (a flash creature's timing is its own rule's)
+    const INERT = new Set(["UPKEEP", "END_STEP", "DRAW"]), OWN = new Set(["BLOCKS", "DEALS_COMBAT_DAMAGE_TO_PLAYER", "DEALS_DAMAGE_TO_PLAYER"]);
+    // what it costs must come from mana that is not itself a creature (a Snake tapped for it, an Elf, is an attacker spent)
+    // (and never with mana floating: that mana is this step's or nobody's)
+    if (Object.values(view.manaPool).some((x) => x > 0) || this.manaSources(view).filter((m) => !m.creature).length < manaValue(parseManaCost(d.manaCost))) return false;
+    for (const ab of d.abilities ?? []) {
+      if (ab.kind === "triggered" && !INERT.has(String(ab.event)) && !(OWN.has(String(ab.event)) && (ab.condition as { source?: string } | undefined)?.source === "self")) return false;
+      if (ab.kind === "static" && !ab.effects.every((e) => (e as { scope?: string }).scope === "self" && !((e as { type: string; keyword?: string }).type === "grantKeyword" && (e as { keyword?: string }).keyword === "haste"))) return false;
+      if (ab.kind === "activated" && (ab as { zone?: string }).zone !== "graveyard" && (ab as { zone?: string }).zone !== "hand" && !ab.cost.tap) return false;
+    }
+    // a subtype one of our permanents taps for mana: the body is mana the moment it lands
+    const tapKinds = view.battlefield.filter((o) => o.controller === me).flatMap((o) => (this.def(o.cardId)?.abilities ?? []).flatMap((ab) => (ab.kind === "activated" && ab.cost.tapCreature ? [/^creature\.subtype:(.+)$/.exec(ab.cost.tapCreature.predicate)?.[1] ?? "*"] : [])));
+    if (tapKinds.some((k) => k === "*" || (d.subtypes ?? []).includes(k))) return false;
+    if (this.heldBodies.turn !== view.turn) this.heldBodies = { turn: view.turn, cards: new Map() };
+    this.heldBodies.cards.set(card.objectId, card.cardId);
+    return true;
+  }
+  private heldBodies: { turn: number; cards: Map<string, string> } = { turn: -1, cards: new Map() };
+  /** Book 198: the board the attack is read on — the creatures held for the second main phase stand on it (summoning
+   * sick: they do not attack, they block next turn), dearest first, as far as our untapped mana reaches. */
+  withHeldBodies(view: GameView): GameView {
+    if (this.heldBodies.turn !== view.turn || this.heldBodies.cards.size === 0 || this.profile.off?.includes("secondmain")) return view;
+    let mana = this.manaSources(view).filter((m) => !m.creature).length;
+    const held = view.hand.filter((c) => this.heldBodies.cards.has(c.objectId)).map((c) => ({ c, d: this.def(c.cardId)! })).sort((x, y) => manaValue(parseManaCost(y.d.manaCost)) - manaValue(parseManaCost(x.d.manaCost)));
+    const extra: GameView["battlefield"] = [];
+    for (const { c, d } of held) {
+      const mv = manaValue(parseManaCost(d.manaCost));
+      if (mv > mana) continue;
+      mana -= mv;
+      extra.push({ id: `held:${c.objectId}`, cardId: c.cardId, controller: view.you, tapped: false, damage: 0, attachedTo: null, power: d.power ?? 0, toughness: d.toughness ?? 0, keywords: [...(d.keywords ?? [])] as string[], summoningSick: true } as GameView["battlefield"][number]);
+    }
+    return extra.length ? { ...view, battlefield: [...view.battlefield, ...extra] } : view;
   }
 
   /** S45 (the Dragon Mage — the planner's restated line: SPEND BEFORE THE WHEEL): in our first main phase, with a
@@ -731,19 +786,34 @@ export class HeuristicAgent implements Agent {
         const d = this.def(c.cardId);
         if (!d || !/\{X\}/.test(d.manaCost) || d.modes) continue;
         if (!sorceryWindow && !d.types.includes("Instant")) continue;
-        const base = manaValue(parseManaCost(d.manaCost)), x0 = available - base;
+        // Book 196 (`xsink` — Chris's Bant Flash Snakes run, rounds 6 and 8: six Manaba taps toward an Emerald Keeper or a
+        // Savage Twister, nothing cast, each a life to him): an {X}{X} cost takes two mana for each X — the Keeper one tap
+        // away was never in reach — and the X the taps reach must be payable IN ITS COLOURS with those taps (blue and
+        // white were tapped toward {R}{G}). The cost found is kept so that each tap's colour is asked of it too.
+        const xsink = !this.profile.off?.includes("xsink"), per = xsink ? Math.max(1, (d.manaCost.match(/\{X\}/g) ?? []).length) : 1;
+        const base = manaValue(parseManaCost(d.manaCost)), x0 = Math.floor((available - base) / per);
+        const costAt = (x: number) => `${d.manaCost.replace(/\{X\}/g, "")}{${x * per}}`;
         // the targets the engine offers for this card now (an X spell castable at X = 0 is offered with every target); untargeted: none needed
         const offered = (this.offered ?? []).filter((x): x is Extract<Action, { type: "castSpell" }> => x.type === "castSpell" && x.objectId === c.objectId);
         const targetSets = d.targets?.length ? [...new Map(offered.map((x) => [JSON.stringify(x.targets), x.targets])).values()] : [[]];
         if (targetSets.length === 0) continue;
         const at = (x: number) => (x < 0 ? -Infinity : Math.max(...targetSets.map((t) => this.scorePriorityAction(view, { type: "castSpell", objectId: c.objectId, targets: t, x }))));
         const now = at(x0);
-        for (let k = 1; k <= produced; k++) { if (x0 + k < 1 || exposes(k)) continue; const sc = at(x0 + k); if (sc > Math.max(now, pass) + 0.25) return true; }
+        for (let k = 1; k <= produced; k++) {
+          const x = xsink ? Math.floor((available + k - base) / per) : x0 + k;
+          if (x < 1 || x <= x0 || exposes(k)) continue;
+          if (xsink && colourRules && !this.tapBurstPays(view, costAt(x), k)) continue;
+          const sc = at(x);
+          if (sc > Math.max(now, pass) + 0.25) { if (xsink && colourRules) this.sinkCost.set(view, { cost: costAt(x) }); return true; }
+        }
       }
       for (const o of view.battlefield) {
         if (o.controller !== me) continue;
         (this.def(o.cardId)?.abilities ?? []).forEach((ab, abilityIndex) => {
           if (found || ab.kind !== "activated" || !ab.cost.mana || ab.effects.some((e) => e.type === "addMana") || ab.cost.tapCreature || ab.cost.sacrifice || (ab.cost.tap && (o.tapped || !this.canActNow(o)))) return;
+          // Book 196: an ability that works from another zone (Clutch Guard's, from the graveyard) is not one a permanent
+          // on the battlefield can take — four Snakes were tapped toward it at an end step, a life each, nothing bought
+          if (!this.profile.off?.includes("xsink") && (ab as { zone?: string }).zone !== undefined && (ab as { zone?: string }).zone !== "battlefield") return;
           if ((ab.timing === "sorcery" || ab.equip) && !sorceryWindow) return;
           const cost = manaValue(parseManaCost(ab.cost.mana));
           const except = ab.cost.tap ? o.id : undefined;
@@ -786,7 +856,7 @@ export class HeuristicAgent implements Agent {
       const d = this.def(c.cardId);
       if (!d || d.types.includes("Land")) return false;
       const mv = manaValue(parseManaCost(d.manaCost));
-      if (colourRules && !/\{X\}/.test(d.manaCost)) { const col = (action as { color?: string }).color; if (this.tapBurstPays(view, d.manaCost, 0) || !this.tapBurstPays(view, d.manaCost, produced) || (col !== undefined && !this.tapBurstPays(view, d.manaCost, produced - 1, undefined, col))) return false; }
+      if (colourRules && !/\{X\}/.test(d.manaCost)) { const col = (action as { color?: string }).color; if (this.tapBurstPays(view, d.manaCost, 0) || !this.tapBurstPays(view, d.manaCost, produced) || (col !== undefined && !this.tapBurstPays(view, d.manaCost, (this.profile.off?.includes("xsink") ? produced : this.fewestTaps(view, d.manaCost, produced)) - 1, undefined, col))) return false; }
       else if (!(mv > available && mv <= available + produced)) return false;
       if (!sorceryWindow && !d.types.includes("Instant") && !(d.keywords ?? []).includes("flash")) return false;
       if (this.targetsAbsent(view, d)) return false; // a Terror with nothing to kill enables nothing
@@ -889,6 +959,13 @@ export class HeuristicAgent implements Agent {
    * taps)? A hybrid pip takes either half. A tap is then ENABLING when the cost cannot be paid without the taps, can with
    * them, and can with this tap in the colour it names (the pilot had tapped for black toward a blue-red cost, and
    * stopped a tap short when the colour-blind count read the card as already in reach). Off: "burstcast". Exposed. */
+  /** Book 196: the fewest taps (of `most`) that pay `costText` — a tap's colour is asked against THAT many, not against
+   * every Snake standing: the Reeve one black short was tapped for green, and the black tap that had to follow was
+   * then refused for the blockers it took (life 8), the green spent for nothing. */
+  fewestTaps(view: GameView, costText: string, most: number): number {
+    for (let k = 1; k < most; k++) if (this.tapBurstPays(view, costText, k)) return k;
+    return most;
+  }
   tapBurstPays(view: GameView, costText: string, wild: number, exceptId?: string, fixed?: string): boolean {
     const me = view.you, sources: string[][] = [];
     for (const [c, n] of Object.entries(view.manaPool)) for (let i = 0; i < n; i++) sources.push([c]);
@@ -1902,6 +1979,7 @@ export class HeuristicAgent implements Agent {
 
   /** Exposed for the book-of-shame suite (16). */
   async attackChoice(view: GameView, request: ActionRequest): Promise<Action> {
+    view = this.withHeldBodies(view); // book 198
     const done = request.actions.find((a) => a.type === "doneDeclaringAttackers");
     // S23 (the Gallows Djinn's pin — the pin-17 family): never declare an attacker whose own
     // attack tax is lethal to us (the Djinn at life 1 kills its keeper before damage is dealt).
@@ -4716,6 +4794,16 @@ export class HeuristicAgent implements Agent {
             const reach = this.damageReach();
             if (reach.some((d) => t <= d && d < t + n)) s += this.boardValue(view, o.id);
             else if (reach.length > 0 && t > reach[reach.length - 1]!) s -= 0.75 * this.boardValue(view, o.id); // already past all of it: the counter adds attack only, the lift saves a card
+            // Book 197 (`counterspread` — Chris's Bant Flash Snakes final, game one: 48 counters on one Rage Cobra, 50/50
+            // behind a single deathtouch blocker, where "a board of 6/6s" would have won; all 79 triggers of the run went
+            // onto the pilot's largest creature): a creature that already out-sizes every creature across the table — its
+            // power kills each, none kills it by size — gains nothing more from a counter, and neither does a defender;
+            // the counter goes to the best creature that is not there yet, and when all are, to the smallest (evasion first).
+            else if (!this.profile.off?.includes("counterspread") && o.power !== null) {
+              const theirs = view.battlefield.filter((b) => b.controller !== view.you && b.power !== null && b.toughness !== null);
+              const done = o.keywords.includes("defender") || (o.power >= Math.max(0, ...theirs.map((b) => b.toughness! - b.damage)) && t > Math.max(0, ...theirs.map((b) => b.power!)));
+              if (done && this.counterTrickTarget(view, n) !== o.id) s -= this.boardValue(view, o.id) + 0.01 * o.power; // (book 187's combat counter still lands where it was tapped for)
+            }
           }
         }
         // S36 (book 53, the Angel of the Ruins): a HARMFUL effect on an opponent's aura that sits on OUR creature

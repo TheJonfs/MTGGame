@@ -139,7 +139,14 @@ describe("the book of shame, S40 — the flood's legends and grounds", () => {
     const req = { player: 0, purpose: "chooseTarget", actions: ["cobra", "tok"].map((id) => ({ type: "chooseTriggerTargets", targets: [obj(id)] })), source: { cardId: "rage_cobra", effects } } as unknown as ActionRequest;
     expect(await mk(burn).chooseAction(v, req)).toEqual({ type: "chooseTriggerTargets", targets: [obj("tok")] }); // the 2/2 to 3/3: out of Pyroclasm
     expect(await mk(burn, ["counterreach"]).chooseAction(v, req)).toEqual({ type: "chooseTriggerTargets", targets: [obj("cobra")] });
-    expect(await mk([{ cardId: "swamp", count: 17 }]).chooseAction(v, req)).toEqual({ type: "chooseTriggerTargets", targets: [obj("cobra")] });
+    expect(await mk([{ cardId: "swamp", count: 17 }], ["counterspread"]).chooseAction(v, req)).toEqual({ type: "chooseTriggerTargets", targets: [obj("cobra")] });
+    // Book 197 (counterspread — Chris's Bant Flash Snakes final: 48 counters on one Cobra, 50/50 behind a deathtouch blocker):
+    // the 6/6 already out-sizes the Bears, so the counter builds the next body; a body the table still out-sizes takes it first
+    expect(await mk([{ cardId: "swamp", count: 17 }]).chooseAction(v, req)).toEqual({ type: "chooseTriggerTargets", targets: [obj("tok")] });
+    const big = mkView({ bf: [{ id: "cobra", cardId: "rage_cobra", controller: 0, power: 6, toughness: 6 }, { id: "tok", cardId: "snake_1_1_g", controller: 0, power: 2, toughness: 2 }, { id: "bw", cardId: "rampaging_baloths", controller: 1 }] });
+    expect(await mk([{ cardId: "swamp", count: 17 }]).chooseAction(big, req)).toEqual({ type: "chooseTriggerTargets", targets: [obj("cobra")] }); // 6/6 against a 6/6: not yet past it
+    const all = mkView({ bf: [{ id: "cobra", cardId: "rage_cobra", controller: 0, power: 9, toughness: 9 }, { id: "tok", cardId: "snake_1_1_g", controller: 0, power: 7, toughness: 7 }, { id: "bw", cardId: "rampaging_baloths", controller: 1 }] });
+    expect(await mk([{ cardId: "swamp", count: 17 }]).chooseAction(all, req)).toEqual({ type: "chooseTriggerTargets", targets: [obj("tok")] }); // both past it: the smaller
   });
 
   it("book 63 (Meliyan; the Cobra): a blocker that dies is worth its power under her; a creature that destroys what it damages trades like deathtouch", () => {
@@ -177,7 +184,7 @@ describe("the book of shame, S40 — the flood's legends and grounds", () => {
 
   it("book 66 (Ovna): with her on the table an enchantment spell is a cantrip — it outscores the same cast without her by most of a card, and a creature cast gains nothing", () => {
     const a = agent();
-    const v = (withOvna: boolean) => mkView({ hand: ["glorious_anthem", "grizzly_bears"], bf: [...(withOvna ? [{ id: "ovna", cardId: "ovna_the_enchantress", controller: 0 as const }] : []), ...lands(4, "plains"), { id: "c", cardId: "savannah_lions", controller: 0 }] });
+    const v = (withOvna: boolean) => mkView({ hand: ["glorious_anthem", "grizzly_bears"], bf: [...(withOvna ? [{ id: "ovna", cardId: "ovna_the_enchantress", controller: 0 as const }] : []), ...lands(4, "plains"), { id: "c", cardId: "savannah_lions", controller: 0 }], step: "MAIN2" }); // (second main: book 198 holds a body behind a ready attacker in the first)
     const d = (card: string, i: number) => { const s = (w: boolean) => a.scorePriorityAction(v(w), { type: "castSpell", objectId: `h_${card}_${i}`, targets: [] } as Action) - a.scorePriorityAction(v(w), { type: "pass" }); return s(true) - s(false); };
     expect(d("glorious_anthem", 0)).toBeGreaterThan(0.7);
     expect(Math.abs(d("grizzly_bears", 1))).toBeLessThan(0.2);

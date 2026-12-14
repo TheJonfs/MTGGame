@@ -83,13 +83,16 @@ export const ABZAN_FORMAT = constructed("abzan", "Abzan", "white, black and gree
 export const TEMUR_FORMAT = constructed("temur", "Temur", "green, blue and red. Great bodies, bounce and burn — the Unwinder sends it all home", { ...OPEN_BASE, colorsWithin: ["G", "U", "R"], manaWithin: true });
 export const BANT_FORMAT = constructed("bant", "Bant", "green, white and blue. Angels and auras, and the Sower plants a forest for every land", { ...OPEN_BASE, colorsWithin: ["G", "W", "U"], manaWithin: true });
 /** The formats that have a field of their own lists (data/convocation/formats/<id>/), a table of record and a door. */
-export const FIELD_FORMAT_IDS = ["open", "peasant", "naya", "esper", "mardu", "grixis", "jund", "jeskai", "sultai", "abzan", "temur", "bant", "bodies", "nothing-dear"] as const;
+export const FIELD_FORMAT_IDS = ["open", "peasant", "naya", "esper", "mardu", "grixis", "jund", "jeskai", "sultai", "abzan", "temur", "bant", "bodies", "nothing-dear", "nothing-sudden"] as const; // post-S76 (Chris): Nothing Sudden, the third gate with a field
 export const PAUPER_FORMAT = constructed("pauper", "Pauper", "tier 1 only — honest creatures and spells", { minCards: 60, maxTier: 1, banned: OPEN_FORMAT.rule.banned! });
 /** Post-S71a (Chris): Bodies bans the Power (POWER_IDS); the High Grounds stay restricted to one. */
+/** The gates' base (Bodies and Nothing Dear first; post-S76, Chris: every gate): the Open's rule with the Power banned — the
+ * High Grounds stay, one each, and the legends stay legal as they are in Bodies. */
+const NO_POWER = { ...OPEN_BASE, banned: [...OPEN_BASE.banned, ...POWER_IDS] };
 export const BODIES_FORMAT = constructed("bodies", "Bodies", "Odile's gate: twenty-four creatures in sixty, and no Power — the High Grounds one each", { ...OPEN_BASE, banned: [...OPEN_BASE.banned, ...POWER_IDS], minCreatures: 24 });
-export const NOTHING_SMALL_FORMAT = constructed("nothing-small", "Nothing Small", "Zinnia's gate: every creature's power two or more", { ...OPEN_BASE, minCreaturePower: 2 });
-export const NOTHING_SUDDEN_FORMAT = constructed("nothing-sudden", "Nothing Sudden", "Ovna's gate: no instants", { ...OPEN_BASE, bannedTypes: ["Instant"] });
-export const HALF_GROUND_FORMAT = constructed("half-ground", "Half Ground", "Isaura's gate: half the deck is land", { ...OPEN_BASE, minLandFraction: 0.5 });
+export const NOTHING_SMALL_FORMAT = constructed("nothing-small", "Nothing Small", "Zinnia's gate: every creature's power two or more, and no Power — the High Grounds one each", { ...NO_POWER, minCreaturePower: 2 });
+export const NOTHING_SUDDEN_FORMAT = constructed("nothing-sudden", "Nothing Sudden", "Ovna's gate: no instants, and no Power — the High Grounds one each", { ...NO_POWER, bannedTypes: ["Instant"] });
+export const HALF_GROUND_FORMAT = constructed("half-ground", "Half Ground", "Isaura's gate: half the deck is land, and no Power — the High Grounds one each", { ...NO_POWER, minLandFraction: 0.5 });
 /** S72 Part 4 (Chris, 2026-11-14): Nothing Dear bans the Power as Bodies does (the Lotus and the Moxen are mana value
  * zero and would otherwise be the format); the High Grounds stay restricted to one. The door is the brief's line. */
 export const NOTHING_DEAR_FORMAT = constructed("nothing-dear", "Nothing Dear", "Meliyan's gate: nothing that costs more than four. The curve is the deck — and no Power, the High Grounds one each", { ...OPEN_BASE, banned: [...OPEN_BASE.banned, ...POWER_IDS], maxManaValue: 4 });
@@ -100,7 +103,6 @@ export const NOTHING_DEAR_FORMAT = constructed("nothing-dear", "Nothing Dear", "
  * the door and the builder's tests read; `fieldFormat` finds them for the tools). The Convocation's reading: the Open's
  * pool and restricted list, the Power banned as in Bodies and Nothing Dear (the High Grounds one each), and the gate's
  * own rule on top. The Journey's reading (the Power legal at the gate) is `phaseThreeJourneyRule`. */
-const NO_POWER = { ...OPEN_BASE, banned: [...OPEN_BASE.banned, ...POWER_IDS] };
 export const PHASE_THREE_DRAFTS: readonly (ConstructedFormat & { ground: string; guardian: string })[] = [
   { ...constructed("burnfallow", "Burnfallow", "Drakonyx's gate: basic lands and the High Grounds, and no other land", { ...NO_POWER, landsWithin: [...HIGH_GROUNDS] }), ground: "burnfallow", guardian: "drakonyx" },
   { ...constructed("ranksmere", "Ranksmere", "Whelkin's gate: no creature whose power is greater than its toughness", { ...NO_POWER, creatureShape: "powerAtMostToughness" }), ground: "ranksmere", guardian: "whelkin" },

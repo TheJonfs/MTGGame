@@ -22,6 +22,20 @@ Session 76 (brief `docs/briefs/session-76-brief.md`). AI code moved: ladder run 
 - **Part 5 — the run of record**: all fourteen formats and the two gates on pilot 195; `open:gen`; reference docs; the reading list refreshed.
 - **Deviations**: (1) rule 4 capped at two answers for an opponent-facing plan (129). (2) A study control format, `open-no-power`, the brief did not ask for. (3) A combo list's plan is carried through the repair less its missing cards. (4) Two probe rows in Part 3 Chris did not ask for (the mill lists with their Control Magics kept); neither adopted. (5) No book for 104, 107 or 110. (6) The two adopted rows clear ADR-168 on its S58 wording only (136).
 
+## Since Session 76
+
+*(2026-12-14. Detail: `docs/decision-updates/s76.md`, "Since Session 76".)*
+
+- **Nothing Sudden has a field and a door.** Chris chose it first of the eight pending Constructed formats, to test whether creatures with flash undo "no instants". It is in `FIELD_FORMAT_IDS` (the Convocation and the single-match picker offer it). Fifteen lists: fourteen seeds ported from no-Power sources by `pnpm gate:seeds`, and Chris's Bant Flash Snakes.
+- **Every gate format bans the Power.** Chris's ruling: the twelve Power cards (`POWER_IDS`) are banned in Nothing Small, Nothing Sudden and Half Ground as in Bodies and Nothing Dear; legends stay legal, High Grounds one each. One const (`NO_POWER`) is now the base of all ten gate rules.
+- **Chris's run: Bant Flash Snakes, 19–0 in matches, 38–2 in games** (event 944990). Four each of Mystic Snake, Restoration Angel and Reaper's Forerunner behind Order Druid; 23 Druid activations, 11 for Rampaging Baloths. Registered as `nothing-sudden:flashsnakes`, as he played it.
+- **Books 196, 197, 198 — the pilot is 198.** Ladder gate PASS, cast census 195→198 no flags, 1,446 tests pass (exit 0).
+  - **196 `xsink`** — Manaba taps that bought nothing. Four faults: {X}{X} priced as one X; an X spell's colours never checked; Snakes tapped toward Clutch Guard's *graveyard* ability while the Guard stood on the battlefield; a tap's colour checked against every Snake standing instead of the fewest taps that pay.
+  - **197 `counterspread`** — a creature that already out-sizes every creature opposite takes no more of the Rage Cobra's counters; they build the next body. (All 79 triggers in his run went onto the pilot's largest creature; one Cobra reached 50/50 behind a deathtouch blocker.)
+  - **198 `secondmain`** — with an attacker ready, a creature that cannot change this combat is cast in the second main phase; the attack is read with the held bodies standing. Chris asked for this: the pilot made 246 of 250 own-turn casts before combat.
+- **Nothing Sudden's table of record (pilot 198, 100 game ones and 60 matches a pairing, seed 91)**, matches / game one: Emerald Snakes 67.6 / 63.5, Reaper Clio 67.1 / 62.4, **Bant Flash Snakes 64.5 / 58.9**, Dungrove Auras 63.3 / 58.4, Gr Drakonyx 59.9 / 57.7, Mardu Control 58.6 / 57.7, Wurmspeaker 48.2, Massocrafts 48.1, Mono-Black Midrange 44.2, Thicket 43.3, Stampede 41.5, Jund Dragons 39.6, Bant Countersnake 38.8, Rabble 38.2, Minefield 27.0. Flash Snakes loses only to Emerald Snakes (43%) and is level with Mardu Control (52%).
+- **The other thirteen formats' tables are still on pilot 195.**
+
 ## Live concerns
 Numbers are kept from the old handoff; the dead are dropped. Owner in brackets: **I** the implementer, **P** the planner, **C** Chris.
 
@@ -89,6 +103,14 @@ Numbers are kept from the old handoff; the dead are dropped. Owner in brackets: 
 - **36 [I]** — Bant Countersnake loses to Mono-Black Clio 27–73; no test guide recovered it.
 - **38, 40 [I]** — each-player recoil and Discontinuous Flash are priced flat; unmeasured.
 - **66 [C]** — pool gaps seen in the slot pass, for the Cube (326 of 360): mill beyond Silt Spirit; a white-black token payoff; control finishers outside the legends; two-drops outside the hybrid cycle; an answer to nonbasic lands and legends.
+
+**139. The pilot does not read the opponent's open mana.** *(new, post-S76; Chris's Bant Flash Snakes run)* Two readers of the 33 Swiss games listed about twenty spells cast one a turn into untapped Mystic Snake mana (or into Restoration Angel blinking a Snake already out), and several small creatures sent into open mana with the Sower's Sphinx ability on the table. Nothing in the block or cast logic prices what the opponent's untapped mana and known flash cards can do. This is larger than book 198 and is the other half of the same complaint. *Planner: scope it as its own piece — a probe first (ADR-167) of how often a cast or attack walks into a flash play the opponent's list and mana allow.*
+
+**140. Book 198 cannot be measured by the tables.** *(new)* The pilot's own blocks do not read the attacker's hand or mana, so holding a creature to the second main phase changes nothing AI-against-AI; the ladder and census show only that it does no harm. Its worth is against Chris. It is also narrow on purpose: creatures only, and not one whose cost needs a creature's mana, so in Snake decks most casts still come first (about a quarter of attack-turn casts moved in a 42-game check). Sorceries that do not touch the board (Harmonize) are not held. *Planner: rule on whether to widen it.*
+
+**141. Flash creatures in Nothing Sudden — the evidence so far.** *(new; Chris's question)* In his hands the list went 38–2; in the pilot's it is third of fifteen at 64.5, behind two lists with no counter-magic, and the best flash deck is not the best deck. The gap is the usual one (concern 104). Bant Countersnake's seed (38.8) is a rough repair and says nothing. *Chris: whether to extend the rule to flash is his call; the table alone does not make the case for a ban.*
+
+**142. The six Forest bodies in Bant Flash Snakes' fifteen.** *(new; Chris's own doubt)* Dungrove Elder, Gaean Wurm and Pelakka Wurm were cast five times in 21 sideboarded games of his run; Terrain Collapse 7, Control Magic 5, Tormod's Crypt 3. The list has no guide. *Chris: replacements to trial, under ADR-168.*
 
 ## Owed
 - **To the planner**: 128 (what, if anything, should lower Hydro Rock, now that the Druid is answered); 129 (ADR-209's reach); 107/110 (the discard rule); 104; 132 (Ranksmere's rule as a Kavu ban that crowns the Rabble); 133 (Volmaw's play/draw gap); 134 (the repair's mana) before the three smoke fields are tuned or recorded; 136 (which bar).

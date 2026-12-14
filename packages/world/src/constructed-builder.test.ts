@@ -4,7 +4,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadCardPool } from "@shandalar/cards/loader";
 import { cardColors, castableWith, castingColours, manaValue, parseManaCost } from "@shandalar/cards";
-import { CONSTRUCTED_FORMATS, OPEN_FORMAT, PEASANT_FORMAT, PAUPER_FORMAT, BODIES_FORMAT, HALF_GROUND_FORMAT, NOTHING_DEAR_FORMAT, NOTHING_SMALL_FORMAT, NOTHING_SUDDEN_FORMAT } from "./formats.js";
+import { CONSTRUCTED_FORMATS, OPEN_FORMAT, PEASANT_FORMAT, PAUPER_FORMAT, BODIES_FORMAT, HALF_GROUND_FORMAT, NOTHING_DEAR_FORMAT, NOTHING_SMALL_FORMAT, NOTHING_SUDDEN_FORMAT, POWER_IDS } from "./formats.js";
 import { authoredLists } from "./authored-lists.js";
 import { buildConstructedDeck, cardLegal, copyCap, legalShare, OPEN_MEANS, selectCandidates, tuneVariation, VARIATION_TERMS } from "./constructed-builder.js";
 import { checkDeck } from "./legality.js";
@@ -115,8 +115,8 @@ describe("the Constructed builder (S52)", () => {
 
   it("the repair cuts what a rule forbids and fills role for role: a list with instants under Nothing Sudden, a list with big spells under Nothing Dear, the extras of a restricted card", () => {
     const tally = library.find((l) => l.key === "open:kiln")!; // an instants-and-sorceries deck (S60: the Tally is archived; the Kiln stands in)
-    const b = buildConstructedDeck(NOTHING_SUDDEN_FORMAT, rating, 1, [tally], cards);
-    expect(b.cut.every((c) => d(c.cardId).types.includes("Instant") || b.swaps.some((s) => s.out === c.cardId))).toBe(true);
+    const b = buildConstructedDeck(NOTHING_SUDDEN_FORMAT, rating, 1, [tally], cards, { from: tally.key }); // post-S76: Nothing Sudden has a field of its own too
+    expect(b.cut.every((c) => d(c.cardId).types.includes("Instant") || (POWER_IDS as readonly string[]).includes(c.cardId) /* post-S76: the gate bans the Power too */ || b.swaps.some((s) => s.out === c.cardId))).toBe(true);
     expect(size(b.cut)).toBeGreaterThan(4);
     expect(b.check.ok).toBe(true);
     const wurm = library.find((l) => l.key === "open:wurmspeaker")!;
@@ -160,7 +160,7 @@ describe("Peasant (S62, ADR-176): a second format with its own field", () => {
     const small = Object.keys(FORMAT_FIELD.peasant!).filter((k) => count(k, (t) => t <= 2) >= p.small).length, n = Object.keys(FORMAT_FIELD.peasant!).length;
     expect(small).toBeGreaterThanOrEqual(3);
     expect(small).toBeLessThan(n); // not every Peasant deck is "small"
-    expect(sideboardTermsFor("nothing-sudden").scale).toEqual(OPEN_SHAPE_SCALE); // a format without a field: the Open's
+    expect(sideboardTermsFor("nothing-small").scale).toEqual(OPEN_SHAPE_SCALE); // a format without a field: the Open's (post-S76: Nothing Sudden has one)
   });
 });
 

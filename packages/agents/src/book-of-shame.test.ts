@@ -3195,6 +3195,64 @@ describe("books of shame 178–182 (post-S73a — the five High Ground legends' 
     expect(off.manaBurst(end, tap("G"))?.enables).toBe(true);
   });
 
+  it("book of shame 196 (xsink — Chris's Bant Flash Snakes run, rounds 6 and 8: Manaba tapped toward an Emerald Keeper and a Savage Twister, nothing cast): an {X}{X} cost takes two mana an X, and the X the taps reach is paid in its colours", () => {
+    const a = agent(), off = offAgent("xsink");
+    const tap = (color: string) => ({ type: "activateAbility" as const, objectId: "mb", abilityIndex: 0, targets: [], color }) as never;
+    // round 6 game one, his turn 3: Bayou, Tropical Island, one Manaba, the Keeper in hand — three mana is X = 0 still
+    const keeper = (snakes: Obj[]) => mkView({ hand: [{ objectId: "h_k", cardId: "the_emerald_keeper" }], battlefield: [{ id: "by", cardId: "bayou", controller: 0 }, { id: "ti", cardId: "tropical_island", controller: 0 }, { id: "mb", cardId: "manaba", controller: 0 }, ...snakes] });
+    expect(a.manaBurst(keeper([]), tap("G"))?.enables).toBe(false);
+    expect(off.manaBurst(keeper([]), tap("G"))?.enables).toBe(true); // the old count: one tap, one X
+    // a second Snake: four mana, X = 1 in reach — the taps are taken
+    expect(a.manaBurst(keeper([{ id: "cg", cardId: "clutch_guard", controller: 0 }]), tap("G"))?.enables).toBe(true);
+    // round 8 game two, turn 5: Shevelport ({W} or {G}) and two Snakes, a Twister in hand, {X}{R}{G} — red must come from a tap
+    const twister = mkView({ hand: [{ objectId: "h_t", cardId: "savage_twister" }], battlefield: [{ id: "sp", cardId: "shevelport", controller: 0 }, { id: "mb", cardId: "manaba", controller: 0 }, { id: "m2", cardId: "manaba", controller: 0 }, ...Array.from({ length: 6 }, (_, i) => ({ id: `e${i}`, cardId: "llanowar_elves", controller: 1 as const }))] });
+    if (off.manaBurst(twister, tap("U"))?.enables) { // (the Twister at X = 1 is wanted on this board)
+      expect(a.manaBurst(twister, tap("R"))?.enables).toBe(true);
+      // the first tap went to blue (the generic); the last Snake must then make the red — white, as he saw, pays nothing
+      const second = (): GameView => ({ ...twister, manaPool: { ...twister.manaPool, U: 1 }, battlefield: twister.battlefield.map((o) => (o.id === "m2" ? { ...o, tapped: true } : o)) });
+      expect(a.manaBurst(second(), tap("R"))?.enables).toBe(true);
+      expect(a.manaBurst(second(), tap("W"))?.enables).toBe(false);
+      expect(off.manaBurst(second(), tap("W"))?.enables).toBe(true);
+    } else throw new Error("the Twister board no longer wants the cast — rebuild the fixture");
+    // the sanity run before the Nothing Sudden table: Clutch Guards on the battlefield, lands in hand, the opponent's end
+    // step — the Guard's graveyard ability is not a sink while the Guard stands
+    const guards = mkView({ hand: [{ objectId: "h_l", cardId: "bayou" }], battlefield: [{ id: "ta", cardId: "taiga", controller: 0 }, { id: "mb", cardId: "manaba", controller: 0 }, { id: "c1", cardId: "clutch_guard", controller: 0 }, { id: "c2", cardId: "clutch_guard", controller: 0 }, { id: "ms", cardId: "mystic_snake", controller: 0 }, { id: "gb", cardId: "grizzly_bears", controller: 1 }], step: "END", activePlayer: 1 });
+    expect(a.manaBurst(guards, tap("G"))?.enables).toBe(false);
+    expect(off.manaBurst(guards, tap("G"))?.enables).toBe(true);
+    // the Reeve, {1}{B}{B}{U}{G}, one black short of five lands: the one tap it needs is the black one
+    const reeve = mkView({ hand: [{ objectId: "h_r", cardId: "the_reeve" }], battlefield: [{ id: "b1", cardId: "breeding_pool", controller: 0 }, { id: "b2", cardId: "breeding_pool", controller: 0 }, { id: "wr", cardId: "wrackroot", controller: 0 }, { id: "nb", cardId: "nightbower", controller: 0 }, { id: "ti", cardId: "tropical_island", controller: 0 }, { id: "mb", cardId: "manaba", controller: 0 }, { id: "m2", cardId: "manaba", controller: 0 }, { id: "m3", cardId: "manaba", controller: 0 }] });
+    expect(a.fewestTaps(reeve, "{1}{B}{B}{U}{G}", 3)).toBe(1);
+    expect(a.manaBurst(reeve, tap("B"))?.enables).toBe(true);
+    expect(a.manaBurst(reeve, tap("G"))?.enables).toBe(false);
+    expect(off.manaBurst(reeve, tap("G"))?.enables).toBe(true);
+  });
+
+  it("book of shame 198 (secondmain — Chris: 246 of the pilot's 250 own-turn casts were made before combat): with an attacker ready, a body that changes nothing about this combat waits for the second main phase, and the attack is read with it standing", () => {
+    const a = agent(), off = offAgent("secondmain");
+    const F: Obj[] = Array.from({ length: 4 }, (_, i) => ({ id: `f${i}`, cardId: "forest", controller: 0 as const }));
+    const bears: Obj = { id: "gb", cardId: "grizzly_bears", controller: 0 };
+    const cast = (id: string) => ({ type: "castSpell" as const, objectId: id, targets: [] }) as never;
+    const v = (cardId: string, bf: Obj[], step = "MAIN1") => mkView({ hand: [{ objectId: "h", cardId }], battlefield: [...F, ...bf], step });
+    expect(a.secondMainHeld(v("order_druid", [bears]), cast("h"))).toBe(true); // a {T} ability it cannot use yet
+    expect(a.scorePriorityAction(v("order_druid", [bears]), cast("h"))).toBe(-Infinity);
+    expect(off.scorePriorityAction(v("order_druid", [bears]), cast("h"))).toBeGreaterThan(-Infinity);
+    expect(a.scorePriorityAction(v("order_druid", [bears], "MAIN2"), cast("h"))).toBeGreaterThan(a.scorePriorityAction(v("order_druid", [bears], "MAIN2"), { type: "pass" })); // and cast after combat
+    expect(a.secondMainHeld(v("gaean_wurm", [bears]), cast("h"))).toBe(true); // a static that reads only itself
+    expect(a.secondMainHeld(v("order_druid", []), cast("h"))).toBe(false); // no attacker: nothing to hide it from
+    expect(a.secondMainHeld(v("order_druid", [{ ...bears, summoningSick: true }]), cast("h"))).toBe(false);
+    expect(a.secondMainHeld(v("flametongue_kavu", [bears]), cast("h"))).toBe(false); // an enters trigger clears the way
+    expect(a.secondMainHeld(v("blood_artist", [bears]), cast("h"))).toBe(false); // a trigger combat can set off
+    expect(a.secondMainHeld(v("goblin_chieftain", [bears]), cast("h"))).toBe(false); // haste, and a static past itself
+    expect(a.secondMainHeld(v("manaba", [bears]), cast("h"))).toBe(false); // an ability with no {T}: mana now
+    expect(a.secondMainHeld(v("clutch_guard", [bears, { id: "mb", cardId: "manaba", controller: 0 }]), cast("h"))).toBe(false); // enters trigger — and a Snake beside the Manaba
+    // the attack's board: the held Druid stands on it (sick), as far as the mana reaches
+    const held = v("order_druid", [bears]);
+    a.secondMainHeld(held, cast("h"));
+    const read = a.withHeldBodies({ ...held, step: "DECLARE_ATTACKERS" });
+    expect(read.battlefield.filter((o) => o.cardId === "order_druid").map((o) => [o.summoningSick, o.power])).toEqual([[true, 2]]);
+    expect(a.withHeldBodies({ ...held, step: "DECLARE_ATTACKERS", battlefield: held.battlefield.map((o) => (o.cardId === "forest" ? { ...o, tapped: true } : o)) }).battlefield.some((o) => o.cardId === "order_druid")).toBe(false);
+  });
+
   it("book of shame 186 (fightaim — the Forerunner's fight at a Nighthawk, then Putrefy at the same Nighthawk): our own fight trigger on the stack answers its target", () => {
     const a = agent();
     const bf: Obj[] = [{ id: "rf", cardId: "reapers_forerunner", controller: 0 }, { id: "vn", cardId: "vampire_nighthawk", controller: 1 }, { id: "sa", cardId: "serra_angel", controller: 1 }];

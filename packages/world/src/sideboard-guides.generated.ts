@@ -2845,6 +2845,114 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
   "only": true
  },
  {
+  "key": "nothing-sudden:massocrafts",
+  "fifteen": [
+   {
+    "cardId": "the_meathook_massacre",
+    "count": 2
+   },
+   {
+    "cardId": "protocol",
+    "count": 4
+   },
+   {
+    "cardId": "mystic_snake",
+    "count": 4
+   },
+   {
+    "cardId": "seraphina_the_initiative",
+    "count": 2
+   },
+   {
+    "cardId": "the_jet_witch",
+    "count": 2
+   },
+   {
+    "cardId": "tormods_crypt",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "protocol",
+    "n": 4,
+    "out": [
+     "birds_of_paradise",
+     "manaba"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   },
+   {
+    "in": "the_meathook_massacre",
+    "n": 2,
+    "out": [
+     "the_jet_witch",
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "shrinks"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "nothing-sudden:drakonyx",
+  "fifteen": [
+   {
+    "cardId": "voracious_cobra",
+    "count": 4
+   },
+   {
+    "cardId": "pyroclasm",
+    "count": 4
+   },
+   {
+    "cardId": "seasoned_pyromancer",
+    "count": 4
+   },
+   {
+    "cardId": "the_ruby_tyrant",
+    "count": 3
+   }
+  ],
+  "rows": [
+   {
+    "in": "pyroclasm",
+    "n": 4,
+    "out": [
+     "birds_of_paradise"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "voracious_cobra",
+    "n": 4,
+    "out": [
+     "manaba"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 3,
+    "out": [
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
   "key": "ranksmere:hydrorock",
   "fifteen": [
    {
@@ -5435,7 +5543,7 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
 
 /** S62 (ADR-176): the `small` and `large` shapes' thresholds by format — the Open's as measured since S59; another
  * format's the counts at the same ranks of its own field (sideboard-ai.SHAPE_RANKS). */
-export const SHAPE_SCALES: Record<string, { small: number; large: number }> = {"open":{"small":15,"large":8},"peasant":{"small":20,"large":4},"naya":{"small":18,"large":3},"esper":{"small":10,"large":8},"mardu":{"small":18,"large":3},"grixis":{"small":15,"large":3},"jund":{"small":20,"large":3},"jeskai":{"small":12,"large":3},"sultai":{"small":14,"large":8},"abzan":{"small":18,"large":8},"temur":{"small":18,"large":2},"bant":{"small":16,"large":7},"bodies":{"small":22,"large":6},"nothing-dear":{"small":18,"large":2},"ranksmere":{"small":14,"large":8},"volmaw":{"small":8,"large":5},"hearthspire":{"small":14,"large":9},"burnfallow":{"small":14,"large":8},"nightbower":{"small":10,"large":11},"open-no-power":{"small":14,"large":8}};
+export const SHAPE_SCALES: Record<string, { small: number; large: number }> = {"open":{"small":15,"large":8},"peasant":{"small":20,"large":4},"naya":{"small":18,"large":3},"esper":{"small":10,"large":8},"mardu":{"small":18,"large":3},"grixis":{"small":15,"large":3},"jund":{"small":20,"large":3},"jeskai":{"small":12,"large":3},"sultai":{"small":14,"large":8},"abzan":{"small":18,"large":8},"temur":{"small":18,"large":2},"bant":{"small":16,"large":7},"bodies":{"small":22,"large":6},"nothing-dear":{"small":18,"large":2},"nothing-sudden":{"small":22,"large":4},"ranksmere":{"small":14,"large":8},"volmaw":{"small":8,"large":5},"hearthspire":{"small":14,"large":9},"burnfallow":{"small":14,"large":8},"nightbower":{"small":10,"large":11},"open-no-power":{"small":14,"large":8}};
 
 /** S61 (Part 2): the out-rule adopted per list (matched by its sixty), where it measured a gain. */
 export const SIDEBOARD_OUT_RULES: readonly { key: string; sixty: { cardId: string; count: number }[]; out61: { small?: boolean; spells?: boolean; graveyard?: boolean } }[] = [
@@ -5801,6 +5909,8 @@ export const LIST_GUIDES: Record<string, string> = {
  "nothing-dear:massocrafts": "nothing-dear:massocrafts",
  "nothing-dear:mbclio": "grixis:mbclio",
  "nothing-dear:marducontrol": "marducontrol",
+ "nothing-sudden:massocrafts": "nothing-dear:massocrafts",
+ "nothing-sudden:drakonyx": "temur:drakonyx",
  "ranksmere:hydrorock": "ranksmere:hydrorock",
  "ranksmere:massocrafts": "sultai:massocrafts",
  "ranksmere:drakonyx": "temur:drakonyx",
