@@ -6,11 +6,11 @@
  * the world's component over this controller's source: the sealed pool and the event's one deck.
  */
 import type { CardDef } from "@shandalar/cards";
-import { HeuristicAgent, difficultyProfile } from "@shandalar/agents";
+import { HeuristicAgent } from "@shandalar/agents";
 import {
   CONSTRUCTED_FORMATS, CONVOCATION_SEATS, shortStages, stagePodDrafts, checkSideboard, suggestedSideboard, SIDEBOARD_SIZE, eventDifficulty, type ConvocationDifficulty, buildConstructedDeck, selectCandidates, type ConstructedFormat, currentStage, defaultStages, finishTitle, keepAllowance, lastLimitedPool, newConvocation, nextStage, registerDecklist, stageLastRound, type ConvocationStage, convocationNames, limitedView, DRAFT_PLANE, authoredListsFrom, cardLegal, copyCap, deserializeWorld, eventFormat, isBasic, newConstructedEvent, suggestedConstructedDeck, draftDirection, draftPack, draftStep, draftTotalPicks, newDraftEvent, suggestedPick, EVENT_SAVE_KEY, LEDGER_KEY, MatchSeries, SEALED_PLANE, addCopy, advanceBracket, advanceEvent, bracketRound, bracketRoundComplete, buildLimitedDeck, checkEventDeck, closeRound, deserializeEvent, finalPlaces, playBracketFieldRound, recordBracketSeries, resolveKnobs, seatForGame,
   GAMES_KEY, GAMES_KEPT, ledgerEntry, lifeModifiers, newSealedEvent, pairingOf, playFieldRound, poolCollection, recordSeries, registerDeck, removeCopy, resultOf, roundComplete, saveCurrentSeries,
-  serializeEvent, eventSeries, seriesSeed, seriesSetup, standings, type CardRatingTable, type Catalog, type ConvocationEvent, type ConvocationLedgerEntry, type ConvocationPackData,
+  serializeEvent, seatProfile, eventSeries, seriesSeed, seriesSetup, standings, type CardRatingTable, type Catalog, type ConvocationEvent, type ConvocationLedgerEntry, type ConvocationPackData,
   type Decklist, type KnobValues, type SeatAgents, type Standing,
 } from "@shandalar/world";
 import { FORMAT_DECKS } from "@shandalar/sim/open-decks";
@@ -495,7 +495,7 @@ export class ConvocationController {
   }
   private async finishRound(): Promise<void> {
     await new Promise((r) => setTimeout(r, 30)); // let the screen paint before the main thread is taken
-    const agents: SeatAgents = (seat, opponent, seed, side) => new HeuristicAgent(seed * 2 + 1 + side, this.pool, difficultyProfile("master", seat.archetype, opponent.deck, seat.deck));
+    const agents: SeatAgents = (seat, opponent, seed, side) => new HeuristicAgent(seed * 2 + 1 + side, this.pool, seatProfile(seat, opponent, this.pool, this.rating));
     const t0 = typeof performance !== "undefined" ? performance.now() : 0;
     const pool = this.workers(), main = () => playFieldRound(this.event!, { cards: this.pool, knobs: this.knobs, rating: this.rating }, agents);
     let played: ConvocationEvent;
@@ -555,7 +555,7 @@ export class ConvocationController {
     let x = e; todo.forEach((p, i) => { x = recordSeries(x, p.a, p.b, done[i]!); });
     return x;
   }
-  private fieldAgents(): SeatAgents { return (seat, opponent, seed, side) => new HeuristicAgent(seed * 2 + 1 + side, this.pool, difficultyProfile("master", seat.archetype, opponent.deck, seat.deck)); }
+  private fieldAgents(): SeatAgents { return (seat, opponent, seed, side) => new HeuristicAgent(seed * 2 + 1 + side, this.pool, seatProfile(seat, opponent, this.pool, this.rating)); }
   /** S49: the bracket round's other matches (headless, here), then the next round's matches — or the finish. */
   private async finishBracketRound(): Promise<void> {
     await new Promise((r) => setTimeout(r, 30));

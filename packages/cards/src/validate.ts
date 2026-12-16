@@ -251,6 +251,7 @@ function validateTargetSpec(t: unknown, err: (m: string) => void): void {
     if (t[k] !== undefined && !(KEYWORDS as readonly string[]).includes(t[k] as string)) err(`target ${k}: unknown keyword "${t[k]}"`);
   }
   if (t.notSubtype !== undefined && typeof t.notSubtype !== "string") err(`target notSubtype must be a string`);
+  if (t.subtype !== undefined && (typeof t.subtype !== "string" || !t.subtype)) err(`target subtype must be a non-empty string (R-136)`);
   if (t.nonbasic !== undefined && t.nonbasic !== true) err(`target nonbasic must be true when present (R-127)`);
   if (t.other !== undefined && typeof t.other !== "boolean") err(`target other must be boolean`);
   if (t.anyOf !== undefined) {
@@ -564,6 +565,7 @@ const EFFECT_SHAPE: Record<Effect["type"], (e: Record<string, unknown>, err: (m:
   bounce: (e, err) => {
     needTargetOrScope(e, err); // S20: Arcanis returns itself via scope "self"
     if (e.to !== undefined && e.to !== "hand" && e.to !== "libraryTop") err(`bounce "to" must be hand|libraryTop (A10 — Temporal Spring)`);
+    if (e.chosenColor !== undefined && (e.chosenColor !== true || e.scope === undefined || e.target !== undefined)) err(`bounce chosenColor must be true, on a scope (R-137 — Wash Out)`);
   },
   counter: needTargetIndex,
   draw: (e, err) => {

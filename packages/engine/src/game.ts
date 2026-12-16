@@ -78,7 +78,9 @@ export type RequestPurpose =
   /** A10 word 7 (S22): the punisher fork — pay the stated cost or suffer the effect (the Stoker). */
   | "unlessPay"
   /** S36 (R-096 word 3): name a card from the hand's distinct names (the Collector). */
-  | "chooseName";
+  | "chooseName"
+  /** Post-S77 (R-137, Wash Out): choose a colour as an effect resolves. */
+  | "chooseColor";
 
 /** ADR-048: identity + pending effects of the thing asking for targets, so
  * agents can classify (rule 8 / evaluation) without guessing the source. */

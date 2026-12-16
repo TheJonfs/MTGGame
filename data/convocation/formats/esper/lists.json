@@ -113,7 +113,7 @@
    "name": "the Barrow",
    "title": "Mono-Black Control (B)",
    "archetype": "control",
-   "source": "S65 seed (the planner's, built by the implementer): the Pall's shell without its engine — the Usher is Mardu's and legal only there, so no loop in Esper. The Jet Witch's draw, Drana, Nighthawk, Hypnotic Specter, Nekrataal; Doom Blade, Edict, the Tutor.",
+   "source": "S65 seed (the planner's, built by the implementer): the Pall's shell without its engine — the Usher is Mardu's and legal only there, so no loop in Esper. The Jet Witch's draw, Drana, Nighthawk, Hypnotic Specter, Nekrataal; Doom Blade, Edict, the Tutor. S77 (ADR-168 in its one wording, the brief's Part 0): −2 Gravedigger, +2 Nyxathid — +3.0 ± 1.8 pooled over seeds 91 and 173 (S73).",
    "poolAt": 283,
    "decklist": [
     {
@@ -153,10 +153,6 @@
      "count": 4
     },
     {
-     "cardId": "gravedigger",
-     "count": 2
-    },
-    {
      "cardId": "doom_blade",
      "count": 4
     },
@@ -178,6 +174,10 @@
     },
     {
      "cardId": "sign_in_blood",
+     "count": 2
+    },
+    {
+     "cardId": "nyxathid",
      "count": 2
     }
    ]

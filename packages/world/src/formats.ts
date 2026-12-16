@@ -121,13 +121,17 @@ export const phaseThreeJourneyRule = (f: ConstructedFormat): DeckRule => {
  * seeds repaired under this rule (what the gate's own rule does, apart from the ban). A study format: no door, ever. */
 export const NO_POWER_CONTROL = constructed("open-no-power", "The Open without the Power", "a study format: the gates' control — the Open's rule with the Power banned", NO_POWER);
 /** S76: the gates that have a field of lists and no door yet, and their control. */
-export const GATE_FIELD_IDS = ["ranksmere", "volmaw", "hearthspire", "burnfallow", "nightbower", "open-no-power"] as const;
+/** S77 (Part 3): the survey for Ranksmere's second rule — "Nothing Weak": every creature's printed toughness three or
+ * more. Two readings of a star, for the census; Chris rules. Study formats: no door. The first Ranksmere rule stays above. */
+export const NOTHING_WEAK_STUDY = constructed("nothing-weak", "Nothing Weak", "Whelkin's gate (survey): every creature's printed toughness three or more — a star is not a number", { ...NO_POWER, creatureShape: "toughnessAtLeast3" });
+export const NOTHING_WEAK_STAR_STUDY = constructed("nothing-weak-star", "Nothing Weak (a star is legal)", "Whelkin's gate (survey): every creature's printed toughness three or more — a star is legal", { ...NO_POWER, creatureShape: "toughnessAtLeast3StarLegal" });
+export const GATE_FIELD_IDS = ["ranksmere", "volmaw", "hearthspire", "burnfallow", "nightbower", "open-no-power", "nothing-weak"] as const;
 
 /** Every Constructed format the builder passes its tests for (S52); the door offers the Open, the rest are data. */
 export const CONSTRUCTED_FORMATS: readonly ConstructedFormat[] = [OPEN_FORMAT, PEASANT_FORMAT, NAYA_FORMAT, ESPER_FORMAT, MARDU_FORMAT, GRIXIS_FORMAT, JUND_FORMAT, JESKAI_FORMAT, SULTAI_FORMAT, ABZAN_FORMAT, TEMUR_FORMAT, BANT_FORMAT, PAUPER_FORMAT, BODIES_FORMAT, NOTHING_SMALL_FORMAT, NOTHING_SUDDEN_FORMAT, HALF_GROUND_FORMAT, NOTHING_DEAR_FORMAT];
 
 /** S76: a format that has (or may have) a field — a door format or a gate. What the table tools look a format up by. */
-export const fieldFormat = (id: string): ConstructedFormat | undefined => CONSTRUCTED_FORMATS.find((f) => f.id === id) ?? PHASE_THREE_DRAFTS.find((f) => f.id === id) ?? (id === NO_POWER_CONTROL.id ? NO_POWER_CONTROL : undefined);
+export const fieldFormat = (id: string): ConstructedFormat | undefined => CONSTRUCTED_FORMATS.find((f) => f.id === id) ?? PHASE_THREE_DRAFTS.find((f) => f.id === id) ?? [NO_POWER_CONTROL, NOTHING_WEAK_STUDY, NOTHING_WEAK_STAR_STUDY].find((f) => f.id === id);
 
 /** Sealed from the Plane: six Classic packs, forty cards (formats doc §2.3). */
 export const SEALED_PLANE: LimitedFormat = {

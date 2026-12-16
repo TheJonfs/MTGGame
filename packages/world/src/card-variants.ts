@@ -15,6 +15,15 @@ export function variantDef(spec: string, cards: Map<string, CardDef>): CardDef {
     else if (k === "type") out.types = v.split("+") as typeof out.types;
     // Post-S70 (the Mountain ritual's rider): Mountaincycling at that cost, compiled as the loader compiles typed cycling
     else if (k === "mcycle") out.abilities = [...(out.abilities ?? d.abilities ?? []), { kind: "activated", zone: "hand", cost: { mana: v, discardSelf: true }, effects: [{ type: "searchLibrary", predicate: "subtype:Mountain", to: "hand" }] }];
+    // Post-S77 (Chris's Frontier Outpost): the SECOND mode of an ability an Aura gives its host — `omode=life1` / `life2`
+    // (you gain that much life), `omode=none` (the first mode alone: the ability is no longer modal)
+    else if (k === "omode") out.abilities = (d.abilities ?? []).map((a) => (a.kind !== "static" ? a : { ...a, effects: a.effects.map((e) => {
+      if (e.type !== "grantAbility" || !e.ability.modes || e.ability.modes.length < 2) return e;
+      const [first] = e.ability.modes as [NonNullable<typeof e.ability.modes>[number], ...unknown[]];
+      if (v === "none") { const { modes: _m, ...rest } = e.ability; return { ...e, ability: { ...rest, ...(first.targets ? { targets: first.targets } : {}), effects: first.effects } }; }
+      const life = /^life(\d+)$/.exec(v); if (!life) throw new Error(`card-test: omode=${v} (life<N> or none)`);
+      return { ...e, ability: { ...e.ability, modes: [first, { label: `You gain ${life[1]} life`, effects: [{ type: "gainLife" as const, amount: Number(life[1]), who: "you" as const }] }] } };
+    }) })) as NonNullable<typeof out.abilities>;
     else if (k === "pt") { const [p = 0, t = 0] = v.split("/").map(Number); (out as { power?: number }).power = p; (out as { toughness?: number }).toughness = t; }
     else if (k === "kw") (out as { keywords?: string[] }).keywords = v ? v.split("+") : [];
     // S56 (Protocol's sensitivity): the power an Aura takes from the enchanted creature

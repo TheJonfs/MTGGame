@@ -368,6 +368,7 @@ Resolved per `docs/art/printings.md`; regenerate with `pnpm art:fetch`. Flagged 
 | mox_sapphire | lea | 265 | Dan Frazier | 82da0972-b17b-4600-9efd-e9430a0db04b |
 | mystic_snake | apc | 112 | Daren Bader | f098a28c-5f9b-4a2c-b109-c342365eb948 |
 | nekrataal | vis | 66 | Adrian Smith | dba3e342-88b7-4692-a3f7-a3f56c0cf6b5 |
+| nyxathid | con | 49 | Raymond Swanland | 80c706ef-5a31-419d-83a3-d60522c14451 |
 | orcish_lumberjack | ice | 210 | Dan Frazier | 21ef13e3-658c-43a3-a290-4c5dde8e8b55 |
 | overgrown_tomb | rvr | 407 | Rob Alexander | 15c1114f-5f7c-4ecf-8aac-e48853df008b |
 | pacifism | mir | 32 | Robert Bliss | c891df1b-bae6-4d6d-85ee-42901c149f98 |
@@ -446,6 +447,7 @@ Resolved per `docs/art/printings.md`; regenerate with `pnpm art:fetch`. Flagged 
 | wall_of_blossoms | sth | 125 | Heather Hudson | 7eb4a1a3-efcf-4c9a-ad1f-0a3f8f2b456f |
 | wall_of_razors | sth | 100 | Michael Sutfin | 0bb37bcd-0bbd-4f3f-9623-803885750344 |
 | wall_of_reverence | con | 20 | Wayne Reynolds | 2fa3fc82-fc5a-4f60-bcd6-363c2deb769d |
+| wash_out | inv | 87 | Matthew D. Wilson | 7719d043-5827-4479-825b-23d9e979ead7 |
 | waste_not | m15 | 122 | Matt Stewart | 241d8f7d-3981-47c1-b7b8-748277fa452f |
 | waterfront_bouncer | mmq | 114 | Paolo Parente | 8dbdce9e-94fa-4ed5-9b97-d2026cffe7cb |
 | watery_grave | rvr | 415 | Rob Alexander | ef7f4762-4283-4368-948b-e60a29e78a0c |
@@ -860,3 +862,15 @@ The `shopTier` column (`1 | 2 | 3 | R`) is repo-canonical **on the card defs the
 | corontzasol | Corontzasol | tested | Creature — Angel Snake, Legendary 5/5 {R}{R}{R/W}{R/W}{W}{W}, prizeOnly; `flying`; two triggers (enters, attacks) with the same `modes`: `addCounters` +1/+1 ×2 scope self; `damage` amount `sourcePower`, target `creature` | Custom (Chris, 2026-11-19) — taken as printed. No new vocabulary. The counters feed the damage (Chris: intended). "Target creature" may be itself: with nothing else to aim at, the damage mode kills it (fixtured; the pilot takes the counters). A Snake: legal beside the Snake lists' tribal cards in Naya. No study run. |
 | abyssalume | Abyssalume | tested | Creature — Serpent, Legendary 5/5 {U}{U}{U/B}{U/B}{B}{B}, prizeOnly; `menace`; two triggers (enters, attacks) with the same `modes`: `modifyPT` −1/−1 scope allCreatures `other`, until end of turn (R-135); `bounce` target `nonlandPermanent` | Custom (Chris, 2026-11-19) — taken as printed. No study run. |
 | snail_0_3_wu | Snail Token | tested | Token: Creature — Snail 0/3, white and blue | Whelkin's token (Chris, 2026-11-19). Art: `docs/art/subjects/token-snail.md`; a Convocation face. |
+
+## Post-Session 77 addition — Frontier Outpost (Chris, 2026-12-16)
+
+| id | name | status | vocabulary | notes |
+|---|---|---|---|---|
+| frontier_outpost | Frontier Outpost | tested | Enchantment — Aura {W}, T2 (for its Peasant trial; Chris to set); targets `land` with `subtype` Plains (R-136); static `grantAbility` scope attached: activated {W}, {T} with `modes`: `createToken` soldier_1_1; `addCounters` +1/+1 on target `creature`; `cycling` {2} with `cyclingSearch` subtype:Plains | Custom (Chris, 2026-12-16) — built at {W}{W}, **taken at {W} as printed (Chris, 2026-12-16)**, the counter mode kept; the study variants `~omode=life1`, `~omode=life2`, `~omode=none` stay in `world/card-variants.ts`. Art and printed face from his render (MANIFEST). Unscored in Peasant's rating until the rebuild. Book 200: the pilot casts it on its own Plains. |
+
+## Post-Session 77 addition — Wash Out (Chris, 2026-12-16)
+
+| id | name | status | vocabulary | notes |
+|---|---|---|---|---|
+| wash_out | Wash Out | tested | Sorcery {3}{U}, T2 (for its probe; Chris to set); `bounce` scope allPermanents with `chosenColor` (R-137) | Real (Invasion; Scryfall-verified 2026-12-16). The first of Chris's five blue cards toward 39 a colour. Unscored in Peasant's rating until the rebuild. Book 202: the pilot names the colour with the best swing. |

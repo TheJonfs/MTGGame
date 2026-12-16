@@ -74,7 +74,7 @@ export function tuneVariation(over: Partial<typeof VARIATION_TERMS>): void { Obj
 
 type Role = "land" | "creature" | "spell";
 const BASIC_OF: Record<string, string> = { W: "plains", U: "island", B: "swamp", R: "mountain", G: "forest" };
-export interface ConstructedBuild { deck: Decklist; from: string; /** How far the seat moved from its list. */ tinker: Tinker; archetype: LibraryList["archetype"]; legalShare: number; cut: Decklist; added: Decklist; swaps: { out: string; in: string }[]; check: DeckCheck }
+export interface ConstructedBuild { /** S77: cards the repair took although `opts.avoid` named them (nothing else was legal in the slot). */ forced: string[]; deck: Decklist; from: string; /** How far the seat moved from its list. */ tinker: Tinker; archetype: LibraryList["archetype"]; legalShare: number; cut: Decklist; added: Decklist; swaps: { out: string; in: string }[]; check: DeckCheck }
 
 /** May one copy of this card be in a deck of this format at all? (The per-card half of the rule.) */
 export function cardLegal(d: CardDef, rule: DeckRule): boolean {
@@ -138,7 +138,7 @@ export function scaledTo(deck: Decklist, n: number, cards: Map<string, CardDef>)
   return [...part(true, landsN), ...part(false, n - landsN)];
 }
 
-export function buildConstructedDeck(format: ConstructedFormat, rating: CardRatingTable, seed: number, library: readonly LibraryList[], cards: Map<string, CardDef>, opts: { /** Force the tinker level (the tinker study); default: rolled from the seed. */ tinker?: Tinker; /** Force the source list. */ from?: string; /** S55 (ADR-158 amended): the seat's list draw — `top` leans to the lists that measure strong, `low` to those that measure weak. */ lists?: ListDraw; /** Post-S58 (the cap): lists this seat may not draw — those already at the field's cap. */ exclude?: ReadonlySet<string> } = {}): ConstructedBuild {
+export function buildConstructedDeck(format: ConstructedFormat, rating: CardRatingTable, seed: number, library: readonly LibraryList[], cards: Map<string, CardDef>, opts: { /** Force the tinker level (the tinker study); default: rolled from the seed. */ tinker?: Tinker; /** Force the source list. */ from?: string; /** S55 (ADR-158 amended): the seat's list draw — `top` leans to the lists that measure strong, `low` to those that measure weak. */ lists?: ListDraw; /** Post-S58 (the cap): lists this seat may not draw — those already at the field's cap. */ exclude?: ReadonlySet<string>; /** S77 (Part 4, the spread): cards the repair should not bring INTO a list that did not play them (already in a third of the field's seeds by repair) — taken only when nothing else is legal in the slot; `forced` on the result says where that happened. */ avoid?: ReadonlySet<string> } = {}): ConstructedBuild {
   rating = formatView(rating, format.id); // S62: the format's own score where it has one
   const rule = format.rule, rng = new WorldRng(seed);
   const def = (id: string) => { const d = cards.get(id); if (!d) throw new Error(`buildConstructedDeck: ${id} is not in the card pool`); return d; };
@@ -179,7 +179,13 @@ export function buildConstructedDeck(format: ConstructedFormat, rating: CardRati
   const inSource = new Set(source.decklist.map((e) => e.cardId));
   const poolOf = (r: Exclude<Role, "land">) => [...cards.values()].filter((d) => !isBasic(d.id) && !d.types.includes("Land") && role(d.id) === r && cardLegal(d, rule) && inColours(d.id) && !answersGraveyards(d)) /* S55: graveyard exile is never mained by the builder */.map((d) => d.id)
     .sort((a, b) => (rate(b) + (inSource.has(b) ? CONSTRUCTED_TERMS.inListBonus : 0)) - (rate(a) + (inSource.has(a) ? CONSTRUCTED_TERMS.inListBonus : 0)) || a.localeCompare(b));
-  const best = (r: Exclude<Role, "land">) => poolOf(r).find((id) => (deck.get(id) ?? 0) < copyCap(def(id), rule));
+  const forced: string[] = [];
+  const best = (r: Exclude<Role, "land">) => {
+    const open = poolOf(r).filter((id) => (deck.get(id) ?? 0) < copyCap(def(id), rule));
+    const spread = open.find((id) => inSource.has(id) || !opts.avoid?.has(id));
+    if (spread === undefined && open[0] !== undefined && !forced.includes(open[0])) forced.push(open[0]);
+    return spread ?? open[0];
+  };
   const basic = () => { // the basic the deck's pips want most, against what it already has
     const pips: Record<string, number> = {}; for (const [id, k] of deck) { if (role(id) === "land") continue; const c = colourPips(parseManaCost(def(id).manaCost)); for (const col of colours) pips[col] = (pips[col] ?? 0) + c[col] * k; }
     const have = (col: string) => [...deck].reduce((n, [id, k]) => n + (id === BASIC_OF[col] ? k : 0), 0);
@@ -189,7 +195,10 @@ export function buildConstructedDeck(format: ConstructedFormat, rating: CardRati
   // the source's own shape is the target: lands, creatures and spells in its proportions, at the format's size
   const min = Math.max(rule.minCards ?? 0, 30), srcSize = size(source.decklist) || 1;
   const want = (r: Role) => Math.round((source.decklist.reduce((n, e) => n + (role(e.cardId) === r ? e.count : 0), 0) / srcSize) * Math.max(min, deckSize()));
-  const target = { land: want("land"), creature: want("creature"), spell: 0 }; target.spell = Math.max(min, deckSize()) - target.land - target.creature;
+  // S77 (Part 4, concern 134): the repair replaces a mana source with a mana source — a free mana artifact the rule
+  // takes (a Mox, the Lotus) is refilled by a land of the list's colours, never a spell
+  const manaCut = cut.reduce((k, c) => { const d = def(c.cardId); return k + (role(c.cardId) !== "land" && manaValue(parseManaCost(d.manaCost)) === 0 && JSON.stringify(d.abilities ?? []).includes('"addMana"') ? c.count : 0); }, 0);
+  const target = { land: want("land") + manaCut, creature: want("creature"), spell: 0 }; target.spell = Math.max(min, deckSize()) - target.land - target.creature;
   for (let guard = 0; deckSize() < min && guard < 400; guard++) {
     const short = (["land", "creature", "spell"] as Role[]).map((r) => [r, target[r] - count(r)] as const).sort((a, b) => b[1] - a[1])[0]![0];
     const id = short === "land" ? basic() : best(short) ?? best(short === "creature" ? "spell" : "creature") ?? basic();
@@ -241,7 +250,7 @@ export function buildConstructedDeck(format: ConstructedFormat, rating: CardRati
   }
   const order = (a: string, b: string) => ["land", "creature", "spell"].indexOf(role(a)) - ["land", "creature", "spell"].indexOf(role(b)) || a.localeCompare(b);
   const final: Decklist = [...deck.keys()].sort(order).map((cardId) => ({ cardId, count: deck.get(cardId)! }));
-  return { deck: final, from: source.key, tinker, archetype: source.archetype, legalShare: chosen.share, cut: cut.filter((c) => c.count > 0), added: [...added].map(([cardId, n]) => ({ cardId, count: n })), swaps, check: checkDeck(final, null, rule, cards) };
+  return { deck: final, from: source.key, tinker, archetype: source.archetype, legalShare: chosen.share, cut: cut.filter((c) => c.count > 0), added: [...added].map(([cardId, n]) => ({ cardId, count: n })), forced, swaps, check: checkDeck(final, null, rule, cards) };
 }
 
 /** Post-S54 (Chris: fifteen-card sideboards in Constructed, the field too): a list's sideboard, built for the three

@@ -3437,16 +3437,16 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
     "count": 2
    },
    {
+    "cardId": "correspondence",
+    "count": 1
+   },
+   {
     "cardId": "faerie_macabre",
     "count": 2
    },
    {
     "cardId": "foxglove_dose",
     "count": 3
-   },
-   {
-    "cardId": "tormods_crypt",
-    "count": 1
    }
   ],
   "rows": [
@@ -4419,7 +4419,7 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
     "count": 1
    },
    {
-    "cardId": "char",
+    "cardId": "correspondence",
     "count": 1
    },
    {
@@ -4439,11 +4439,11 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
     "count": 1
    },
    {
-    "cardId": "lightning_bolt",
+    "cardId": "intuitive_mastery",
     "count": 1
    },
    {
-    "cardId": "loxodon_warhammer",
+    "cardId": "lightning_bolt",
     "count": 1
    },
    {
@@ -4537,11 +4537,11 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
     "count": 1
    },
    {
-    "cardId": "airship_crash",
+    "cardId": "aether_mutation",
     "count": 1
    },
    {
-    "cardId": "arcanis_the_omnipotent",
+    "cardId": "airship_crash",
     "count": 1
    },
    {
@@ -4619,15 +4619,15 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
     "count": 1
    },
    {
-    "cardId": "burnfallow_exuberant",
-    "count": 1
-   },
-   {
     "cardId": "essence_scatter",
     "count": 1
    },
    {
     "cardId": "faerie_macabre",
+    "count": 1
+   },
+   {
+    "cardId": "hymn_to_tourach",
     "count": 1
    },
    {
@@ -4639,11 +4639,11 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
     "count": 1
    },
    {
-    "cardId": "rage_cobra",
+    "cardId": "seasoned_pyromancer",
     "count": 1
    },
    {
-    "cardId": "seasoned_pyromancer",
+    "cardId": "siege_gang_commander",
     "count": 1
    }
   ],
@@ -4806,7 +4806,15 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
     "count": 1
    },
    {
-    "cardId": "burnfallow_exuberant",
+    "cardId": "correspondence",
+    "count": 1
+   },
+   {
+    "cardId": "daunting_terror",
+    "count": 1
+   },
+   {
+    "cardId": "discontinuous_flash",
     "count": 1
    },
    {
@@ -4814,27 +4822,19 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
     "count": 1
    },
    {
+    "cardId": "domain_pouncer",
+    "count": 1
+   },
+   {
+    "cardId": "drakuseth_maw_of_flames",
+    "count": 1
+   },
+   {
     "cardId": "foxglove_dose",
     "count": 1
    },
    {
-    "cardId": "hymn_to_tourach",
-    "count": 1
-   },
-   {
-    "cardId": "hypnotic_specter",
-    "count": 1
-   },
-   {
-    "cardId": "lightning_bolt",
-    "count": 1
-   },
-   {
-    "cardId": "reya_dawnbringer",
-    "count": 1
-   },
-   {
-    "cardId": "tendrils_of_corruption",
+    "cardId": "intuitive_mastery",
     "count": 1
    }
   ],
@@ -5538,12 +5538,93 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
    }
   ],
   "only": true
+ },
+ {
+  "key": "nothing-weak:sacredminefield",
+  "fifteen": [
+   {
+    "cardId": "pyroclasm",
+    "count": 1
+   },
+   {
+    "cardId": "counterspell",
+    "count": 2
+   },
+   {
+    "cardId": "wall_of_reverence",
+    "count": 3
+   },
+   {
+    "cardId": "wrath_of_god",
+    "count": 2
+   },
+   {
+    "cardId": "wave_of_reckoning",
+    "count": 1
+   },
+   {
+    "cardId": "absorb",
+    "count": 3
+   },
+   {
+    "cardId": "disenchant",
+    "count": 3
+   }
+  ],
+  "rows": [
+   {
+    "in": "wall_of_reverence",
+    "n": 3,
+    "out": [
+     "ponder"
+    ],
+    "when": [
+     "small",
+     "creatureDeck"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "ponder",
+     "counterspell"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "pyroclasm",
+    "n": 1,
+    "out": [
+     "counterspell"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "wave_of_reckoning",
+    "n": 1,
+    "out": [
+     "mind_stone"
+    ],
+    "when": [
+     "small",
+     "wide",
+     "creatureDeck"
+    ]
+   }
+  ],
+  "only": true
  }
 ];
 
 /** S62 (ADR-176): the `small` and `large` shapes' thresholds by format — the Open's as measured since S59; another
  * format's the counts at the same ranks of its own field (sideboard-ai.SHAPE_RANKS). */
-export const SHAPE_SCALES: Record<string, { small: number; large: number }> = {"open":{"small":15,"large":8},"peasant":{"small":20,"large":4},"naya":{"small":18,"large":3},"esper":{"small":10,"large":8},"mardu":{"small":18,"large":3},"grixis":{"small":15,"large":3},"jund":{"small":20,"large":3},"jeskai":{"small":12,"large":3},"sultai":{"small":14,"large":8},"abzan":{"small":18,"large":8},"temur":{"small":18,"large":2},"bant":{"small":16,"large":7},"bodies":{"small":22,"large":6},"nothing-dear":{"small":18,"large":2},"nothing-sudden":{"small":22,"large":4},"ranksmere":{"small":14,"large":8},"volmaw":{"small":8,"large":5},"hearthspire":{"small":14,"large":9},"burnfallow":{"small":14,"large":8},"nightbower":{"small":10,"large":11},"open-no-power":{"small":14,"large":8}};
+export const SHAPE_SCALES: Record<string, { small: number; large: number }> = {"open":{"small":15,"large":8},"peasant":{"small":20,"large":4},"naya":{"small":18,"large":3},"esper":{"small":10,"large":8},"mardu":{"small":18,"large":3},"grixis":{"small":15,"large":3},"jund":{"small":20,"large":3},"jeskai":{"small":12,"large":3},"sultai":{"small":14,"large":8},"abzan":{"small":18,"large":8},"temur":{"small":18,"large":2},"bant":{"small":16,"large":7},"bodies":{"small":22,"large":6},"nothing-dear":{"small":18,"large":2},"nothing-sudden":{"small":22,"large":4},"ranksmere":{"small":14,"large":8},"volmaw":{"small":8,"large":5},"hearthspire":{"small":14,"large":10},"burnfallow":{"small":14,"large":8},"nightbower":{"small":10,"large":12},"open-no-power":{"small":14,"large":8},"nothing-weak":{"small":2,"large":15}};
 
 /** S61 (Part 2): the out-rule adopted per list (matched by its sixty), where it measured a gain. */
 export const SIDEBOARD_OUT_RULES: readonly { key: string; sixty: { cardId: string; count: number }[]; out61: { small?: boolean; spells?: boolean; graveyard?: boolean } }[] = [
@@ -5933,5 +6014,6 @@ export const LIST_GUIDES: Record<string, string> = {
  "open-no-power:marducontrol": "marducontrol",
  "open-no-power:massocrafts": "sultai:massocrafts",
  "open-no-power:abyssalume": "grixis:abyssalume",
- "open-no-power:drakonyx": "temur:drakonyx"
+ "open-no-power:drakonyx": "temur:drakonyx",
+ "nothing-weak:sacredminefield": "jeskai:minefield"
 };

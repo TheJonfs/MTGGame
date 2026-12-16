@@ -1,3 +1,4 @@
+import type { Color } from "./mana.js";
 import type { Amount, CounterKind, DiscardFilter, DiscardMode, Duration, Effect, EffectCondition, EffectType, Keyword, PTAmount, Scope, Who } from "./types.js";
 
 /**
@@ -36,7 +37,9 @@ export interface EffectContext {
   /** Players selected by a `who` param. */
   players(who: Who): number[];
   /** Object ids selected by a scope, evaluated now (ADR-020 params: subtype/cardType/other). */
-  objectsInScope(scope: Scope, params?: { subtype?: string; cardType?: string; other?: boolean; tapped?: boolean; withCounter?: CounterKind; powerAtLeast?: number }): string[];
+  /** R-137: the controller chooses a colour as the effect resolves (a logged decision among the five). */
+  chooseColor(): Promise<Color>;
+  objectsInScope(scope: Scope, params?: { subtype?: string; cardType?: string; other?: boolean; tapped?: boolean; withCounter?: CounterKind; powerAtLeast?: number; color?: Color }): string[];
   /** S40 (R-097): the triggering event's OBJECT, if it is still on the battlefield (the Minefield's attacker, the Cobra's victim). */
   eventObject(): string | null;
   /** ADR-076: does the target at index i currently match these characteristics? (Little Bear's "if it's a Bear".) */
@@ -198,8 +201,10 @@ const implemented: Partial<Record<EffectType, EffectResolver>> = {
     for (const t of targeted(e, ctx)) ctx.dealDamage(t, ctx.amount(e.amount), e.from); // A8: targetSpec fans out
   },
 
-  bounce: (e, ctx) => {
+  bounce: async (e, ctx) => {
     if (e.type !== "bounce") throw new Error("resolver mismatch");
+    // R-137 (Wash Out): the colour is chosen as the effect resolves; the set is every permanent of it at that moment
+    if (e.chosenColor) { const color = await ctx.chooseColor(); for (const id of ctx.objectsInScope(e.scope!, { color })) ctx.bounce(id, e.to); return; }
     for (const t of targeted(e, ctx)) if (t.kind === "object") ctx.bounce(t.id, e.to); // S20: Arcanis self-bounce via scope
   },
 

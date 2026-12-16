@@ -34,6 +34,8 @@ export type Action =
   | { type: "chooseMode"; mode: number; label: string }
   /** S36 (R-096 word 3): name a card — one action per distinct name in the controller's hand (the Collector). */
   | { type: "nameCard"; cardId: string; name: string }
+  /** Post-S77 (R-137, Wash Out): the colour chosen as an effect resolves. */
+  | { type: "chooseColor"; color: "W" | "U" | "B" | "R" | "G" }
   | { type: "sacrifice"; objectId: string }
   | { type: "keepLegend"; objectId: string }
   | { type: "acceptOptional" }

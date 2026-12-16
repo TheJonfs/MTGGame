@@ -135,6 +135,20 @@ export const guideOfList = (listId: string): SideboardGuide | undefined => { con
 
 export interface AiSideboarding { deck: Decklist; sideboard: Decklist; swaps: { out: string; in: string; rule: "relics" | "creatures" | "counters" | "graveyards" | "sweepers" | "creatureCounters" | "steal" | "blockers" | "dead" | "guide" }[] }
 
+/** Book 199 (S77, the discard): what each card of a list is worth against this opponent — its rating, lowered by one
+ * for a card the list's guide or the shape rules would take out against them, raised by a half for one they bring in.
+ * The agent's `profile.cardWorth`. */
+export function matchupWorth(deck: Decklist, sideboard: Decklist, opponentDeck: Decklist, cards: Map<string, CardDef>, rating: CardRatingTable, terms: AiSideboardTerms = AI_SIDEBOARD): Record<string, number> {
+  const w: Record<string, number> = {};
+  for (const e of [...deck, ...sideboard]) { const d = cards.get(e.cardId); if (d) w[e.cardId] = cardRating(d, rating); }
+  if (sideboard.length === 0) return w;
+  const outs = new Set<string>(), ins = new Set<string>();
+  try { for (const s of aiSideboard(deck, sideboard, opponentDeck, cards, rating, terms).swaps) { outs.add(s.out); ins.add(s.in); } } catch { /* a list the rules cannot sideboard: its ratings alone */ }
+  for (const id of outs) if (id in w) w[id] = w[id]! - 1;
+  for (const id of ins) if (id in w && !outs.has(id)) w[id] = w[id]! + 0.5;
+  return w;
+}
+
 export function aiSideboard(deck: Decklist, sideboard: Decklist, opponentDeck: Decklist, cards: Map<string, CardDef>, rating: CardRatingTable, terms: AiSideboardTerms = AI_SIDEBOARD): AiSideboarding {
   const def = (id: string) => cards.get(id)!;
   const rate = (id: string) => cardRating(def(id), rating);

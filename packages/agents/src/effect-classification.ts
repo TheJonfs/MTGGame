@@ -47,7 +47,10 @@ export function isHelpful(e: Effect): boolean {
     (e.type === "exileThenReturn" && e.under !== "owner") ||
     (e.type === "addCounters" && e.kind === "+1/+1") ||
     (e.type === "modifyPT" && ptSign(e.power) + ptSign(e.toughness) > 0) ||
-    e.type === "draw" // draw auras (Curiosity): the payload benefits the enchanted creature's side
+    e.type === "draw" || // draw auras (Curiosity): the payload benefits the enchanted creature's side
+    // Book 200 (post-S77, Chris's Frontier Outpost): an ability GIVEN to the enchanted permanent is its controller's to
+    // use — in 80 games the pilot put 22 of 47 Outposts on the opponent's Plains (the grant read as neither side's)
+    (e.type === "grantAbility" && e.scope === "attached")
   );
 }
 

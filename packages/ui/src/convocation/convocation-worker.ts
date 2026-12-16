@@ -6,8 +6,8 @@
  * S54 (Concern 6): it also drafts a pod headless at a draft stage's start (the event's `stagePodDrafts` names the
  * pods and their seeds) — sixteen pods of eight across the cores instead of one after another on the page.
  */
-import { HeuristicAgent, difficultyProfile } from "@shandalar/agents";
-import { limitedView, playSeriesHeadless, runDraftPacks, type ConvocationEvent, type EntranceKnobs, type SeatAgents, type SeriesState } from "@shandalar/world";
+import { HeuristicAgent } from "@shandalar/agents";
+import { limitedView, playSeriesHeadless, seatProfile, runDraftPacks, type ConvocationEvent, type EntranceKnobs, type SeatAgents, type SeriesState } from "@shandalar/world";
 import { loadConvocationData, loadPool } from "../engine-bridge.js";
 
 export interface SeriesJob { kind: "series"; id: number; event: ConvocationEvent; a: number; b: number; knobs: EntranceKnobs }
@@ -19,7 +19,7 @@ const pool = loadPool();
 const { rating, packs } = loadConvocationData();
 const draftRating = limitedView(rating);
 const post = (m: FieldOut) => (self as unknown as Worker).postMessage(m);
-const agents: SeatAgents = (seat, opponent, seed, side) => new HeuristicAgent(seed * 2 + 1 + side, pool, difficultyProfile("master", seat.archetype, opponent.deck, seat.deck));
+const agents: SeatAgents = (seat, opponent, seed, side) => new HeuristicAgent(seed * 2 + 1 + side, pool, seatProfile(seat, opponent, pool, rating));
 
 self.onmessage = async (ev: MessageEvent<FieldJob>) => {
   const job = ev.data;

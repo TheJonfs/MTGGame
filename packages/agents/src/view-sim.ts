@@ -146,6 +146,27 @@ function recoilKind(defs: Map<string, CardDef>, cardId: string): "self" | "each"
   return undefined;
 }
 
+/**
+ * Post-S77 (R-137, Wash Out): the colour to name for "return all permanents of the colour of your choice", and what the
+ * return is worth beyond the material the view shows leaving. By swing: a permanent of theirs counts its value — whole
+ * if a token (it is gone, CR 111.7), half if a card (they recast it: the single bounce's price) — and one of ours counts
+ * against, the same way. The best colour; ties to the earlier in W U B R G. A swing of 0 or less means nothing to gain.
+ */
+export function bounceColorChoice(view: GameView, defs: Map<string, CardDef>, constants: EvalConstants, me: number): { color: "W" | "U" | "B" | "R" | "G"; swing: number } {
+  let best: { color: "W" | "U" | "B" | "R" | "G"; swing: number } = { color: "W", swing: -Infinity };
+  for (const color of ["W", "U", "B", "R", "G"] as const) {
+    let swing = 0;
+    for (const o of view.battlefield) {
+      const d = defs.get(o.cardId);
+      if (!d || !cardColors(d).includes(color)) continue;
+      const worth = (d.isTokenDef ? 1 : 0.5) * objectValue(defs, o, constants);
+      swing += o.controller === me ? -worth : worth;
+    }
+    if (swing > best.swing) best = { color, swing };
+  }
+  return best;
+}
+
 function removeObject(view: GameView, id: string): void {
   const gone = view.battlefield.find((o) => o.id === id);
   if (gone) { if (lastKnown.size > 4096) lastKnown.clear(); lastKnown.set(id, { cardId: gone.cardId, controller: gone.controller as 0 | 1 }); }
@@ -844,6 +865,21 @@ function applyEffect(
       return 0;
     }
     case "bounce": {
+      if (e.target === undefined && e.chosenColor) {
+        // R-137 (Wash Out): the colour we would name; every permanent of it leaves — ours to our hand, theirs to theirs,
+        // tokens to nowhere. Their cards come back at a cost to them, so half their value is charged back (as below).
+        const { color } = bounceColorChoice(view, defs, constants, me);
+        let back = 0;
+        for (const o of [...view.battlefield]) {
+          const d = defs.get(o.cardId);
+          if (!d || !cardColors(d).includes(color)) continue;
+          removeObject(view, o.id);
+          if (d.isTokenDef) continue;
+          if (o.controller === me) view.hand.push({ objectId: `pred_${predSeq++}`, cardId: o.cardId });
+          else { view.opponentHandCount += 1; back -= 0.5 * objectValue(defs, o, constants); }
+        }
+        return back;
+      }
       if (e.target === undefined) return 0; // scope-form bounce (Arcanis self-return): neutral in view-sim
       const o = objAt(e.target);
       if (!o) return 0;

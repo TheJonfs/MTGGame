@@ -3,7 +3,7 @@ import { parseManaCost, manaValue, cardColors, type CardDef, type Effect, type R
 import type { Action, ActionRequest, Agent, GameView, PlayerId } from "@shandalar/engine";
 import { preferSide, targetSide, classifyEffects, effectsForAction, ptSign } from "./effect-classification.js";
 import { DEFAULT_CONSTANTS, deterrence, evaluate, legendLoopWorth, legendLoopWorth99, LOOP_GAIN_WORTH, LOOP_WORTH, millPerDamage, millValue, objectValue, reanimationWorth, type AiProfile, type EvalConstants } from "./evaluator.js";
-import { predictAction, exchangeStaticsGain, setSimLibrary } from "./view-sim.js";
+import { predictAction, exchangeStaticsGain, setSimLibrary, bounceColorChoice } from "./view-sim.js";
 import { viewAbilityAt } from "./granted-view.js";
 import { PlanPlay } from "./plan-play.js";
 import { payableBy, reserveTaps, type ManaSource, type Tap } from "./reserve.js";
@@ -99,6 +99,10 @@ export class HeuristicAgent implements Agent {
         return this.lowestValueCard(view, request, "bottomCard");
       case "chooseName":
         return this.nameChoice(view, request);
+      case "chooseColor": { // post-S77 (R-137, Wash Out): the colour whose return swings the board most our way
+        const { color } = bounceColorChoice(view, this.defs, this.C, view.you);
+        return request.actions.find((a) => a.type === "chooseColor" && a.color === color) ?? request.actions[0]!;
+      }
       case "discard":
         return this.lowestValueCard(view, request, "discard");
       case "priority":
@@ -247,6 +251,7 @@ export class HeuristicAgent implements Agent {
       const best = [...candidates].sort((a, b) => this.mv(cardOf.get(b.objectId) ?? "") - this.mv(cardOf.get(a.objectId) ?? "") || a.objectId.localeCompare(b.objectId));
       return best[0]! as Action;
     }
+    if (type === "discard" && !this.profile.off?.includes("discardworth")) return this.discardChoice(view, candidates, cardOf) as Action;
     const lands = view.hand.filter((c) => this.def(c.cardId)?.types.includes("Land")).length;
     const ranked = [...candidates].sort((a, b) => {
       const ca = cardOf.get(a.objectId) ?? "";
@@ -265,6 +270,41 @@ export class HeuristicAgent implements Agent {
       return ca.localeCompare(cb);
     });
     return ranked[0]! as Action;
+  }
+
+  /** Book 199 (`discardworth` — concerns 107 and 110, the S76 counts: the Reeve list discarded the Reeve 35 times and
+   * Control Magic 34; Seasoned Pyromancer discarded Char 64 times and removal 109 more, 47 times with a land in hand —
+   * the rule threw away the highest mana value first): our own discard, in this order —
+   *   1. a land the hand does not need: our lands in play are at or above the dearest card we hold, or two more lands
+   *      stay in hand (or the mana is comfortable by book 91's count: five lands between hand and play);
+   *   2. a further copy of a legend we already control or hold;
+   *   3. the card worth least IN THIS MATCHUP — `profile.cardWorth` where the caller gave it (the rating, lowered where
+   *      the list's guide or the shape rules take the card out against this opponent), else its tier prior. Never by
+   *      cost alone: among equals a card we hold twice goes before one we hold once, then the one further from castable.
+   * A land the hand does need is kept until only lands are left. Seasoned Pyromancer's discard, a discard cost and the
+   * cleanup step all come here. Off: "discardworth" (the old order). Exposed for the book. */
+  discardChoice(view: GameView, candidates: { type: string; objectId: string }[], cardOf: Map<string, string>): { type: string; objectId: string } {
+    const idOf = (a: { objectId: string }) => cardOf.get(a.objectId) ?? "", defOf = (a: { objectId: string }) => this.def(idOf(a));
+    const isLand = (a: { objectId: string }) => !!defOf(a)?.types.includes("Land");
+    const handLands = view.hand.filter((c) => this.def(c.cardId)?.types.includes("Land")).length;
+    const boardLands = view.battlefield.filter((o) => o.controller === view.you && this.def(o.cardId)?.types.includes("Land")).length;
+    const dearest = Math.max(0, ...view.hand.filter((c) => !this.def(c.cardId)?.types.includes("Land")).map((c) => this.mv(c.cardId)));
+    const copies = (cardId: string) => view.hand.filter((c) => c.cardId === cardId).length;
+    const byName = (x: { objectId: string }, y: { objectId: string }) => idOf(x).localeCompare(idOf(y)) || x.objectId.localeCompare(y.objectId);
+    const landCands = candidates.filter(isLand);
+    if (landCands.length > 0 && (boardLands >= dearest || handLands >= 3 || handLands + boardLands >= 5)) {
+      // the land least missed: one we hold another copy of, then a basic, then one that only makes mana
+      const plain = (a: { objectId: string }) => ((defOf(a)?.abilities ?? []).every((ab) => ab.kind === "activated" && ab.effects.every((e) => e.type === "addMana")) ? 0 : 1);
+      return [...landCands].sort((x, y) => copies(idOf(y)) - copies(idOf(x)) || plain(x) - plain(y) || byName(x, y))[0]!;
+    }
+    const spells = candidates.filter((a) => !isLand(a));
+    if (spells.length === 0) return [...candidates].sort(byName)[0]!;
+    const legendSpare = spells.filter((a) => { const d = defOf(a); return !!d && (d.supertypes ?? []).includes("Legendary") && (copies(d.id) >= 2 || view.battlefield.some((o) => o.controller === view.you && o.cardId === d.id)); });
+    if (legendSpare.length > 0) return [...legendSpare].sort(byName)[0]!;
+    const PRIOR: Record<string, number> = { "1": 1.0, "2": 1.5, "3": 2.0, R: 2.5 };
+    const worth = (a: { objectId: string }) => { const d = defOf(a); return this.profile.cardWorth?.[idOf(a)] ?? (d ? PRIOR[String((d as { shopTier?: unknown }).shopTier)] ?? 2.5 : 0); };
+    const far = (a: { objectId: string }) => Math.max(0, this.mv(idOf(a)) - boardLands - handLands); // turns from castable, at a land a turn
+    return [...spells].sort((x, y) => worth(x) - worth(y) || copies(idOf(y)) - copies(idOf(x)) || far(y) - far(x) || byName(x, y))[0]!;
   }
 
   // ---------- Priority: score → softmax ----------
@@ -3519,9 +3559,15 @@ export class HeuristicAgent implements Agent {
     const src = view.battlefield.find((b) => b.id === action.objectId);
     if (!src || src.controller !== view.you) return false;
     const ab = viewAbilityAt(view, this.defs, action.objectId, action.abilityIndex);
-    if (!ab || ab.kind !== "activated" || !ab.cost.mana || ab.cost.tap || ab.cost.sacrifice || ab.equip || ab.modes || ab.zone === "hand") return false;
+    // Book 201 (post-S77, Chris's Frontier Outpost — the pilot fired the enchanted Plains in its own upkeep, 1,008 times
+    // in 120 games, two lands tapped before its main phase): a LAND's sink is the same sink. Its own tap is mana, not a
+    // creature kept home, and its mode is read as chosen — a token, life, or a +1/+1 counter on a creature (which stays).
+    const land = !!this.def(src.cardId)?.types.includes("Land") && !this.profile.off?.includes("landsink");
+    if (!ab || ab.kind !== "activated" || !ab.cost.mana || (ab.cost.tap && !land) || ab.cost.sacrifice || ab.equip || (ab.modes && !land) || ab.zone === "hand") return false;
     const VALUE = new Set(["gainLife", "createToken", "draw"]); // team counters stay with the S40 sink gate (books 58–63)
-    if (ab.effects.length === 0 || !ab.effects.every((e) => VALUE.has(e.type) && (!("who" in e) || e.who === "you" || e.who === undefined) && !("target" in e && e.target !== undefined))) return false;
+    const effects = ab.modes ? (action.mode !== undefined ? (ab.modes[action.mode]?.effects ?? []) : []) : ab.effects;
+    const counter = (e: Effect) => land && e.type === "addCounters" && e.kind === "+1/+1";
+    if (effects.length === 0 || !effects.every((e) => counter(e) || (VALUE.has(e.type) && (!("who" in e) || e.who === "you" || e.who === undefined) && !("target" in e && e.target !== undefined)))) return false;
     const me = view.you;
     if (view.activePlayer !== me) return view.step !== "END";
     if (view.step !== "MAIN2" || view.stack.length > 0) return true;
@@ -4714,10 +4760,12 @@ export class HeuristicAgent implements Agent {
     return pred.unchanged ? -50 : pred.adjustment;
   }
   /** Post-S65 (R-114): an Aura card returned to the battlefield is worth its best host — or nothing without one (it would
-   * stay in the graveyard, CR 303.4g). The hosts are the view's creatures (every Aura in the pool enchants a creature). */
+   * stay in the graveyard, CR 303.4g). The hosts are the view's creatures — or, for an Aura that enchants a land (book
+   * 200, Frontier Outpost: R-136), the lands its enchant ability allows. */
   auraReturnWorth(view: GameView, cardId: string): number {
     const spec = this.def(cardId)?.targets?.[0];
-    const hosts = view.battlefield.filter((o) => o.power !== null && (spec?.predicate !== "creatureYouControl" || o.controller === view.you));
+    const landHost = (o: GameView["battlefield"][number]) => { const d = this.def(o.cardId); return !!d && d.types.includes("Land") && (!spec?.subtype || (d.subtypes ?? []).includes(spec.subtype)); };
+    const hosts = spec?.predicate === "land" ? view.battlefield.filter(landHost) : view.battlefield.filter((o) => o.power !== null && (spec?.predicate !== "creatureYouControl" || o.controller === view.you));
     if (hosts.length === 0) return -50;
     return Math.max(...hosts.map((h) => this.auraOnHost(view, cardId, h.id)));
   }

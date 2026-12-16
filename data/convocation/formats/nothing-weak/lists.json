@@ -1,0 +1,1902 @@
+{
+ "_comment": "Nothing Weak's field (S77 Part 4, re-seeded): seeds by the builder's repair of registered lists (pnpm gate:seeds); each list's source line says what the repair did.",
+ "_shapeScale_note": "Frozen at seeding (ADR-186): the counts at the 36th and 79th percentile ranks of this field, never below 2.",
+ "shapeScale": {
+  "small": 2,
+  "large": 15
+ },
+ "archived": {},
+ "guides": {
+  "sacredminefield": [
+   {
+    "in": "wall_of_reverence",
+    "n": 3,
+    "out": [
+     "ponder"
+    ],
+    "when": [
+     "small",
+     "creatureDeck"
+    ]
+   },
+   {
+    "in": "wrath_of_god",
+    "n": 2,
+    "out": [
+     "ponder",
+     "counterspell"
+    ],
+    "when": [
+     "small"
+    ]
+   },
+   {
+    "in": "pyroclasm",
+    "n": 1,
+    "out": [
+     "counterspell"
+    ],
+    "when": [
+     "small",
+     "wide"
+    ]
+   },
+   {
+    "in": "wave_of_reckoning",
+    "n": 1,
+    "out": [
+     "mind_stone"
+    ],
+    "when": [
+     "small",
+     "wide",
+     "creatureDeck"
+    ]
+   }
+  ]
+ },
+ "guidesOnly": [
+  "sacredminefield"
+ ],
+ "outRules": {},
+ "lists": [
+  {
+   "key": "silt",
+   "name": "Bant Silt",
+   "title": "Bant Mill Walls (U w g)",
+   "archetype": "control",
+   "source": "S77 seed: bant's Bant Silt, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Time Walk, 3 Arcane Collector, 3 Manaba, 4 Birds of Paradise, 4 Hedron Crab; +1 Whelkin, 2 Absorb, 2 Zinnia, the Undertow, 3 The Sower, 4 Emeria Angel, 4 Titania, Protector of Argoth, 5 Island. The fifteen: −4 Banishing Cleric; +1 Disenchant, 1 Essence Scatter, 2 Airship Crash.",
+   "poolAt": 326,
+   "portOf": "bant:silt",
+   "decklist": [
+    {
+     "cardId": "breeding_pool",
+     "count": 4
+    },
+    {
+     "cardId": "island",
+     "count": 5
+    },
+    {
+     "cardId": "ranksmere",
+     "count": 1
+    },
+    {
+     "cardId": "savannah",
+     "count": 4
+    },
+    {
+     "cardId": "shevelport",
+     "count": 1
+    },
+    {
+     "cardId": "temple_garden",
+     "count": 4
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 4
+    },
+    {
+     "cardId": "tundra",
+     "count": 2
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
+    },
+    {
+     "cardId": "emeria_angel",
+     "count": 4
+    },
+    {
+     "cardId": "silt_spirit",
+     "count": 4
+    },
+    {
+     "cardId": "the_sower",
+     "count": 4
+    },
+    {
+     "cardId": "tidewall",
+     "count": 4
+    },
+    {
+     "cardId": "titania_protector_of_argoth",
+     "count": 4
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 4
+    },
+    {
+     "cardId": "wall_of_reverence",
+     "count": 2
+    },
+    {
+     "cardId": "whelkin",
+     "count": 4
+    },
+    {
+     "cardId": "zinnia_the_undertow",
+     "count": 2
+    },
+    {
+     "cardId": "absorb",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "wave_of_reckoning",
+     "count": 4
+    },
+    {
+     "cardId": "control_magic",
+     "count": 4
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 3
+    },
+    {
+     "cardId": "airship_crash",
+     "count": 2
+    },
+    {
+     "cardId": "disenchant",
+     "count": 1
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "mill",
+   "name": "Sultai Mill (working name)",
+   "title": "Sultai Mill (U B g)",
+   "archetype": "control",
+   "source": "S77 seed: sultai's Sultai Mill (working name), the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire, 4 Hedron Crab; +3 Island, 4 Drana, Kalastria Bloodchief. The fifteen: none registered (the field builds one).",
+   "poolAt": 326,
+   "portOf": "sultai:mill",
+   "decklist": [
+    {
+     "cardId": "bayou",
+     "count": 2
+    },
+    {
+     "cardId": "island",
+     "count": 8
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "swamp",
+     "count": 2
+    },
+    {
+     "cardId": "thawing_glaciers",
+     "count": 1
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 2
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 3
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 4
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 4
+    },
+    {
+     "cardId": "silt_spirit",
+     "count": 4
+    },
+    {
+     "cardId": "tidewall",
+     "count": 4
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 4
+    },
+    {
+     "cardId": "zinnia_the_undertow",
+     "count": 3
+    },
+    {
+     "cardId": "control_magic",
+     "count": 3
+    },
+    {
+     "cardId": "counterspell",
+     "count": 3
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 2
+    },
+    {
+     "cardId": "glimpse_the_unthinkable",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "key": "undertow",
+   "name": "the Undertow",
+   "title": "Dimir Mill (U B)",
+   "archetype": "control",
+   "source": "S77 seed: esper's the Undertow, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire, 4 Hedron Crab; +3 Island, 4 Drana, Kalastria Bloodchief. The fifteen: none registered (the field builds one).",
+   "poolAt": 326,
+   "portOf": "esper:undertow",
+   "decklist": [
+    {
+     "cardId": "evolving_wilds",
+     "count": 4
+    },
+    {
+     "cardId": "island",
+     "count": 9
+    },
+    {
+     "cardId": "swamp",
+     "count": 3
+    },
+    {
+     "cardId": "thawing_glaciers",
+     "count": 1
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 3
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 4
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 4
+    },
+    {
+     "cardId": "tidewall",
+     "count": 4
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 4
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
+    },
+    {
+     "cardId": "control_magic",
+     "count": 3
+    },
+    {
+     "cardId": "counterspell",
+     "count": 3
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 2
+    },
+    {
+     "cardId": "glimpse_the_unthinkable",
+     "count": 4
+    },
+    {
+     "cardId": "tome_scour",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "key": "reeve",
+   "name": "Sultai Reeve (working name)",
+   "title": "Sultai Control (U B g)",
+   "archetype": "control",
+   "source": "S77 seed: sultai's Sultai Reeve (working name), the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk, 4 Reaper's Forerunner; +1 Swamp, 2 Undermine, 4 Drana, Kalastria Bloodchief, 4 Island. The fifteen: −3 Faerie Macabre; +1 Control Magic, 2 Airship Crash.",
+   "poolAt": 326,
+   "portOf": "sultai:reeve",
+   "decklist": [
+    {
+     "cardId": "bayou",
+     "count": 4
+    },
+    {
+     "cardId": "island",
+     "count": 5
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "overgrown_tomb",
+     "count": 2
+    },
+    {
+     "cardId": "swamp",
+     "count": 2
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 4
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 2
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 4
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 2
+    },
+    {
+     "cardId": "the_reeve",
+     "count": 2
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 4
+    },
+    {
+     "cardId": "control_magic",
+     "count": 3
+    },
+    {
+     "cardId": "counterspell",
+     "count": 4
+    },
+    {
+     "cardId": "harmonize",
+     "count": 1
+    },
+    {
+     "cardId": "protocol",
+     "count": 3
+    },
+    {
+     "cardId": "putrefy",
+     "count": 4
+    },
+    {
+     "cardId": "undermine",
+     "count": 3
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tormods_crypt",
+     "count": 3
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 3
+    },
+    {
+     "cardId": "duress",
+     "count": 3
+    },
+    {
+     "cardId": "doom_blade",
+     "count": 3
+    },
+    {
+     "cardId": "airship_crash",
+     "count": 2
+    },
+    {
+     "cardId": "control_magic",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "hydrorock",
+   "name": "Hydro Rock",
+   "title": "Hydro Rock (B G u)",
+   "archetype": "midrange",
+   "source": "S77 seed: sultai's Hydro Rock, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Mystic Snake, 1 Time Walk, 3 Reaper's Forerunner, 3 The Jet Witch, 4 Order Druid; +1 The Reeve, 2 Seraphina, the Initiative, 3 Putrefy, 4 Clio, Lady of the Depths, 4 Drana, Kalastria Bloodchief, 5 Swamp. The fifteen: −1 Nekrataal, 4 Dungrove Elder; +1 Essence Scatter, 2 Airship Crash, 2 Control Magic. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds).",
+   "poolAt": 326,
+   "portOf": "sultai:hydrorock",
+   "decklist": [
+    {
+     "cardId": "bayou",
+     "count": 4
+    },
+    {
+     "cardId": "breeding_pool",
+     "count": 2
+    },
+    {
+     "cardId": "forest",
+     "count": 2
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "overgrown_tomb",
+     "count": 4
+    },
+    {
+     "cardId": "swamp",
+     "count": 5
+    },
+    {
+     "cardId": "tropical_island",
+     "count": 4
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 4
+    },
+    {
+     "cardId": "hydroilaur",
+     "count": 2
+    },
+    {
+     "cardId": "rampaging_baloths",
+     "count": 2
+    },
+    {
+     "cardId": "seedborn_muse",
+     "count": 1
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 4
+    },
+    {
+     "cardId": "the_reeve",
+     "count": 2
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
+    },
+    {
+     "cardId": "putrefy",
+     "count": 4
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "unearth",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "putrefy",
+     "count": 2
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "the_reeve",
+     "count": 1
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    },
+    {
+     "cardId": "tendrils_of_corruption",
+     "count": 1
+    },
+    {
+     "cardId": "poison_tip_archer",
+     "count": 1
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 1
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 1
+    },
+    {
+     "cardId": "airship_crash",
+     "count": 2
+    },
+    {
+     "cardId": "control_magic",
+     "count": 2
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "corona",
+   "name": "Corona Midrange",
+   "title": "Corona Midrange (R W g)",
+   "archetype": "midrange",
+   "source": "S77 seed: naya's Corona Midrange, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby, 3 Banishing Cleric, 4 Burnfallow Exuberant, 4 Storm Shaman; +1 Lumen, the Hearth Fire, 2 Corontzasol, 4 Daunting Terror, 4 Drakuseth, Maw of Flames, 5 Mountain. The fifteen: −4 Flametongue Kavu; +2 Disenchant, 2 Emeria Angel.",
+   "poolAt": 326,
+   "portOf": "naya:corona",
+   "decklist": [
+    {
+     "cardId": "burnfallow",
+     "count": 1
+    },
+    {
+     "cardId": "hearthspire",
+     "count": 1
+    },
+    {
+     "cardId": "mountain",
+     "count": 9
+    },
+    {
+     "cardId": "plains",
+     "count": 1
+    },
+    {
+     "cardId": "plateau",
+     "count": 4
+    },
+    {
+     "cardId": "sacred_foundry",
+     "count": 4
+    },
+    {
+     "cardId": "shevelport",
+     "count": 1
+    },
+    {
+     "cardId": "taiga",
+     "count": 2
+    },
+    {
+     "cardId": "valakut_the_molten_pinnacle",
+     "count": 4
+    },
+    {
+     "cardId": "corontzasol",
+     "count": 4
+    },
+    {
+     "cardId": "daunting_terror",
+     "count": 4
+    },
+    {
+     "cardId": "drakuseth_maw_of_flames",
+     "count": 4
+    },
+    {
+     "cardId": "lumen_the_hearth_fire",
+     "count": 4
+    },
+    {
+     "cardId": "wall_of_reverence",
+     "count": 3
+    },
+    {
+     "cardId": "foxglove_dose",
+     "count": 2
+    },
+    {
+     "cardId": "highland_ritual",
+     "count": 4
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 3
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 3
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "pyroclasm",
+     "count": 1
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 3
+    },
+    {
+     "cardId": "powerstone_minefield",
+     "count": 3
+    },
+    {
+     "cardId": "terrain_collapse",
+     "count": 4
+    },
+    {
+     "cardId": "disenchant",
+     "count": 2
+    },
+    {
+     "cardId": "emeria_angel",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": "drakonyx",
+   "name": "Gr Drakonyx",
+   "title": "Gr Drakonyx (G R)",
+   "archetype": "midrange",
+   "source": "S77 seed: temur's Gr Drakonyx, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby, 3 The Emerald Keeper, 4 Birds of Paradise, 4 Burnfallow Exuberant, 4 Flametongue Kavu, 4 Manaba, 4 Order Druid, 4 Reaper's Forerunner; +1 Baru, Wurmspeaker, 1 Savage Twister, 3 Forest, 3 Pelakka Wurm, 3 Rampaging Baloths, 4 Daunting Terror, 4 Drakuseth, Maw of Flames, 4 The Ruby Tyrant, 4 Titania, Protector of Argoth, 4 Yuloke, the Animus. The fifteen: −4 Seasoned Pyromancer, 4 Voracious Cobra; +1 Intuitive Mastery, 2 Airship Crash, 2 Correspondence, 3 Foxglove Dose.",
+   "poolAt": 326,
+   "portOf": "temur:drakonyx",
+   "decklist": [
+    {
+     "cardId": "burnfallow",
+     "count": 1
+    },
+    {
+     "cardId": "forest",
+     "count": 7
+    },
+    {
+     "cardId": "mountain",
+     "count": 6
+    },
+    {
+     "cardId": "stomping_ground",
+     "count": 4
+    },
+    {
+     "cardId": "taiga",
+     "count": 4
+    },
+    {
+     "cardId": "valakut_the_molten_pinnacle",
+     "count": 4
+    },
+    {
+     "cardId": "baru_wurmspeaker",
+     "count": 1
+    },
+    {
+     "cardId": "daunting_terror",
+     "count": 4
+    },
+    {
+     "cardId": "drakonyx",
+     "count": 4
+    },
+    {
+     "cardId": "drakuseth_maw_of_flames",
+     "count": 4
+    },
+    {
+     "cardId": "pelakka_wurm",
+     "count": 4
+    },
+    {
+     "cardId": "rampaging_baloths",
+     "count": 4
+    },
+    {
+     "cardId": "the_ruby_tyrant",
+     "count": 4
+    },
+    {
+     "cardId": "titania_protector_of_argoth",
+     "count": 4
+    },
+    {
+     "cardId": "yuloke_the_animus",
+     "count": 4
+    },
+    {
+     "cardId": "savage_twister",
+     "count": 1
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "pyroclasm",
+     "count": 4
+    },
+    {
+     "cardId": "the_ruby_tyrant",
+     "count": 3
+    },
+    {
+     "cardId": "airship_crash",
+     "count": 2
+    },
+    {
+     "cardId": "correspondence",
+     "count": 2
+    },
+    {
+     "cardId": "foxglove_dose",
+     "count": 3
+    },
+    {
+     "cardId": "intuitive_mastery",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "abyssalume",
+   "name": "Grixis Abyss",
+   "title": "Grixis Abyss (U B r)",
+   "archetype": "midrange",
+   "source": "S77 seed: grixis's Grixis Abyss, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 Time Walk, 2 Flametongue Kavu, 3 The Jet Witch; +2 Daunting Terror, 2 Undermine, 3 Drana, Kalastria Bloodchief, 5 Swamp. The fifteen: −2 Flametongue Kavu, 2 Nekrataal; +2 Control Magic, 2 Essence Scatter.",
+   "poolAt": 326,
+   "portOf": "grixis:abyssalume",
+   "decklist": [
+    {
+     "cardId": "badlands",
+     "count": 4
+    },
+    {
+     "cardId": "barren_moor",
+     "count": 2
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "lonely_sandbar",
+     "count": 2
+    },
+    {
+     "cardId": "swamp",
+     "count": 5
+    },
+    {
+     "cardId": "tallyflame_court",
+     "count": 1
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "volcanic_island",
+     "count": 4
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 4
+    },
+    {
+     "cardId": "abyssalume",
+     "count": 2
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "daunting_terror",
+     "count": 2
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 4
+    },
+    {
+     "cardId": "tidewall",
+     "count": 3
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
+    },
+    {
+     "cardId": "command_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "correspondence",
+     "count": 2
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 3
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 3
+    },
+    {
+     "cardId": "undermine",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "foxglove_dose",
+     "count": 2
+    },
+    {
+     "cardId": "protocol",
+     "count": 2
+    },
+    {
+     "cardId": "nyxathid",
+     "count": 2
+    },
+    {
+     "cardId": "control_magic",
+     "count": 4
+    },
+    {
+     "cardId": "lightning_bolt",
+     "count": 3
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": "rabble",
+   "name": "the Rabble",
+   "title": "Mono-Red Goblins (R)",
+   "archetype": "aggro",
+   "source": "S77 seed: open's the Rabble, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 2 Siege-Gang Commander, 4 Flametongue Kavu, 4 Goblin Chieftain, 4 Raging Goblin, 4 Seasoned Pyromancer; +2 Dragon Mage, 4 Artisan of Kozilek, 4 Daunting Terror, 4 Drakuseth, Maw of Flames, 4 Mountain, 4 The Ruby Tyrant. The fifteen: −4 Faerie Macabre; +2 Correspondence, 2 Foxglove Dose.",
+   "poolAt": 326,
+   "portOf": "open:rabble",
+   "decklist": [
+    {
+     "cardId": "badlands",
+     "count": 4
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "mountain",
+     "count": 12
+    },
+    {
+     "cardId": "tallyflame_court",
+     "count": 1
+    },
+    {
+     "cardId": "volcanic_island",
+     "count": 4
+    },
+    {
+     "cardId": "artisan_of_kozilek",
+     "count": 4
+    },
+    {
+     "cardId": "daunting_terror",
+     "count": 4
+    },
+    {
+     "cardId": "dragon_mage",
+     "count": 2
+    },
+    {
+     "cardId": "drakuseth_maw_of_flames",
+     "count": 4
+    },
+    {
+     "cardId": "the_ruby_tyrant",
+     "count": 4
+    },
+    {
+     "cardId": "char",
+     "count": 4
+    },
+    {
+     "cardId": "dragon_fodder",
+     "count": 4
+    },
+    {
+     "cardId": "goblin_grenade",
+     "count": 4
+    },
+    {
+     "cardId": "hordeling_outburst",
+     "count": 4
+    },
+    {
+     "cardId": "lightning_bolt",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "the_ruby_tyrant",
+     "count": 4
+    },
+    {
+     "cardId": "abrade",
+     "count": 3
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 4
+    },
+    {
+     "cardId": "correspondence",
+     "count": 2
+    },
+    {
+     "cardId": "foxglove_dose",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": "marducontrol",
+   "name": "Mardu Control",
+   "title": "Usher Control (W B R)",
+   "archetype": "midrange",
+   "source": "S77 seed: open's Mardu Control, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 3 The Jet Witch, 4 Blood Artist, 4 Soul Warden; +1 Drakuseth, Maw of Flames, 1 Lumen, the Hearth Fire, 1 Sacred Helix, 1 The Usher, 4 Daunting Terror, 4 Drana, Kalastria Bloodchief, 4 Swamp. The fifteen: −2 Flametongue Kavu, 3 Faerie Macabre; +1 Drakuseth, Maw of Flames, 2 Disenchant, 2 Phyrexian Purge.",
+   "poolAt": 326,
+   "portOf": "open:marducontrol",
+   "decklist": [
+    {
+     "cardId": "badlands",
+     "count": 4
+    },
+    {
+     "cardId": "blood_crypt",
+     "count": 1
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "godless_shrine",
+     "count": 4
+    },
+    {
+     "cardId": "obsidian_observatory",
+     "count": 1
+    },
+    {
+     "cardId": "plateau",
+     "count": 4
+    },
+    {
+     "cardId": "sacred_foundry",
+     "count": 1
+    },
+    {
+     "cardId": "scrubland",
+     "count": 4
+    },
+    {
+     "cardId": "swamp",
+     "count": 4
+    },
+    {
+     "cardId": "daunting_terror",
+     "count": 4
+    },
+    {
+     "cardId": "drakuseth_maw_of_flames",
+     "count": 1
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 4
+    },
+    {
+     "cardId": "lumen_the_hearth_fire",
+     "count": 4
+    },
+    {
+     "cardId": "restoration_angel",
+     "count": 3
+    },
+    {
+     "cardId": "the_usher",
+     "count": 4
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 4
+    },
+    {
+     "cardId": "phyrexian_purge",
+     "count": 2
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 2
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 2
+    },
+    {
+     "cardId": "vindicate",
+     "count": 4
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tormods_crypt",
+     "count": 3
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 3
+    },
+    {
+     "cardId": "phyrexian_purge",
+     "count": 3
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 1
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 2
+    },
+    {
+     "cardId": "disenchant",
+     "count": 2
+    },
+    {
+     "cardId": "drakuseth_maw_of_flames",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "levy",
+   "name": "the Levy",
+   "title": "Orzhov Landfall (W B)",
+   "archetype": "midrange",
+   "source": "S77 seed: open's the Levy, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Pearl, 4 Soul Warden; +2 Isaura, the Levy, 2 Vampire Nighthawk, 3 Plains. The fifteen: −2 Faerie Macabre; +2 Daunting Terror.",
+   "poolAt": 326,
+   "portOf": "open:levy",
+   "decklist": [
+    {
+     "cardId": "evolving_wilds",
+     "count": 4
+    },
+    {
+     "cardId": "godless_shrine",
+     "count": 4
+    },
+    {
+     "cardId": "obsidian_observatory",
+     "count": 1
+    },
+    {
+     "cardId": "plains",
+     "count": 8
+    },
+    {
+     "cardId": "scrubland",
+     "count": 4
+    },
+    {
+     "cardId": "swamp",
+     "count": 5
+    },
+    {
+     "cardId": "thawing_glaciers",
+     "count": 1
+    },
+    {
+     "cardId": "dread_presence",
+     "count": 4
+    },
+    {
+     "cardId": "emeria_angel",
+     "count": 4
+    },
+    {
+     "cardId": "isaura_the_levy",
+     "count": 4
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
+    },
+    {
+     "cardId": "bitterblossom",
+     "count": 3
+    },
+    {
+     "cardId": "glorious_anthem",
+     "count": 2
+    },
+    {
+     "cardId": "raise_the_alarm",
+     "count": 4
+    },
+    {
+     "cardId": "shadow_summoning",
+     "count": 2
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 3
+    },
+    {
+     "cardId": "vindicate",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 1
+    },
+    {
+     "cardId": "doom_blade",
+     "count": 2
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 2
+    },
+    {
+     "cardId": "disenchant",
+     "count": 2
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 2
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 2
+    },
+    {
+     "cardId": "youthful_valkyrie",
+     "count": 1
+    },
+    {
+     "cardId": "shadow_summoning",
+     "count": 1
+    },
+    {
+     "cardId": "daunting_terror",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": "funpolice",
+   "name": "the Fun Police",
+   "title": "Five-Colour Land Destruction (W U B R G, Moxen)",
+   "archetype": "control",
+   "source": "S77 seed: open's the Fun Police, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 1 Mox Sapphire, 1 Time Walk, 3 Domain Pouncer; +1 Plains, 1 Savage Twister, 2 Sacred Helix, 3 The Usher, 6 Mountain. The fifteen: −4 The Jet Witch; +1 Airship Crash, 1 Essence Scatter, 2 Control Magic.",
+   "poolAt": 326,
+   "portOf": "open:funpolice",
+   "decklist": [
+    {
+     "cardId": "badlands",
+     "count": 4
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "hearthspire",
+     "count": 1
+    },
+    {
+     "cardId": "mountain",
+     "count": 6
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "obsidian_observatory",
+     "count": 1
+    },
+    {
+     "cardId": "plains",
+     "count": 1
+    },
+    {
+     "cardId": "plateau",
+     "count": 4
+    },
+    {
+     "cardId": "ranksmere",
+     "count": 1
+    },
+    {
+     "cardId": "savannah",
+     "count": 1
+    },
+    {
+     "cardId": "scrubland",
+     "count": 2
+    },
+    {
+     "cardId": "shevelport",
+     "count": 1
+    },
+    {
+     "cardId": "taiga",
+     "count": 1
+    },
+    {
+     "cardId": "tallyflame_court",
+     "count": 1
+    },
+    {
+     "cardId": "volcanic_island",
+     "count": 1
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "the_usher",
+     "count": 3
+    },
+    {
+     "cardId": "experimental_overload",
+     "count": 4
+    },
+    {
+     "cardId": "molten_rain",
+     "count": 4
+    },
+    {
+     "cardId": "powerstone_minefield",
+     "count": 3
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 4
+    },
+    {
+     "cardId": "savage_twister",
+     "count": 1
+    },
+    {
+     "cardId": "terrain_collapse",
+     "count": 4
+    },
+    {
+     "cardId": "vindicate",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tormods_crypt",
+     "count": 4
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 4
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 3
+    },
+    {
+     "cardId": "airship_crash",
+     "count": 1
+    },
+    {
+     "cardId": "control_magic",
+     "count": 2
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "lumenclio",
+   "name": "Lumen Clio",
+   "title": "Four-Colour Clio (W U B r, Moxen)",
+   "archetype": "control",
+   "source": "S77 seed: open's Lumen Clio, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 1 Mox Sapphire, 1 Time Walk, 2 Arcane Collector, 3 The Jet Witch; +1 Drana, Kalastria Bloodchief, 1 Plains, 2 Vindicate, 4 The Usher, 5 Swamp. The fifteen: −1 Flametongue Kavu; +1 Control Magic.",
+   "poolAt": 326,
+   "portOf": "open:lumenclio",
+   "decklist": [
+    {
+     "cardId": "badlands",
+     "count": 2
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "godless_shrine",
+     "count": 1
+    },
+    {
+     "cardId": "hearthspire",
+     "count": 1
+    },
+    {
+     "cardId": "obsidian_observatory",
+     "count": 1
+    },
+    {
+     "cardId": "plains",
+     "count": 1
+    },
+    {
+     "cardId": "plateau",
+     "count": 1
+    },
+    {
+     "cardId": "ranksmere",
+     "count": 1
+    },
+    {
+     "cardId": "scrubland",
+     "count": 4
+    },
+    {
+     "cardId": "swamp",
+     "count": 5
+    },
+    {
+     "cardId": "tallyflame_court",
+     "count": 1
+    },
+    {
+     "cardId": "tundra",
+     "count": 2
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "volcanic_island",
+     "count": 1
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 1
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 3
+    },
+    {
+     "cardId": "lumen_the_hearth_fire",
+     "count": 4
+    },
+    {
+     "cardId": "restoration_angel",
+     "count": 4
+    },
+    {
+     "cardId": "the_usher",
+     "count": 4
+    },
+    {
+     "cardId": "confession",
+     "count": 4
+    },
+    {
+     "cardId": "protocol",
+     "count": 4
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 1
+    },
+    {
+     "cardId": "vindicate",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tormods_crypt",
+     "count": 3
+    },
+    {
+     "cardId": "vigil_keeper",
+     "count": 3
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 3
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 3
+    },
+    {
+     "cardId": "control_magic",
+     "count": 2
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "tollgate",
+   "name": "the Tollgate",
+   "title": "Naya Minefield Control (R W G)",
+   "archetype": "control",
+   "source": "S77 seed: open's the Tollgate, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby, 2 Reaper's Forerunner, 4 Flametongue Kavu; +2 Drakuseth, Maw of Flames, 4 Lumen, the Hearth Fire, 4 Mountain. The fifteen: −2 Faerie Macabre, 2 Reaper's Forerunner; +2 Airship Crash, 2 Daunting Terror.",
+   "poolAt": 326,
+   "portOf": "open:tollgate",
+   "decklist": [
+    {
+     "cardId": "forest",
+     "count": 1
+    },
+    {
+     "cardId": "hearthspire",
+     "count": 1
+    },
+    {
+     "cardId": "mountain",
+     "count": 5
+    },
+    {
+     "cardId": "plains",
+     "count": 2
+    },
+    {
+     "cardId": "plateau",
+     "count": 4
+    },
+    {
+     "cardId": "sacred_foundry",
+     "count": 2
+    },
+    {
+     "cardId": "savannah",
+     "count": 4
+    },
+    {
+     "cardId": "shevelport",
+     "count": 1
+    },
+    {
+     "cardId": "stomping_ground",
+     "count": 2
+    },
+    {
+     "cardId": "taiga",
+     "count": 4
+    },
+    {
+     "cardId": "temple_garden",
+     "count": 2
+    },
+    {
+     "cardId": "drakuseth_maw_of_flames",
+     "count": 2
+    },
+    {
+     "cardId": "lumen_the_hearth_fire",
+     "count": 4
+    },
+    {
+     "cardId": "the_fordkeeper",
+     "count": 4
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 4
+    },
+    {
+     "cardId": "lightning_bolt",
+     "count": 2
+    },
+    {
+     "cardId": "powerstone_minefield",
+     "count": 4
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 4
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 2
+    },
+    {
+     "cardId": "savage_twister",
+     "count": 2
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 2
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tormods_crypt",
+     "count": 3
+    },
+    {
+     "cardId": "char",
+     "count": 2
+    },
+    {
+     "cardId": "disenchant",
+     "count": 2
+    },
+    {
+     "cardId": "savage_twister",
+     "count": 2
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 2
+    },
+    {
+     "cardId": "airship_crash",
+     "count": 2
+    },
+    {
+     "cardId": "daunting_terror",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": "sacredminefield",
+   "name": "Sacred Minefield",
+   "title": "Jeskai Minefield Control (U R W)",
+   "archetype": "control",
+   "source": "S77 seed: jeskai's Sacred Minefield, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Library of Alexandria, 1 Mox Pearl, 1 Mox Ruby, 1 Mox Sapphire, 1 Time Walk; +1 Absorb, 1 Plains, 2 Island, 2 Mountain. The fifteen: carried whole.",
+   "poolAt": 326,
+   "portOf": "jeskai:minefield",
+   "decklist": [
+    {
+     "cardId": "hallowed_fountain",
+     "count": 3
+    },
+    {
+     "cardId": "island",
+     "count": 2
+    },
+    {
+     "cardId": "mountain",
+     "count": 2
+    },
+    {
+     "cardId": "plains",
+     "count": 1
+    },
+    {
+     "cardId": "plateau",
+     "count": 4
+    },
+    {
+     "cardId": "sacred_foundry",
+     "count": 2
+    },
+    {
+     "cardId": "steam_vents",
+     "count": 4
+    },
+    {
+     "cardId": "tallyflame_court",
+     "count": 1
+    },
+    {
+     "cardId": "tundra",
+     "count": 4
+    },
+    {
+     "cardId": "volcanic_island",
+     "count": 4
+    },
+    {
+     "cardId": "tidewall",
+     "count": 4
+    },
+    {
+     "cardId": "absorb",
+     "count": 1
+    },
+    {
+     "cardId": "counterspell",
+     "count": 2
+    },
+    {
+     "cardId": "experimental_overload",
+     "count": 4
+    },
+    {
+     "cardId": "mind_stone",
+     "count": 4
+    },
+    {
+     "cardId": "ponder",
+     "count": 4
+    },
+    {
+     "cardId": "powerstone_minefield",
+     "count": 4
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 2
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 4
+    },
+    {
+     "cardId": "wave_of_reckoning",
+     "count": 3
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 1
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "pyroclasm",
+     "count": 1
+    },
+    {
+     "cardId": "counterspell",
+     "count": 2
+    },
+    {
+     "cardId": "wall_of_reverence",
+     "count": 3
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 2
+    },
+    {
+     "cardId": "wave_of_reckoning",
+     "count": 1
+    },
+    {
+     "cardId": "absorb",
+     "count": 3
+    },
+    {
+     "cardId": "disenchant",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "key": "abzantokens",
+   "name": "Abzan Tokens (working name)",
+   "title": "Abzan Tokens (W b g)",
+   "archetype": "aggro",
+   "source": "S77 seed: abzan's Abzan Tokens (working name), the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Mox Emerald, 1 Mox Pearl, 2 Karmic Mentor, 4 Soul Warden; +1 Emeria Angel, 2 Isaura, the Levy, 3 Plains, 3 Seraphina, the Initiative. The fifteen: none registered (the field builds one).",
+   "poolAt": 326,
+   "portOf": "abzan:abzantokens",
+   "decklist": [
+    {
+     "cardId": "bayou",
+     "count": 2
+    },
+    {
+     "cardId": "godless_shrine",
+     "count": 4
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "obsidian_observatory",
+     "count": 1
+    },
+    {
+     "cardId": "plains",
+     "count": 7
+    },
+    {
+     "cardId": "savannah",
+     "count": 2
+    },
+    {
+     "cardId": "scrubland",
+     "count": 4
+    },
+    {
+     "cardId": "swamp",
+     "count": 1
+    },
+    {
+     "cardId": "temple_garden",
+     "count": 2
+    },
+    {
+     "cardId": "captain_of_the_watch",
+     "count": 3
+    },
+    {
+     "cardId": "emeria_angel",
+     "count": 4
+    },
+    {
+     "cardId": "isaura_the_levy",
+     "count": 4
+    },
+    {
+     "cardId": "rampaging_baloths",
+     "count": 2
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 3
+    },
+    {
+     "cardId": "bitterblossom",
+     "count": 4
+    },
+    {
+     "cardId": "glorious_anthem",
+     "count": 4
+    },
+    {
+     "cardId": "harmonize",
+     "count": 2
+    },
+    {
+     "cardId": "raise_the_alarm",
+     "count": 4
+    },
+    {
+     "cardId": "shadow_summoning",
+     "count": 3
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 3
+    }
+   ]
+  }
+ ]
+}

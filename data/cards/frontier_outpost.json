@@ -1,0 +1,80 @@
+{
+  "id": "frontier_outpost",
+  "name": "Frontier Outpost",
+  "source": "custom",
+  "manaCost": "{W}",
+  "types": [
+    "Enchantment"
+  ],
+  "subtypes": [
+    "Aura"
+  ],
+  "text": "Enchant Plains\nEnchanted land has \"{W}, {T}: Choose one —\n• Create a 1/1 white Soldier creature token.\n• Put a +1/+1 counter on target creature.\"\nPlainscycling {2}",
+  "targets": [
+    {
+      "count": 1,
+      "predicate": "land",
+      "zone": "battlefield",
+      "subtype": "Plains"
+    }
+  ],
+  "abilities": [
+    {
+      "kind": "static",
+      "effects": [
+        {
+          "type": "grantAbility",
+          "zone": "battlefield",
+          "scope": "attached",
+          "ability": {
+            "kind": "activated",
+            "cost": {
+              "mana": "{W}",
+              "tap": true
+            },
+            "effects": [],
+            "modes": [
+              {
+                "label": "Create a 1/1 white Soldier creature token",
+                "effects": [
+                  {
+                    "type": "createToken",
+                    "tokenId": "soldier_1_1",
+                    "count": 1,
+                    "who": "you"
+                  }
+                ]
+              },
+              {
+                "label": "Put a +1/+1 counter on target creature",
+                "targets": [
+                  {
+                    "count": 1,
+                    "predicate": "creature",
+                    "zone": "battlefield"
+                  }
+                ],
+                "effects": [
+                  {
+                    "type": "addCounters",
+                    "kind": "+1/+1",
+                    "count": 1,
+                    "target": 0
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "cycling": "{2}",
+  "cyclingSearch": "subtype:Plains",
+  "art": {
+    "asset": "/custom-art/frontier_outpost.png",
+    "fallback": "rendered"
+  },
+  "shopTier": 2,
+  "printedAsset": "frontier_outpost.jpg"
+}

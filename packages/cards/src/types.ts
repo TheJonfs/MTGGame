@@ -141,6 +141,9 @@ export interface TargetSpec {
   withoutKeyword?: Keyword;
   /** Exclude a subtype ("non-Angel creature"). */
   notSubtype?: string;
+  /** Post-S77 (R-136; Chris's Frontier Outpost, "Enchant Plains"): the candidate has this subtype — live
+   * characteristics, so a dual land with the Plains type counts (CR 205.3i, 702.5a). */
+  subtype?: string;
   /** Post-S71a (R-127, Chris's Terrain Collapse: "target nonbasic land"): the candidate has no Basic supertype (CR 205.4c). */
   nonbasic?: true;
   /** "another target …": the ability's own source is never legal. */
@@ -306,7 +309,9 @@ export type EffectBase =
   | { type: "revealRandomIfNamed"; onHit: Effect[] }
   /** A10 (S22): `to: "libraryTop"` — Temporal Spring. Deliberately NOT a hand return: it never
    * fires RETURNED_TO_HAND (the Spring unwinds too far for the tide to taste — ratified). */
-  | { type: "bounce"; target?: number; scope?: Scope; to?: "hand" | "libraryTop" }
+  /** Post-S77 (R-137, Wash Out: "all permanents of the color of your choice"): `chosenColor` — the controller chooses a
+   * colour as the effect resolves (CR 608.2d), and the scope is narrowed to the permanents of that colour. */
+  | { type: "bounce"; target?: number; scope?: Scope; to?: "hand" | "libraryTop"; chosenColor?: true }
   | { type: "counter"; target: number }
   | { type: "draw"; count: Amount; who: Who } // post-S70 (R-124): a count may be a value ref (the target's toughness)
   /** S28 (ADR-098, Brainstorm): the controller puts N cards from hand on top of the library in any

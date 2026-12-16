@@ -1,0 +1,609 @@
+{
+ "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
+ "when": "2026-12-14",
+ "matchesAPairing": 60,
+ "byList": {
+  "abyssalume": {
+   "matches": 49,
+   "gameOne": 49.5,
+   "later": 49.5,
+   "n": 660
+  },
+  "corona": {
+   "matches": 64.6,
+   "gameOne": 59.2,
+   "later": 60.3,
+   "n": 660
+  },
+  "countersnake": {
+   "matches": 29.1,
+   "gameOne": 32.5,
+   "later": 37.6,
+   "n": 660
+  },
+  "drakonyx": {
+   "matches": 53.5,
+   "gameOne": 51,
+   "later": 53.3,
+   "n": 660
+  },
+  "hydrorock": {
+   "matches": 54.9,
+   "gameOne": 52.9,
+   "later": 53.4,
+   "n": 660
+  },
+  "marducontrol": {
+   "matches": 56.5,
+   "gameOne": 54.2,
+   "later": 54.2,
+   "n": 660
+  },
+  "mill": {
+   "matches": 35.2,
+   "gameOne": 39.7,
+   "later": 40,
+   "n": 660
+  },
+  "muster": {
+   "matches": 63.3,
+   "gameOne": 63,
+   "later": 57.3,
+   "n": 660
+  },
+  "pall": {
+   "matches": 49.9,
+   "gameOne": 52.4,
+   "later": 49,
+   "n": 660
+  },
+  "rabble": {
+   "matches": 54.5,
+   "gameOne": 58.6,
+   "later": 50.5,
+   "n": 660
+  },
+  "reeve": {
+   "matches": 55.8,
+   "gameOne": 54.9,
+   "later": 52.5,
+   "n": 660
+  },
+  "silt": {
+   "matches": 33.6,
+   "gameOne": 32.3,
+   "later": 41.9,
+   "n": 660
+  }
+ },
+ "byPair": {
+  "abyssalume|corona": {
+   "w": 21,
+   "n": 60
+  },
+  "abyssalume|countersnake": {
+   "w": 42.5,
+   "n": 60
+  },
+  "abyssalume|drakonyx": {
+   "w": 27,
+   "n": 60
+  },
+  "abyssalume|hydrorock": {
+   "w": 26.5,
+   "n": 60
+  },
+  "abyssalume|marducontrol": {
+   "w": 30,
+   "n": 60
+  },
+  "abyssalume|mill": {
+   "w": 41,
+   "n": 60
+  },
+  "abyssalume|muster": {
+   "w": 18,
+   "n": 60
+  },
+  "abyssalume|pall": {
+   "w": 24,
+   "n": 60
+  },
+  "abyssalume|rabble": {
+   "w": 22.5,
+   "n": 60
+  },
+  "abyssalume|reeve": {
+   "w": 27,
+   "n": 60
+  },
+  "abyssalume|silt": {
+   "w": 44,
+   "n": 60
+  },
+  "corona|abyssalume": {
+   "w": 39,
+   "n": 60
+  },
+  "corona|countersnake": {
+   "w": 44,
+   "n": 60
+  },
+  "corona|drakonyx": {
+   "w": 35.5,
+   "n": 60
+  },
+  "corona|hydrorock": {
+   "w": 37,
+   "n": 60
+  },
+  "corona|marducontrol": {
+   "w": 35,
+   "n": 60
+  },
+  "corona|mill": {
+   "w": 34,
+   "n": 60
+  },
+  "corona|muster": {
+   "w": 38,
+   "n": 60
+  },
+  "corona|pall": {
+   "w": 42,
+   "n": 60
+  },
+  "corona|rabble": {
+   "w": 44,
+   "n": 60
+  },
+  "corona|reeve": {
+   "w": 34,
+   "n": 60
+  },
+  "corona|silt": {
+   "w": 44,
+   "n": 60
+  },
+  "countersnake|abyssalume": {
+   "w": 17.5,
+   "n": 60
+  },
+  "countersnake|corona": {
+   "w": 16,
+   "n": 60
+  },
+  "countersnake|drakonyx": {
+   "w": 19.5,
+   "n": 60
+  },
+  "countersnake|hydrorock": {
+   "w": 16,
+   "n": 60
+  },
+  "countersnake|marducontrol": {
+   "w": 15,
+   "n": 60
+  },
+  "countersnake|mill": {
+   "w": 25,
+   "n": 60
+  },
+  "countersnake|muster": {
+   "w": 10,
+   "n": 60
+  },
+  "countersnake|pall": {
+   "w": 23,
+   "n": 60
+  },
+  "countersnake|rabble": {
+   "w": 13,
+   "n": 60
+  },
+  "countersnake|reeve": {
+   "w": 10,
+   "n": 60
+  },
+  "countersnake|silt": {
+   "w": 27,
+   "n": 60
+  },
+  "drakonyx|abyssalume": {
+   "w": 33,
+   "n": 60
+  },
+  "drakonyx|corona": {
+   "w": 24.5,
+   "n": 60
+  },
+  "drakonyx|countersnake": {
+   "w": 40.5,
+   "n": 60
+  },
+  "drakonyx|hydrorock": {
+   "w": 35.5,
+   "n": 60
+  },
+  "drakonyx|marducontrol": {
+   "w": 32,
+   "n": 60
+  },
+  "drakonyx|mill": {
+   "w": 35,
+   "n": 60
+  },
+  "drakonyx|muster": {
+   "w": 19,
+   "n": 60
+  },
+  "drakonyx|pall": {
+   "w": 35,
+   "n": 60
+  },
+  "drakonyx|rabble": {
+   "w": 32,
+   "n": 60
+  },
+  "drakonyx|reeve": {
+   "w": 28.5,
+   "n": 60
+  },
+  "drakonyx|silt": {
+   "w": 38,
+   "n": 60
+  },
+  "hydrorock|abyssalume": {
+   "w": 33.5,
+   "n": 60
+  },
+  "hydrorock|corona": {
+   "w": 23,
+   "n": 60
+  },
+  "hydrorock|countersnake": {
+   "w": 44,
+   "n": 60
+  },
+  "hydrorock|drakonyx": {
+   "w": 24.5,
+   "n": 60
+  },
+  "hydrorock|marducontrol": {
+   "w": 26,
+   "n": 60
+  },
+  "hydrorock|mill": {
+   "w": 47,
+   "n": 60
+  },
+  "hydrorock|muster": {
+   "w": 29,
+   "n": 60
+  },
+  "hydrorock|pall": {
+   "w": 31.5,
+   "n": 60
+  },
+  "hydrorock|rabble": {
+   "w": 26,
+   "n": 60
+  },
+  "hydrorock|reeve": {
+   "w": 36,
+   "n": 60
+  },
+  "hydrorock|silt": {
+   "w": 42,
+   "n": 60
+  },
+  "marducontrol|abyssalume": {
+   "w": 30,
+   "n": 60
+  },
+  "marducontrol|corona": {
+   "w": 25,
+   "n": 60
+  },
+  "marducontrol|countersnake": {
+   "w": 45,
+   "n": 60
+  },
+  "marducontrol|drakonyx": {
+   "w": 28,
+   "n": 60
+  },
+  "marducontrol|hydrorock": {
+   "w": 34,
+   "n": 60
+  },
+  "marducontrol|mill": {
+   "w": 43,
+   "n": 60
+  },
+  "marducontrol|muster": {
+   "w": 25,
+   "n": 60
+  },
+  "marducontrol|pall": {
+   "w": 36,
+   "n": 60
+  },
+  "marducontrol|rabble": {
+   "w": 29,
+   "n": 60
+  },
+  "marducontrol|reeve": {
+   "w": 35,
+   "n": 60
+  },
+  "marducontrol|silt": {
+   "w": 43,
+   "n": 60
+  },
+  "mill|abyssalume": {
+   "w": 19,
+   "n": 60
+  },
+  "mill|corona": {
+   "w": 26,
+   "n": 60
+  },
+  "mill|countersnake": {
+   "w": 35,
+   "n": 60
+  },
+  "mill|drakonyx": {
+   "w": 25,
+   "n": 60
+  },
+  "mill|hydrorock": {
+   "w": 13,
+   "n": 60
+  },
+  "mill|marducontrol": {
+   "w": 17,
+   "n": 60
+  },
+  "mill|muster": {
+   "w": 17,
+   "n": 60
+  },
+  "mill|pall": {
+   "w": 21,
+   "n": 60
+  },
+  "mill|rabble": {
+   "w": 14,
+   "n": 60
+  },
+  "mill|reeve": {
+   "w": 13,
+   "n": 60
+  },
+  "mill|silt": {
+   "w": 32,
+   "n": 60
+  },
+  "muster|abyssalume": {
+   "w": 42,
+   "n": 60
+  },
+  "muster|corona": {
+   "w": 22,
+   "n": 60
+  },
+  "muster|countersnake": {
+   "w": 50,
+   "n": 60
+  },
+  "muster|drakonyx": {
+   "w": 41,
+   "n": 60
+  },
+  "muster|hydrorock": {
+   "w": 31,
+   "n": 60
+  },
+  "muster|marducontrol": {
+   "w": 35,
+   "n": 60
+  },
+  "muster|mill": {
+   "w": 43,
+   "n": 60
+  },
+  "muster|pall": {
+   "w": 40,
+   "n": 60
+  },
+  "muster|rabble": {
+   "w": 40.5,
+   "n": 60
+  },
+  "muster|reeve": {
+   "w": 29,
+   "n": 60
+  },
+  "muster|silt": {
+   "w": 44,
+   "n": 60
+  },
+  "pall|abyssalume": {
+   "w": 36,
+   "n": 60
+  },
+  "pall|corona": {
+   "w": 18,
+   "n": 60
+  },
+  "pall|countersnake": {
+   "w": 37,
+   "n": 60
+  },
+  "pall|drakonyx": {
+   "w": 25,
+   "n": 60
+  },
+  "pall|hydrorock": {
+   "w": 28.5,
+   "n": 60
+  },
+  "pall|marducontrol": {
+   "w": 24,
+   "n": 60
+  },
+  "pall|mill": {
+   "w": 39,
+   "n": 60
+  },
+  "pall|muster": {
+   "w": 20,
+   "n": 60
+  },
+  "pall|rabble": {
+   "w": 35,
+   "n": 60
+  },
+  "pall|reeve": {
+   "w": 30,
+   "n": 60
+  },
+  "pall|silt": {
+   "w": 37,
+   "n": 60
+  },
+  "rabble|abyssalume": {
+   "w": 37.5,
+   "n": 60
+  },
+  "rabble|corona": {
+   "w": 16,
+   "n": 60
+  },
+  "rabble|countersnake": {
+   "w": 47,
+   "n": 60
+  },
+  "rabble|drakonyx": {
+   "w": 28,
+   "n": 60
+  },
+  "rabble|hydrorock": {
+   "w": 34,
+   "n": 60
+  },
+  "rabble|marducontrol": {
+   "w": 31,
+   "n": 60
+  },
+  "rabble|mill": {
+   "w": 46,
+   "n": 60
+  },
+  "rabble|muster": {
+   "w": 19.5,
+   "n": 60
+  },
+  "rabble|pall": {
+   "w": 25,
+   "n": 60
+  },
+  "rabble|reeve": {
+   "w": 34,
+   "n": 60
+  },
+  "rabble|silt": {
+   "w": 42,
+   "n": 60
+  },
+  "reeve|abyssalume": {
+   "w": 33,
+   "n": 60
+  },
+  "reeve|corona": {
+   "w": 26,
+   "n": 60
+  },
+  "reeve|countersnake": {
+   "w": 50,
+   "n": 60
+  },
+  "reeve|drakonyx": {
+   "w": 31.5,
+   "n": 60
+  },
+  "reeve|hydrorock": {
+   "w": 24,
+   "n": 60
+  },
+  "reeve|marducontrol": {
+   "w": 25,
+   "n": 60
+  },
+  "reeve|mill": {
+   "w": 47,
+   "n": 60
+  },
+  "reeve|muster": {
+   "w": 31,
+   "n": 60
+  },
+  "reeve|pall": {
+   "w": 30,
+   "n": 60
+  },
+  "reeve|rabble": {
+   "w": 26,
+   "n": 60
+  },
+  "reeve|silt": {
+   "w": 45,
+   "n": 60
+  },
+  "silt|abyssalume": {
+   "w": 16,
+   "n": 60
+  },
+  "silt|corona": {
+   "w": 16,
+   "n": 60
+  },
+  "silt|countersnake": {
+   "w": 33,
+   "n": 60
+  },
+  "silt|drakonyx": {
+   "w": 22,
+   "n": 60
+  },
+  "silt|hydrorock": {
+   "w": 18,
+   "n": 60
+  },
+  "silt|marducontrol": {
+   "w": 17,
+   "n": 60
+  },
+  "silt|mill": {
+   "w": 28,
+   "n": 60
+  },
+  "silt|muster": {
+   "w": 16,
+   "n": 60
+  },
+  "silt|pall": {
+   "w": 23,
+   "n": 60
+  },
+  "silt|rabble": {
+   "w": 18,
+   "n": 60
+  },
+  "silt|reeve": {
+   "w": 15,
+   "n": 60
+  }
+ }
+}

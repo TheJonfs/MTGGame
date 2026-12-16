@@ -73,6 +73,10 @@ function battlefieldScopeIncludes(
       return tdef.types.includes("Creature");
     case "self":
       return target.id === src.id;
+    // Book 201 (post-S77, Frontier Outpost): an Aura's grant to what it enchants. Without this the pilot could not read the
+    // ability at all — it fired it blind in its own upkeep, a third of the counters at the opponent's creatures.
+    case "attached":
+      return src.attachedTo === target.id;
     default:
       return false;
   }

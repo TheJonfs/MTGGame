@@ -646,7 +646,7 @@
    "name": "the Tally",
    "title": "Izzet Sparks (U R)",
    "archetype": "aggro",
-   "source": "S72 (the Nothing Dear seeds): the Tally from Grixis, without the Power — the Power for a Mountain, a fourth Ponder and a third Counterspell.",
+   "source": "S72 (the Nothing Dear seeds): the Tally from Grixis, without the Power — the Power for a Mountain, a fourth Ponder and a third Counterspell. S77 (ADR-168 in its one wording, the brief's Part 0): −4 Ponder, +4 Storm Shaman — +2.6 ± 1.2 pooled over seeds 91 and 173 (S73).",
    "poolAt": 315,
    "portOf": "grixis:tally",
    "decklist": [
@@ -703,16 +703,16 @@
      "count": 3
     },
     {
-     "cardId": "ponder",
-     "count": 4
-    },
-    {
      "cardId": "flametongue_kavu",
      "count": 4
     },
     {
      "cardId": "control_magic",
      "count": 2
+    },
+    {
+     "cardId": "storm_shaman",
+     "count": 4
     }
    ]
   },

@@ -15,12 +15,12 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadCardPool } from "@shandalar/cards/loader";
-import { HeuristicAgent, difficultyProfile } from "@shandalar/agents";
+import { HeuristicAgent } from "@shandalar/agents";
 import { defaultKnobs } from "./knobs.js";
 import { authoredLists } from "./authored-lists.js";
 import { convocationNames } from "./convocation-names.js";
 import { stepHeadless } from "./convocation-run.js";
-import { CONVOCATION_SEATS, defaultStages, shortStages, eventFormat, finalPlaces, newConvocation, serializeEvent, type ConvocationEvent, type SeatAgents } from "./event.js";
+import { CONVOCATION_SEATS, defaultStages, shortStages, eventFormat, finalPlaces, newConvocation, serializeEvent, seatProfile, type ConvocationEvent, type SeatAgents } from "./event.js";
 import { cardRating, limitedView, type CardRatingTable } from "./rating.js";
 import { openStrength } from "./constructed-builder.js";
 import type { ConvocationPackData } from "./packs.js";
@@ -33,7 +33,7 @@ const packs: ConvocationPackData = { power: read("sets.json").power, sets: read(
 const rating = read("card-rating.json") as CardRatingTable, limited = limitedView(rating);
 const library = authoredLists(ROOT);
 const deps = { cards, packs, rating, knobs: defaultKnobs(), library };
-const agents: SeatAgents = (seat, opp, seed, side) => new HeuristicAgent(seed * 2 + 1 + side, cards, difficultyProfile("master", seat.archetype, opp.deck, seat.deck));
+const agents: SeatAgents = (seat, opp, seed, side) => new HeuristicAgent(seed * 2 + 1 + side, cards, seatProfile(seat, opp, cards, rating));
 
 interface StageRow { stage: number; formatId: string; ms: number; saveBytes: number; quality: number[] }
 interface EventRow { seed: number; strength: { builder?: string; noise?: number; lists?: string }[]; /** S55: each seat's list at the first Constructed stage, as its measured Open mean (0 when unmeasured) */ listMeans?: number[]; stages: StageRow[]; finalSaveBytes: number; rematches: number; podViolations: number; places: number[]; humanPlace: number; bracketMs: number; totalMs: number }

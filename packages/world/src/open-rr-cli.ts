@@ -59,7 +59,7 @@ import { variantDef } from "./card-variants.js";
 import { MatchSeries } from "./series.js";
 import { mostPlayed, staples } from "./open-reference.js";
 import { buildSideboard } from "./constructed-builder.js";
-import { SIDEBOARD_SHAPES, sideboardTermsFor, aiSideboard, guideOfList, answersCreatures, answersRelics, type AiSideboardTerms, type SideboardGuide } from "./sideboard-ai.js";
+import { SIDEBOARD_SHAPES, sideboardTermsFor, aiSideboard, matchupWorth, guideOfList, answersCreatures, answersRelics, type AiSideboardTerms, type SideboardGuide } from "./sideboard-ai.js";
 import { SIDEBOARD_GUIDES } from "./sideboard-guides.generated.js";
 import { formatView, type CardRatingTable } from "./rating.js";
 import type { Decklist } from "./state.js";
@@ -210,7 +210,16 @@ async function run(): Promise<void> {
   const off = arg("off", "").split(",").filter(Boolean), offFor = new Set(arg("off-for", "").split(",").filter(Boolean));
   // S76 (measuring ADR-209): `--no-fair-plans` — no agent and no sideboard rule reads a plan `for: "opponents"`
   const noFair = process.argv.includes("--no-fair-plans");
-  const base = (d: (typeof OPEN_DECKS)[string], o: (typeof OPEN_DECKS)[string]) => { const p = difficultyProfile(pilot(d.key), d.archetype, [...o.decklist], [...d.decklist]); if (noFair && p.opponentPlan?.for === "opponents") delete p.opponentPlan; return p; };
+  // Book 199 (S77): each seat knows what its cards are worth in this matchup (the discard reads it) — from the registered
+  // sixty and fifteen, so a game-one table and a sideboarded game read the same worth
+  const worthRating = formatView(JSON.parse(readFileSync(arg("rating", "") || join(ROOT, "data/convocation/card-rating.json"), "utf8")) as CardRatingTable, FORMAT_ID);
+  const worthMemo = new Map<string, Record<string, number>>();
+  const worthOf = (d: (typeof OPEN_DECKS)[string], o: (typeof OPEN_DECKS)[string]) => {
+    const k = `${d.key}|${o.key}`; let w = worthMemo.get(k);
+    if (!w) { const me = OPEN_DECKS[d.key] ?? d, them = OPEN_DECKS[o.key] ?? o; w = matchupWorth(me.decklist, me.sideboard ? [...me.sideboard] : [], them.decklist, pool, worthRating, { ...terms, guide: guideOf(d.key) }); for (const e of d.decklist) if (!(e.cardId in w)) w[e.cardId] = worthRating.cards[e.cardId]?.rating ?? 2; worthMemo.set(k, w); }
+    return w;
+  };
+  const base = (d: (typeof OPEN_DECKS)[string], o: (typeof OPEN_DECKS)[string]) => { const p = difficultyProfile(pilot(d.key), d.archetype, [...o.decklist], [...d.decklist]); if (noFair && p.opponentPlan?.for === "opponents") delete p.opponentPlan; p.cardWorth = worthOf(d, o); return p; };
   const profile = (d: (typeof OPEN_DECKS)[string], o: (typeof OPEN_DECKS)[string]) => ({ ...base(d, o), ...(off.length && (offFor.size === 0 || offFor.has(d.key)) ? { off } : {}), ...(trial.length && (trialFor.size === 0 || trialFor.has(d.key)) ? { trial } : {}) });
   const pilot = (key: string) => (journeyman.has(key) ? "journeyman" : "master");
   const pairs: [string, string][] = [];

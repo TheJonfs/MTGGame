@@ -33,6 +33,10 @@ export interface AiProfile {
   /** S11 (ADR-060.3): evaluator constants. Default DEFAULT_CONSTANTS;
    * master carries the weight-search vector. */
   constants?: EvalConstants;
+  /** Book 199 (S77): what each card of this seat's list is worth IN THIS MATCHUP, when the caller knows — its rating,
+   * lowered where the list's sideboard guide or the shape rules would take it out against this opponent. Read by the
+   * discard. Absent: the card's tier prior. */
+  cardWorth?: Record<string, number>;
   /** S56: rules switched OFF for this seat, by name ("counter") — the old pilot beside the new one, paired by
    * seed, is how a rule is measured (open:rr --off, counter-probe --off). Never set in play. */
   off?: string[];

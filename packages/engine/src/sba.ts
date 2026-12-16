@@ -3,6 +3,7 @@ import { characteristics, isCreature } from "./characteristics.js";
 import { syncControl } from "./control.js";
 import type { EngineCtx } from "./ctx.js";
 import { getObject, type PlayerId } from "./state.js";
+import { isLegalAttachment } from "./targeting.js";
 import { moveBatchToGraveyard, moveObject } from "./zones.js";
 
 /** The one decision SBAs can require: which legendary to keep (704.5j, ADR-007). */
@@ -72,7 +73,11 @@ export async function runSBAs(ctx: EngineCtx, requester?: SbaRequester): Promise
       // absent host dies; an equipment merely unattaches and stays.
       const host = obj.attachedTo ? state.objects[obj.attachedTo] : undefined;
       const legalHost = host && host.zone === "battlefield" && isCreature(ctx, host.id);
-      if (def.subtypes?.includes("Aura") && !legalHost) {
+      // R-136 (CR 303.4c, 704.5m; 702.5a): an Aura's legal host is what its enchant ability allows — its own first
+      // target spec, read without targeting (a creature for every Aura before Frontier Outpost, which enchants a Plains).
+      const enchant = def.subtypes?.includes("Aura") ? def.targets?.[0] : undefined;
+      const legalAuraHost = enchant ? !!host && host.zone === "battlefield" && isLegalAttachment(ctx, enchant, host.id, obj.controller) : legalHost;
+      if (def.subtypes?.includes("Aura") && !legalAuraHost) {
         toGraveyard.push(id);
       }
       if (def.subtypes?.includes("Equipment") && obj.attachedTo && !legalHost) {

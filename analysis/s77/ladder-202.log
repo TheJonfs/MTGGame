@@ -1,0 +1,335 @@
+  A-B seat0: 250/1000
+  A-B seat0: 500/1000
+  A-B seat0: 750/1000
+  A-B seat0: 1000/1000
+  A-B seat1: 250/1000
+  A-B seat1: 500/1000
+  A-B seat1: 750/1000
+  A-B seat1: 1000/1000
+  A-C seat0: 250/1000
+  A-C seat0: 500/1000
+  A-C seat0: 750/1000
+  A-C seat0: 1000/1000
+  A-C seat1: 250/1000
+  A-C seat1: 500/1000
+  A-C seat1: 750/1000
+  A-C seat1: 1000/1000
+  A-D seat0: 250/1000
+  A-D seat0: 500/1000
+  A-D seat0: 750/1000
+  A-D seat0: 1000/1000
+  A-D seat1: 250/1000
+  A-D seat1: 500/1000
+  A-D seat1: 750/1000
+  A-D seat1: 1000/1000
+  A-E seat0: 250/1000
+  A-E seat0: 500/1000
+  A-E seat0: 750/1000
+  A-E seat0: 1000/1000
+  A-E seat1: 250/1000
+  A-E seat1: 500/1000
+  A-E seat1: 750/1000
+  A-E seat1: 1000/1000
+  B-C seat0: 250/1000
+  B-C seat0: 500/1000
+  B-C seat0: 750/1000
+  B-C seat0: 1000/1000
+  B-C seat1: 250/1000
+  B-C seat1: 500/1000
+  B-C seat1: 750/1000
+  B-C seat1: 1000/1000
+  B-D seat0: 250/1000
+  B-D seat0: 500/1000
+  B-D seat0: 750/1000
+  B-D seat0: 1000/1000
+  B-D seat1: 250/1000
+  B-D seat1: 500/1000
+  B-D seat1: 750/1000
+  B-D seat1: 1000/1000
+  B-E seat0: 250/1000
+  B-E seat0: 500/1000
+  B-E seat0: 750/1000
+  B-E seat0: 1000/1000
+  B-E seat1: 250/1000
+  B-E seat1: 500/1000
+  B-E seat1: 750/1000
+  B-E seat1: 1000/1000
+  C-D seat0: 250/1000
+  C-D seat0: 500/1000
+  C-D seat0: 750/1000
+  C-D seat0: 1000/1000
+  C-D seat1: 250/1000
+  C-D seat1: 500/1000
+  C-D seat1: 750/1000
+  C-D seat1: 1000/1000
+  C-E seat0: 250/1000
+  C-E seat0: 500/1000
+  C-E seat0: 750/1000
+  C-E seat0: 1000/1000
+  C-E seat1: 250/1000
+  C-E seat1: 500/1000
+  C-E seat1: 750/1000
+  C-E seat1: 1000/1000
+  D-E seat0: 250/1000
+  D-E seat0: 500/1000
+  D-E seat0: 750/1000
+  D-E seat0: 1000/1000
+  D-E seat1: 250/1000
+  D-E seat1: 500/1000
+  D-E seat1: 750/1000
+  D-E seat1: 1000/1000
+  A-A seat0: 250/1000
+  A-A seat0: 500/1000
+  A-A seat0: 750/1000
+  A-A seat0: 1000/1000
+  A-A seat1: 250/1000
+  A-A seat1: 500/1000
+  A-A seat1: 750/1000
+  A-A seat1: 1000/1000
+  B-B seat0: 250/1000
+  B-B seat0: 500/1000
+  B-B seat0: 750/1000
+  B-B seat0: 1000/1000
+  B-B seat1: 250/1000
+  B-B seat1: 500/1000
+  B-B seat1: 750/1000
+  B-B seat1: 1000/1000
+  C-C seat0: 250/1000
+  C-C seat0: 500/1000
+  C-C seat0: 750/1000
+  C-C seat0: 1000/1000
+  C-C seat1: 250/1000
+  C-C seat1: 500/1000
+  C-C seat1: 750/1000
+  C-C seat1: 1000/1000
+  D-D seat0: 250/1000
+  D-D seat0: 500/1000
+  D-D seat0: 750/1000
+  D-D seat0: 1000/1000
+  D-D seat1: 250/1000
+  D-D seat1: 500/1000
+  D-D seat1: 750/1000
+  D-D seat1: 1000/1000
+  E-E seat0: 250/1000
+  E-E seat0: 500/1000
+  E-E seat0: 750/1000
+  E-E seat0: 1000/1000
+  E-E seat1: 250/1000
+  E-E seat1: 500/1000
+  E-E seat1: 750/1000
+  E-E seat1: 1000/1000
+ladder: heuristic vs sane
+  A-B seat0 (heuristic plays A): 788/1000 (78.8%), mean turns 17.6
+  A-B seat1 (heuristic plays B): 808/1000 (80.8%), mean turns 18.7
+  A-C seat0 (heuristic plays A): 817/1000 (81.7%), mean turns 13.9
+  A-C seat1 (heuristic plays C): 865/1000 (86.5%), mean turns 15.9
+  A-D seat0 (heuristic plays A): 449/1000 (44.9%), mean turns 19.2
+  A-D seat1 (heuristic plays D): 961/1000 (96.1%), mean turns 17.0
+  A-E seat0 (heuristic plays A): 945/1000 (94.5%), mean turns 15.4
+  A-E seat1 (heuristic plays E): 763/1000 (76.3%), mean turns 18.9
+  B-C seat0 (heuristic plays B): 854/1000 (85.4%), mean turns 19.2
+  B-C seat1 (heuristic plays C): 807/1000 (80.7%), mean turns 20.7
+  B-D seat0 (heuristic plays B): 546/1000 (54.6%), mean turns 25.0
+  B-D seat1 (heuristic plays D): 957/1000 (95.7%), mean turns 20.5
+  B-E seat0 (heuristic plays B): 900/1000 (90.0%), mean turns 20.4
+  B-E seat1 (heuristic plays E): 781/1000 (78.1%), mean turns 23.0
+  C-D seat0 (heuristic plays C): 363/1000 (36.3%), mean turns 20.6
+  C-D seat1 (heuristic plays D): 969/1000 (96.9%), mean turns 16.8
+  C-E seat0 (heuristic plays C): 945/1000 (94.5%), mean turns 16.6
+  C-E seat1 (heuristic plays E): 728/1000 (72.8%), mean turns 18.2
+  D-E seat0 (heuristic plays D): 994/1000 (99.4%), mean turns 17.7
+  D-E seat1 (heuristic plays E): 228/1000 (22.8%), mean turns 20.8
+  mirrors (same deck both sides — deck-neutral skill):
+    A-A seat0: 850/1000 (85.0%), mean turns 15.3
+    A-A seat1: 892/1000 (89.2%), mean turns 15.1
+    B-B seat0: 917/1000 (91.7%), mean turns 25.9
+    B-B seat1: 903/1000 (90.3%), mean turns 26.3
+    C-C seat0: 831/1000 (83.1%), mean turns 16.3
+    C-C seat1: 803/1000 (80.3%), mean turns 17.4
+    D-D seat0: 761/1000 (76.1%), mean turns 21.7
+    D-D seat1: 798/1000 (79.8%), mean turns 20.8
+    E-E seat0: 882/1000 (88.2%), mean turns 21.5
+    E-E seat1: 844/1000 (84.4%), mean turns 22.8
+  per-deck over pairing cells (heuristic's hands):
+    A: 2999/4000 (75.0%)
+    B: 3108/4000 (77.7%)
+    C: 2980/4000 (74.5%)
+    D: 3881/4000 (97.0%)
+    E: 2500/4000 (62.5%)
+  info/per-deck (majority in every deck's hands over pairings — deck-imbalance measure, NOT a gate; ADR-061): yes
+  gate/mirror (majority in every mirror, both seatings): PASS
+  lists (ADR-204 — a ramp list and a counted-size list, each against itself; REPORT ONLY in S74, not a gate): heuristic vs sane
+    open:wurmspeaker (ramp) seat0: 175/200 (87.5%), mean turns 14.5
+    open:wurmspeaker (ramp) seat1: 174/200 (87.0%), mean turns 14.7
+    peasant:elder (counted size) seat0: 176/200 (88.0%), mean turns 14.3
+    peasant:elder (counted size) seat1: 161/200 (80.5%), mean turns 15.6
+  (578.2s)
+
+  A-B seat0: 250/1000
+  A-B seat0: 500/1000
+  A-B seat0: 750/1000
+  A-B seat0: 1000/1000
+  A-B seat1: 250/1000
+  A-B seat1: 500/1000
+  A-B seat1: 750/1000
+  A-B seat1: 1000/1000
+  A-C seat0: 250/1000
+  A-C seat0: 500/1000
+  A-C seat0: 750/1000
+  A-C seat0: 1000/1000
+  A-C seat1: 250/1000
+  A-C seat1: 500/1000
+  A-C seat1: 750/1000
+  A-C seat1: 1000/1000
+  A-D seat0: 250/1000
+  A-D seat0: 500/1000
+  A-D seat0: 750/1000
+  A-D seat0: 1000/1000
+  A-D seat1: 250/1000
+  A-D seat1: 500/1000
+  A-D seat1: 750/1000
+  A-D seat1: 1000/1000
+  A-E seat0: 250/1000
+  A-E seat0: 500/1000
+  A-E seat0: 750/1000
+  A-E seat0: 1000/1000
+  A-E seat1: 250/1000
+  A-E seat1: 500/1000
+  A-E seat1: 750/1000
+  A-E seat1: 1000/1000
+  B-C seat0: 250/1000
+  B-C seat0: 500/1000
+  B-C seat0: 750/1000
+  B-C seat0: 1000/1000
+  B-C seat1: 250/1000
+  B-C seat1: 500/1000
+  B-C seat1: 750/1000
+  B-C seat1: 1000/1000
+  B-D seat0: 250/1000
+  B-D seat0: 500/1000
+  B-D seat0: 750/1000
+  B-D seat0: 1000/1000
+  B-D seat1: 250/1000
+  B-D seat1: 500/1000
+  B-D seat1: 750/1000
+  B-D seat1: 1000/1000
+  B-E seat0: 250/1000
+  B-E seat0: 500/1000
+  B-E seat0: 750/1000
+  B-E seat0: 1000/1000
+  B-E seat1: 250/1000
+  B-E seat1: 500/1000
+  B-E seat1: 750/1000
+  B-E seat1: 1000/1000
+  C-D seat0: 250/1000
+  C-D seat0: 500/1000
+  C-D seat0: 750/1000
+  C-D seat0: 1000/1000
+  C-D seat1: 250/1000
+  C-D seat1: 500/1000
+  C-D seat1: 750/1000
+  C-D seat1: 1000/1000
+  C-E seat0: 250/1000
+  C-E seat0: 500/1000
+  C-E seat0: 750/1000
+  C-E seat0: 1000/1000
+  C-E seat1: 250/1000
+  C-E seat1: 500/1000
+  C-E seat1: 750/1000
+  C-E seat1: 1000/1000
+  D-E seat0: 250/1000
+  D-E seat0: 500/1000
+  D-E seat0: 750/1000
+  D-E seat0: 1000/1000
+  D-E seat1: 250/1000
+  D-E seat1: 500/1000
+  D-E seat1: 750/1000
+  D-E seat1: 1000/1000
+  A-A seat0: 250/1000
+  A-A seat0: 500/1000
+  A-A seat0: 750/1000
+  A-A seat0: 1000/1000
+  A-A seat1: 250/1000
+  A-A seat1: 500/1000
+  A-A seat1: 750/1000
+  A-A seat1: 1000/1000
+  B-B seat0: 250/1000
+  B-B seat0: 500/1000
+  B-B seat0: 750/1000
+  B-B seat0: 1000/1000
+  B-B seat1: 250/1000
+  B-B seat1: 500/1000
+  B-B seat1: 750/1000
+  B-B seat1: 1000/1000
+  C-C seat0: 250/1000
+  C-C seat0: 500/1000
+  C-C seat0: 750/1000
+  C-C seat0: 1000/1000
+  C-C seat1: 250/1000
+  C-C seat1: 500/1000
+  C-C seat1: 750/1000
+  C-C seat1: 1000/1000
+  D-D seat0: 250/1000
+  D-D seat0: 500/1000
+  D-D seat0: 750/1000
+  D-D seat0: 1000/1000
+  D-D seat1: 250/1000
+  D-D seat1: 500/1000
+  D-D seat1: 750/1000
+  D-D seat1: 1000/1000
+  E-E seat0: 250/1000
+  E-E seat0: 500/1000
+  E-E seat0: 750/1000
+  E-E seat0: 1000/1000
+  E-E seat1: 250/1000
+  E-E seat1: 500/1000
+  E-E seat1: 750/1000
+  E-E seat1: 1000/1000
+ladder: heuristic vs random
+  A-B seat0 (heuristic plays A): 1000/1000 (100.0%), mean turns 11.8
+  A-B seat1 (heuristic plays B): 999/1000 (99.9%), mean turns 17.8
+  A-C seat0 (heuristic plays A): 1000/1000 (100.0%), mean turns 10.5
+  A-C seat1 (heuristic plays C): 1000/1000 (100.0%), mean turns 13.2
+  A-D seat0 (heuristic plays A): 1000/1000 (100.0%), mean turns 11.9
+  A-D seat1 (heuristic plays D): 1000/1000 (100.0%), mean turns 14.9
+  A-E seat0 (heuristic plays A): 1000/1000 (100.0%), mean turns 10.8
+  A-E seat1 (heuristic plays E): 1000/1000 (100.0%), mean turns 16.8
+  B-C seat0 (heuristic plays B): 1000/1000 (100.0%), mean turns 17.0
+  B-C seat1 (heuristic plays C): 1000/1000 (100.0%), mean turns 13.7
+  B-D seat0 (heuristic plays B): 1000/1000 (100.0%), mean turns 19.2
+  B-D seat1 (heuristic plays D): 1000/1000 (100.0%), mean turns 15.3
+  B-E seat0 (heuristic plays B): 1000/1000 (100.0%), mean turns 17.4
+  B-E seat1 (heuristic plays E): 999/1000 (99.9%), mean turns 17.7
+  C-D seat0 (heuristic plays C): 999/1000 (99.9%), mean turns 14.2
+  C-D seat1 (heuristic plays D): 1000/1000 (100.0%), mean turns 14.3
+  C-E seat0 (heuristic plays C): 1000/1000 (100.0%), mean turns 12.5
+  C-E seat1 (heuristic plays E): 1000/1000 (100.0%), mean turns 16.3
+  D-E seat0 (heuristic plays D): 1000/1000 (100.0%), mean turns 14.0
+  D-E seat1 (heuristic plays E): 999/1000 (99.9%), mean turns 17.9
+  mirrors (same deck both sides — deck-neutral skill):
+    A-A seat0: 1000/1000 (100.0%), mean turns 11.4
+    A-A seat1: 1000/1000 (100.0%), mean turns 11.7
+    B-B seat0: 1000/1000 (100.0%), mean turns 19.2
+    B-B seat1: 1000/1000 (100.0%), mean turns 19.2
+    C-C seat0: 1000/1000 (100.0%), mean turns 12.0
+    C-C seat1: 998/1000 (99.8%), mean turns 12.8
+    D-D seat0: 999/1000 (99.9%), mean turns 14.5
+    D-D seat1: 999/1000 (99.9%), mean turns 15.1
+    E-E seat0: 1000/1000 (100.0%), mean turns 16.4
+    E-E seat1: 1000/1000 (100.0%), mean turns 16.8
+  per-deck over pairing cells (heuristic's hands):
+    A: 4000/4000 (100.0%)
+    B: 3999/4000 (100.0%)
+    C: 3999/4000 (100.0%)
+    D: 4000/4000 (100.0%)
+    E: 3998/4000 (100.0%)
+  info/per-deck (majority in every deck's hands over pairings — deck-imbalance measure, NOT a gate; ADR-061): yes
+  gate/mirror (majority in every mirror, both seatings): PASS
+  lists (ADR-204 — a ramp list and a counted-size list, each against itself; REPORT ONLY in S74, not a gate): heuristic vs random
+    open:wurmspeaker (ramp) seat0: 200/200 (100.0%), mean turns 12.4
+    open:wurmspeaker (ramp) seat1: 200/200 (100.0%), mean turns 13.0
+    peasant:elder (counted size) seat0: 200/200 (100.0%), mean turns 11.5
+    peasant:elder (counted size) seat1: 200/200 (100.0%), mean turns 12.0
+  (308.0s)
+
+pnpm -s ladder  924.09s user 4.41s system 104% cpu 14:46.66 total

@@ -59,11 +59,19 @@ type Out = { key: string; name: string; title: string; archetype: string; source
 const lists: Out[] = [], guides: Record<string, Guide> = {}, guidesOnly: string[] = [], report: string[] = [], failed: string[] = [];
 const fileOf = (f: string) => JSON.parse(readFileSync(join(ROOT, `data/convocation/formats/${f}/${f === "open" ? "contributed" : "lists"}.json`), "utf8")) as { guides?: Record<string, Guide>; guidesOnly?: string[]; plans?: Record<string, Plan>; lists: { key: string; plan?: Plan }[] };
 
-for (const spec of arg("lists", "").split(",").filter(Boolean)) {
+const SPECS = arg("lists", "").split(",").filter(Boolean), THIRD = Math.max(1, Math.floor(SPECS.length / 3));
+/** By repair alone: card → the number of seeds it entered that did not play it. */
+const entered = new Map<string, number>(), fired: string[] = [];
+for (const spec of SPECS) {
   const [src, as] = spec.split("=") as [string, string | undefined], [f, k] = src.split(":") as [string, string];
   const l = FORMAT_DECKS[f]?.[k]; if (!l) throw new Error(`gate:seeds — no list ${src}`);
   const key = as ?? k; if (lists.some((x) => x.key === key)) throw new Error(`gate:seeds — the key ${key} twice (name one with =newkey)`);
-  const b = buildConstructedDeck(sixty, rating, 1, [{ key: src, archetype: l.archetype, decklist: [...l.decklist] }], pool, { from: src, tinker: "stock" });
+  // S77 (Part 4): the fill is spread — a card the repair has already brought into a third of the format's seeds is
+  // passed over for the next card in the slot, unless nothing else is legal there (`b.forced`, reported)
+  const avoid = new Set([...entered].filter(([, k]) => k >= THIRD).map(([id]) => id));
+  const b = buildConstructedDeck(sixty, rating, 1, [{ key: src, archetype: l.archetype, decklist: [...l.decklist] }], pool, { from: src, tinker: "stock", avoid });
+  for (const e of b.added) if (!l.decklist.some((x) => x.cardId === e.cardId) && !isBasic(e.cardId)) entered.set(e.cardId, (entered.get(e.cardId) ?? 0) + 1);
+  for (const id of b.forced) fired.push(`${name(id)} into ${l.name} (nothing else legal in the slot)`);
   const repaired = b.deck, deck = CUT ? scaledTo(repaired, CUT, pool) : repaired;
   const check = checkDeck(deck, null, format.rule, pool);
   const d = diff([...l.decklist], repaired);
@@ -91,11 +99,11 @@ for (const spec of arg("lists", "").split(",").filter(Boolean)) {
   const has = (id: string) => deck.some((e) => e.cardId === id);
   let plan: Plan | undefined, archetype: string = l.archetype, planNote = "";
   if (srcPlan) {
-    const pieces = (srcPlan.pieces ?? [srcPlan.piece]).filter(has), setup = srcPlan.setup.filter((x) => has(x.card)).map((x) => ({ ...x, bury: x.bury.filter((b) => has(b.card)) })), start = srcPlan.start.filter((x) => has(x.card) && has(x.on));
+    const pieces = (srcPlan.pieces ?? [srcPlan.piece]).filter(has), copies = (id: string) => deck.find((e) => e.cardId === id)?.count ?? 0, setup = srcPlan.setup.filter((x) => has(x.card) && x.bury.every((b) => copies(b.card) >= b.count) /* S77, concern 135: a setup that buries more copies than the deck holds is not this deck's */), start = srcPlan.start.filter((x) => has(x.card) && has(x.on));
     if (pieces.length && setup.length && start.length) { plan = { ...srcPlan, piece: pieces[0]!, ...(srcPlan.pieces ? { pieces } : {}), setup, start, dig: srcPlan.dig.filter(has), fuel: srcPlan.fuel.filter(has), answers: { ...srcPlan.answers, counter: srcPlan.answers.counter.filter(has) } }; planNote = " Its plan is carried, less the cards that left."; }
-    else { if (archetype === "combo") archetype = "midrange"; planNote = " Its plan is not carried (a piece, the setup or the start left)."; }
+    else { if (archetype === "combo") archetype = "midrange"; planNote = " Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds)."; }
   }
-  const source = `S76 seed: ${f}'s ${l.name}, the builder's repair under ${format.name}'s rule${CUT ? `, then scaled to ${CUT} (lands in proportion)` : ""}. The sixty: ${swapLine}. The fifteen: ${sideNote}.${planNote}`;
+  const source = `S77 seed: ${f}'s ${l.name}, the builder's repair under ${format.name}'s rule${CUT ? `, then scaled to ${CUT} (lands in proportion)` : ""}. The sixty: ${swapLine}. The fifteen: ${sideNote}.${planNote}`;
   if (!check.ok) failed.push(`${l.name} (${src}): ${check.problems.join("; ")}`);
   else lists.push({ key, name: l.name, title: l.title, archetype, source, poolAt: pool.size, portOf: src, decklist: deck, ...(side ? { sideboard: side } : {}), ...(plan ? { plan } : {}) });
   report.push(`| ${l.name} | ${f} | ${l.archetype} | ${d.out.length ? d.out.join(", ") : "—"} | ${d.in.length ? d.in.join(", ") : "—"} | ${landLine([...l.decklist])} | ${landLine(deck)} | ${check.ok ? `legal, ${size(deck)}` : `**not legal**: ${check.problems.join("; ")}`} | ${sideNote}; ${guideNote} |`);
@@ -111,6 +119,7 @@ function partialProblem(deck: Decklist, side: Decklist): boolean {
 
 const head = [`### ${format.name} — ${lists.length} seeds${failed.length ? `, ${failed.length} the repair could not make legal` : ""}`, "", "| list | from | archetype | leaves the sixty | comes in | lands before | lands after | result | the fifteen |", "|---|---|---|---|---|---|---|---|---|", ...report];
 if (failed.length) head.push("", "Not made legal: " + failed.join(" · "));
+head.push("", `The spread (no card into more than a third of the seeds — ${THIRD} of ${SPECS.length} — by repair alone): ${[...entered].filter(([, k]) => k >= 2).sort((a, b) => b[1] - a[1]).map(([id, k]) => `${name(id)} ${k}`).join(", ") || "no card entered two seeds"}. ${fired.length ? `**Past the third, nothing else being legal**: ${fired.join("; ")}.` : "The limit forced nothing."}`);
 const text = head.join("\n") + "\n";
 console.log(text);
 if (arg("report", "")) writeFileSync(arg("report", ""), text);
@@ -121,7 +130,7 @@ if (WRITE) {
   const creatures = (l: Out) => l.decklist.flatMap((e) => Array.from({ length: e.count }, () => pool.get(e.cardId)!)).filter((d) => d.types.includes("Creature"));
   const at = (counts: number[], share: number) => [...counts].sort((a, b) => b - a)[Math.max(0, Math.min(counts.length - 1, Math.round(share * counts.length) - 1))] ?? 0;
   const shapeScale = { small: Math.max(2, at(lists.map((l) => creatures(l).filter((d) => (d.toughness ?? 0) <= 2).length), 0.36)), large: Math.max(2, at(lists.map((l) => creatures(l).filter((d) => (d.toughness ?? 0) >= 3).length), 0.79)) };
-  const body = { _comment: `${format.name}'s field (S76 Part 4): seeds by the builder's repair of registered lists (pnpm gate:seeds); each list's source line says what the repair did.`, _shapeScale_note: "Frozen at seeding (ADR-186): the counts at the 36th and 79th percentile ranks of this field, never below 2.", shapeScale, archived: {}, guides, guidesOnly, outRules: {}, lists };
+  const body = { _comment: `${format.name}'s field (S77 Part 4, re-seeded): seeds by the builder's repair of registered lists (pnpm gate:seeds); each list's source line says what the repair did.`, _shapeScale_note: "Frozen at seeding (ADR-186): the counts at the 36th and 79th percentile ranks of this field, never below 2.", shapeScale, archived: {}, guides, guidesOnly, outRules: {}, lists };
   writeFileSync(join(dir, "lists.json"), JSON.stringify(body, null, 1) + "\n");
   console.log(`wrote ${join(dir, "lists.json")} — ${lists.length} lists`);
 }

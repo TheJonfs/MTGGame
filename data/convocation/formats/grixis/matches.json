@@ -1,152 +1,152 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-12",
+ "when": "2026-12-14",
  "matchesAPairing": 60,
  "byList": {
   "abyssalume": {
-   "matches": 71.2,
-   "gameOne": 60.8,
-   "later": 67,
+   "matches": 67.2,
+   "gameOne": 56.8,
+   "later": 64.1,
    "n": 780
   },
   "ashen": {
-   "matches": 44.7,
-   "gameOne": 47.1,
-   "later": 46.4,
+   "matches": 43.3,
+   "gameOne": 46.2,
+   "later": 45.7,
    "n": 780
   },
   "br": {
-   "matches": 51.9,
-   "gameOne": 52.9,
-   "later": 51,
+   "matches": 52.2,
+   "gameOne": 53.5,
+   "later": 50.9,
    "n": 780
   },
   "clio": {
-   "matches": 59.5,
-   "gameOne": 56,
-   "later": 56.7,
+   "matches": 60.6,
+   "gameOne": 56.5,
+   "later": 57.2,
    "n": 780
   },
   "kiln": {
-   "matches": 46.4,
-   "gameOne": 48.4,
-   "later": 47.5,
+   "matches": 46.6,
+   "gameOne": 49.7,
+   "later": 47.3,
    "n": 780
   },
   "kindling": {
-   "matches": 43.2,
-   "gameOne": 43.5,
-   "later": 45.1,
+   "matches": 43.5,
+   "gameOne": 45.4,
+   "later": 44.9,
    "n": 780
   },
   "massacrats": {
-   "matches": 52.4,
-   "gameOne": 46.9,
-   "later": 54.7,
+   "matches": 51.5,
+   "gameOne": 47.3,
+   "later": 53.5,
    "n": 780
   },
   "mbc": {
-   "matches": 27.6,
-   "gameOne": 34,
-   "later": 33.3,
+   "matches": 26.3,
+   "gameOne": 33.6,
+   "later": 32.4,
    "n": 780
   },
   "mbclio": {
-   "matches": 65.2,
-   "gameOne": 63,
+   "matches": 64,
+   "gameOne": 61.2,
    "later": 58.8,
    "n": 780
   },
   "rabble": {
-   "matches": 71.6,
-   "gameOne": 67.2,
-   "later": 65.2,
+   "matches": 73.3,
+   "gameOne": 67.4,
+   "later": 67,
    "n": 780
   },
   "tally": {
-   "matches": 48.7,
-   "gameOne": 49.2,
-   "later": 48.7,
+   "matches": 49.2,
+   "gameOne": 48.8,
+   "later": 49.3,
    "n": 780
   },
   "tempo": {
-   "matches": 44.7,
-   "gameOne": 49.2,
-   "later": 45.1,
+   "matches": 46.9,
+   "gameOne": 50.7,
+   "later": 46.8,
    "n": 780
   },
   "undertow": {
-   "matches": 24.5,
-   "gameOne": 32.6,
-   "later": 31.3,
+   "matches": 26,
+   "gameOne": 33.7,
+   "later": 31.9,
    "n": 780
   },
   "writ": {
-   "matches": 48.5,
-   "gameOne": 49.2,
-   "later": 48.4,
+   "matches": 49.3,
+   "gameOne": 49.1,
+   "later": 49.3,
    "n": 780
   }
  },
  "byPair": {
   "abyssalume|ashen": {
-   "w": 50,
+   "w": 45.5,
    "n": 60
   },
   "abyssalume|br": {
-   "w": 43,
-   "n": 60
-  },
-  "abyssalume|clio": {
-   "w": 32,
-   "n": 60
-  },
-  "abyssalume|kiln": {
-   "w": 38,
-   "n": 60
-  },
-  "abyssalume|kindling": {
-   "w": 47,
-   "n": 60
-  },
-  "abyssalume|massacrats": {
-   "w": 43,
-   "n": 60
-  },
-  "abyssalume|mbc": {
-   "w": 49,
-   "n": 60
-  },
-  "abyssalume|mbclio": {
-   "w": 40,
-   "n": 60
-  },
-  "abyssalume|rabble": {
-   "w": 35,
-   "n": 60
-  },
-  "abyssalume|tally": {
-   "w": 37.5,
-   "n": 60
-  },
-  "abyssalume|tempo": {
    "w": 44,
    "n": 60
   },
+  "abyssalume|clio": {
+   "w": 28,
+   "n": 60
+  },
+  "abyssalume|kiln": {
+   "w": 34,
+   "n": 60
+  },
+  "abyssalume|kindling": {
+   "w": 42,
+   "n": 60
+  },
+  "abyssalume|massacrats": {
+   "w": 37,
+   "n": 60
+  },
+  "abyssalume|mbc": {
+   "w": 50,
+   "n": 60
+  },
+  "abyssalume|mbclio": {
+   "w": 37,
+   "n": 60
+  },
+  "abyssalume|rabble": {
+   "w": 36,
+   "n": 60
+  },
+  "abyssalume|tally": {
+   "w": 37,
+   "n": 60
+  },
+  "abyssalume|tempo": {
+   "w": 42,
+   "n": 60
+  },
   "abyssalume|undertow": {
-   "w": 54,
+   "w": 47,
    "n": 60
   },
   "abyssalume|writ": {
-   "w": 43,
+   "w": 45,
    "n": 60
   },
   "ashen|abyssalume": {
-   "w": 10,
+   "w": 14.5,
    "n": 60
   },
   "ashen|br": {
-   "w": 30,
+   "w": 24,
    "n": 60
   },
   "ashen|clio": {
@@ -154,7 +154,7 @@
    "n": 60
   },
   "ashen|kiln": {
-   "w": 25,
+   "w": 23,
    "n": 60
   },
   "ashen|kindling": {
@@ -162,43 +162,43 @@
    "n": 60
   },
   "ashen|massacrats": {
-   "w": 17,
+   "w": 20,
    "n": 60
   },
   "ashen|mbc": {
-   "w": 46,
+   "w": 47,
    "n": 60
   },
   "ashen|mbclio": {
-   "w": 13,
+   "w": 10,
    "n": 60
   },
   "ashen|rabble": {
-   "w": 21.5,
+   "w": 18.5,
    "n": 60
   },
   "ashen|tally": {
-   "w": 32,
+   "w": 30,
    "n": 60
   },
   "ashen|tempo": {
-   "w": 30,
+   "w": 26,
    "n": 60
   },
   "ashen|undertow": {
-   "w": 46,
+   "w": 50,
    "n": 60
   },
   "ashen|writ": {
-   "w": 32,
+   "w": 29,
    "n": 60
   },
   "br|abyssalume": {
-   "w": 17,
+   "w": 16,
    "n": 60
   },
   "br|ashen": {
-   "w": 30,
+   "w": 36,
    "n": 60
   },
   "br|clio": {
@@ -206,19 +206,19 @@
    "n": 60
   },
   "br|kiln": {
-   "w": 36.5,
+   "w": 39,
    "n": 60
   },
   "br|kindling": {
-   "w": 44,
+   "w": 47,
    "n": 60
   },
   "br|massacrats": {
-   "w": 16,
+   "w": 14.5,
    "n": 60
   },
   "br|mbc": {
-   "w": 45,
+   "w": 47,
    "n": 60
   },
   "br|mbclio": {
@@ -226,7 +226,7 @@
    "n": 60
   },
   "br|rabble": {
-   "w": 17.5,
+   "w": 17,
    "n": 60
   },
   "br|tally": {
@@ -234,19 +234,19 @@
    "n": 60
   },
   "br|tempo": {
-   "w": 34,
+   "w": 31,
    "n": 60
   },
   "br|undertow": {
-   "w": 47,
+   "w": 43,
    "n": 60
   },
   "br|writ": {
-   "w": 21.5,
+   "w": 20,
    "n": 60
   },
   "clio|abyssalume": {
-   "w": 28,
+   "w": 32,
    "n": 60
   },
   "clio|ashen": {
@@ -258,79 +258,79 @@
    "n": 60
   },
   "clio|kiln": {
-   "w": 37,
+   "w": 43,
    "n": 60
   },
   "clio|kindling": {
-   "w": 33.5,
-   "n": 60
-  },
-  "clio|massacrats": {
-   "w": 37,
-   "n": 60
-  },
-  "clio|mbc": {
-   "w": 51.5,
-   "n": 60
-  },
-  "clio|mbclio": {
-   "w": 25,
-   "n": 60
-  },
-  "clio|rabble": {
-   "w": 16,
-   "n": 60
-  },
-  "clio|tally": {
-   "w": 27,
-   "n": 60
-  },
-  "clio|tempo": {
-   "w": 44,
-   "n": 60
-  },
-  "clio|undertow": {
-   "w": 51,
-   "n": 60
-  },
-  "clio|writ": {
-   "w": 39.5,
-   "n": 60
-  },
-  "kiln|abyssalume": {
-   "w": 22,
-   "n": 60
-  },
-  "kiln|ashen": {
    "w": 35,
    "n": 60
   },
+  "clio|massacrats": {
+   "w": 39.5,
+   "n": 60
+  },
+  "clio|mbc": {
+   "w": 51,
+   "n": 60
+  },
+  "clio|mbclio": {
+   "w": 27.5,
+   "n": 60
+  },
+  "clio|rabble": {
+   "w": 14,
+   "n": 60
+  },
+  "clio|tally": {
+   "w": 28.5,
+   "n": 60
+  },
+  "clio|tempo": {
+   "w": 42,
+   "n": 60
+  },
+  "clio|undertow": {
+   "w": 50,
+   "n": 60
+  },
+  "clio|writ": {
+   "w": 35.5,
+   "n": 60
+  },
+  "kiln|abyssalume": {
+   "w": 26,
+   "n": 60
+  },
+  "kiln|ashen": {
+   "w": 37,
+   "n": 60
+  },
   "kiln|br": {
-   "w": 23.5,
+   "w": 21,
    "n": 60
   },
   "kiln|clio": {
-   "w": 23,
+   "w": 17,
    "n": 60
   },
   "kiln|kindling": {
-   "w": 25,
+   "w": 24,
    "n": 60
   },
   "kiln|massacrats": {
-   "w": 31,
+   "w": 33,
    "n": 60
   },
   "kiln|mbc": {
-   "w": 45,
+   "w": 43,
    "n": 60
   },
   "kiln|mbclio": {
-   "w": 25,
+   "w": 26,
    "n": 60
   },
   "kiln|rabble": {
-   "w": 8,
+   "w": 9,
    "n": 60
   },
   "kiln|tally": {
@@ -342,15 +342,15 @@
    "n": 60
   },
   "kiln|undertow": {
-   "w": 41,
+   "w": 40,
    "n": 60
   },
   "kiln|writ": {
-   "w": 27,
+   "w": 31,
    "n": 60
   },
   "kindling|abyssalume": {
-   "w": 13,
+   "w": 18,
    "n": 60
   },
   "kindling|ashen": {
@@ -358,15 +358,15 @@
    "n": 60
   },
   "kindling|br": {
-   "w": 16,
+   "w": 13,
    "n": 60
   },
   "kindling|clio": {
-   "w": 26.5,
+   "w": 25,
    "n": 60
   },
   "kindling|kiln": {
-   "w": 35,
+   "w": 36,
    "n": 60
   },
   "kindling|massacrats": {
@@ -374,51 +374,51 @@
    "n": 60
   },
   "kindling|mbc": {
-   "w": 29,
+   "w": 34,
    "n": 60
   },
   "kindling|mbclio": {
-   "w": 21.5,
+   "w": 21,
    "n": 60
   },
   "kindling|rabble": {
-   "w": 5,
+   "w": 6.5,
    "n": 60
   },
   "kindling|tally": {
-   "w": 45,
+   "w": 46.5,
    "n": 60
   },
   "kindling|tempo": {
-   "w": 22,
+   "w": 22.5,
    "n": 60
   },
   "kindling|undertow": {
-   "w": 47,
-   "n": 60
-  },
-  "kindling|writ": {
-   "w": 29,
-   "n": 60
-  },
-  "massacrats|abyssalume": {
-   "w": 17,
-   "n": 60
-  },
-  "massacrats|ashen": {
-   "w": 43,
-   "n": 60
-  },
-  "massacrats|br": {
    "w": 44,
    "n": 60
   },
-  "massacrats|clio": {
+  "kindling|writ": {
+   "w": 25,
+   "n": 60
+  },
+  "massacrats|abyssalume": {
    "w": 23,
    "n": 60
   },
+  "massacrats|ashen": {
+   "w": 40,
+   "n": 60
+  },
+  "massacrats|br": {
+   "w": 45.5,
+   "n": 60
+  },
+  "massacrats|clio": {
+   "w": 20.5,
+   "n": 60
+  },
   "massacrats|kiln": {
-   "w": 29,
+   "w": 27,
    "n": 60
   },
   "massacrats|kindling": {
@@ -434,11 +434,11 @@
    "n": 60
   },
   "massacrats|rabble": {
-   "w": 33,
+   "w": 28,
    "n": 60
   },
   "massacrats|tally": {
-   "w": 20,
+   "w": 18,
    "n": 60
   },
   "massacrats|tempo": {
@@ -446,19 +446,19 @@
    "n": 60
   },
   "massacrats|undertow": {
-   "w": 34,
+   "w": 33,
    "n": 60
   },
   "massacrats|writ": {
-   "w": 25,
+   "w": 26,
    "n": 60
   },
   "mbclio|abyssalume": {
-   "w": 20,
+   "w": 23,
    "n": 60
   },
   "mbclio|ashen": {
-   "w": 47,
+   "w": 50,
    "n": 60
   },
   "mbclio|br": {
@@ -466,15 +466,15 @@
    "n": 60
   },
   "mbclio|clio": {
-   "w": 35,
+   "w": 32.5,
    "n": 60
   },
   "mbclio|kiln": {
-   "w": 35,
+   "w": 34,
    "n": 60
   },
   "mbclio|kindling": {
-   "w": 38.5,
+   "w": 39,
    "n": 60
   },
   "mbclio|massacrats": {
@@ -482,11 +482,11 @@
    "n": 60
   },
   "mbclio|mbc": {
-   "w": 53,
+   "w": 54,
    "n": 60
   },
   "mbclio|rabble": {
-   "w": 30,
+   "w": 25.5,
    "n": 60
   },
   "mbclio|tally": {
@@ -494,39 +494,39 @@
    "n": 60
   },
   "mbclio|tempo": {
-   "w": 44,
+   "w": 45,
    "n": 60
   },
   "mbclio|undertow": {
-   "w": 49,
-   "n": 60
-  },
-  "mbclio|writ": {
    "w": 46,
    "n": 60
   },
+  "mbclio|writ": {
+   "w": 39,
+   "n": 60
+  },
   "mbc|abyssalume": {
-   "w": 11,
+   "w": 10,
    "n": 60
   },
   "mbc|ashen": {
-   "w": 14,
+   "w": 13,
    "n": 60
   },
   "mbc|br": {
-   "w": 15,
+   "w": 13,
    "n": 60
   },
   "mbc|clio": {
-   "w": 8.5,
+   "w": 9,
    "n": 60
   },
   "mbc|kiln": {
-   "w": 15,
+   "w": 17,
    "n": 60
   },
   "mbc|kindling": {
-   "w": 31,
+   "w": 26,
    "n": 60
   },
   "mbc|massacrats": {
@@ -534,15 +534,15 @@
    "n": 60
   },
   "mbc|mbclio": {
-   "w": 7,
+   "w": 6,
    "n": 60
   },
   "mbc|rabble": {
-   "w": 9,
+   "w": 6,
    "n": 60
   },
   "mbc|tally": {
-   "w": 22.5,
+   "w": 20,
    "n": 60
   },
   "mbc|tempo": {
@@ -550,51 +550,51 @@
    "n": 60
   },
   "mbc|undertow": {
-   "w": 36,
+   "w": 37,
    "n": 60
   },
   "mbc|writ": {
-   "w": 16,
+   "w": 18,
    "n": 60
   },
   "rabble|abyssalume": {
-   "w": 25,
+   "w": 24,
    "n": 60
   },
   "rabble|ashen": {
-   "w": 38.5,
+   "w": 41.5,
    "n": 60
   },
   "rabble|br": {
-   "w": 42.5,
+   "w": 43,
    "n": 60
   },
   "rabble|clio": {
-   "w": 44,
+   "w": 46,
    "n": 60
   },
   "rabble|kiln": {
-   "w": 52,
-   "n": 60
-  },
-  "rabble|kindling": {
-   "w": 55,
-   "n": 60
-  },
-  "rabble|massacrats": {
-   "w": 27,
-   "n": 60
-  },
-  "rabble|mbc": {
    "w": 51,
    "n": 60
   },
+  "rabble|kindling": {
+   "w": 53.5,
+   "n": 60
+  },
+  "rabble|massacrats": {
+   "w": 32,
+   "n": 60
+  },
+  "rabble|mbc": {
+   "w": 54,
+   "n": 60
+  },
   "rabble|mbclio": {
-   "w": 30,
+   "w": 34.5,
    "n": 60
   },
   "rabble|tally": {
-   "w": 56,
+   "w": 54,
    "n": 60
   },
   "rabble|tempo": {
@@ -606,15 +606,15 @@
    "n": 60
   },
   "rabble|writ": {
-   "w": 38,
+   "w": 39,
    "n": 60
   },
   "tally|abyssalume": {
-   "w": 22.5,
+   "w": 23,
    "n": 60
   },
   "tally|ashen": {
-   "w": 28,
+   "w": 30,
    "n": 60
   },
   "tally|br": {
@@ -622,7 +622,7 @@
    "n": 60
   },
   "tally|clio": {
-   "w": 33,
+   "w": 31.5,
    "n": 60
   },
   "tally|kiln": {
@@ -630,15 +630,15 @@
    "n": 60
   },
   "tally|kindling": {
-   "w": 15,
+   "w": 13.5,
    "n": 60
   },
   "tally|massacrats": {
-   "w": 40,
+   "w": 42,
    "n": 60
   },
   "tally|mbc": {
-   "w": 37.5,
+   "w": 40,
    "n": 60
   },
   "tally|mbclio": {
@@ -646,35 +646,35 @@
    "n": 60
   },
   "tally|rabble": {
-   "w": 4,
+   "w": 6,
    "n": 60
   },
   "tally|tempo": {
-   "w": 36,
+   "w": 33,
    "n": 60
   },
   "tally|undertow": {
-   "w": 51,
+   "w": 53,
    "n": 60
   },
   "tally|writ": {
-   "w": 38,
+   "w": 37,
    "n": 60
   },
   "tempo|abyssalume": {
-   "w": 16,
+   "w": 18,
    "n": 60
   },
   "tempo|ashen": {
-   "w": 30,
+   "w": 34,
    "n": 60
   },
   "tempo|br": {
-   "w": 26,
+   "w": 29,
    "n": 60
   },
   "tempo|clio": {
-   "w": 16,
+   "w": 18,
    "n": 60
   },
   "tempo|kiln": {
@@ -682,7 +682,7 @@
    "n": 60
   },
   "tempo|kindling": {
-   "w": 38,
+   "w": 37.5,
    "n": 60
   },
   "tempo|massacrats": {
@@ -694,7 +694,7 @@
    "n": 60
   },
   "tempo|mbclio": {
-   "w": 16,
+   "w": 15,
    "n": 60
   },
   "tempo|rabble": {
@@ -702,51 +702,51 @@
    "n": 60
   },
   "tempo|tally": {
-   "w": 24,
+   "w": 27,
    "n": 60
   },
   "tempo|undertow": {
-   "w": 39,
+   "w": 38,
    "n": 60
   },
   "tempo|writ": {
-   "w": 22,
+   "w": 28,
    "n": 60
   },
   "undertow|abyssalume": {
-   "w": 6,
+   "w": 13,
    "n": 60
   },
   "undertow|ashen": {
-   "w": 14,
+   "w": 10,
    "n": 60
   },
   "undertow|br": {
-   "w": 13,
+   "w": 17,
    "n": 60
   },
   "undertow|clio": {
-   "w": 9,
+   "w": 10,
    "n": 60
   },
   "undertow|kiln": {
-   "w": 19,
+   "w": 20,
    "n": 60
   },
   "undertow|kindling": {
-   "w": 13,
+   "w": 16,
    "n": 60
   },
   "undertow|massacrats": {
-   "w": 26,
+   "w": 27,
    "n": 60
   },
   "undertow|mbc": {
-   "w": 24,
+   "w": 23,
    "n": 60
   },
   "undertow|mbclio": {
-   "w": 11,
+   "w": 14,
    "n": 60
   },
   "undertow|rabble": {
@@ -754,67 +754,67 @@
    "n": 60
   },
   "undertow|tally": {
-   "w": 9,
+   "w": 7,
    "n": 60
   },
   "undertow|tempo": {
-   "w": 21,
+   "w": 22,
    "n": 60
   },
   "undertow|writ": {
-   "w": 25,
+   "w": 23,
    "n": 60
   },
   "writ|abyssalume": {
-   "w": 17,
+   "w": 15,
    "n": 60
   },
   "writ|ashen": {
-   "w": 28,
-   "n": 60
-  },
-  "writ|br": {
-   "w": 38.5,
-   "n": 60
-  },
-  "writ|clio": {
-   "w": 20.5,
-   "n": 60
-  },
-  "writ|kiln": {
-   "w": 33,
-   "n": 60
-  },
-  "writ|kindling": {
    "w": 31,
    "n": 60
   },
-  "writ|massacrats": {
+  "writ|br": {
+   "w": 40,
+   "n": 60
+  },
+  "writ|clio": {
+   "w": 24.5,
+   "n": 60
+  },
+  "writ|kiln": {
+   "w": 29,
+   "n": 60
+  },
+  "writ|kindling": {
    "w": 35,
+   "n": 60
+  },
+  "writ|massacrats": {
+   "w": 34,
    "n": 60
   },
   "writ|mbc": {
-   "w": 44,
+   "w": 42,
    "n": 60
   },
   "writ|mbclio": {
-   "w": 14,
+   "w": 21,
    "n": 60
   },
   "writ|rabble": {
-   "w": 22,
+   "w": 21,
    "n": 60
   },
   "writ|tally": {
-   "w": 22,
+   "w": 23,
    "n": 60
   },
   "writ|tempo": {
-   "w": 38,
+   "w": 32,
    "n": 60
   },
   "writ|undertow": {
-   "w": 35,
+   "w": 37,
    "n": 60
   }
  }

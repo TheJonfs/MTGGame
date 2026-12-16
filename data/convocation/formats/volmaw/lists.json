@@ -1,5 +1,5 @@
 {
- "_comment": "Volmaw's field (S76 Part 4): seeds by the builder's repair of registered lists (pnpm gate:seeds); each list's source line says what the repair did.",
+ "_comment": "Volmaw's field (S77 Part 4, re-seeded): seeds by the builder's repair of registered lists (pnpm gate:seeds); each list's source line says what the repair did.",
  "_shapeScale_note": "Frozen at seeding (ADR-186): the counts at the 36th and 79th percentile ranks of this field, never below 2.",
  "shapeScale": {
   "small": 8,
@@ -201,7 +201,7 @@
    "name": "Sultai Mill (working name)",
    "title": "Sultai Mill (U B g)",
    "archetype": "control",
-   "source": "S76 seed: sultai's Sultai Mill (working name), the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +1 Control Magic, 2 Putrefy. The fifteen: none registered (the field builds one).",
+   "source": "S77 seed: sultai's Sultai Mill (working name), the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +3 Island. The fifteen: none registered (the field builds one).",
    "poolAt": 326,
    "portOf": "sultai:mill",
    "decklist": [
@@ -211,7 +211,7 @@
     },
     {
      "cardId": "island",
-     "count": 3
+     "count": 5
     },
     {
      "cardId": "nightbower",
@@ -271,7 +271,7 @@
     },
     {
      "cardId": "control_magic",
-     "count": 3
+     "count": 2
     },
     {
      "cardId": "counterspell",
@@ -284,10 +284,6 @@
     {
      "cardId": "glimpse_the_unthinkable",
      "count": 3
-    },
-    {
-     "cardId": "putrefy",
-     "count": 1
     }
    ]
   },
@@ -296,7 +292,7 @@
    "name": "the Undertow",
    "title": "Dimir Mill (U B)",
    "archetype": "control",
-   "source": "S76 seed: esper's the Undertow, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +1 Control Magic, 2 Undermine. The fifteen: none registered (the field builds one).",
+   "source": "S77 seed: esper's the Undertow, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +3 Island. The fifteen: none registered (the field builds one).",
    "poolAt": 326,
    "portOf": "esper:undertow",
    "decklist": [
@@ -306,7 +302,7 @@
     },
     {
      "cardId": "island",
-     "count": 4
+     "count": 6
     },
     {
      "cardId": "swamp",
@@ -346,7 +342,7 @@
     },
     {
      "cardId": "control_magic",
-     "count": 3
+     "count": 2
     },
     {
      "cardId": "counterspell",
@@ -363,10 +359,6 @@
     {
      "cardId": "tome_scour",
      "count": 2
-    },
-    {
-     "cardId": "undermine",
-     "count": 1
     }
    ]
   },
@@ -375,7 +367,7 @@
    "name": "the Undertow",
    "title": "Dimir Mill (U B)",
    "archetype": "control",
-   "source": "S76 seed: sultai's the Undertow, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +1 Control Magic, 2 Undermine. The fifteen: none registered (the field builds one).",
+   "source": "S77 seed: sultai's the Undertow, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +3 Island. The fifteen: none registered (the field builds one).",
    "poolAt": 326,
    "portOf": "sultai:undertow",
    "decklist": [
@@ -385,7 +377,7 @@
     },
     {
      "cardId": "island",
-     "count": 3
+     "count": 5
     },
     {
      "cardId": "swamp",
@@ -425,7 +417,7 @@
     },
     {
      "cardId": "control_magic",
-     "count": 3
+     "count": 2
     },
     {
      "cardId": "counterspell",
@@ -442,10 +434,6 @@
     {
      "cardId": "tome_scour",
      "count": 2
-    },
-    {
-     "cardId": "undermine",
-     "count": 1
     }
    ]
   },
@@ -454,7 +442,7 @@
    "name": "UB Mill",
    "title": "Dimir Mill (U B)",
    "archetype": "control",
-   "source": "S76 seed: peasant's UB Mill, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: nothing. The fifteen: none registered (the field builds one).",
+   "source": "S77 seed: peasant's UB Mill, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: nothing. The fifteen: none registered (the field builds one).",
    "poolAt": 326,
    "portOf": "peasant:ubmill",
    "decklist": [
@@ -517,7 +505,7 @@
    "name": "Grixis Abyss",
    "title": "Grixis Abyss (U B r)",
    "archetype": "midrange",
-   "source": "S76 seed: grixis's Grixis Abyss, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 Time Walk; +1 Swamp, 2 Phyrexian Purge, 4 Undermine. The fifteen: carried whole.",
+   "source": "S77 seed: grixis's Grixis Abyss, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 Time Walk; +2 Undermine, 5 Swamp. The fifteen: carried whole.",
    "poolAt": 326,
    "portOf": "grixis:abyssalume",
    "decklist": [
@@ -539,7 +527,7 @@
     },
     {
      "cardId": "swamp",
-     "count": 1
+     "count": 3
     },
     {
      "cardId": "tallyflame_court",
@@ -551,15 +539,11 @@
     },
     {
      "cardId": "volcanic_island",
-     "count": 2
-    },
-    {
-     "cardId": "volmaw",
-     "count": 1
+     "count": 3
     },
     {
      "cardId": "watery_grave",
-     "count": 2
+     "count": 3
     },
     {
      "cardId": "abyssalume",
@@ -598,10 +582,6 @@
      "count": 1
     },
     {
-     "cardId": "phyrexian_purge",
-     "count": 1
-    },
-    {
      "cardId": "pyroclasm",
      "count": 2
     },
@@ -611,7 +591,7 @@
     },
     {
      "cardId": "undermine",
-     "count": 3
+     "count": 1
     }
    ],
    "sideboard": [
@@ -650,7 +630,7 @@
    "name": "the Rabble",
    "title": "Mono-Red Goblins (R)",
    "archetype": "aggro",
-   "source": "S76 seed: open's the Rabble, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire; +4 Correspondence. The fifteen: carried whole.",
+   "source": "S77 seed: open's the Rabble, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire; +4 Mountain. The fifteen: carried whole.",
    "poolAt": 326,
    "portOf": "open:rabble",
    "decklist": [
@@ -664,15 +644,11 @@
     },
     {
      "cardId": "mountain",
-     "count": 5
-    },
-    {
-     "cardId": "tallyflame_court",
-     "count": 1
+     "count": 8
     },
     {
      "cardId": "volcanic_island",
-     "count": 2
+     "count": 3
     },
     {
      "cardId": "flametongue_kavu",
@@ -696,10 +672,6 @@
     },
     {
      "cardId": "char",
-     "count": 3
-    },
-    {
-     "cardId": "correspondence",
      "count": 3
     },
     {
@@ -743,13 +715,13 @@
    "name": "the Stampede",
    "title": "Gruul Stompy (R G)",
    "archetype": "aggro",
-   "source": "S76 seed: jund's the Stampede, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Emerald, 1 Mox Ruby; +3 Savage Twister. The fifteen: none registered (the field builds one).",
+   "source": "S77 seed: jund's the Stampede, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Emerald, 1 Mox Ruby; +3 Forest. The fifteen: none registered (the field builds one).",
    "poolAt": 326,
    "portOf": "jund:stompy",
    "decklist": [
     {
      "cardId": "forest",
-     "count": 6
+     "count": 8
     },
     {
      "cardId": "mountain",
@@ -806,10 +778,6 @@
     {
      "cardId": "rancor",
      "count": 2
-    },
-    {
-     "cardId": "savage_twister",
-     "count": 2
     }
    ]
   },
@@ -818,13 +786,13 @@
    "name": "the Kindling",
    "title": "Mono-Red Spells (R)",
    "archetype": "aggro",
-   "source": "S76 seed: grixis's the Kindling, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Ruby; +2 Correspondence. The fifteen: none registered (the field builds one).",
+   "source": "S77 seed: grixis's the Kindling, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Ruby; +2 Mountain. The fifteen: none registered (the field builds one).",
    "poolAt": 326,
    "portOf": "grixis:kindling",
    "decklist": [
     {
      "cardId": "mountain",
-     "count": 14
+     "count": 15
     },
     {
      "cardId": "arc_mage",
@@ -863,10 +831,6 @@
      "count": 3
     },
     {
-     "cardId": "correspondence",
-     "count": 1
-    },
-    {
      "cardId": "hordeling_outburst",
      "count": 1
     },
@@ -889,7 +853,7 @@
    "name": "Corona Midrange",
    "title": "Corona Midrange (R W g)",
    "archetype": "midrange",
-   "source": "S76 seed: naya's Corona Midrange, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby; +1 Mountain, 1 Sacred Helix, 3 Powerstone Minefield. The fifteen: carried whole.",
+   "source": "S77 seed: naya's Corona Midrange, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby; +1 Plains, 4 Mountain. The fifteen: carried whole.",
    "poolAt": 326,
    "portOf": "naya:corona",
    "decklist": [
@@ -903,7 +867,7 @@
     },
     {
      "cardId": "mountain",
-     "count": 3
+     "count": 5
     },
     {
      "cardId": "plains",
@@ -915,7 +879,7 @@
     },
     {
      "cardId": "sacred_foundry",
-     "count": 2
+     "count": 3
     },
     {
      "cardId": "shevelport",
@@ -962,16 +926,12 @@
      "count": 3
     },
     {
-     "cardId": "powerstone_minefield",
-     "count": 2
-    },
-    {
      "cardId": "pyroclasm",
      "count": 2
     },
     {
      "cardId": "sacred_helix",
-     "count": 3
+     "count": 2
     },
     {
      "cardId": "swords_to_plowshares",
@@ -1006,7 +966,7 @@
    "name": "Gr Drakonyx",
    "title": "Gr Drakonyx (G R)",
    "archetype": "midrange",
-   "source": "S76 seed: temur's Gr Drakonyx, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby; +4 Savage Twister. The fifteen: carried whole.",
+   "source": "S77 seed: temur's Gr Drakonyx, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby; +1 Savage Twister, 3 Forest. The fifteen: carried whole.",
    "poolAt": 326,
    "portOf": "temur:drakonyx",
    "decklist": [
@@ -1016,7 +976,7 @@
     },
     {
      "cardId": "forest",
-     "count": 3
+     "count": 4
     },
     {
      "cardId": "mountain",
@@ -1028,7 +988,7 @@
     },
     {
      "cardId": "taiga",
-     "count": 2
+     "count": 3
     },
     {
      "cardId": "valakut_the_molten_pinnacle",
@@ -1065,10 +1025,6 @@
     {
      "cardId": "the_emerald_keeper",
      "count": 2
-    },
-    {
-     "cardId": "savage_twister",
-     "count": 2
     }
    ],
    "sideboard": [
@@ -1095,7 +1051,7 @@
    "name": "Hydro Rock",
    "title": "Hydro Rock (B G u)",
    "archetype": "midrange",
-   "source": "S76 seed: sultai's Hydro Rock, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Swamp, 3 Putrefy, 4 Undermine. The fifteen: carried whole. Its plan is not carried (a piece, the setup or the start left).",
+   "source": "S77 seed: sultai's Hydro Rock, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Forest, 3 Putrefy, 4 Swamp. The fifteen: carried whole. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds).",
    "poolAt": 326,
    "portOf": "sultai:hydrorock",
    "decklist": [
@@ -1109,7 +1065,7 @@
     },
     {
      "cardId": "forest",
-     "count": 1
+     "count": 2
     },
     {
      "cardId": "nightbower",
@@ -1121,23 +1077,15 @@
     },
     {
      "cardId": "swamp",
-     "count": 1
+     "count": 3
     },
     {
      "cardId": "tropical_island",
-     "count": 2
+     "count": 3
     },
     {
      "cardId": "underground_sea",
-     "count": 2
-    },
-    {
-     "cardId": "volmaw",
-     "count": 1
-    },
-    {
-     "cardId": "wrackroot",
-     "count": 1
+     "count": 3
     },
     {
      "cardId": "hydroilaur",
@@ -1186,10 +1134,6 @@
     {
      "cardId": "the_meathook_massacre",
      "count": 1
-    },
-    {
-     "cardId": "undermine",
-     "count": 3
     },
     {
      "cardId": "unearth",
@@ -1244,13 +1188,21 @@
    "name": "Countersnake",
    "title": "Four-Colour Countersnake (G U w b)",
    "archetype": "midrange",
-   "source": "S76 seed: open's Countersnake, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Time Walk; +3 Absorb, 3 Putrefy. The fifteen: carried whole.",
+   "source": "S77 seed: open's Countersnake, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Time Walk; +2 Absorb, 2 Forest, 2 Island. The fifteen: carried whole.",
    "poolAt": 326,
    "portOf": "open:countersnake",
    "decklist": [
     {
      "cardId": "bayou",
      "count": 3
+    },
+    {
+     "cardId": "forest",
+     "count": 1
+    },
+    {
+     "cardId": "island",
+     "count": 1
     },
     {
      "cardId": "obsidian_observatory",
@@ -1261,12 +1213,20 @@
      "count": 3
     },
     {
+     "cardId": "shevelport",
+     "count": 1
+    },
+    {
      "cardId": "tropical_island",
-     "count": 3
+     "count": 2
     },
     {
      "cardId": "underground_sea",
-     "count": 3
+     "count": 2
+    },
+    {
+     "cardId": "wrackroot",
+     "count": 1
     },
     {
      "cardId": "birds_of_paradise",
@@ -1306,19 +1266,15 @@
     },
     {
      "cardId": "absorb",
-     "count": 3
+     "count": 2
     },
     {
      "cardId": "counterspell",
      "count": 3
     },
     {
-     "cardId": "putrefy",
-     "count": 2
-    },
-    {
      "cardId": "swords_to_plowshares",
-     "count": 2
+     "count": 3
     }
    ],
    "sideboard": [
@@ -1369,13 +1325,13 @@
    "name": "the Writ",
    "title": "Dimir Control (U B)",
    "archetype": "control",
-   "source": "S76 seed: sultai's the Writ, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Control Magic, 1 Island, 4 Glimpse the Unthinkable. The fifteen: carried whole.",
+   "source": "S77 seed: sultai's the Writ, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +2 Glimpse the Unthinkable, 4 Island. The fifteen: carried whole.",
    "poolAt": 326,
    "portOf": "sultai:writ",
    "decklist": [
     {
      "cardId": "island",
-     "count": 4
+     "count": 6
     },
     {
      "cardId": "swamp",
@@ -1398,6 +1354,10 @@
      "count": 3
     },
     {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    },
+    {
      "cardId": "the_jet_witch",
      "count": 2
     },
@@ -1410,10 +1370,6 @@
      "count": 3
     },
     {
-     "cardId": "control_magic",
-     "count": 1
-    },
-    {
      "cardId": "counterspell",
      "count": 3
     },
@@ -1423,7 +1379,7 @@
     },
     {
      "cardId": "glimpse_the_unthinkable",
-     "count": 3
+     "count": 1
     },
     {
      "cardId": "protocol",
@@ -1458,7 +1414,7 @@
    "name": "Sultai Reeve (working name)",
    "title": "Sultai Control (U B g)",
    "archetype": "control",
-   "source": "S76 seed: sultai's Sultai Reeve (working name), the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Control Magic, 1 Island, 2 Glimpse the Unthinkable, 3 Undermine. The fifteen: carried whole.",
+   "source": "S77 seed: sultai's Sultai Reeve (working name), the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Forest, 2 Undermine, 4 Island. The fifteen: carried whole.",
    "poolAt": 326,
    "portOf": "sultai:reeve",
    "decklist": [
@@ -1467,8 +1423,12 @@
      "count": 3
     },
     {
-     "cardId": "island",
+     "cardId": "forest",
      "count": 1
+    },
+    {
+     "cardId": "island",
+     "count": 3
     },
     {
      "cardId": "nightbower",
@@ -1484,11 +1444,11 @@
     },
     {
      "cardId": "tropical_island",
-     "count": 3
+     "count": 2
     },
     {
      "cardId": "underground_sea",
-     "count": 3
+     "count": 2
     },
     {
      "cardId": "volmaw",
@@ -1496,6 +1456,10 @@
     },
     {
      "cardId": "watery_grave",
+     "count": 1
+    },
+    {
+     "cardId": "wrackroot",
      "count": 1
     },
     {
@@ -1516,23 +1480,15 @@
     },
     {
      "cardId": "wall_of_blossoms",
-     "count": 2
+     "count": 3
     },
     {
      "cardId": "control_magic",
-     "count": 3
+     "count": 2
     },
     {
      "cardId": "counterspell",
      "count": 3
-    },
-    {
-     "cardId": "glimpse_the_unthinkable",
-     "count": 1
-    },
-    {
-     "cardId": "harmonize",
-     "count": 1
     },
     {
      "cardId": "protocol",

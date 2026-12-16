@@ -409,6 +409,10 @@
    "added": "2026-08-25",
    "pool": 166
   },
+  "frontier_outpost": {
+   "added": "2026-12-16",
+   "pool": 327
+  },
   "furnace_whelp": {
    "added": "2026-10-01",
    "pool": 260
@@ -1224,6 +1228,10 @@
   "wall_of_reverence": {
    "added": "2026-10-13",
    "pool": 278
+  },
+  "wash_out": {
+   "added": "2026-12-16",
+   "pool": 328
   },
   "waste_not": {
    "added": "2026-08-23",

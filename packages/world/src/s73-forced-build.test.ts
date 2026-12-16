@@ -25,7 +25,7 @@ describe("S73: the forced build", () => {
       expect(forced, `pool ${i}`).not.toBeNull();
       expect(forced!.deck.find((e) => e.cardId === "entomb")?.count ?? 0, `pool ${i}`).toBeGreaterThanOrEqual(1); // a pool that rolled its own copy plays both
       expect(size(forced!.deck)).toBe(size(plain.deck));
-      expect(forced!.colors).toContain("B");
+      expect([...forced!.colors, forced!.splash], `pool ${i}`).toContain("B"); // post-S77: the pair or its splash (Frontier Outpost joined the set, the pools rolled anew, and one splashes black for it)
     }
   });
   it("a colourless card is played whatever the pair", () => {

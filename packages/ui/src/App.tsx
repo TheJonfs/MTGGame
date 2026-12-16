@@ -8,6 +8,7 @@ import { Rail } from "./components/Rail";
 import { Transport } from "./components/Transport";
 import { LogPanel, buildLogLines } from "./components/LogPanel";
 import { Gallery } from "./components/Gallery";
+import { FieldMetricsPage } from "./components/FieldMetricsPage";
 import { PlayApp } from "./play/PlayApp";
 import { LabApp } from "./lab/LabApp";
 import { devMenuEnabled } from "./dev";
@@ -217,6 +218,7 @@ function MainMenu() {
         </div>
         <div className="main-menu-minor">
           <a className="linkish" href="/viewer" title="watch any saved game, decision by decision">The replay viewer</a>
+          <a className="linkish" href="/metrics" title="each format's cards by how much they are played and by whom">The field's cards</a>
           {devMenuEnabled() && <a className="linkish" href="/lab" title="dev: any pairing under any conditions, simulated live">The matchup lab</a>}
         </div>
         <div className="main-menu-layout"><LayoutPicker className="layout-picker" /></div>
@@ -230,6 +232,7 @@ export default function App() {
   const [game, setGame] = useState<SavedGame | null>(null);
   const [replayFromPlay, setReplayFromPlay] = useState<SavedGame | null>(null);
   if (window.location.pathname === "/gallery") return <Gallery />;
+  if (window.location.pathname === "/metrics") return <FieldMetricsPage />; // post-S77: what a field is made of
   if (window.location.pathname === "/world") {
     // S13: the overworld; duel replays hand off to the viewer like /play does. Deploy playtest r1:
     // the journey stays MOUNTED (hidden) under the replay so ⟵ Back returns to the very screen

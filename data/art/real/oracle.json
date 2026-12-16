@@ -3022,5 +3022,33 @@
     "art_crop": "https://cards.scryfall.io/art_crop/front/f/0/f0f29ab4-79f8-4bcf-ab0e-c21d3c40d63e.jpg?1787740888",
     "normal": "https://cards.scryfall.io/normal/front/f/0/f0f29ab4-79f8-4bcf-ab0e-c21d3c40d63e.jpg?1787740888",
     "via": "override tsr #348"
+  },
+  "nyxathid": {
+    "scryfallId": "80c706ef-5a31-419d-83a3-d60522c14451",
+    "set": "con",
+    "set_name": "Conflux",
+    "collector_number": "49",
+    "artist": "Raymond Swanland",
+    "name": "Nyxathid",
+    "mana_cost": "{1}{B}{B}",
+    "type_line": "Creature — Elemental",
+    "oracle_text": "As this creature enters, choose an opponent.\nThis creature gets -1/-1 for each card in the chosen player's hand.",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/8/0/80c706ef-5a31-419d-83a3-d60522c14451.jpg?1783942482",
+    "normal": "https://cards.scryfall.io/normal/front/8/0/80c706ef-5a31-419d-83a3-d60522c14451.jpg?1783942482",
+    "via": "default oldest-highres"
+  },
+  "wash_out": {
+    "scryfallId": "7719d043-5827-4479-825b-23d9e979ead7",
+    "set": "inv",
+    "set_name": "Invasion",
+    "collector_number": "87",
+    "artist": "Matthew D. Wilson",
+    "name": "Wash Out",
+    "mana_cost": "{3}{U}",
+    "type_line": "Sorcery",
+    "oracle_text": "Return all permanents of the color of your choice to their owners' hands.",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/7/7/7719d043-5827-4479-825b-23d9e979ead7.jpg?1783945700",
+    "normal": "https://cards.scryfall.io/normal/front/7/7/7719d043-5827-4479-825b-23d9e979ead7.jpg?1783945700",
+    "via": "default oldest-highres"
   }
 }

@@ -5,6 +5,9 @@ import { loadCardPool } from "@shandalar/cards/loader";
 import type { ActionRequest, GameView } from "@shandalar/engine";
 import { readdirSync, readFileSync } from "node:fs";
 import { HeuristicAgent } from "./heuristic-agent.js";
+import { viewAbilityAt } from "./granted-view.js";
+import { bounceColorChoice } from "./view-sim.js";
+import { DEFAULT_CONSTANTS } from "./evaluator.js";
 import { payableBy, reserveTaps } from "./reserve.js";
 import { deterrence, difficultyProfile, legendLoopNet, LOOP_GAIN_WORTH, LOOP_WORTH, objectValue } from "./evaluator.js";
 import { PLANS } from "./plans.generated.js";
@@ -3253,6 +3256,34 @@ describe("books of shame 178–182 (post-S73a — the five High Ground legends' 
     expect(a.withHeldBodies({ ...held, step: "DECLARE_ATTACKERS", battlefield: held.battlefield.map((o) => (o.cardId === "forest" ? { ...o, tapped: true } : o)) }).battlefield.some((o) => o.cardId === "order_druid")).toBe(false);
   });
 
+  it("book of shame 199 (discardworth — concerns 107 and 110: the Reeve list threw away the Reeve 35 times, Seasoned Pyromancer discarded Char 64 times, 47 with a land in hand): a land the hand does not need, then a spare legend, then the card worth least in the matchup — never by cost alone", () => {
+    const a = agent(), off = offAgent("discardworth");
+    const hand = (cards: string[]) => cards.map((cardId, i) => ({ objectId: `h${i}`, cardId }));
+    const lands = (n: number): Obj[] => Array.from({ length: n }, (_, i) => ({ id: `l${i}`, cardId: "mountain", controller: 0 as const }));
+    const pick = (who: HeuristicAgent, v: GameView) => { const c = v.hand.map((h) => ({ type: "discard", objectId: h.objectId })); const x = (who as unknown as { lowestValueCard(v: GameView, r: unknown, t: string): { objectId: string } }).lowestValueCard(v, { purpose: "discard", player: 0, actions: c }, "discard"); return v.hand.find((h) => h.objectId === x.objectId)!.cardId; };
+    // the Pyromancer's discard, four Mountains out and Char (four mana) held: the land is not needed — it goes, not the Char
+    const pyro = mkView({ hand: hand(["char", "lightning_bolt", "mountain"]), battlefield: lands(4) });
+    expect(pick(a, pyro)).toBe("mountain");
+    // three out, nothing held dearer than two: the same — where the old rule kept the land and threw the dearer spell
+    const three = mkView({ hand: hand(["doom_blade", "lightning_bolt", "mountain"]), battlefield: lands(3) });
+    expect(pick(a, three)).toBe("mountain");
+    expect(pick(off, three)).toBe("doom_blade");
+    // two lands out, one in hand, a four-drop held: the land is needed — the card worth least goes (the Bolt is tier 1, Char above it)
+    const short = mkView({ hand: hand(["char", "lightning_bolt", "mountain"]), battlefield: lands(2) });
+    expect(pick(a, short)).not.toBe("mountain");
+    // two more lands held: one of the three goes whatever is in play
+    expect(pick(a, mkView({ hand: hand(["char", "mountain", "mountain", "mountain"]), battlefield: lands(1) }))).toBe("mountain");
+    // the Reeve's own list at cleanup: the legend is not the first card out for costing five — a second copy is
+    const reeve = mkView({ hand: hand(["the_reeve", "grizzly_bears", "llanowar_elves"]), battlefield: lands(2) });
+    expect(pick(off, reeve)).toBe("the_reeve");
+    expect(pick(a, reeve)).not.toBe("the_reeve");
+    expect(pick(a, mkView({ hand: hand(["the_reeve", "the_reeve", "llanowar_elves"]), battlefield: lands(2) }))).toBe("the_reeve");
+    expect(pick(a, mkView({ hand: hand(["the_reeve", "llanowar_elves"]), battlefield: [...lands(2), { id: "rv", cardId: "the_reeve", controller: 0 }] }))).toBe("the_reeve");
+    // the matchup speaks: a card the guide takes out against this opponent goes before a card the tiers rank below it
+    const told = new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), cardWorth: { the_reeve: 3, grizzly_bears: 2, llanowar_elves: 2.2, doom_blade: 1.4 } });
+    expect(pick(told, mkView({ hand: hand(["grizzly_bears", "llanowar_elves", "doom_blade"]), battlefield: lands(2) }))).toBe("doom_blade");
+  });
+
   it("book of shame 186 (fightaim — the Forerunner's fight at a Nighthawk, then Putrefy at the same Nighthawk): our own fight trigger on the stack answers its target", () => {
     const a = agent();
     const bf: Obj[] = [{ id: "rf", cardId: "reapers_forerunner", controller: 0 }, { id: "vn", cardId: "vampire_nighthawk", controller: 1 }, { id: "sa", cardId: "serra_angel", controller: 1 }];
@@ -3450,5 +3481,49 @@ describe("book of shame 195 (heldanswer — concern 123: 169 of 599 Order Druids
     expect(mk().windowClosing(v, ac)).toBe(false); // no plan names it
     expect(mk([], plan).windowClosing(v, ac)).toBe(true);
     expect(mk([], { ...plan, setup: [{ card: "hydroilaur", bury: [] }] }).windowClosing(v, hy)).toBe(false); // named, but no tap ability: no window
+  });
+  it("book of shame 200 (post-S77, Chris's Frontier Outpost — in 80 games the pilot cast 22 of 47 on the OPPONENT's Plains): an Aura that gives its host an ability is cast on our own land, returned onto our own, and is worth returning only with a Plains to hold it", async () => {
+    const a = agent();
+    const board = mkView({ battlefield: [{ id: "mp", cardId: "plains", controller: 0 }, { id: "mp2", cardId: "plains", controller: 0 }, { id: "op", cardId: "plains", controller: 1 }, { id: "ms", cardId: "swamp", controller: 0 }] });
+    const cast = (id: string) => a.auraOnHost(board, "frontier_outpost", id);
+    expect(cast("mp")).toBeGreaterThan(0);
+    expect(cast("op")).toBeLessThan(0);
+    const req = { player: 0 as const, purpose: "chooseAttachHost" as const, source: { cardId: "frontier_outpost", effects: [] }, actions: ["op", "mp"].map((objectId) => ({ type: "chooseAttachHost" as const, objectId })) };
+    expect((a.attachHostChoice(board, req as never) as { objectId: string }).objectId).toBe("mp");
+    expect(a.auraReturnWorth(board, "frontier_outpost")).toBeGreaterThan(0);
+    expect(a.auraReturnWorth(mkView({ battlefield: [{ id: "ms", cardId: "swamp", controller: 0 }, { id: "gb", cardId: "grizzly_bears", controller: 0 }] }), "frontier_outpost")).toBeLessThan(0); // a creature is no host for it
+  });
+  it("book of shame 201 (post-S77, Frontier Outpost — the pilot could not read an ability an Aura gives its host: it fired the enchanted Plains blind in its own upkeep, 1,008 times in 120 games, a third of the counters at the opponent's creatures): the grant is read, the counter is never aimed at theirs, and the land's ability waits for mana that would idle", async () => {
+    const a = agent();
+    const bf: Obj[] = [{ id: "mp", cardId: "plains", controller: 0 }, { id: "mp2", cardId: "plains", controller: 0 }, { id: "fo", cardId: "frontier_outpost", controller: 0, attachedTo: "mp" }, { id: "mb", cardId: "grizzly_bears", controller: 0 }, { id: "ob", cardId: "grizzly_bears", controller: 1 }];
+    const at = (step: string, activePlayer: 0 | 1, hand: { objectId: string; cardId: string }[] = []) => mkView({ step, activePlayer, hand, battlefield: bf });
+    const idx = (pool.get("plains")!.abilities ?? []).length; // the granted ability follows the Plains' own
+    const ab = viewAbilityAt(at("MAIN1", 0), pool, "mp", idx);
+    expect(ab?.kind === "activated" && ab.modes?.length).toBe(2);
+    expect(viewAbilityAt(at("MAIN1", 0), pool, "mp2", idx)).toBeUndefined(); // the other Plains has none
+    const token = { type: "activateAbility" as const, objectId: "mp", abilityIndex: idx, targets: [], mode: 0 };
+    const counter = (id: string) => ({ type: "activateAbility" as const, objectId: "mp", abilityIndex: idx, targets: [{ kind: "object" as const, id }], mode: 1 });
+    expect(a.misaimPenalty(at("MAIN2", 0), counter("ob"))).toBeGreaterThan(0);
+    expect(a.misaimPenalty(at("MAIN2", 0), counter("mb"))).toBe(0);
+    for (const act of [token, counter("mb")]) {
+      expect(a.idleSinkGated(at("UPKEEP", 0), act)).toBe(true); // not before the main phase
+      expect(a.idleSinkGated(at("MAIN1", 0), act)).toBe(true);
+      expect(a.idleSinkGated(at("MAIN2", 0), act)).toBe(false); // nothing in hand to cast: the mana would idle
+      expect(a.idleSinkGated(at("MAIN2", 0, [{ objectId: "h1", cardId: "grizzly_bears" }]), act)).toBe(true); // a castable creature first
+      expect(a.idleSinkGated(at("END", 1), act)).toBe(false); // their end step is always open
+      expect(a.idleSinkGated(at("MAIN1", 1), act)).toBe(true);
+    }
+    expect(new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off: ["landsink"] }).idleSinkGated(at("UPKEEP", 0), token)).toBe(false); // off: the gate does not read a land's ability
+  });
+  it("book of shame 202 (post-S77, Wash Out — pinned as built, from a probe of 110 casts: 257 of their permanents returned, one of ours, one cast at nothing): the colour named is the one whose return swings the board most our way — their tokens whole, their cards at half, ours against", async () => {
+    const a = agent();
+    const pick = (bf: Obj[]) => (a.chooseAction(mkView({ battlefield: bf }), { player: 0, purpose: "chooseColor", actions: (["W", "U", "B", "R", "G"] as const).map((color) => ({ type: "chooseColor" as const, color })) } as never) as Promise<{ color: string }>);
+    // their two Bears over their one Raging Goblin
+    expect((await pick([{ id: "o1", cardId: "grizzly_bears", controller: 1 }, { id: "o2", cardId: "grizzly_bears", controller: 1 }, { id: "o3", cardId: "raging_goblin", controller: 1 }])).color).toBe("G");
+    // not the colour we share: our own Bears go back too
+    expect((await pick([{ id: "o1", cardId: "grizzly_bears", controller: 1 }, { id: "m1", cardId: "grizzly_bears", controller: 0 }, { id: "m2", cardId: "grizzly_bears", controller: 0 }, { id: "o3", cardId: "wind_drake", controller: 1 }])).color).toBe("U");
+    // three Soldier tokens are gone for good: white, over a Bears that would be recast
+    expect((await pick([{ id: "t1", cardId: "soldier_1_1", controller: 1 }, { id: "t2", cardId: "soldier_1_1", controller: 1 }, { id: "t3", cardId: "soldier_1_1", controller: 1 }, { id: "o1", cardId: "grizzly_bears", controller: 1 }])).color).toBe("W");
+    expect(bounceColorChoice(mkView({ battlefield: [{ id: "m1", cardId: "grizzly_bears", controller: 0 }] }), pool, DEFAULT_CONSTANTS, 0).swing).toBeLessThanOrEqual(0); // nothing of theirs: nothing to gain
   });
 });

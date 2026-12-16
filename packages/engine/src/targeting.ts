@@ -53,13 +53,14 @@ export function isLegalTarget(ctx: EngineCtx, spec: TargetSpec, target: Resolved
   if (spec.other && sourceId && target.kind === "object" && target.id === sourceId) return false;
   // R-127 (Terrain Collapse): "nonbasic" — no Basic supertype; read again on resolution like every predicate (CR 608.2b)
   if (spec.nonbasic && (target.kind !== "object" || !ctx.state.objects[target.id] || (ctx.defs.def(ctx.state.objects[target.id]!.cardId).supertypes ?? []).includes("Basic"))) return false;
-  if (target.kind === "object" && (spec.withKeyword || spec.withoutKeyword || spec.notSubtype)) {
+  if (target.kind === "object" && (spec.withKeyword || spec.withoutKeyword || spec.notSubtype || spec.subtype)) {
     const obj = ctx.state.objects[target.id];
     if (!obj || obj.zone !== "battlefield") return false;
     const ch = characteristics(ctx, target.id);
     if (spec.withKeyword && !ch.keywords.has(spec.withKeyword)) return false;
     if (spec.withoutKeyword && ch.keywords.has(spec.withoutKeyword)) return false;
     if (spec.notSubtype && ch.subtypes.includes(spec.notSubtype)) return false;
+    if (spec.subtype && !ch.subtypes.includes(spec.subtype)) return false; // R-136 (Enchant Plains)
   }
   // A10 (S22): power ceiling (Graceful Restoration's "power 2 or less") — live characteristics on
   // the battlefield, printed power for cards in other zones (CR 611.3c has nothing to modify there).

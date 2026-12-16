@@ -64,7 +64,10 @@ export interface DeckRule {
   label: string;
 }
 export type CopiesByTier = { 1: number; 2: number; 3: number; R: number };
-export type CreatureShape = "powerAtMostToughness";
+export type CreatureShape = "powerAtMostToughness" | "toughnessAtLeast3" | "toughnessAtLeast3StarLegal";
+export const CREATURE_SHAPES: readonly CreatureShape[] = ["powerAtMostToughness", "toughnessAtLeast3", "toughnessAtLeast3StarLegal"];
+/** S77: a creature whose toughness is a star — encoded as toughness 0 with a static of its own that sets it. */
+export const starToughness = (d: CardDef): boolean => d.types.includes("Creature") && (d.toughness ?? 0) === 0 && (d.abilities ?? []).some((a) => a.kind === "static" && (a.effects as { type: string; scope?: string; toughness?: unknown }[]).some((e) => e.type === "modifyPT" && e.scope === "self" && typeof e.toughness === "object" && e.toughness !== null));
 /** A rule with no size bounds (a seventy-five is checked for its cards, not its size). */
 export const unsized = (rule: DeckRule): DeckRule => { const { maxCards: _max, ...rest } = rule; return { ...rest, minCards: 0 }; };
 export const DECK_RULE_FIELDS = ["copiesByTier", "landsWithin", "creatureShape", "colorsWithin", "manaWithin", "minCreatures", "maxLands", "maxManaValue", "singleton", "maxCards", "minCards", "minCreaturePower", "minLandFraction", "bannedTypes", "restricted", "banned", "maxTier", "poolIsCap", "label"] as const;
@@ -86,7 +89,14 @@ export function copyLimit(d: CardDef, rule?: DeckRule | null): number {
   return cap;
 }
 /** S75: does the card break `creatureShape`? */
-export const offShape = (d: CardDef, shape: CreatureShape): boolean => shape === "powerAtMostToughness" && d.types.includes("Creature") && (d.power ?? 0) > (d.toughness ?? 0);
+export const offShape = (d: CardDef, shape: CreatureShape): boolean => {
+  if (!d.types.includes("Creature")) return false;
+  if (shape === "powerAtMostToughness") return (d.power ?? 0) > (d.toughness ?? 0);
+  // S77 (the Nothing Weak survey): printed toughness three or more. Reading (a), `toughnessAtLeast3`: a star is not a
+  // number and the card is not legal. Reading (b), `…StarLegal`: a star is legal.
+  if (shape === "toughnessAtLeast3StarLegal" && starToughness(d)) return false;
+  return (d.toughness ?? 0) < 3;
+};
 /** S75: does the card break `landsWithin`? */
 export const offLands = (d: CardDef, within: readonly string[]): boolean => d.types.includes("Land") && !isBasic(d.id) && !within.includes(d.id);
 
@@ -220,7 +230,7 @@ export function checkDeck(list: Decklist, collection?: Collection | null, rule?:
     if (rule.creatureShape) {
       const out = list.filter((e) => { const d = def(e.cardId); return d ? offShape(d, rule.creatureShape!) : false; });
       const k = out.reduce((m, e) => m + e.count, 0);
-      if (k > 0) problems.push(`${plural(k, "creature has", "creatures have")} power greater than toughness; ${rule.label} allows none: ${listOf(out)}`);
+      if (k > 0) problems.push(`${rule.creatureShape === "powerAtMostToughness" ? `${plural(k, "creature has", "creatures have")} power greater than toughness` : `${plural(k, "creature has", "creatures have")} toughness under three`}; ${rule.label} allows none: ${listOf(out)}`);
     }
     mark("creatureShape", at);
   }
@@ -246,6 +256,8 @@ export function describeDeckRule(rule: DeckRule): string {
   if (rule.copiesByTier) { const c = rule.copiesByTier; parts.push(c[1] === 1 && c[2] === 1 && c[3] === 1 && c.R === 1 ? "one copy of each card" : `copies by tier: ${c[1]} at tier 1, ${c[2]} at tier 2, ${c[3]} at tier 3, ${c.R} at tier R`); }
   if (rule.landsWithin) parts.push(`basic lands and ${rule.landsWithin.length} named lands only`);
   if (rule.creatureShape === "powerAtMostToughness") parts.push("no creature with power greater than toughness");
+  if (rule.creatureShape === "toughnessAtLeast3") parts.push("every creature's printed toughness three or more (a star is not a number)");
+  if (rule.creatureShape === "toughnessAtLeast3StarLegal") parts.push("every creature's printed toughness three or more (a star is legal)");
   if (rule.poolIsCap) parts.push("the pool is the copy cap");
   return parts.join("; ") || "no constraint";
 }
@@ -270,7 +282,7 @@ export function validateDeckRule(rule: unknown, where: string): string[] {
     if (!c || typeof c !== "object" || Object.keys(c).sort().join(",") !== "1,2,3,R" || Object.values(c).some((n) => !Number.isInteger(n) || (n as number) < 0 || (n as number) > COPY_CAP)) errors.push(`${where}: deckRule.copiesByTier must give tiers 1, 2, 3 and R each an integer from 0 to ${COPY_CAP}`);
   }
   if (r.landsWithin !== undefined && (!Array.isArray(r.landsWithin) || r.landsWithin.some((x) => typeof x !== "string"))) errors.push(`${where}: deckRule.landsWithin must be an array of card ids`);
-  if (r.creatureShape !== undefined && r.creatureShape !== "powerAtMostToughness") errors.push(`${where}: deckRule.creatureShape must be "powerAtMostToughness"`);
+  if (r.creatureShape !== undefined && !(CREATURE_SHAPES as readonly unknown[]).includes(r.creatureShape)) errors.push(`${where}: deckRule.creatureShape must be one of ${CREATURE_SHAPES.join(", ")}`);
   if (r.singleton !== undefined && typeof r.singleton !== "boolean") errors.push(`${where}: deckRule.singleton must be a boolean`);
   if (r.minLandFraction !== undefined && (typeof r.minLandFraction !== "number" || !(r.minLandFraction > 0 && r.minLandFraction <= 1))) errors.push(`${where}: deckRule.minLandFraction must be a number in (0, 1]`);
   for (const k of ["restricted", "banned"] as const) if (r[k] !== undefined && (!Array.isArray(r[k]) || (r[k] as unknown[]).length === 0 || (r[k] as unknown[]).some((x) => typeof x !== "string"))) errors.push(`${where}: deckRule.${k} must be a non-empty array of card ids`);

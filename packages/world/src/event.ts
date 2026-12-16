@@ -12,6 +12,7 @@
 import type { CardDef } from "@shandalar/cards";
 import { cardColors, parseManaCost, colourPips } from "@shandalar/cards";
 import { runMatch, type Agent, type MatchSpec, type Modifier } from "@shandalar/engine";
+import { difficultyProfile, type AiProfile } from "@shandalar/agents";
 import type { Decklist, Collection } from "./state.js";
 import { checkDeck, copyLimit, isBasic, type DeckCheck, type DeckRule } from "./legality.js";
 import { CONSTRUCTED_FORMATS, DRAFT_PLANE, LIMITED_FORMATS, OPEN_FORMAT, type ConstructedFormat, type Format, type LimitedFormat } from "./formats.js";
@@ -22,7 +23,7 @@ import { buildLimitedDeck } from "./limited-builder.js";
 import { formatView, limitedView, type CardRatingTable } from "./rating.js";
 import { MatchSeries, SERIES_POINTS, type Seat, type SeriesState } from "./series.js";
 import { convocationSeat } from "./matchup.js";
-import { AI_SIDEBOARD, AI_SIDEBOARD_CONSTRUCTED, aiSideboard, answersCreatures, answersRelics, sideboardTermsFor } from "./sideboard-ai.js";
+import { AI_SIDEBOARD, AI_SIDEBOARD_CONSTRUCTED, aiSideboard, matchupWorth, answersCreatures, answersRelics, sideboardTermsFor } from "./sideboard-ai.js";
 import type { KnobValues } from "./knobs.js";
 import { WorldRng } from "./rng.js";
 
@@ -507,6 +508,11 @@ export function hardLife(event: ConvocationEvent): number {
 export interface SeriesDeps { cards: Map<string, CardDef>; knobs: EntranceKnobs; /** S49: with the rating, the AI seats sideboard between games. */ rating?: CardRatingTable }
 export type EntranceKnobs = Pick<KnobValues, "convocationEntrance"> & Partial<Pick<KnobValues, "convocationBracketEntrance">>;
 export type SeatAgents = (seat: EventSeat, opponent: EventSeat, gameSeed: number, side: Seat) => Agent;
+/** Book 199 (S77): a field seat's pilot — the master profile for its archetype against the opponent's list, with what
+ * each of its cards is worth in this matchup (the discard reads it). One place, so the app's opponents and the sims' agree. */
+export function seatProfile(seat: EventSeat, opponent: EventSeat, cards: Map<string, CardDef>, rating: CardRatingTable): AiProfile {
+  return { ...difficultyProfile("master", seat.archetype, opponent.deck, seat.deck), cardWorth: matchupWorth(seat.deck, seat.sideboard ?? [], opponent.deck, cards, rating) };
+}
 
 /** The series for a pairing of this event: a bracket series is `decided` — it plays on past three games until a seat has
  * two wins (MTR 2.1, 2.4; Chris, 2026-11-30); a Swiss series may end drawn. `games` resumes one. */

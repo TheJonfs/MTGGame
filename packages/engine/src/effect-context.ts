@@ -1,6 +1,8 @@
 import { resolveEffect, type TargetSpec,
   parseManaProduction,
   cardColors,
+  COLORS,
+  type Color,
   type SearchFilter,
   parseManaCost,
   manaValue,
@@ -32,7 +34,7 @@ import { characteristics, isCreature } from "./characteristics.js";
  */
 export type EffectRequester = (
   player: PlayerId,
-  purpose: "discard" | "searchLibrary" | "putOnTop" | "chooseSacrifice" | "chooseName" | "orderTop" | "mayShuffle" | "chooseAttachHost",
+  purpose: "discard" | "searchLibrary" | "putOnTop" | "chooseSacrifice" | "chooseName" | "orderTop" | "mayShuffle" | "chooseAttachHost" | "chooseColor",
   actions: Action[],
   revealed?: { objectId: string; cardId: string }[],
   source?: { cardId: string; effects: Effect[] },
@@ -155,7 +157,7 @@ export function makeEffectContext(ctx: EngineCtx, item: StackItem, requester?: E
       }
     },
 
-    objectsInScope(scope: Scope, params: { subtype?: string; cardType?: string; other?: boolean; tapped?: boolean; withCounter?: CounterKind; powerAtLeast?: number } = {}): string[] {
+    objectsInScope(scope: Scope, params: { subtype?: string; cardType?: string; other?: boolean; tapped?: boolean; withCounter?: CounterKind; powerAtLeast?: number; color?: Color } = {}): string[] {
       // ADR-020 params on resolved effects (S17: Aristocrat's "each Vampire you control").
       const sourceId = item.sourceId ?? item.objectId;
       const narrow = (ids: string[]) =>
@@ -164,6 +166,7 @@ export function makeEffectContext(ctx: EngineCtx, item: StackItem, requester?: E
           const def = ctx.defs.def(getObject(ctx.state, id).cardId);
           if (params.subtype && !(def.subtypes ?? []).includes(params.subtype)) return false;
           if (params.cardType && !def.types.includes(params.cardType as never)) return false;
+          if (params.color && !cardColors(def).includes(params.color)) return false; // R-137: a permanent of the chosen colour (a gold one is each of its colours, CR 105.2)
           // S40 (R-097): status filters — tapped objects (Odile), objects holding a counter of a kind (Static Sphere).
           if (params.tapped && !getObject(ctx.state, id).tapped) return false;
           if (params.withCounter && (getObject(ctx.state, id).counters[params.withCounter] ?? 0) <= 0) return false;
@@ -334,6 +337,15 @@ export function makeEffectContext(ctx: EngineCtx, item: StackItem, requester?: E
       if (!sourceId || ctx.state.objects[sourceId]?.zone !== "battlefield") return;
       const dueTurn = ctx.state.step === "CLEANUP" ? ctx.state.turn + 1 : ctx.state.turn;
       ctx.state.cleanupReturns.push({ objectId: sourceId, dueTurn });
+    },
+
+    async chooseColor(): Promise<Color> {
+      // R-137 (Wash Out, CR 608.2d): chosen while the effect is applied — a logged decision among the five colours.
+      if (!requester) throw new Error("chooseColor needs an agent (not available at initialization)");
+      const actions: Action[] = COLORS.map((color) => ({ type: "chooseColor" as const, color }));
+      const pick = await requester(controller, "chooseColor", actions, undefined, { cardId: item.sourceCardId, effects: item.effects });
+      if (pick.type !== "chooseColor") throw new Error("expected chooseColor");
+      return pick.color;
     },
 
     async revealRandomIfNamed(onHit: Effect[]): Promise<void> {
@@ -948,6 +960,9 @@ export function makeInitEffectContext(ctx: EngineCtx, player: PlayerId): EffectC
     },
     returnSelfAtCleanup(): void {
       throw new Error("initialization effects have no source to return");
+    },
+    async chooseColor(): Promise<Color> {
+      throw new Error("initialization effects cannot choose a colour");
     },
     async revealRandomIfNamed(): Promise<void> {
       throw new Error("initialization effects cannot ask a player to name a card");
