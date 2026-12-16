@@ -384,6 +384,7 @@ export class HeuristicAgent implements Agent {
     if (this.flashTimingGated(view, action)) return -Infinity; // S32: the Escort at the opponent's end step, in response, or when the mana is idle
     if (this.selfCounterGated(view, action)) return -Infinity; // post-S43: Mystic Snake with only our own spell to hit
     if (this.spellPayoffHoldGated(view, action)) return -Infinity; // S45: hold the cheap spell for the Guttersnipe / Pyromancer in hand
+    if (this.spellChainGated(view, action)) return -Infinity; // book 203: with a payoff that grows by the turn out, the spells go together, in our own main phase
     if (this.faceBurnHoldGated(view, action)) return -Infinity; // post-S49 (book 88): removal is not thrown at a healthy face
     if (this.alreadyAnsweredGated(view, action)) return -Infinity; // book 173: nothing aimed at what our own stack already takes
     if (this.burnKillsGated(view, action)) return -Infinity; // S68 (Part 2): a burn spell at a creature only when it kills
@@ -2915,6 +2916,7 @@ export class HeuristicAgent implements Agent {
    * spell on the stack; never main-phase on our own turn, never in their combat. Exposed for the book. */
   cantripTimingGated(view: GameView, action: Action): boolean {
     if (action.type !== "castSpell") return false;
+    if (this.scalingPayoffOut(view)) return false; // book 203: the chain's timing is `spellChainGated`'s
     const card = view.hand.find((c) => c.objectId === action.objectId);
     const d = card ? this.def(card.cardId) : undefined;
     if (!d || !d.types.includes("Instant") || !d.spellEffect || d.spellEffect.length === 0) return false;
@@ -3346,6 +3348,39 @@ export class HeuristicAgent implements Agent {
     const opp = (1 - me) as 0 | 1;
     if (faceDamage > 0 && targets.some((t) => t.kind === "player" && t.player === opp) && faceDamage >= view.life[opp]) return false; // lethal now
     return true;
+  }
+
+  /** Book 203: a permanent of ours whose trigger on our instant and sorcery casts GROWS within a turn — it gives itself a
+   * counter and makes something for each (Clique Caller). Young Pyromancer and the Guttersnipe pay the same for the
+   * first spell of a turn as for the fourth: they are not this. */
+  scalingPayoffOut(view: GameView): boolean {
+    if (this.profile.off?.includes("spellchain")) return false;
+    return view.battlefield.some((o) => o.controller === view.you && (this.def(o.cardId)?.abilities ?? []).some((a) => a.kind === "triggered" && a.event === "SPELL_CAST" && a.condition?.controller === "you"
+      && (a.condition?.type ?? []).some((t) => t === "Instant" || t === "Sorcery")
+      && a.effects.some((e) => e.type === "addCounters" && e.scope === "self")
+      && a.effects.some((e) => "count" in e && typeof e.count === "object" && e.count !== null && "ref" in e.count && e.count.ref === "countersOnSelf")));
+  }
+
+  /** Book 203 (`spellchain` — post-S77, Chris's Clique Caller in his UR Storm sixty: one spell a turn in 119 of 140 turns
+   * with it out, 52 of 170 spells on the opponent's turn). While a payoff that grows by the turn is out, an instant or
+   * sorcery is cast in OUR OWN main phase: held on the opponent's turn and in our other steps, so the turn's spells
+   * land together. (Tried and dropped, the probe showing nothing for it: also holding a lone spell in the main phase
+   * until a second could be cast beside it — 45 wins and 369 Faeries of 120 with it, 46 and 376 without.) Never held: an answer (aimed at
+   * their creature, or at a spell on the stack), a response to their spell, lethal damage, or at six life or less.
+   * Book 198's own-turn Brainstorm gate stands aside (`cantripTimingGated`). Off: "spellchain". Exposed for the book. */
+  spellChainGated(view: GameView, action: Action): boolean {
+    if (action.type !== "castSpell" || !this.scalingPayoffOut(view)) return false;
+    const me = view.you, opp = (1 - me) as 0 | 1;
+    const card = view.hand.find((c) => c.objectId === action.objectId);
+    const d = card ? this.def(card.cardId) : undefined;
+    const spell = (cd: CardDef | undefined) => !!cd && (cd.types.includes("Instant") || cd.types.includes("Sorcery"));
+    if (!d || !spell(d) || view.life[me] <= 6) return false;
+    if (view.stack.some((it) => it.controller !== me)) return false; // a response is its own moment
+    const targets = (action as { targets?: ResolvedTarget[] }).targets ?? [];
+    if (targets.some((t) => t.kind === "stackItem" || (t.kind === "object" && view.battlefield.some((o) => o.id === t.id && o.controller !== me)))) return false;
+    const faceDamage = (d.spellEffect ?? []).reduce((n, e) => n + (e.type === "damage" && typeof e.amount === "number" ? e.amount : 0), 0);
+    if (faceDamage > 0 && targets.some((t) => t.kind === "player" && t.player === opp) && faceDamage >= view.life[opp]) return false;
+    return view.activePlayer !== me || (view.step !== "MAIN1" && view.step !== "MAIN2");
   }
 
   /** S50 (book 89, Flametongue Kavu): a creature whose own ENTERS trigger is a mandatory harmful effect at target

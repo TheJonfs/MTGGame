@@ -347,6 +347,9 @@ export type EffectBase =
   | { type: "addCounters"; kind: CounterKind; count: number | ValueRef; target?: number; scope?: Scope; subtype?: string; cardType?: string; other?: boolean }
   /** A10 (S22): `targetSpec` fans out (the Warden's "tap up to two target creatures"). */
   /** S40 (R-097, Static Sphere): the MASS form — `scope` (+ `withCounter`: only objects holding a counter of that kind). */
+  /** Post-S77 (R-138, Chris's spells creature: "remove all charge counters from this creature"): every counter of a
+   * kind comes off the permanents in the scope (CR 122.1). */
+  | { type: "removeCounters"; kind: CounterKind; scope: Scope }
   | { type: "tapTarget"; target?: number; targetSpec?: number; scope?: Scope; withCounter?: CounterKind }
   /** S73a (R-134, Whelkin): the MASS form — `scope` ("untap each creature you control"), as `tapTarget` has it. */
   | { type: "untapTarget"; target?: number; scope?: Scope }
@@ -451,6 +454,7 @@ export const EFFECT_TYPES: readonly EffectType[] = [
   "restrict",
   "createToken",
   "addCounters",
+  "removeCounters",
   "tapTarget",
   "untapTarget",
   "sacrifice",

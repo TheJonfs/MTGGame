@@ -1,0 +1,64 @@
+{
+  "id": "clique_caller",
+  "name": "Clique Caller",
+  "source": "custom",
+  "manaCost": "{2}{U}{U}",
+  "types": [
+    "Creature"
+  ],
+  "subtypes": [
+    "Elemental",
+    "Wizard"
+  ],
+  "power": 2,
+  "toughness": 2,
+  "text": "Whenever you cast an instant or sorcery spell, put a charge counter on this creature, then create a 1/1 blue Faerie creature token with flying for each charge counter on it.\nAt the beginning of each end step, remove all charge counters from this creature.",
+  "abilities": [
+    {
+      "kind": "triggered",
+      "event": "SPELL_CAST",
+      "condition": {
+        "controller": "you",
+        "type": [
+          "Instant",
+          "Sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "type": "addCounters",
+          "kind": "charge",
+          "count": 1,
+          "scope": "self"
+        },
+        {
+          "type": "createToken",
+          "tokenId": "faerie_1_1_u",
+          "count": {
+            "ref": "countersOnSelf",
+            "kind": "charge"
+          },
+          "who": "you"
+        }
+      ],
+      "optional": false
+    },
+    {
+      "kind": "triggered",
+      "event": "END_STEP",
+      "effects": [
+        {
+          "type": "removeCounters",
+          "kind": "charge",
+          "scope": "self"
+        }
+      ]
+    }
+  ],
+  "art": {
+    "asset": "/custom-art/clique_caller.png",
+    "fallback": "rendered"
+  },
+  "shopTier": 2,
+  "printedAsset": "clique_caller.jpg"
+}

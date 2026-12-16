@@ -377,6 +377,7 @@ export function predictAction(
     next.hand = next.hand.filter((c) => c.objectId !== action.objectId);
     if (!d) return { view: next, adjustment: 0.2, unchanged: false };
     adjustment += spellCastDraws(view, d, defs); // S40 (Ovna): the cast itself draws
+    if (!simOff.includes("spellchain")) spellCastPayoffs(next, d, defs, me); // book 203: and makes what our payoffs make of it
     // A7 (S17): an additional sacrifice cost spends our cheapest matching creature (the engine asks
     // later; sacrificeChoice picks the lowest value) — Goblin Grenade is priced net of the Goblin.
     if (d.additionalCost?.sacrifice) removeCheapestMatching(next, me, d.additionalCost.sacrifice.predicate, defs, constants);
@@ -1250,6 +1251,33 @@ function noncreatureDamageGain(view: GameView, defs: Map<string, CardDef>, me: n
     }
   }
   return n;
+}
+
+/**
+ * Book 203 (`spellchain` — post-S77, Chris's Clique Caller: with it out the pilot cast one spell a turn in 119 of 140
+ * turns, because a cast was priced as the spell alone). A permanent of ours that triggers on our cast of this card's
+ * type does its work in the predicted view: the tokens it makes (a fixed count — Young Pyromancer — or one for each
+ * counter on itself after the counter the same trigger adds — the Caller: the second spell of a turn makes two), the
+ * damage it deals the opponent (the Guttersnipe), and the counters it gives itself.
+ */
+function spellCastPayoffs(next: GameView, cast: CardDef, defs: Map<string, CardDef>, me: number): void {
+  const opp = (1 - me) as 0 | 1;
+  for (const o of [...next.battlefield]) {
+    if (o.controller !== me) continue;
+    for (const a of defs.get(o.cardId)?.abilities ?? []) {
+      if (a.kind !== "triggered" || a.event !== "SPELL_CAST" || a.condition?.controller !== "you" || (a.zone ?? "battlefield") !== "battlefield") continue;
+      if (a.condition.type && !a.condition.type.some((t) => cast.types.includes(t as never))) continue;
+      const held = o as { counters?: Record<string, number> };
+      for (const e of a.effects) {
+        if (e.type === "addCounters" && e.scope === "self" && typeof e.count === "number") held.counters = { ...(held.counters ?? {}), [e.kind]: (held.counters?.[e.kind] ?? 0) + e.count };
+        else if (e.type === "createToken" && e.who === "you") {
+          const n = typeof e.count === "number" ? e.count : e.count.ref === "countersOnSelf" ? (held.counters?.[e.count.kind] ?? 0) : 1;
+          const td = defs.get(e.tokenId);
+          for (let i = 0; i < n; i++) next.battlefield.push({ id: `pred_${predSeq++}`, cardId: e.tokenId, controller: me as 0 | 1, tapped: false, damage: 0, attachedTo: null, power: td?.power ?? 1, toughness: td?.toughness ?? 1, keywords: [...(td?.keywords ?? [])] });
+        } else if (e.type === "damage" && (e as { to?: string }).to === "opponent" && typeof e.amount === "number") next.life[opp] -= e.amount;
+      }
+    }
+  }
 }
 
 /** S40 (Ovna): a permanent of ours that DRAWS when we cast a spell of this card's type makes the cast a

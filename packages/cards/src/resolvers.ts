@@ -80,6 +80,8 @@ export interface EffectContext {
   /** S70 (R-118): a token copy of the battlefield token `objectId` under the effect's controller (CR 707.2; populate 701.36a). */
   createTokenCopy(objectId: string, count: number): void;
   addCounters(objectId: string, kind: CounterKind, count: number): void;
+  /** R-138: every `kind` counter comes off the object. */
+  removeAllCounters(objectId: string, kind: CounterKind): void;
   gainLife(player: number, amount: number): void;
   /** Destruction by effect (CR 701.7); honors indestructible. Death itself is still the SBA's call. */
   destroy(objectId: string): void;
@@ -318,6 +320,11 @@ const implemented: Partial<Record<EffectType, EffectResolver>> = {
     if (e.type !== "copyToken") throw new Error("resolver mismatch");
     const t = ctx.target(e.target); // re-checked: a token gone or no longer ours fizzles the copy (CR 608.2b)
     if (t?.kind === "object") ctx.createTokenCopy(t.id, e.count ?? 1);
+  },
+
+  removeCounters: (e, ctx) => {
+    if (e.type !== "removeCounters") throw new Error("resolver mismatch");
+    for (const id of ctx.objectsInScope(e.scope)) ctx.removeAllCounters(id, e.kind);
   },
 
   addCounters: (e, ctx) => {

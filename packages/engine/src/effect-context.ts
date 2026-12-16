@@ -586,6 +586,12 @@ function sharedOps(ctx: EngineCtx, asController: PlayerId, requester?: EffectReq
       obj.counters[kind] = (obj.counters[kind] ?? 0) + count;
     },
 
+    removeAllCounters(objectId: string, kind: CounterKind): void {
+      const obj = ctx.state.objects[objectId];
+      if (!obj || obj.zone !== "battlefield" || !obj.counters[kind]) return;
+      obj.counters[kind] = 0;
+    },
+
     gainLife(player: number, amount: number): void {
       gainLife(ctx, player as PlayerId, amount);
     },

@@ -6,7 +6,7 @@ import type { ActionRequest, GameView } from "@shandalar/engine";
 import { readdirSync, readFileSync } from "node:fs";
 import { HeuristicAgent } from "./heuristic-agent.js";
 import { viewAbilityAt } from "./granted-view.js";
-import { bounceColorChoice } from "./view-sim.js";
+import { bounceColorChoice, predictAction } from "./view-sim.js";
 import { DEFAULT_CONSTANTS } from "./evaluator.js";
 import { payableBy, reserveTaps } from "./reserve.js";
 import { deterrence, difficultyProfile, legendLoopNet, LOOP_GAIN_WORTH, LOOP_WORTH, objectValue } from "./evaluator.js";
@@ -3525,5 +3525,36 @@ describe("book of shame 195 (heldanswer — concern 123: 169 of 599 Order Druids
     // three Soldier tokens are gone for good: white, over a Bears that would be recast
     expect((await pick([{ id: "t1", cardId: "soldier_1_1", controller: 1 }, { id: "t2", cardId: "soldier_1_1", controller: 1 }, { id: "t3", cardId: "soldier_1_1", controller: 1 }, { id: "o1", cardId: "grizzly_bears", controller: 1 }])).color).toBe("W");
     expect(bounceColorChoice(mkView({ battlefield: [{ id: "m1", cardId: "grizzly_bears", controller: 0 }] }), pool, DEFAULT_CONSTANTS, 0).swing).toBeLessThanOrEqual(0); // nothing of theirs: nothing to gain
+  });
+  it("book of shame 203 (spellchain — post-S77, Chris's Clique Caller in his UR Storm sixty: with it out the pilot cast one spell a turn in 119 of 140 turns, 52 of 170 spells on the opponent's turn): a cast is priced with what our payoffs make of it, and with a payoff that grows by the turn out the spells go together in our own main phase", async () => {
+    const a = agent();
+    const H = (...ids: string[]) => ids.map((cardId, i) => ({ objectId: `h${i}`, cardId }));
+    const lands: Obj[] = [1, 2, 3].map((i) => ({ id: `i${i}`, cardId: "island", controller: 0 as const }));
+    const cast = (objectId: string) => ({ type: "castSpell" as const, objectId, targets: [] });
+    const faeries = (v: GameView) => v.battlefield.filter((o) => o.cardId === "faerie_1_1_u").length;
+    // the price: the first Ponder with the Caller out makes one Faerie; with a charge counter already on it, two
+    const out = mkView({ hand: H("ponder", "ponder"), battlefield: [...lands, { id: "cc", cardId: "clique_caller", controller: 0 }] });
+    expect(faeries(predictAction(out, cast("h0"), pool, DEFAULT_CONSTANTS).view)).toBe(1);
+    const charged: GameView = { ...out, battlefield: out.battlefield.map((o) => (o.id === "cc" ? { ...o, counters: { charge: 1 } } : o)) };
+    expect(faeries(predictAction(charged, cast("h0"), pool, DEFAULT_CONSTANTS).view)).toBe(2);
+    expect(faeries(predictAction(charged, cast("h0"), pool, { ...DEFAULT_CONSTANTS, off: ["spellchain"] }).view)).toBe(0);
+    // Young Pyromancer's Elemental is priced the same way; it does not grow, so it holds nothing back
+    const yp = mkView({ hand: H("ponder", "ponder"), battlefield: [...lands, { id: "yp", cardId: "young_pyromancer", controller: 0 }] });
+    expect(predictAction(yp, cast("h0"), pool, DEFAULT_CONSTANTS).view.battlefield.filter((o) => o.cardId === "elemental_1_1_r").length).toBe(1);
+    expect(a.scalingPayoffOut(yp)).toBe(false);
+    expect(a.scalingPayoffOut(out)).toBe(true);
+    // the timing: two Ponders and three Islands go now, in our main phase; not on their turn, not at their end step
+    const at = (step: string, activePlayer: 0 | 1, hand: { objectId: string; cardId: string }[], bf: Obj[] = [...lands, { id: "cc", cardId: "clique_caller", controller: 0 }]) => mkView({ step, activePlayer, hand, battlefield: bf });
+    expect(a.spellChainGated(at("MAIN1", 0, H("ponder", "ponder")), cast("h0"))).toBe(false);
+    expect(a.spellChainGated(at("END", 1, H("brainstorm", "ponder")), cast("h0"))).toBe(true);
+    expect(a.cantripTimingGated(at("MAIN1", 0, H("brainstorm", "ponder")), cast("h0"))).toBe(false); // the end-step habit stands aside
+    expect(a.spellChainGated(at("UPKEEP", 0, H("brainstorm", "ponder")), cast("h0"))).toBe(true);
+    expect(a.spellChainGated(at("MAIN2", 0, H("ponder")), cast("h0"))).toBe(false); // a lone spell in our main phase is cast
+    // never held: a Bolt at their creature on their turn, anything at six life, and with no Caller there is no rule
+    const bolt = { type: "castSpell" as const, objectId: "h0", targets: [{ kind: "object" as const, id: "ob" }] };
+    expect(a.spellChainGated(at("MAIN1", 1, H("lightning_bolt", "ponder"), [...lands, { id: "cc", cardId: "clique_caller", controller: 0 }, { id: "ob", cardId: "grizzly_bears", controller: 1 }]), bolt)).toBe(false);
+    expect(a.spellChainGated({ ...at("END", 1, H("brainstorm", "ponder")), life: [6, 20] }, cast("h0"))).toBe(false);
+    expect(a.spellChainGated(at("END", 1, H("brainstorm", "ponder"), lands), cast("h0"))).toBe(false);
+    expect(new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off: ["spellchain"] }).spellChainGated(at("END", 1, H("brainstorm", "ponder")), cast("h0"))).toBe(false);
   });
 });

@@ -987,6 +987,66 @@
         }
       }
     },
+    "card-faerie-caller-1": {
+      "canonical": "canonical",
+      "descriptor_hash": "sha256:ec187f59c7a5d2e2da22243fe30c7d8ae3c6a9540861ac32cdbee9c872f8afab",
+      "renders": {
+        "canonical": {
+          "conditioned_on": null,
+          "descriptor_hash": "sha256:ec187f59c7a5d2e2da22243fe30c7d8ae3c6a9540861ac32cdbee9c872f8afab",
+          "model": "gemini-3.1-flash-image",
+          "path": "assets/images/card-faerie-caller-1/canonical.png",
+          "rendered_at": "2026-12-16T20:11:50+00:00",
+          "thumb": "assets/thumbs/card-faerie-caller-1/canonical.png",
+          "variant_prompt": null
+        }
+      }
+    },
+    "card-faerie-caller-2": {
+      "canonical": "canonical",
+      "descriptor_hash": "sha256:d2fbcb611a23b2bdd2fb56c9a25e22f8c370871babf72cf65f7b194729592cd1",
+      "renders": {
+        "canonical": {
+          "conditioned_on": null,
+          "descriptor_hash": "sha256:d2fbcb611a23b2bdd2fb56c9a25e22f8c370871babf72cf65f7b194729592cd1",
+          "model": "gemini-3.1-flash-image",
+          "path": "assets/images/card-faerie-caller-2/canonical.png",
+          "rendered_at": "2026-12-16T20:11:57+00:00",
+          "thumb": "assets/thumbs/card-faerie-caller-2/canonical.png",
+          "variant_prompt": null
+        }
+      }
+    },
+    "card-faerie-caller-3": {
+      "canonical": "canonical",
+      "descriptor_hash": "sha256:e1a9d55826a3c7eefcc3cd1183d50fe26a346e64bdee2de67ffc9c30c4ab179c",
+      "renders": {
+        "canonical": {
+          "conditioned_on": null,
+          "descriptor_hash": "sha256:e1a9d55826a3c7eefcc3cd1183d50fe26a346e64bdee2de67ffc9c30c4ab179c",
+          "model": "gemini-3.1-flash-image",
+          "path": "assets/images/card-faerie-caller-3/canonical.png",
+          "rendered_at": "2026-12-16T20:12:07+00:00",
+          "thumb": "assets/thumbs/card-faerie-caller-3/canonical.png",
+          "variant_prompt": null
+        }
+      }
+    },
+    "card-faerie-caller-4": {
+      "canonical": "canonical",
+      "descriptor_hash": "sha256:fae5693934c6acb630dc2c6dbb31cbf08236e433dc5b12d27613e7e36b1a59df",
+      "renders": {
+        "canonical": {
+          "conditioned_on": null,
+          "descriptor_hash": "sha256:fae5693934c6acb630dc2c6dbb31cbf08236e433dc5b12d27613e7e36b1a59df",
+          "model": "gemini-3.1-flash-image",
+          "path": "assets/images/card-faerie-caller-4/canonical.png",
+          "rendered_at": "2026-12-16T20:12:15+00:00",
+          "thumb": "assets/thumbs/card-faerie-caller-4/canonical.png",
+          "variant_prompt": null
+        }
+      }
+    },
     "card-faldor-1": {
       "canonical": "canonical",
       "descriptor_hash": "sha256:6caeb741e813bf7b1def290c2589f2e87153ae01881e9a07e3ae397c18c7251b",

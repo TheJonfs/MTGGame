@@ -641,6 +641,10 @@ const EFFECT_SHAPE: Record<Effect["type"], (e: Record<string, unknown>, err: (m:
     if (!isAnyValueRef(e.count)) needCount(e, err);
     needTargetOrScope(e, err); // ADR-076: scope form ("each Vampire you control")
   },
+  removeCounters: (e, err) => { // R-138
+    if (!validCounterKind(e.kind)) err(`removeCounters kind must be +1/+1, -1/-1, or a lowercase named kind`);
+    needScope(e, err);
+  },
   returnSelfAtCleanup: () => { /* self-only by construction: no fields */ },
   revealRandomIfNamed: (e, err) => {
     if (!Array.isArray(e.onHit) || e.onHit.length === 0) err(`"revealRandomIfNamed" needs a non-empty "onHit" effects array (S36)`);
