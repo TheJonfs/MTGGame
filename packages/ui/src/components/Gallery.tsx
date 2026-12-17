@@ -11,8 +11,8 @@ import { parseRegistry, batchOrder, type RegistryRow } from "./registry-batches"
 /**
  * Card gallery (ADR-046, S7 brief Part 2): every pool card in our frame,
  * captioned from the Scryfall printings data, filterable, with a per-card
- * art-note flow into docs/art/art-notes.md and the ADR-043 size-comparison
- * strip. The pool registry is the source of truth for membership and
+ * art-note flow into docs/art/art-notes.md. (The ADR-043 size-comparison strip was removed
+ * post-S77 — Chris: no longer needed.) The pool registry is the source of truth for membership and
  * session batches (served by the dev endpoint /__registry).
  */
 
@@ -115,53 +115,6 @@ function NoteButton({ cardId, small }: { cardId: string; small?: boolean }) {
   );
 }
 
-/** Battlefield-tile rendering from a bare CardDef (no game state) for the size strip. */
-function StripTile({ def }: { def: CardDef }) {
-  return (
-    <div className="tile" title={def.name} style={{ cursor: "default" }}>
-      {def.source === "real" && !def.art?.asset ? (
-        <img
-          className="art"
-          src={`/real-art/${def.id}.tile.jpg`}
-          onError={(e) => { (e.target as HTMLImageElement).src = `/real-art/${def.id}.art.jpg`; }}
-          alt=""
-        />
-      ) : def.art?.asset ? (
-        <img className="art" src={def.art.asset} alt="" />
-      ) : (
-        <div className="art" style={{ display: "grid", placeItems: "center", height: 52 }}>
-          <img src={`/icons/${def.types.includes("Land") ? "mana-colorless" : "zone-hand"}.svg`} width={22} alt="" style={{ mixBlendMode: "multiply" }} />
-        </div>
-      )}
-      <div className="name">{def.name}</div>
-      {def.types.includes("Creature") && <div className="pt">{def.power}/{def.toughness}</div>}
-    </div>
-  );
-}
-
-/** ADR-043 evidence: battlefield tile / hand frame (no oracle) / inspector frame, side by side. */
-function SizeStrip({ def, oracle }: { def: CardDef; oracle?: OracleEntry | undefined }) {
-  return (
-    <div className="panel" style={{ marginBottom: 12 }}>
-      <h3>Size comparison (ADR-043) — click any card below to switch its subject</h3>
-      <div style={{ display: "flex", gap: 18, alignItems: "flex-end", flexWrap: "wrap" }}>
-        <div style={{ textAlign: "center" }}>
-          <StripTile def={def} />
-          <div className="strip-label">battlefield tile</div>
-        </div>
-        <div style={{ textAlign: "center" }}>
-          <CardFrame def={def} oracle={oracle} mini hand />
-          <div className="strip-label">hand frame (ADR-043: no oracle)</div>
-        </div>
-        <div style={{ textAlign: "center" }}>
-          <CardFrame def={def} oracle={oracle} />
-          <div className="strip-label">inspector frame</div>
-        </div>
-      </div>
-    </div>
-  );
-}
-
 function InspectorModal({
   def,
   oracle,
@@ -206,7 +159,6 @@ export function Gallery() {
   const [search, setSearch] = useState("");
   const [printedAll, setPrintedAll] = useState(true); // r6 note 4: as-printed by default; the toggle flips to our frame
   const [inspected, setInspected] = useState<string | null>(null);
-  const [stripSubject, setStripSubject] = useState("serra_angel");
 
   useEffect(() => {
     loadOracle().then(setOracle);
@@ -249,7 +201,6 @@ export function Gallery() {
   });
 
   const inspectedDef = inspected ? pool.get(inspected) : undefined;
-  const stripDef = pool.get(stripSubject);
 
   return (
     <div className="gallery">
@@ -285,7 +236,6 @@ export function Gallery() {
         <span style={{ fontSize: 11, color: "var(--ink-soft)" }}>{shown.length}/{cards.length}{hiddenCount > 0 ? ` · ${hiddenCount} not yet encountered` : ""}</span>
       </div>
 
-      {stripDef && <SizeStrip def={stripDef} oracle={oracle[stripDef.id]} />}
 
       {!registry && <div style={{ padding: 20 }}>Loading registry…</div>}
       <div className="gallery-grid">
@@ -293,7 +243,7 @@ export function Gallery() {
           <div
             key={def.id}
             className="gallery-cell"
-            onClick={() => { setInspected(def.id); setStripSubject(def.id); }}
+            onClick={() => setInspected(def.id)}
           >
             <CardFrame def={def} oracle={oracle[def.id]} showPrinted={printedAll && (def.source === "real" || !!def.printedAsset)} />
             <div className="caption">

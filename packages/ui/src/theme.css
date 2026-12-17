@@ -323,7 +323,6 @@ body {
 .gallery-grid .frame { width: 240px; font-size: 13px; }
 .gallery-cell .caption, .gallery .caption { font-size: 10.5px; line-height: 1.3; margin-top: 3px; max-width: 248px; }
 .gallery-cell .printed-scan { width: 240px; }
-.strip-label { font-size: 10px; color: var(--ink-soft); margin-top: 4px; }
 .gallery-modal {
   position: fixed; inset: 0; background: rgba(43, 37, 32, 0.55); display: grid; place-items: center; z-index: 20;
 }

@@ -2,7 +2,7 @@
   "id": "clique_caller",
   "name": "Clique Caller",
   "source": "custom",
-  "manaCost": "{2}{U}{U}",
+  "manaCost": "{1}{U}{U}",
   "types": [
     "Creature"
   ],

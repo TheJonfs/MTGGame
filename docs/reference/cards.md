@@ -270,6 +270,7 @@
 | Time Walk | U | Sorcery | {1}{U} | 2 |  |  | — | 12 | prizeOnly | Take an extra turn after this one. |
 | Waterfront Bouncer | U | Creature — Merfolk Spellshaper | {1}{U} | 2 | 1/1 |  | 1 | 12 |  | {U}, {T}, Discard a card: Return target creature to its owner's hand. |
 | Aether Channeler | U | Creature — Human Wizard | {2}{U} | 3 | 2/1 |  | 2 | 24 |  | When this creature enters, choose one — • Create a 1/1 white Bird creature token with flying. • Return another target nonland permanent to its owner's hand. • Draw a card. |
+| Clique Caller | U | Creature — Elemental Wizard | {1}{U}{U} | 3 | 2/2 |  | 2 | 24 | custom | Whenever you cast an instant or sorcery spell, put a charge counter on this creature, then create a 1/1 blue Faerie creature token with flying for each charge counter on it. At the beginning of each end step, remove all charge counters from this creature. |
 | Cloudkin Seer | U | Creature — Elemental Wizard | {2}{U} | 3 | 2/1 | flying | 1 | 16 |  | Flying When this creature enters, draw a card. |
 | Divination | U | Sorcery | {2}{U} | 3 |  |  | 1 | 16 |  | Draw two cards. |
 | Man-o'-War | U | Creature — Jellyfish | {2}{U} | 3 | 2/2 |  | 1 | 16 |  | When this creature enters, return target creature to its owner's hand. |
@@ -278,7 +279,6 @@
 | Wall of Air | U | Creature — Wall | {1}{U}{U} | 3 | 1/5 | defender, flying | 1 | 12 |  | Defender, flying (This creature can't attack, and it can block creatures with flying.) |
 | Wind Drake | U | Creature — Drake | {2}{U} | 3 | 2/2 | flying | 1 | 16 |  | Flying |
 | Aven Fisher | U | Creature — Bird Soldier | {3}{U} | 4 | 2/2 | flying | 1 | 20 |  | Flying (This creature can't be blocked except by creatures with flying or reach.) When this creature dies, you may draw a card. |
-| Clique Caller | U | Creature — Elemental Wizard | {2}{U}{U} | 4 | 2/2 |  | 2 | 30 | custom | Whenever you cast an instant or sorcery spell, put a charge counter on this creature, then create a 1/1 blue Faerie creature token with flying for each charge counter on it. At the beginning of each end step, remove all charge counters from this creature. |
 | Control Magic | U | Enchantment — Aura | {2}{U}{U} | 4 |  |  | 3 | 50 |  | Enchant creature You control enchanted creature. |
 | Mist Raven | U | Creature — Bird | {2}{U}{U} | 4 | 2/2 | flying | 2 | 30 |  | Flying When this creature enters, return target creature to its owner's hand. |
 | Traumatizer | U | Creature — Nightmare | {2}{U}{U} | 4 | 2/4 | flying | 2 | 30 | custom | Flying\nWhenever a creature you control deals damage to a player, that player mills twice that many cards. |

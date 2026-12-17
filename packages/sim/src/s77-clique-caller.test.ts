@@ -29,7 +29,7 @@ const spec = (mods: Modifier[], maxTurns: number, other: Record<string, number> 
   ({ seed: 77, players: [{ name: "a", decklist: D({ lightning_bolt: 60 }), agent: "x" }, { name: "b", decklist: D(other), agent: "x" }], rules: { startingLife: 20, handSize: 7, mulligan: "london", maxTurns, startingPlayer: 0 } as MatchSpec["rules"], modifiers: mods });
 
 /**
- * Post-S77 — R-138, Chris's Clique Caller ({2}{U}{U} Creature — Elemental Wizard 2/2):
+ * Post-S77 — R-138, Chris's Clique Caller ({1}{U}{U} Creature — Elemental Wizard 2/2; built at {2}{U}{U}):
  * "Whenever you cast an instant or sorcery spell, put a charge counter on this creature. Then create a 1/1 blue Faerie
  * creature token with flying for each charge counter on it. At the beginning of each end step, remove all charge
  * counters from this creature." CR of 2026-11-06: 603.2 and 601.2i (a cast trigger goes on the stack above the spell and
