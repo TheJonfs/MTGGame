@@ -37,6 +37,8 @@ export interface EffectContext {
   /** Players selected by a `who` param. */
   players(who: Who): number[];
   /** Object ids selected by a scope, evaluated now (ADR-020 params: subtype/cardType/other). */
+  /** R-139: the controller untaps up to `count` lands of their choice, one logged pick at a time (or stops). */
+  untapLandsUpTo(count: number): Promise<void>;
   /** R-137: the controller chooses a colour as the effect resolves (a logged decision among the five). */
   chooseColor(): Promise<Color>;
   objectsInScope(scope: Scope, params?: { subtype?: string; cardType?: string; other?: boolean; tapped?: boolean; withCounter?: CounterKind; powerAtLeast?: number; color?: Color }): string[];
@@ -489,6 +491,11 @@ const implemented: Partial<Record<EffectType, EffectResolver>> = {
     for (const t of targeted(e, ctx)) {
       if (t.kind === "object") ctx.tap(t.id);
     }
+  },
+
+  untapLands: async (e, ctx) => {
+    if (e.type !== "untapLands") throw new Error("resolver mismatch");
+    await ctx.untapLandsUpTo(e.count);
   },
 
   untapTarget: (e, ctx) => {

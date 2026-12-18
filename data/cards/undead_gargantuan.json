@@ -1,0 +1,62 @@
+{
+  "id": "undead_gargantuan",
+  "name": "Undead Gargantuan",
+  "source": "custom",
+  "manaCost": "{5}{B}{B}",
+  "types": [
+    "Creature"
+  ],
+  "subtypes": [
+    "Zombie",
+    "Giant"
+  ],
+  "power": 5,
+  "toughness": 5,
+  "keywords": [
+    "menace"
+  ],
+  "text": "Menace\nWhen this creature enters, choose one —\n• Each opponent sacrifices a creature.\n• Create two 2/2 black Zombie creature tokens.\nSwampcycling {2}",
+  "abilities": [
+    {
+      "kind": "triggered",
+      "event": "ENTERS_BATTLEFIELD",
+      "condition": {
+        "source": "self"
+      },
+      "effects": [],
+      "optional": false,
+      "modes": [
+        {
+          "label": "Each opponent sacrifices a creature",
+          "effects": [
+            {
+              "type": "sacrifice",
+              "who": "opponent",
+              "count": 1,
+              "predicate": "creature"
+            }
+          ]
+        },
+        {
+          "label": "Create two 2/2 black Zombie creature tokens",
+          "effects": [
+            {
+              "type": "createToken",
+              "tokenId": "zombie_2_2",
+              "count": 2,
+              "who": "you"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cycling": "{2}",
+  "cyclingSearch": "subtype:Swamp",
+  "art": {
+    "asset": "/custom-art/undead_gargantuan.png",
+    "fallback": "rendered"
+  },
+  "printedAsset": "undead_gargantuan.jpg",
+  "shopTier": 3
+}

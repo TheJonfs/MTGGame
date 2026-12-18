@@ -1045,6 +1045,11 @@ function applyEffect(
       for (const i of ids) total += evalTap(objAt(i));
       return total;
     }
+    case "untapLands": { // R-139 (Snap): our own tapped lands stand up again — the spell is free, or better
+      let n = 0;
+      for (const b of view.battlefield) if (n < e.count && b.controller === me && b.tapped && defs.get(b.cardId)?.types.includes("Land")) { b.tapped = false; n++; }
+      return 0.5 * n;
+    }
     case "untapTarget": {
       if (e.scope !== undefined) { // S73a (R-134): the mass form — our creatures stand up again; no credit taken here (a book's to price)
         for (const b of view.battlefield) if (b.controller === me && b.power !== null && (e.scope === "creaturesYouControl" || e.scope === "allCreatures")) b.tapped = false;

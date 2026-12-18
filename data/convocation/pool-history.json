@@ -153,6 +153,10 @@
    "added": "2026-09-04",
    "pool": 190
   },
+  "brainsurge": {
+   "added": "2026-12-17",
+   "pool": 332
+  },
   "breeding_pool": {
    "added": "2026-08-24",
    "pool": 131
@@ -208,6 +212,10 @@
   "cloudkin_seer": {
    "added": "2026-08-19",
    "pool": 20
+  },
+  "cloudshift": {
+   "added": "2026-12-17",
+   "pool": 333
   },
   "clutch_guard": {
    "added": "2026-11-11",
@@ -641,6 +649,10 @@
    "added": "2026-10-15",
    "pool": 282
   },
+  "merfolk_looter": {
+   "added": "2026-12-17",
+   "pool": 332
+  },
   "mind_rot": {
    "added": "2026-08-19",
    "pool": 60
@@ -756,6 +768,10 @@
   "phyrexian_rager": {
    "added": "2026-08-19",
    "pool": 60
+  },
+  "phyrexian_reclamation": {
+   "added": "2026-12-17",
+   "pool": 335
   },
   "plains": {
    "added": "2026-08-19",
@@ -952,6 +968,10 @@
   "snake_1_1_g": {
    "added": "2026-09-19",
    "pool": 240
+  },
+  "snap": {
+   "added": "2026-12-17",
+   "pool": 332
   },
   "soldier_1_1": {
    "added": "2026-08-19",
@@ -1172,6 +1192,10 @@
   "typhoid_rats": {
    "added": "2026-08-19",
    "pool": 60
+  },
+  "undead_gargantuan": {
+   "added": "2026-12-17",
+   "pool": 334
   },
   "underground_sea": {
    "added": "2026-08-24",

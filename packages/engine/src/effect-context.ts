@@ -34,7 +34,7 @@ import { characteristics, isCreature } from "./characteristics.js";
  */
 export type EffectRequester = (
   player: PlayerId,
-  purpose: "discard" | "searchLibrary" | "putOnTop" | "chooseSacrifice" | "chooseName" | "orderTop" | "mayShuffle" | "chooseAttachHost" | "chooseColor",
+  purpose: "discard" | "searchLibrary" | "putOnTop" | "chooseSacrifice" | "chooseName" | "orderTop" | "mayShuffle" | "chooseAttachHost" | "chooseColor" | "chooseUntap",
   actions: Action[],
   revealed?: { objectId: string; cardId: string }[],
   source?: { cardId: string; effects: Effect[] },
@@ -337,6 +337,21 @@ export function makeEffectContext(ctx: EngineCtx, item: StackItem, requester?: E
       if (!sourceId || ctx.state.objects[sourceId]?.zone !== "battlefield") return;
       const dueTurn = ctx.state.step === "CLEANUP" ? ctx.state.turn + 1 : ctx.state.turn;
       ctx.state.cleanupReturns.push({ objectId: sourceId, dueTurn });
+    },
+
+    async untapLandsUpTo(count: number): Promise<void> {
+      // R-139 (Snap, CR 608.2d): chosen while the effect is applied, one at a time — any player's lands, not targets.
+      // Only tapped lands are offered (untapping an untapped one does nothing, CR 701.26b); with none, nothing is asked.
+      for (let i = 0; i < count; i++) {
+        const tapped = ctx.state.battlefield.filter((id) => { const o = getObject(ctx.state, id); return o.tapped && ctx.defs.def(o.cardId).types.includes("Land"); });
+        if (tapped.length === 0) return;
+        if (!requester) throw new Error("untapLandsUpTo needs an agent (not available at initialization)");
+        const actions: Action[] = [...tapped.map((objectId) => ({ type: "untapLand" as const, objectId })), { type: "declineOptional" as const }];
+        const pick = await requester(controller, "chooseUntap", actions, undefined, { cardId: item.sourceCardId, effects: item.effects });
+        if (pick.type === "declineOptional") return;
+        if (pick.type !== "untapLand" || !tapped.includes(pick.objectId)) throw new Error("chooseUntap: expected one of the offered lands");
+        untapPermanent(ctx, pick.objectId);
+      }
     },
 
     async chooseColor(): Promise<Color> {
@@ -969,6 +984,9 @@ export function makeInitEffectContext(ctx: EngineCtx, player: PlayerId): EffectC
     },
     async chooseColor(): Promise<Color> {
       throw new Error("initialization effects cannot choose a colour");
+    },
+    async untapLandsUpTo(): Promise<void> {
+      throw new Error("initialization effects cannot choose lands to untap");
     },
     async revealRandomIfNamed(): Promise<void> {
       throw new Error("initialization effects cannot ask a player to name a card");

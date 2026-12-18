@@ -1,0 +1,40 @@
+{
+  "id": "merfolk_looter",
+  "name": "Merfolk Looter",
+  "source": "real",
+  "manaCost": "{1}{U}",
+  "types": [
+    "Creature"
+  ],
+  "subtypes": [
+    "Merfolk",
+    "Rogue"
+  ],
+  "power": 1,
+  "toughness": 1,
+  "abilities": [
+    {
+      "kind": "activated",
+      "cost": {
+        "tap": true
+      },
+      "effects": [
+        {
+          "type": "draw",
+          "count": 1,
+          "who": "you"
+        },
+        {
+          "type": "discard",
+          "count": 1,
+          "who": "you",
+          "mode": "ownerChooses"
+        }
+      ]
+    }
+  ],
+  "art": {
+    "fallback": "rendered"
+  },
+  "shopTier": 1
+}

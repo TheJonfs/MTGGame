@@ -1,0 +1,27 @@
+{
+  "id": "cloudshift",
+  "name": "Cloudshift",
+  "source": "real",
+  "manaCost": "{W}",
+  "types": [
+    "Instant"
+  ],
+  "targets": [
+    {
+      "count": 1,
+      "predicate": "creatureYouControl",
+      "zone": "battlefield"
+    }
+  ],
+  "spellEffect": [
+    {
+      "type": "exileThenReturn",
+      "target": 0,
+      "under": "yourControl"
+    }
+  ],
+  "art": {
+    "fallback": "rendered"
+  },
+  "shopTier": 1
+}

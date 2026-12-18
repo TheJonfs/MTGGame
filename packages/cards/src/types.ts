@@ -353,6 +353,9 @@ export type EffectBase =
   | { type: "tapTarget"; target?: number; targetSpec?: number; scope?: Scope; withCounter?: CounterKind }
   /** S73a (R-134, Whelkin): the MASS form — `scope` ("untap each creature you control"), as `tapTarget` has it. */
   | { type: "untapTarget"; target?: number; scope?: Scope }
+  /** Post-S77 (R-139, Snap: "Untap up to two lands."): the controller chooses up to `count` lands as the effect
+   * resolves — not targets, and any player's (CR 608.2d) — and untaps them. */
+  | { type: "untapLands"; count: number }
   /** S23 (ADR-084): sacrifice the ability's own SOURCE — A10 word 3's internal delayed-sac path
    * surfaced as an effect word (the Thundersnake's end-step exit). Self-only v1 (validator-confined);
    * a no-op if the source already left the battlefield. A sacrifice: no destroy, no indestructible
@@ -457,6 +460,7 @@ export const EFFECT_TYPES: readonly EffectType[] = [
   "removeCounters",
   "tapTarget",
   "untapTarget",
+  "untapLands",
   "sacrifice",
   "returnFromGraveyard",
   "fight",

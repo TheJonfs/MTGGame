@@ -664,6 +664,7 @@ const EFFECT_SHAPE: Record<Effect["type"], (e: Record<string, unknown>, err: (m:
     }
     if (!Number.isInteger(e.target) && !Number.isInteger(e.targetSpec)) err(`"tapTarget" needs "target", "targetSpec" or "scope"`);
   },
+  untapLands: (e, err) => { if (!Number.isInteger(e.count) || (e.count as number) < 1) err(`"untapLands" needs a positive integer count (R-139)`); },
   untapTarget: (e, err) => {
     if (e.scope !== undefined) { needScope(e, err); return; } // S73a (R-134): the mass form
     needTargetIndex(e, err);

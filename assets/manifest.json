@@ -3582,6 +3582,66 @@
         }
       }
     },
+    "card-undead-gargantuan-1": {
+      "canonical": "canonical",
+      "descriptor_hash": "sha256:5b861f9f0d52135453a6edf25335d685fcb5fe348b0ee79649ab2720ee7ea70f",
+      "renders": {
+        "canonical": {
+          "conditioned_on": null,
+          "descriptor_hash": "sha256:5b861f9f0d52135453a6edf25335d685fcb5fe348b0ee79649ab2720ee7ea70f",
+          "model": "gemini-3.1-flash-image",
+          "path": "assets/images/card-undead-gargantuan-1/canonical.png",
+          "rendered_at": "2026-12-17T20:14:06+00:00",
+          "thumb": "assets/thumbs/card-undead-gargantuan-1/canonical.png",
+          "variant_prompt": null
+        }
+      }
+    },
+    "card-undead-gargantuan-2": {
+      "canonical": "canonical",
+      "descriptor_hash": "sha256:3cc5dc409db875782bcd56299bd1aff1f06625f8129689d9042ef8dc97c6dade",
+      "renders": {
+        "canonical": {
+          "conditioned_on": null,
+          "descriptor_hash": "sha256:3cc5dc409db875782bcd56299bd1aff1f06625f8129689d9042ef8dc97c6dade",
+          "model": "gemini-3.1-flash-image",
+          "path": "assets/images/card-undead-gargantuan-2/canonical.png",
+          "rendered_at": "2026-12-17T20:14:15+00:00",
+          "thumb": "assets/thumbs/card-undead-gargantuan-2/canonical.png",
+          "variant_prompt": null
+        }
+      }
+    },
+    "card-undead-gargantuan-3": {
+      "canonical": "canonical",
+      "descriptor_hash": "sha256:3496f34084efa8a1e27201dcc11b6e4cc47ed5210be92813d7d14c2d69231a1e",
+      "renders": {
+        "canonical": {
+          "conditioned_on": null,
+          "descriptor_hash": "sha256:3496f34084efa8a1e27201dcc11b6e4cc47ed5210be92813d7d14c2d69231a1e",
+          "model": "gemini-3.1-flash-image",
+          "path": "assets/images/card-undead-gargantuan-3/canonical.png",
+          "rendered_at": "2026-12-17T20:14:22+00:00",
+          "thumb": "assets/thumbs/card-undead-gargantuan-3/canonical.png",
+          "variant_prompt": null
+        }
+      }
+    },
+    "card-undead-gargantuan-4": {
+      "canonical": "canonical",
+      "descriptor_hash": "sha256:141915dad4bbbea7d52e1ebc05d3c23513805ab098f91d7cfd528cad151e74f3",
+      "renders": {
+        "canonical": {
+          "conditioned_on": null,
+          "descriptor_hash": "sha256:141915dad4bbbea7d52e1ebc05d3c23513805ab098f91d7cfd528cad151e74f3",
+          "model": "gemini-3.1-flash-image",
+          "path": "assets/images/card-undead-gargantuan-4/canonical.png",
+          "rendered_at": "2026-12-17T20:14:30+00:00",
+          "thumb": "assets/thumbs/card-undead-gargantuan-4/canonical.png",
+          "variant_prompt": null
+        }
+      }
+    },
     "card-vigil-keeper-1": {
       "canonical": "canonical",
       "descriptor_hash": "sha256:f5281e87b5d59cec48acddda973bdc8b4388eb483dce30161587009341a33822",

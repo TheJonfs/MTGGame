@@ -408,6 +408,7 @@ function DialogModal({ c, phase, pool, oracle, onHoverOption, printed }: { c: Ma
     putOnTop: "Put a card on top of your library — the first you choose ends on top",
     chooseName: "Name a card — a card is then revealed at random from your hand",
     chooseColor: "Choose a colour",
+    chooseUntap: "Choose a land to untap, or stop",
     chooseSacrifice: "Choose a permanent to sacrifice",
     legendRule: "Legend rule: choose which to keep",
     orderTriggers: "Choose which trigger goes on the stack next",

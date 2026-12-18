@@ -99,6 +99,10 @@ export class HeuristicAgent implements Agent {
         return this.lowestValueCard(view, request, "bottomCard");
       case "chooseName":
         return this.nameChoice(view, request);
+      case "chooseUntap": { // post-S77 (R-139, Snap): our own tapped land, or stop — never theirs
+        const mine = request.actions.find((a) => a.type === "untapLand" && view.battlefield.some((b) => b.id === a.objectId && b.controller === view.you));
+        return mine ?? request.actions.find((a) => a.type === "declineOptional") ?? request.actions[0]!;
+      }
       case "chooseColor": { // post-S77 (R-137, Wash Out): the colour whose return swings the board most our way
         const { color } = bounceColorChoice(view, this.defs, this.C, view.you);
         return request.actions.find((a) => a.type === "chooseColor" && a.color === color) ?? request.actions[0]!;
@@ -378,6 +382,7 @@ export class HeuristicAgent implements Agent {
     if (this.secondMainHeld(view, action)) return -Infinity; // book 198: a body that changes nothing about this combat waits for it
     if (this.cantripTimingGated(view, action)) return -Infinity; // S28: Brainstorm at the opponent's end step or in response
     if (this.ownerBlinkTimingGated(view, action)) return -Infinity; // book 167: Discontinuous Flash — a cantrip unless the moment is now
+    if (this.selfBlinkGated(view, action)) return -Infinity; // book 205: Cloudshift — the save, or an enters trigger again; never for nothing
     if (this.flashAuraHeld(view, action)) return -Infinity; // book 168: the flash keyword Aura waits for blocks
     if (this.upkeepInstantGated(view, action)) return -Infinity; // concern 44: an instant in our upkeep or draw step waits for the main phase
     if (this.entersModesHeld(view, action)) return -Infinity; // book 114: the graveyard answer on a body waits for the graveyard
@@ -402,6 +407,7 @@ export class HeuristicAgent implements Agent {
     if (this.stunTimingGated(view, action)) return -Infinity; // post-S65 (book 138): the Shackle stuns an attacker before attacks, or a blocker before ours
     if (this.graveyardTokensGated(view, action)) return -Infinity; // S50 (book 91): the Pyromancer's second life spends only idle mana
     if (this.idleSinkGated(view, action)) return -Infinity; // post-S43: the Cleric / Faerie Formation spend only mana that would idle
+    if (this.lifeRecursionGated(view, action)) return -Infinity; // book 207: Phyrexian Reclamation — life is not mana
     if (this.glaciersDropGated(view, action)) return -Infinity; // S36 (book 52): the Glaciers as the land drop only for a reason; otherwise the real land
     if (this.glaciersActivationGated(view, action)) return -Infinity; // S36 (book 52): fetch at their end step, or on our turn for a colour we lack
     if (this.libraryDrawGated(view, action)) return -Infinity; // S36: the Library draws at the opponent's end step only
@@ -1262,6 +1268,24 @@ export class HeuristicAgent implements Agent {
     const legend = this.pairedModeChoice(view, request, modes);
     if (legend) return legend;
     const me = view.you;
+    // Book 206 (`sacmode` — post-S77, Chris's Undead Gargantuan: "each opponent sacrifices a creature" beside "create two
+    // Zombies"; the label rule took the tokens 116 times of 116, 104 of them with a creature of theirs on the table). Read
+    // by the modes' effects: the sacrifice takes THEIR choice — their least creature — so it is worth that creature and
+    // the half-point of tempo the predictor gives an edict; the tokens are worth their bodies. The larger is chosen; with
+    // no creature of theirs, the tokens.
+    if (!this.profile.off?.includes("sacmode")) {
+      const ab = (this.def(request.source?.cardId ?? "")?.abilities ?? []).find((x) => x.kind === "triggered" && (x.modes?.length ?? 0) === modes.length);
+      const fx = (m: (typeof modes)[number]) => (ab && ab.kind === "triggered" ? (ab.modes?.[m.mode]?.effects ?? []) : []);
+      const sac = modes.find((m) => fx(m).length > 0 && fx(m).every((e) => e.type === "sacrifice" && "who" in e && e.who === "opponent" && e.predicate === "creature"));
+      const tok = modes.find((m) => fx(m).length > 0 && fx(m).every((e) => e.type === "createToken" && e.who === "you"));
+      if (sac && tok) {
+        const theirs = view.battlefield.filter((o) => o.controller !== me && o.power !== null).map((o) => objectValue(this.defs, o, this.C)).sort((x, y) => x - y);
+        if (theirs.length === 0) return tok;
+        // (a token's body at its size — a 2/2 is a Bear's two — not at the evaluator's standing discount for tokens)
+        const bodies = fx(tok).reduce((n, e) => { if (e.type !== "createToken") return n; const td = this.def(e.tokenId); return n + (typeof e.count === "number" ? e.count : 1) * (((td?.power ?? 1) + (td?.toughness ?? 1)) / 2); }, 0);
+        return theirs[0]! + 0.5 > bodies ? sac : tok;
+      }
+    }
     const labelOf = (m: (typeof modes)[number]) => m.label.toLowerCase();
     const bounce = modes.find((m) => labelOf(m).includes("return"));
     const draw = modes.find((m) => labelOf(m).includes("draw"));
@@ -2962,6 +2986,33 @@ export class HeuristicAgent implements Agent {
   }
 
   /**
+   * Book 205 (`selfblink` — post-S77, Cloudshift: in a probe of Peasant's Skies the pilot cast 129, 110 of them in its own
+   * main phase on an empty stack, 49 at a Youthful Valkyrie — no enters trigger, and its counters lost). An INSTANT whose
+   * whole effect exiles a creature we control and returns it under our control is cast at two moments: the SAVE — the
+   * creature is the target of an opponent's spell or ability on the stack — and the ENTERS TRIGGER AGAIN — the creature
+   * has one worth a card (it draws, makes, returns, hurts: not one that only protects), it is our main phase on an empty stack, and the blink costs it nothing it carries (no +1/+1 counter, no Aura
+   * or Equipment of ours). Otherwise it stays in hand. Off: "selfblink". Exposed.
+   */
+  selfBlinkGated(view: GameView, action: Action): boolean {
+    if (action.type !== "castSpell" || this.profile.off?.includes("selfblink")) return false;
+    const card = view.hand.find((c) => c.objectId === action.objectId);
+    const d = card ? this.def(card.cardId) : undefined;
+    if (!d || !d.types.includes("Instant") || !d.spellEffect || d.spellEffect.length === 0 || !d.spellEffect.every((e) => e.type === "exileThenReturn" && e.under !== "owner")) return false;
+    const me = view.you, t = action.targets[0];
+    const o = t?.kind === "object" ? view.battlefield.find((b) => b.id === t.id) : undefined;
+    if (!o || o.controller !== me) return true;
+    if (view.stack.some((it) => it.controller !== me && (it.targets ?? []).some((x) => x.kind === "object" && x.id === o.id))) return false; // the save
+    // an enters trigger worth a card: it draws, gains, makes, finds, returns (with something to return), or hurts them —
+    // not one that only protects or blinks another (Plumecreed Escort's hexproof, the Angel's blink: 50 of the first rule's 114 casts)
+    const WORTH = new Set(["draw", "gainLife", "createToken", "searchLibrary", "returnFromGraveyard", "damage", "destroy", "exile", "discard", "loseLife", "bounce", "mill", "addCounters"]);
+    const etb = (this.def(o.cardId)?.abilities ?? []).some((a) => a.kind === "triggered" && a.event === "ENTERS_BATTLEFIELD" && (a.condition?.self === true || a.condition?.source === "self")
+      && a.effects.some((e) => WORTH.has(e.type))
+      && (!(a.targets ?? []).some((x) => x.zone === "graveyard") || view.graveyardObjects[me].length > 0));
+    const carries = ((o as { counters?: Record<string, number> }).counters?.["+1/+1"] ?? 0) > 0 || view.battlefield.some((b) => b.attachedTo === o.id && b.controller === me);
+    return !(etb && !carries && view.activePlayer === me && (view.step === "MAIN1" || view.step === "MAIN2") && view.stack.length === 0);
+  }
+
+  /**
    * Book 168 (post-S71a, Chris's double-strike Aura study): a FLASH Aura that grants a keyword to its host (`mixedAuraValue`
    * prices it) is a combat trick first. On our creature it is cast when blocks are final with the host in combat (the fight
    * it changes), or at a time no combat is coming for it — our second main phase, or the opponent's end step; it is held
@@ -3609,6 +3660,31 @@ export class HeuristicAgent implements Agent {
     const sources = view.battlefield.filter((o) => o.controller === me && this.canActNow(o) && (this.def(o.cardId)?.abilities ?? []).some((a) => a.kind === "activated" && a.cost.tap && a.effects.length > 0 && a.effects.every((e) => e.type === "addMana"))).length
       + Object.values(view.manaPool).reduce((a, b) => a + b, 0);
     return view.hand.some((c) => { const d = this.def(c.cardId); return !!d && !d.types.includes("Land") && !d.manaCost.includes("X") && this.mv(c.cardId) <= sources; });
+  }
+
+  /** Book 207 (`liferecur` — post-S77, Phyrexian Reclamation in Peasant's mono-black for its Gravediggers: 340
+   * activations in 79 games, 131 in its own upkeep and 82 at six life or less — 36 wins of 120 to the Gravedigger's 60).
+   * A permanent's repeatable ability that pays LIFE to return a card from our graveyard to our hand is used when the
+   * card is wanted and the life is there: paying leaves us at eight or more; the hand holds four cards or fewer; and
+   * the moment is the opponent's end step, or our own main phase on an empty stack with the mana left to cast what
+   * comes back this turn. Off: "liferecur". Exposed for the book. */
+  lifeRecursionGated(view: GameView, action: Action): boolean {
+    if (action.type !== "activateAbility" || this.profile.off?.includes("liferecur")) return false;
+    const src = view.battlefield.find((b) => b.id === action.objectId);
+    if (!src || src.controller !== view.you) return false;
+    const ab = viewAbilityAt(view, this.defs, action.objectId, action.abilityIndex);
+    if (!ab || ab.kind !== "activated" || !ab.cost.life || ab.cost.tap || ab.cost.sacrifice || ab.modes) return false;
+    if (ab.effects.length === 0 || !ab.effects.every((e) => e.type === "returnFromGraveyard" && e.to === "hand")) return false;
+    const me = view.you;
+    if (view.life[me] - ab.cost.life < 8 || view.hand.length > 4) return true;
+    if (view.activePlayer !== me) return view.step !== "END";
+    if ((view.step !== "MAIN1" && view.step !== "MAIN2") || view.stack.length > 0) return true;
+    const t = action.targets[0];
+    const back = t?.kind === "object" ? view.graveyardObjects[me].find((g) => g.objectId === t.id) : undefined;
+    const sources = view.battlefield.filter((o) => o.controller === me && this.canActNow(o) && (this.def(o.cardId)?.abilities ?? []).some((a) => a.kind === "activated" && a.cost.tap && a.effects.length > 0 && a.effects.every((e) => e.type === "addMana"))).length
+      + Object.values(view.manaPool).reduce((a, b) => a + b, 0);
+    const price = ab.cost.mana ? manaValue(parseManaCost(ab.cost.mana)) : 0;
+    return !back || this.mv(back.cardId) > sources - price;
   }
 
   /** S32 (ADR-109, Diabolic Edict — book 50): an edict is worth the LEAST creature its target would

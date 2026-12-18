@@ -3557,4 +3557,64 @@ describe("book of shame 195 (heldanswer — concern 123: 169 of 599 Order Druids
     expect(a.spellChainGated(at("END", 1, H("brainstorm", "ponder"), lands), cast("h0"))).toBe(false);
     expect(new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off: ["spellchain"] }).spellChainGated(at("END", 1, H("brainstorm", "ponder")), cast("h0"))).toBe(false);
   });
+  it("book of shame 204 (post-S77, Snap — pinned as built; a probe of 170 casts untapped 334 of our lands and none of theirs): the lands Snap untaps are our own tapped ones, and with only theirs tapped it stops", async () => {
+    const a = agent();
+    const bf: Obj[] = [{ id: "m1", cardId: "island", controller: 0, tapped: true }, { id: "o1", cardId: "forest", controller: 1, tapped: true }];
+    const req = (ids: string[]) => ({ player: 0 as const, purpose: "chooseUntap" as const, actions: [...ids.map((objectId) => ({ type: "untapLand" as const, objectId })), { type: "declineOptional" as const }] });
+    expect(await a.chooseAction(mkView({ battlefield: bf }), req(["o1", "m1"]) as never)).toEqual({ type: "untapLand", objectId: "m1" });
+    expect((await a.chooseAction(mkView({ battlefield: bf }), req(["o1"]) as never)).type).toBe("declineOptional");
+    // the price: the two Islands that paid for it stand up again in the predicted view
+    const v = mkView({ hand: [{ objectId: "h0", cardId: "snap" }], battlefield: [{ id: "m1", cardId: "island", controller: 0, tapped: true }, { id: "m2", cardId: "island", controller: 0, tapped: true }, { id: "ob", cardId: "grizzly_bears", controller: 1 }] });
+    const p = predictAction(v, { type: "castSpell", objectId: "h0", targets: [{ kind: "object", id: "ob" }] }, pool, DEFAULT_CONSTANTS);
+    expect(p.view.battlefield.filter((o) => o.cardId === "island" && !o.tapped).length).toBe(2);
+    expect(p.view.battlefield.some((o) => o.id === "ob")).toBe(false);
+  });
+  it("book of shame 205 (selfblink — post-S77, Cloudshift: 129 casts in a probe of Peasant's Skies, 110 in its own main phase on an empty stack, 49 at a Youthful Valkyrie): our own blink is cast to save a creature their spell is aimed at, or for an enters trigger worth a card on a creature that carries nothing — otherwise it stays in hand", async () => {
+    const a = agent();
+    const bf: Obj[] = [{ id: "p1", cardId: "plains", controller: 0 }, { id: "io", cardId: "inspiring_overseer", controller: 0 }, { id: "yv", cardId: "youthful_valkyrie", controller: 0 }, { id: "pe", cardId: "plumecreed_escort", controller: 0 }, { id: "km", cardId: "karmic_mentor", controller: 0 }];
+    const hand = [{ objectId: "h0", cardId: "cloudshift" }];
+    const at = (id: string) => ({ type: "castSpell" as const, objectId: "h0", targets: [{ kind: "object" as const, id }] });
+    const mine = mkView({ hand, battlefield: bf });
+    expect(a.selfBlinkGated(mine, at("io"))).toBe(false); // the Overseer draws again
+    expect(a.selfBlinkGated(mine, at("yv"))).toBe(true); // no enters trigger
+    expect(a.selfBlinkGated(mine, at("pe"))).toBe(true); // a trigger that only protects
+    expect(a.selfBlinkGated(mine, at("km"))).toBe(true); // nothing in our graveyard for the Mentor to return
+    expect(a.selfBlinkGated({ ...mine, graveyardObjects: [[{ objectId: "g1", cardId: "soul_warden" }], []] } as GameView, at("km"))).toBe(false);
+    expect(a.selfBlinkGated(mkView({ hand, battlefield: bf, step: "END", activePlayer: 1 }), at("io"))).toBe(true); // not on their turn for nothing
+    const carrying = mkView({ hand, battlefield: [...bf, { id: "sl", cardId: "spirit_link", controller: 0, attachedTo: "io" }] });
+    expect(a.selfBlinkGated(carrying, at("io"))).toBe(true); // it would lose the Aura
+    // the save: their Bolt at the Valkyrie
+    const bolted = mkView({ hand, battlefield: bf, activePlayer: 1, stack: [{ id: "s1", kind: "spell", cardId: "lightning_bolt", controller: 1 }] });
+    const aimed: GameView = { ...bolted, stack: bolted.stack.map((it) => ({ ...it, targets: [{ kind: "object" as const, id: "yv" }] })) } as GameView;
+    expect(a.selfBlinkGated(aimed, at("yv"))).toBe(false);
+    expect(a.selfBlinkGated(aimed, at("pe"))).toBe(true); // not the creature they aimed at
+    expect(new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off: ["selfblink"] }).selfBlinkGated(mine, at("yv"))).toBe(false);
+  });
+  it("book of shame 206 (sacmode — post-S77, Chris's Undead Gargantuan: the label rule took the Zombies 116 times of 116, 104 with a creature of theirs on the table): a sacrifice mode beside a token mode is chosen by what they would give up — their least creature — against the tokens' bodies", async () => {
+    const a = agent();
+    const req = { player: 0 as const, purpose: "chooseMode" as const, source: { cardId: "undead_gargantuan", effects: [] }, actions: [{ type: "chooseMode" as const, mode: 0, label: "Each opponent sacrifices a creature" }, { type: "chooseMode" as const, mode: 1, label: "Create two 2/2 black Zombie creature tokens" }] };
+    const pick = (bf: Obj[]) => (a.modeChoice(mkView({ battlefield: bf }), req as never) as { mode: number }).mode;
+    expect(pick([])).toBe(1); // nothing of theirs to give up
+    expect(pick([{ id: "o1", cardId: "vampire_nighthawk", controller: 1 }])).toBe(0); // their one creature is the Nighthawk
+    expect(pick([{ id: "o1", cardId: "vampire_nighthawk", controller: 1 }, { id: "o2", cardId: "grizzly_bears", controller: 1 }])).toBe(1); // they would give up the Bears
+    expect(pick([{ id: "o1", cardId: "serra_angel", controller: 1 }, { id: "o2", cardId: "restoration_angel", controller: 1 }])).toBe(0); // their least is still an Angel
+    expect(pick([{ id: "o1", cardId: "soldier_1_1", controller: 1 }, { id: "o2", cardId: "serra_angel", controller: 1 }])).toBe(1); // a token shields the Angel
+    expect((new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off: ["sacmode"] }).modeChoice(mkView({ battlefield: [{ id: "o1", cardId: "vampire_nighthawk", controller: 1 }] }), req as never) as { mode: number }).mode).toBe(1); // off: the label rule's tokens
+  });
+  it("book of shame 207 (liferecur — post-S77, Phyrexian Reclamation: 340 activations in 79 games, 131 in its own upkeep and 82 at six life or less — 36 wins of 120 where the Gravedigger won 60): life paid to return a card is paid from eight or more, with a short hand, at their end step or with the mana to cast what comes back", async () => {
+    const a = agent();
+    const lands: Obj[] = [1, 2, 3, 4].map((i) => ({ id: `s${i}`, cardId: "swamp", controller: 0 as const }));
+    const bf: Obj[] = [...lands, { id: "pr", cardId: "phyrexian_reclamation", controller: 0 }];
+    const act = { type: "activateAbility" as const, objectId: "pr", abilityIndex: 0, targets: [{ kind: "object" as const, id: "g1" }] };
+    const at = (step: string, activePlayer: 0 | 1, over: Partial<GameView> = {}, board: Obj[] = bf): GameView => ({ ...mkView({ step, activePlayer, battlefield: board }), graveyardObjects: [[{ objectId: "g1", cardId: "grizzly_bears" }], []], ...over } as GameView);
+    expect(a.lifeRecursionGated(at("UPKEEP", 0), act)).toBe(true); // not before the main phase
+    expect(a.lifeRecursionGated(at("MAIN1", 0), act)).toBe(false); // four Swamps: two for the ability, two for the Bears
+    expect(a.lifeRecursionGated(at("MAIN1", 0, {}, [...lands.slice(0, 3), bf[4]!]), act)).toBe(true); // three: the Bears could not be cast after it
+    expect(a.lifeRecursionGated(at("END", 1, {}, [...lands.slice(0, 3), bf[4]!]), act)).toBe(false); // their end step is always open
+    expect(a.lifeRecursionGated(at("MAIN1", 1), act)).toBe(true);
+    expect(a.lifeRecursionGated(at("END", 1, { life: [9, 20] }), act)).toBe(true); // nine: paying leaves seven
+    expect(a.lifeRecursionGated(at("END", 1, { life: [10, 20] }), act)).toBe(false);
+    expect(a.lifeRecursionGated(at("END", 1, { hand: [1, 2, 3, 4, 5].map((i) => ({ objectId: `h${i}`, cardId: "swamp" })) }), act)).toBe(true); // a full hand wants nothing back
+    expect(new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off: ["liferecur"] }).lifeRecursionGated(at("UPKEEP", 0), act)).toBe(false);
+  });
 });

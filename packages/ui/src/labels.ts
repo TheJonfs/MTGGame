@@ -62,6 +62,7 @@ export function actionLabel(state: GameState, pool: Map<string, CardDef>, a: Act
     case "declineSearch": return "Find nothing (shuffle)";
     case "chooseMode": return `Mode: ${a.label}`;
     case "nameCard": return `Name ${a.name}`;
+    case "untapLand": return `Untap ${name(a.objectId)}`; // post-S77 (R-139)
     case "chooseColor": return ({ W: "White", U: "Blue", B: "Black", R: "Red", G: "Green" } as const)[a.color]; // post-S77 (R-137)
     case "returnToHand": return `Return ${name(a.objectId)} to hand (cost)`;
     case "tapCreature": return `Tap ${name(a.objectId)} (cost)`;

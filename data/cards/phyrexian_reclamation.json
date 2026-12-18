@@ -1,0 +1,36 @@
+{
+  "id": "phyrexian_reclamation",
+  "name": "Phyrexian Reclamation",
+  "source": "real",
+  "manaCost": "{B}",
+  "types": [
+    "Enchantment"
+  ],
+  "abilities": [
+    {
+      "kind": "activated",
+      "cost": {
+        "mana": "{1}{B}",
+        "life": 2
+      },
+      "targets": [
+        {
+          "count": 1,
+          "predicate": "creatureCardInYourGraveyard",
+          "zone": "graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "type": "returnFromGraveyard",
+          "target": 0,
+          "to": "hand"
+        }
+      ]
+    }
+  ],
+  "art": {
+    "fallback": "rendered"
+  },
+  "shopTier": 2
+}

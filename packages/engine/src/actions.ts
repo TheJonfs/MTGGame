@@ -36,6 +36,8 @@ export type Action =
   | { type: "nameCard"; cardId: string; name: string }
   /** Post-S77 (R-137, Wash Out): the colour chosen as an effect resolves. */
   | { type: "chooseColor"; color: "W" | "U" | "B" | "R" | "G" }
+  /** Post-S77 (R-139, Snap): a land chosen to untap as an effect resolves (`declineOptional` stops). */
+  | { type: "untapLand"; objectId: string }
   | { type: "sacrifice"; objectId: string }
   | { type: "keepLegend"; objectId: string }
   | { type: "acceptOptional" }

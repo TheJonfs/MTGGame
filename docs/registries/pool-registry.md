@@ -273,6 +273,7 @@ Resolved per `docs/art/printings.md`; regenerate with `pnpm art:fetch`. Flagged 
 | bonesplitter | pal03 | 8 | Darrell Riche | ae31d513-7412-4467-b497-a7183ff29a42 |
 | boomerang | leg | 48 | Brian Snõddy | b8286edd-644b-4135-8dca-af97f3920de3 |
 | brainstorm | ice | 61 | Christopher Rush | 8d42d7aa-7f53-4cfc-842a-086aab2448d1 |
+| brainsurge | mh3 | 399 | Liiga Smilshkalne | 95a6997b-a8b1-4655-a9b0-5f9a305ca96e |
 | breeding_pool | rvr | 399 | Rob Alexander | f920e32c-8a4b-4152-be3a-02810f3e5f13 |
 | brute_force | plc | 116 | Wayne Reynolds | 82d43220-1e4e-4b61-9844-51c8bb5dde35 |
 | buried_alive | wth | 63 | Brian Horton | 56b92eb5-72b0-46b4-8b16-8a7a7ac80f56 |
@@ -282,6 +283,7 @@ Resolved per `docs/art/printings.md`; regenerate with `pnpm art:fetch`. Flagged 
 | char | rav | 117 | Adam Rex | ff3a24af-e995-4d05-ac2c-e9676048675d |
 | child_of_night | m10 | 88 | Ash Wood | e1f7a9a7-3679-4a18-a52a-e3a8ab16ad32 |
 | cloudkin_seer | m20 | 54 | Anastasia Ovchinnikova | e2111753-a930-403f-9d94-a86dfcb069da |
+| cloudshift | avr | 12 | Howard Lyon | 35b06c8f-5f08-43bd-a548-2a98ba30fd41 |
 | control_magic | lea | 52 | Dameon Willich | 7b52f459-c703-4a0b-9114-ff69eec61287 |
 | counterspell | lea | 54 | Mark Poole | 0df55e3f-14de-46ef-b6b1-616618724d9e |
 | curiosity | exo | 29 | Val Mayerik | fee17ef5-7e1a-42ae-b680-df81204df7dd |
@@ -353,6 +355,7 @@ Resolved per `docs/art/printings.md`; regenerate with `pnpm art:fetch`. Flagged 
 | man_o_war | vis | 37 | Jon J Muth | 4dbf9bf9-75cd-4b25-a3a1-43b7e029700b |
 | master_decoy | tmp | 29 | Phil Foglio | f3e11097-1ace-4ae8-a9e8-d00b9f709e54 |
 | mentor_of_the_meek | isd | 21 | Jana Schirmer & Johannes Voss | bd8f179a-f6ab-4d4c-8195-ed077a7770d3 |
+| merfolk_looter | exo | 39 | Ron Spencer | 0fbb1c41-388f-4ff2-af37-ad64a0f4618e |
 | mind_rot | por | 101 | Steve Luke | b91d355d-8409-4f0b-87ce-7590a8b9ebc0 |
 | mind_stone | wth | 153 | Adam Rex | 162e81d3-6cd4-4cb8-8ed8-cfbd8d34ca71 |
 | mist_raven | avr | 67 | John Avon | 0d98f0c4-021a-407a-8b0c-5500d804f959 |
@@ -376,6 +379,7 @@ Resolved per `docs/art/printings.md`; regenerate with `pnpm art:fetch`. Flagged 
 | penumbra_wurm | apc | 84 | Jeff Easley | ae3dffe7-ecaf-4cf0-a43e-8e2746282992 |
 | phyrexian_purge | mir | 273 | Robert Bliss | 312bbc1b-4c2a-44c1-8e62-c0f94fd2ba8e |
 | phyrexian_rager | apc | 49 | Mark Tedin | 3addf34c-ea54-42a3-bccd-b73453d964d2 |
+| phyrexian_reclamation | ulg | 63 | rk post | 228a2bb7-d9f0-47b5-a0d9-2adf1b33e995 |
 | plains | leb | 288 | Jesper Myrfors | b7331b03-be66-419c-94bc-ed494c042ea3 |
 | plateau | olgc | 2018A | Mark Poole | 0829af6e-7dd9-4bce-bf14-1c5d509556cb |
 | plumecreed_escort | blb | 65 | Manuel Castañón | f71320ed-2f30-49ce-bcb0-19aebba3f0e8 |
@@ -410,6 +414,7 @@ Resolved per `docs/art/printings.md`; regenerate with `pnpm art:fetch`. Flagged 
 | siege_gang_commander | scg | 103 | Christopher Moeller | 92e78cec-aaf9-4fe8-887b-b7e356d63315 |
 | sign_in_blood | m10 | 112 | Howard Lyon | 1975ed97-acb8-4bb6-804a-e5da725d876e |
 | skirk_prospector | ons | 230 | Doug Chaffee | eb545dcd-3a7a-46a7-9c35-d28faebc6d17 |
+| snap | ulg | 43 | Mike Raabe | f7e0549e-2d23-4ea8-b8d1-ae21af2c9091 |
 | soul_warden | exo | 21 | Randy Gallegos | d5ee24ee-4d28-4634-bd43-90eff15c16dd |
 | spirit_link | leg | 37 | Kaja Foglio | 5e2d35f8-3cf6-4843-9030-0e9a885d836c |
 | steam_vents | rvr | 412 | Rob Alexander | 5575e0ad-a2f5-4e56-bf45-100001d2bdca |
@@ -880,3 +885,29 @@ The `shopTier` column (`1 | 2 | 3 | R`) is repo-canonical **on the card defs the
 | id | name | status | vocabulary | notes |
 |---|---|---|---|---|
 | clique_caller | Clique Caller | tested | Creature — Elemental Wizard 2/2 {1}{U}{U} (built and first played at {2}{U}{U}; Chris took it to three mana on 2026-12-17, after his first run), T2 (for its probe; Chris to set); trigger `SPELL_CAST` (you, Instant or Sorcery): `addCounters` charge ×1 scope self, then `createToken` faerie_1_1_u × `countersOnSelf` charge; trigger `END_STEP` (each): `removeCounters` charge scope self (R-138) | Custom (Chris, 2026-12-16) — the second of his five blue cards; "the other side of a storm payoff from Storm Shaman". Levers he named: mana cost and P/T (toughness 3 escapes Pyroclasm, not Lightning Bolt); the fallback is one spell, one creature. Named and typed by Chris the same day (built as "Faerie Caller", Human Wizard). Art: candidate 2 of four, the storm elemental, in his own crop; his printed face installed (MANIFEST). Unscored in Peasant. His UR Storm sixty for it is in `sim/s77-clique-caller-fuzz.test.ts` (`UR_STORM`) — not registered; four Divinations for the four Tidewalls (tier 3) make it Peasant-legal. |
+
+## Post-Session 77 additions — Snap, Merfolk Looter, Brainsurge (Chris, 2026-12-17)
+
+| id | name | status | vocabulary | notes |
+|---|---|---|---|---|
+| snap | Snap | tested | Instant {1}{U}, T1 (Chris); target `creature`: `bounce`; `untapLands` ×2 (R-139) | Real (Urza's Legacy #43; Scryfall-verified 2026-12-17). A cheap instant for blue, and a free one for Clique Caller's chain. |
+| merfolk_looter | Merfolk Looter | tested | Creature — Merfolk Rogue 1/1 {1}{U}, T1 (Chris); activated {T}: `draw` 1, `discard` 1 (ownerChooses) | Real (Exodus #39; Scryfall-verified 2026-12-17). Chris: for Limited more than Constructed; blue's fourth two-drop creature. |
+| brainsurge | Brainsurge | tested | Instant {2}{U}, T2 (mine — Chris named no tier); `draw` 4, `putOnTop` 2 | Real (Modern Horizons 3; printing #399, the old frame, by Chris — an override in `scripts/art-fetch.ts` and `docs/art/printings.md`; Scryfall-verified 2026-12-17). Blue's big draw spell; Brainstorm's vocabulary. |
+
+## Post-Session 77 addition — Cloudshift (Chris, 2026-12-17)
+
+| id | name | status | vocabulary | notes |
+|---|---|---|---|---|
+| cloudshift | Cloudshift | tested | Instant {W}, T1 (mine — Chris named no tier); target `creatureYouControl`: `exileThenReturn` under yourControl | Real (Avacyn Restored; Scryfall-verified 2026-12-17). The planner's earlier suggestion, for the self-blink play; white's fourth instant and its thirty-ninth card. No new vocabulary (Restoration Angel's). Book 205: the pilot casts it for the save or for an enters trigger worth a card. |
+
+## Post-Session 77 addition — Undead Gargantuan (Chris, 2026-12-17)
+
+| id | name | status | vocabulary | notes |
+|---|---|---|---|---|
+| undead_gargantuan | Undead Gargantuan | tested | Creature — Zombie Giant 5/5 {5}{B}{B}, T3 (Chris: as Angel of the Ruins); `menace`; trigger `ENTERS_BATTLEFIELD` (source self) with `modes`: `sacrifice` who opponent ×1 creature; `createToken` zombie_2_2 ×2; `cycling` {2} with `cyclingSearch` subtype:Swamp | Custom (Chris, 2026-12-17) — black's first creature above five mana, built to be cycled early and reanimated (his model: Angel of the Ruins). His first second mode was "each opponent discards two cards"; the sacrifice took its place. No new vocabulary; the Zombie token is the dungeons' and Waste Not's. Art: candidate 3 of four in his crop, with his printed face (MANIFEST). Book 206: the pilot weighs the sacrifice against the tokens. |
+
+## Post-Session 77 addition — Phyrexian Reclamation (Chris, 2026-12-17)
+
+| id | name | status | vocabulary | notes |
+|---|---|---|---|---|
+| phyrexian_reclamation | Phyrexian Reclamation | tested | Enchantment {B}, T2 (mine — Chris named no tier); activated {1}{B} and `life` 2, target `creatureCardInYourGraveyard`: `returnFromGraveyard` to hand | Real (Urza's Legacy #63; Scryfall-verified 2026-12-17). Black's thirty-ninth card — every colour is at thirty-nine — and its fourth enchantment; another use for creatures that die. No new vocabulary. Book 207: the pilot pays the life only when it can afford it and wants the card. |

@@ -1,0 +1,30 @@
+{
+  "id": "snap",
+  "name": "Snap",
+  "source": "real",
+  "manaCost": "{1}{U}",
+  "types": [
+    "Instant"
+  ],
+  "targets": [
+    {
+      "count": 1,
+      "predicate": "creature",
+      "zone": "battlefield"
+    }
+  ],
+  "spellEffect": [
+    {
+      "type": "bounce",
+      "target": 0
+    },
+    {
+      "type": "untapLands",
+      "count": 2
+    }
+  ],
+  "art": {
+    "fallback": "rendered"
+  },
+  "shopTier": 1
+}

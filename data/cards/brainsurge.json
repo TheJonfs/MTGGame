@@ -1,0 +1,24 @@
+{
+  "id": "brainsurge",
+  "name": "Brainsurge",
+  "source": "real",
+  "manaCost": "{2}{U}",
+  "types": [
+    "Instant"
+  ],
+  "spellEffect": [
+    {
+      "type": "draw",
+      "count": 4,
+      "who": "you"
+    },
+    {
+      "type": "putOnTop",
+      "count": 2
+    }
+  ],
+  "art": {
+    "fallback": "rendered"
+  },
+  "shopTier": 2
+}
