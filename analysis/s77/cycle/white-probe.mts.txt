@@ -1,0 +1,55 @@
+import { loadCardPool } from "@shandalar/cards/loader";
+import type { CardDef } from "@shandalar/cards";
+import { runMatch, type Action, type ActionRequest, type Agent, type GameView } from "@shandalar/engine";
+import { HeuristicAgent, difficultyProfile } from "@shandalar/agents";
+import { FORMAT_FIELD } from "@shandalar/sim/open-decks";
+const cards = loadCardPool("data/cards").cards;
+const plains = (n: number) => ({ value: { ref: "count" as const, predicate: { cardType: "Land" as const, subtype: "Plains", basic: true as const } }, atLeast: n });
+const mk = (id: string, cost: string): CardDef => ({ id, name: "Plains Test " + cost, source: "custom", manaCost: cost, types: ["Creature"], subtypes: ["Human", "Knight"], power: 3, toughness: 3, shopTier: 2,
+  abilities: [
+    { kind: "static", condition: plains(2), effects: [{ type: "grantKeyword", keyword: "first strike", scope: "self", duration: "WHILE_SOURCE_ON_BATTLEFIELD" }, { type: "grantKeyword", keyword: "vigilance", scope: "self", duration: "WHILE_SOURCE_ON_BATTLEFIELD" }] },
+    { kind: "static", condition: plains(4), effects: [{ type: "modifyPT", power: 2, toughness: 2, scope: "self", duration: "WHILE_SOURCE_ON_BATTLEFIELD" }] },
+  ] } as CardDef);
+cards.set("plains_test_2ww", mk("plains_test_2ww", "{2}{W}{W}"));
+const N = Number(process.argv[2] ?? 10);
+const base = FORMAT_FIELD.peasant!.wskies!;
+const opps = ["br", "rabble", "stompy", "muster", "urcontrol", "naya"];
+const RULES = { startingLife: 20, handSize: 7, mulligan: "london" as const, maxTurns: 100 };
+for (const arm of ["restoration_angel", "plains_test_2ww"]) {
+  const deck = base.decklist.map((e) => (e.cardId === "restoration_angel" ? { cardId: arm, count: e.count } : e));
+  const c = { games: 0, wins: 0, cast: 0, castTurnSum: 0, castFull: 0, upkeepsOut: 0, upkeepsFull: 0, kavuAtIt: 0, kavuAtItFull: 0, kavuCasts: 0, kavuNoKill: 0 };
+  const kavuAt: Record<string, number> = {}, byOpp: Record<string, string> = {};
+  class Mine implements Agent {
+    lastTurn = -1;
+    constructor(private inner: HeuristicAgent, private seat: number) {}
+    async chooseAction(v: GameView, r: ActionRequest): Promise<Action> {
+      if (v.activePlayer === this.seat && v.step === "UPKEEP" && v.turn !== this.lastTurn) { this.lastTurn = v.turn; for (const b of v.battlefield) if (b.cardId === arm && b.controller === this.seat) { c.upkeepsOut++; if ((b.toughness ?? 0) >= 5) c.upkeepsFull++; } }
+      const a = await this.inner.chooseAction(v, r);
+      if (a.type === "castSpell" && v.hand.find((h) => h.objectId === a.objectId)?.cardId === arm) { c.cast++; c.castTurnSum += Math.ceil(v.turn / 2); if (v.battlefield.filter((b) => b.controller === this.seat && b.cardId === "plains").length >= 4) c.castFull++; }
+      return a;
+    }
+  }
+  class Theirs implements Agent {
+    constructor(private inner: HeuristicAgent, private seat: number) {}
+    async chooseAction(v: GameView, r: ActionRequest): Promise<Action> {
+      const a = await this.inner.chooseAction(v, r);
+      if (a.type === "castSpell" && v.hand.find((h) => h.objectId === a.objectId)?.cardId === "flametongue_kavu") c.kavuCasts++;
+      if (a.type === "chooseTriggerTargets" && r.source?.cardId === "flametongue_kavu") {
+        const t = a.targets[0]; const o = t && t.kind === "object" ? v.battlefield.find((b) => b.id === t.id) : undefined;
+        const k = o ? (o.controller === this.seat ? "OWN " : "") + o.cardId : "?"; kavuAt[k] = (kavuAt[k] ?? 0) + 1;
+        if (o && (o.toughness ?? 0) - o.damage > 4) c.kavuNoKill++;
+        if (o?.cardId === arm) { c.kavuAtIt++; if ((o.toughness ?? 0) >= 5) c.kavuAtItFull++; }
+      }
+      return a;
+    }
+  }
+  for (const ok of opps) { let w0 = 0; for (let s = 1; s <= N; s++) for (const seat of [0, 1] as const) {
+    const o = FORMAT_FIELD.peasant![ok]!;
+    const me = { name: "wskies", decklist: deck, agent: "h" as const }, them = { name: o.name, decklist: o.decklist, agent: "h" as const };
+    const w = new Mine(new HeuristicAgent(s * 2 + 1, cards, difficultyProfile("master", base.archetype as never, deck, o.decklist)), seat);
+    const other = new Theirs(new HeuristicAgent(s * 2 + 2, cards, difficultyProfile("master", o.archetype as never, o.decklist, deck)), 1 - seat);
+    const res = await runMatch({ seed: s * 31 + seat + 500, players: seat === 0 ? [me, them] : [them, me], rules: RULES }, cards, seat === 0 ? [w, other] : [other, w]);
+    c.games++; if (res.winner === seat) { c.wins++; w0++; }
+  } byOpp[ok] = `${w0}/${N * 2}`; }
+  console.log(arm, JSON.stringify(c), JSON.stringify(byOpp), "Kavu's trigger aimed at:", JSON.stringify(Object.fromEntries(Object.entries(kavuAt).sort((a, b) => b[1] - a[1]).slice(0, 8))));
+}

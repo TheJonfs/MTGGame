@@ -169,6 +169,9 @@ export interface InterveningIf { count: CountPredicate; atLeast: number; otherTh
 export interface CountPredicate {
   cardType?: CardType;
   subtype?: string;
+  /** Post-S77 (R-140, Chris's basic-land cycle: "two or more basic Plains"): only permanents with the Basic supertype
+   * (CR 205.4a) — a dual land with the Plains type is not one. */
+  basic?: true;
   /** Default "you". */
   controller?: "you" | "opponent" | "any";
   /** Exclude the source itself ("other attacking Goblins"). */

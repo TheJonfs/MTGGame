@@ -272,7 +272,7 @@ function validateModes(modes: unknown, err: (m: string) => void, warnings: strin
   }
 }
 
-const COUNT_PRED_KEYS = ["cardType", "subtype", "controller", "other", "attacking"];
+const COUNT_PRED_KEYS = ["cardType", "subtype", "controller", "other", "attacking", "basic"];
 function validCountPredicate(p: unknown): boolean {
   if (!isRecord(p)) return false;
   for (const k of Object.keys(p)) if (!COUNT_PRED_KEYS.includes(k)) return false;

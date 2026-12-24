@@ -1049,6 +1049,7 @@ export function evaluateValueRef(ctx: EngineCtx, ref: Exclude<ValueRef, StackOnl
     const def = ctx.defs.def(obj.cardId);
     if (pred.cardType && !def.types.includes(pred.cardType)) return false;
     if (pred.subtype && !(def.subtypes ?? []).includes(pred.subtype)) return false;
+    if (pred.basic && !(def.supertypes ?? []).includes("Basic")) return false; // R-140
     if (pred.attacking && !ctx.state.combat.attackers.includes(id)) return false;
     return true;
   });
