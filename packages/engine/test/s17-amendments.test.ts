@@ -123,7 +123,7 @@ describe("A5 — zone-scoped abilities (cycling, graveyard)", () => {
     expect(tg.handCardIds(0)).toEqual(["grizzly_bears"]);
     expect(tg.graveyardCardIds(0)).toEqual(["airship_crash"]);
     expect(tg.game.state.pendingTriggers).toHaveLength(0);
-    expect(evt(tg, "DISCARD")).toHaveLength(0); // DISCARD isn't a logged fact; the bus event fired (Waste Not test covers it)
+    expect(evt(tg, "DISCARD")).toHaveLength(1); // post-S77: logged so the play-by-play can name it (narration; replay ignores EVENTs)
     // Targets: a flier, an artifact, an enchantment are legal; a grounded creature is not.
     const targ: FixtureSpec = {
       name: "crash-targets",

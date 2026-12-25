@@ -10,6 +10,7 @@ import { actionLabel, cardName, eventLabel, stepLabel, targetLabel } from "../la
 import type { OracleEntry } from "../engine-bridge";
 import type { MatchController, UiPhase } from "./match-controller";
 import { audio } from "../audio/audio";
+import { keyCommand, promptSettled } from "./keys";
 import { optionFacts, TAG_LABEL, type OptionTag } from "./option-facts";
 import { viewAbilityAt } from "@shandalar/agents"; // S26: the S25 r4 chooser referenced it unimported — a runtime ReferenceError the typecheck never saw (tsx is outside tsc's project; the parse gate parses, it does not bind)
 
@@ -70,13 +71,24 @@ export function loadStops(): Set<Step> {
   }
 }
 
-function PromptBar({ c, phase, confirmLabel }: { c: MatchController; phase: UiPhase; confirmLabel: string | null }) {
-  const [hold, setHold] = useState(false);
+/** The final board's line: who won, and how. */
+function endLine(c: MatchController): string {
+  const r = c.result;
+  if (!r) return "Game over.";
+  const you = c.humanSeat, opp = (1 - you) as PlayerId;
+  if (r.winner === null) return r.reason === "MAX_TURNS" ? "The game is drawn: the turn limit is reached." : "The game is drawn.";
+  const won = r.winner === you, loser = won ? opp : you;
+  const why = r.reason === "DECKED" ? `${won ? "your opponent" : "you"} drew from an empty library`
+    : r.reason === "LIFE" ? `${won ? "your opponent is" : "you are"} at ${r.finalLife[loser]} life` : null;
+  return `${won ? "You win" : "You lose"}${why ? `: ${why}` : ""}.`;
+}
+
+function PromptBar({ c, phase, confirmLabel, hold, setHold, onContinue, settled }: { c: MatchController; phase: UiPhase; confirmLabel: string | null; hold: boolean; setHold: (on: boolean) => void; onContinue: () => void; /** the prompt has been up long enough to be the one clicked (play/keys.ts) */ settled: () => boolean }) {
 
   const prompt = (() => {
     switch (phase.kind) {
       case "waiting":
-        return c.repeating ? `Repeating the loop — ${c.repeating.done} of ${c.repeating.total}…` : c.fastForwarding ? "Fast-forwarding to your turn…" : "Opponent is thinking…";
+        return c.repeating ? `Repeating the loop — ${c.repeating.done} of ${c.repeating.total}…` : c.fastForwardMode === "acts" ? "Passing until your opponent acts…" : c.fastForwarding ? "Fast-forwarding to your turn…" : "Opponent is thinking…";
       case "priority":
         return "You have priority.";
       case "chooseX":
@@ -112,7 +124,7 @@ function PromptBar({ c, phase, confirmLabel }: { c: MatchController; phase: UiPh
       case "dialog":
         return "Make a choice.";
       case "gameOver":
-        return "Game over.";
+        return endLine(c);
     }
   })();
 
@@ -123,12 +135,20 @@ function PromptBar({ c, phase, confirmLabel }: { c: MatchController; phase: UiPh
   return (
     <div className={`transport play-prompt ${yourTurn ? "your-turn" : "opp-turn"}`}>
       <span className={`turn-chip ${yourTurn ? "yours" : ""}`}>{yourTurn ? "Your turn" : "Their turn"}</span>
-      <span className="prompt-text">{c.combatNotice ?? (c.stopReason ? `${c.stopReason} ${prompt}` : prompt)}</span>
-      {phase.kind === "priority" && (
+      {/* Post-S77 (item 12): the buttons come first, at one place whatever the message says; while the opponent thinks they stay, greyed. */}
+      {(phase.kind === "priority" || phase.kind === "waiting") && (
         <>
-          <button className="primary" onClick={() => c.pass()}>Pass</button>
+          <button className="primary" disabled={phase.kind === "waiting"} title="Pass priority once (Space)" onClick={() => { if (settled()) c.pass(); }}>Pass</button>
+          <button
+            title="Pass until your opponent casts a spell, uses an ability, attacks or blocks, or until your next main phase. Any choice of yours still stops it, and so does a stop you set in the menu, on their turn. (Shift+Space)"
+            disabled={phase.kind === "waiting"}
+            onClick={() => c.passUntilTheyAct()}
+          >
+            ▸ until they act
+          </button>
           <button
             title="Auto-pass every window until your next turn. Cancels if anything needs you — a block, a discard, or an opponent spell aimed at you or your permanents (ADR-059)."
+            disabled={phase.kind === "waiting"}
             onClick={() => c.fastForwardToMyTurn()}
           >
             ⏭ my turn
@@ -138,8 +158,11 @@ function PromptBar({ c, phase, confirmLabel }: { c: MatchController; phase: UiPh
           </label>
         </>
       )}
+      {phase.kind === "gameOver" && (
+        <button className="primary" title="Leave the final board (Space or Enter)" onClick={() => { if (settled()) onContinue(); }}>Continue</button>
+      )}
       {phase.kind === "stackStop" && (
-        <button className="primary" onClick={() => c.continueFromStop()}>Continue</button>
+        <button className="primary" title="Space or Enter" onClick={() => { if (settled()) c.continueFromStop(); }}>Continue</button>
       )}
       {phase.kind === "manualTap" && (
         <>
@@ -152,7 +175,7 @@ function PromptBar({ c, phase, confirmLabel }: { c: MatchController; phase: UiPh
       )}
       {phase.kind === "confirmCast" && (
         <>
-          <button className="primary" onClick={() => c.confirmCast(hold)}>Confirm</button>
+          <button className="primary" title="Enter" onClick={() => c.confirmCast(hold)}>Confirm</button>
           {phase.offerManualTap && (
             <button title="You have more mana than this costs — choose which lands pay (S11)" onClick={() => c.beginManualTap()}>
               Tap manually…
@@ -172,7 +195,7 @@ function PromptBar({ c, phase, confirmLabel }: { c: MatchController; phase: UiPh
       )}
       {phase.kind === "attackers" && (
         <>
-          <button className="primary" onClick={() => c.confirmAttackers()}>
+          <button className="primary" title="Enter" onClick={() => { if (settled()) c.confirmAttackers(); }}>
             Confirm attackers ({phase.staged.size})
           </button>
           <button onClick={() => c.clearStaged()}>Clear</button>
@@ -180,15 +203,13 @@ function PromptBar({ c, phase, confirmLabel }: { c: MatchController; phase: UiPh
       )}
       {phase.kind === "blockers" && (
         <>
-          {!phase.mustAddBlocker && (
-            <button className="primary" onClick={() => c.confirmBlocks()}>
-              Confirm blocks ({phase.stagedPairs.length})
-            </button>
-          )}
+          <button className="primary" title="Enter" disabled={phase.mustAddBlocker} onClick={() => { if (settled()) c.confirmBlocks(); }}>
+            Confirm blocks ({phase.stagedPairs.length})
+          </button>
           <button onClick={() => c.clearStaged()}>Clear</button>
         </>
       )}
-      <span style={{ flex: 1 }} />
+      <span className="prompt-text">{phase.kind === "gameOver" ? prompt : c.combatNotice ?? (c.stopReason ? `${c.stopReason} ${prompt}` : prompt)}</span>
       <Shortcuts c={c} phase={phase} />
     </div>
   );
@@ -214,8 +235,8 @@ function Shortcuts({ c, phase }: { c: MatchController; phase: UiPhase }) {
       })()}
       {/* post-S54 (Chris): the take-back — at the rail's far end, away from Pass; only while nothing irreversible has happened since (play/undo.ts) */}
       {(phase.kind === "priority" || phase.kind === "stackStop" || phase.kind === "attackers" || phase.kind === "blockers" || phase.kind === "dialog") && c.undoLabel() && (
-        <button title={`Take back ${c.undoLabel()} — allowed while no card has been drawn or revealed, no damage dealt, and the opponent has done nothing but pass since.`} onClick={() => c.undo()}>
-          ↶ take back {c.undoLabel()}
+        <button className="take-back" title={`Take back ${c.undoLabel()} — allowed while no card has been drawn or revealed, no damage dealt, and the opponent has done nothing but pass since.`} onClick={() => c.undo()}>
+          ↶ take back<span className="undo-what"> {c.undoLabel()}</span>
         </button>
       )}
     </>
@@ -293,6 +314,8 @@ function StopsFlyout({ c }: { c: MatchController }) {
             />{" "}
             aim drains at the opponent
           </label>
+          <div className="flyout-title" style={{ marginTop: 6 }}>Keys</div>
+          <span>Space: pass · Shift+Space: until they act<br />Enter: confirm · Esc: cancel or clear</span>
           <div className="flyout-title" style={{ marginTop: 6 }}>Screen</div>
           <LayoutPicker />
           <ScreenReadout />
@@ -459,6 +482,13 @@ function DialogModal({ c, phase, pool, oracle, onHoverOption, printed }: { c: Ma
     if (a.type === "orderTrigger") return a.cardId;
     return null;
   };
+  // One option stands for every copy (ADR-011): how many are in the zone the option is in — the library for a search
+  // (post-S77: it counted the hand's), the hand for a discard or a bottomed card.
+  const copiesOf = (objectId: string, cid: string): number => {
+    const o = state.objects[objectId];
+    if (!o || (o.zone !== "hand" && o.zone !== "library")) return 0;
+    return state.players[o.owner][o.zone].filter((id) => state.objects[id]?.cardId === cid).length;
+  };
   const asCards = isSearch || req.actions.every((a) => cardOf(a) !== null);
   // S18 director round (Chris's note 2): colour-code whose permanent an option refers to — the
   // Man-o'-War trigger's target list was a wall of same-named tiles with no owner.
@@ -500,7 +530,7 @@ function DialogModal({ c, phase, pool, oracle, onHoverOption, printed }: { c: Ma
   };
   return (
     <div className={`gallery-modal${peek ? " peek" : ""}`}>
-      <div className="gallery-modal-box play-dialog">
+      <div className={`gallery-modal-box play-dialog${asCards ? " of-cards" : ""}`}>
         <h3 style={{ marginTop: 0, fontFamily: "var(--serif)" }}>
           {dedicatedTitle ?? titles[req.purpose] ?? req.purpose}
           {!dedicatedTitle && sourceName ? <span style={{ fontWeight: 400 }}> — {sourceName}</span> : null}
@@ -532,7 +562,7 @@ function DialogModal({ c, phase, pool, oracle, onHoverOption, printed }: { c: Ma
         )}
         {isSearch && (
           <p style={{ fontSize: 11.5, color: "var(--ink-soft)", marginTop: 0 }}>
-            {req.actions.length - 1} matching card{req.actions.length === 2 ? "" : "s"} — pick one, or find nothing. Your library is shuffled either way.
+            {(() => { const n = req.actions.reduce((t, a) => { const id = cardOf(a); return id && a.type === "searchPick" ? t + copiesOf(a.objectId, id) : t; }, 0), k = req.actions.length - 1; return `${n} matching card${n === 1 ? "" : "s"}${k < n ? ` (${k} different)` : ""}`; })()} — pick one, or find nothing. Your library is shuffled either way.
           </p>
         )}
         <div className={isMode ? "dialog-modes" : asCards ? "dialog-cards" : "dialog-list"}>
@@ -588,16 +618,14 @@ function DialogModal({ c, phase, pool, oracle, onHoverOption, printed }: { c: Ma
                   // many): one option stands for every copy in hand (ADR-011 enumerates per distinct
                   // card); the caption carries the count.
                   if (!cid || !("objectId" in a) || typeof a.objectId !== "string") return null;
-                  const owner = state.objects[a.objectId]?.controller;
-                  if (owner === undefined) return null;
-                  const n = state.players[owner].hand.filter((id) => state.objects[id]?.cardId === cid).length;
+                  const n = copiesOf(a.objectId, cid);
                   return n > 1 ? <b style={{ color: "var(--brass)" }}> ×{n}</b> : null;
                 })()}{factsEl(a)}</div>}
               </div>
             );
           })}
         </div>
-        <div style={{ marginTop: 8, display: "flex", alignItems: "center", gap: 8 }}>
+        <div className="dialog-foot">
           <Shortcuts c={c} phase={phase} />
           <span style={{ flex: 1 }} />
           <button className="primary" disabled={phase.selected === null} onClick={() => c.confirmDialog()}>
@@ -833,14 +861,17 @@ function PlayLog({ c, pool }: { c: MatchController; pool: Map<string, CardDef> }
     }
   };
   const lines: string[] = [];
+  let named = ""; // the card a discard ACTION line has just named: its DISCARD event would say it twice
   for (const e of c.log.entries) {
     if (e.t === "ACTION") {
+      if (e.action.type === "discard") named = e.action.objectId;
       if (["pass", "tapForMana", "doneDeclaringAttackers", "doneDeclaringBlockers"].includes(e.action.type)) continue;
       const who = e.player === you ? "You" : "Opp";
       lines.push(`T${e.turn} ${who}: ${label(e.action as never, e.player === you)}`);
     } else if (e.t === "EVENT") {
       // CARD_DRAWN is noise; SPELL_CAST duplicates the cast ACTION line.
       if (e.name === "CARD_DRAWN" || e.name === "SPELL_CAST") continue;
+      if (e.name === "DISCARD" && (e.payload as { objectId?: string }).objectId === named) continue;
       const text = eventLabel(pool, e.name, e.payload as Record<string, unknown>, you);
       if (text) lines.push(text);
     }
@@ -937,12 +968,17 @@ export function PlayMatch({
   pool,
   oracle,
   onGameOver,
+  onContinue,
 }: {
   c: MatchController;
   pool: Map<string, CardDef>;
   oracle: Record<string, OracleEntry>;
+  /** The game has ended (once). */
   onGameOver: () => void;
+  /** Post-S77: the player leaves the final board (play/final-board.ts). */
+  onContinue: () => void;
 }) {
+  const [hold, setHold] = useState(false); // hold priority after this cast — the prompt's tick, and Enter's
   const [, force] = useState(0);
   c.rulesText = (id) => oracle[id]?.oracle_text; // post-S73a: a real card's ability labels read its oracle text
   const [inspected, setInspected] = useState<string | null>(null);
@@ -951,6 +987,7 @@ export function PlayMatch({
   const [dialogHover, setDialogHover] = useState<string[] | null>(null);
   const [coinShown, setCoinShown] = useState(false); // S22 r2: the flip ceremony, once per match
   const lastStackTop = useMemo(() => ({ id: null as string | null }), [c]);
+  const ended = useRef<MatchController | null>(null);
 
   useEffect(() => c.onChange(() => force((n) => n + 1)), [c]);
   // Deploy playtest r3 (Chris): when a cast's legal targets lie in a GRAVEYARD (Unearth, Zombify with a
@@ -968,10 +1005,54 @@ export function PlayMatch({
     c.pauseBlockersWithUntapped = loadPauseBlockersWithUntapped();
     c.stopOnCombat = loadStopOnCombat();
     c.autoAimDrains = loadAutoAimDrains();
+    c.stops = loadStops(); // post-S77: here for every host — the Convocation never loaded them
   }, [c]);
   useEffect(() => {
-    if (c.phase.kind === "gameOver") onGameOver();
+    if (c.phase.kind === "gameOver" && ended.current !== c) { ended.current = c; onGameOver(); }
   });
+  // Post-S77 (item 13): the keyboard (play/keys.ts has the rule). A control the player TABBED to keeps its own keys; one
+  // they clicked gives up the focus, or Space would press it again.
+  const shown = useRef<{ phase: UiPhase | null; at: number; since: number }>({ phase: null, at: 0, since: 0 });
+  if (shown.current.phase !== c.phase) {
+    const now = performance.now();
+    shown.current = { phase: c.phase, at: now, since: shown.current.phase?.kind === c.phase.kind ? shown.current.since : now }; // `since`: of this KIND — staging a second attacker is the same prompt
+  }
+  const settled = () => promptSettled(c.phase, { surprise: c.stopReason !== null, shownForMs: performance.now() - (c.phase.kind === "attackers" || c.phase.kind === "blockers" ? shown.current.since : shown.current.at) });
+  const zoneShown = zoneOpen !== null, coinUp = !coinShown && c.spec.rules.startingPlayer !== undefined;
+  useEffect(() => {
+    const CONTROL = "button, a, summary, input[type=checkbox]";
+    const onClick = (e: MouseEvent) => { const el = document.activeElement; if (e.detail > 0 && el instanceof HTMLElement && el.matches(CONTROL)) el.blur(); };
+    const onKey = (e: KeyboardEvent) => {
+      const el = e.target instanceof HTMLElement ? e.target : null;
+      if (el && (el.matches("input:not([type=checkbox]), textarea, select") || el.isContentEditable)) return;
+      if (el?.matches(CONTROL) && e.key !== "Escape") return;
+      if (![" ", "Enter", "Escape"].includes(e.key)) return;
+      e.preventDefault(); // Space would scroll the page
+      if (coinUp) { if (!e.repeat) setCoinShown(true); return; }
+      if (zoneShown) { if (e.key === "Escape") setZoneOpen(null); return; }
+      const phase = c.phase;
+      switch (keyCommand(e, phase, { surprise: phase.kind === "stackStop" || c.stopReason !== null, shownForMs: performance.now() - shown.current.at })) {
+        case "pass": return c.pass();
+        case "passUntilTheyAct": return c.passUntilTheyAct();
+        case "continue": return phase.kind === "gameOver" ? onContinue() : c.continueFromStop();
+        case "confirm":
+          if (phase.kind === "confirmCast") return c.confirmCast(hold);
+          if (phase.kind === "manualTap") return c.castNow(hold);
+          if (phase.kind === "attackers") return c.confirmAttackers();
+          if (phase.kind === "blockers") return c.confirmBlocks();
+          if (phase.kind === "targeting") return c.finishTargeting();
+          return c.confirmDialog();
+        case "cancel":
+          if (phase.kind === "attackers" || phase.kind === "blockers") return c.clearStaged();
+          if (phase.kind === "chooseTapColor") return c.chooseTapColor(null);
+          if (phase.kind === "castOrActivate") return c.chooseCastOrActivate(null);
+          return c.cancel();
+      }
+    };
+    window.addEventListener("click", onClick);
+    window.addEventListener("keydown", onKey);
+    return () => { window.removeEventListener("click", onClick); window.removeEventListener("keydown", onKey); };
+  }, [c, hold, coinUp, zoneShown, onContinue]);
 
   const ctx = c.game.ctx;
   const phase = c.phase;
@@ -1064,7 +1145,7 @@ export function PlayMatch({
           stagedAttackers={phase.kind === "attackers" ? [...phase.staged] : []}
           stagedBlocks={phase.kind === "blockers" ? phase.stagedPairs : []}
         />
-        <PromptBar c={c} phase={phase} confirmLabel={confirmLabel} />
+        <PromptBar c={c} phase={phase} confirmLabel={confirmLabel} hold={hold} setHold={setHold} onContinue={onContinue} settled={settled} />
       </div>
       <div className="rail">
         <div

@@ -180,6 +180,7 @@ export class Game {
     bus.on("SPELL_CAST", (e) => log.append({ t: "EVENT", name: "SPELL_CAST", payload: e }));
     bus.on("ANTE_SET", (e) => log.append({ t: "EVENT", name: "ANTE_SET", payload: e }));
     bus.on("MILLED", (e) => log.append({ t: "EVENT", name: "MILLED", payload: e })); // ADR-070: narration/facts; replay ignores EVENTs
+    bus.on("DISCARD", (e) => log.append({ t: "EVENT", name: "DISCARD", payload: { player: e.player, objectId: e.objectId, cardId: e.cardId } })); // post-S77: a random discard was never named; graveyards are public
     bus.on("SEARCH_REVEAL", (e) => log.append({ t: "EVENT", name: "SEARCH_REVEAL", payload: e })); // S22 r4: CR 701.19.4 narration
     bus.on("REVEALED", (e) => log.append({ t: "EVENT", name: "REVEALED", payload: e })); // S36: the Collector's random reveal
     bus.on("SHUFFLED", (e) => log.append({ t: "EVENT", name: "SHUFFLED", payload: e })); // S24 r3: the shuffle sound

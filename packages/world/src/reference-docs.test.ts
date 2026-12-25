@@ -18,6 +18,11 @@ describe("docs/reference (the standing reference; generated — principle 11)", 
     try { oracle = JSON.parse(readFileSync(join(ROOT, "data/art/real/oracle.json"), "utf8")) as OracleText; } catch { /* defs' text only */ }
     expect(readFileSync(join(ROOT, "docs/reference/cards.md"), "utf8")).toBe(renderCardsReference(pool, knobs, oracle));
   });
+  it("post-S77: every real card has an Oracle entry, and no card's text holds a literal backslash-n", () => {
+    const oracle = JSON.parse(readFileSync(join(ROOT, "data/art/real/oracle.json"), "utf8")) as Record<string, unknown>;
+    expect([...pool.values()].filter((d) => d.source === "real" && !d.isTokenDef && !oracle[d.id]).map((d) => d.id)).toEqual([]);
+    expect([...pool.values()].filter((d) => d.text?.includes("\\n")).map((d) => d.id)).toEqual([]);
+  });
   it("enemies.md is in sync with the catalog and the deck tables (run `pnpm reference` after a deck, life, or knob edit)", () => {
     const text = renderEnemiesReference(catalog, pool, knobs);
     expect(readFileSync(join(ROOT, "docs/reference/enemies.md"), "utf8")).toBe(text);

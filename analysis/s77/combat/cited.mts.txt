@@ -1,0 +1,13 @@
+// The feedback's cited attack turns, asked of the pilot as it stands. Copy to packages/world/src/_cited.mts
+import { readFileSync, readdirSync } from "node:fs";
+import { loadCardPool } from "@shandalar/cards/loader";
+import { expandDecklist, replayThenPlay } from "@shandalar/engine";
+import { HeuristicAgent, RandomAgent, difficultyProfile } from "@shandalar/agents";
+const D = "docs/debug_logs/feedback-packages/claude-sealed-1/", rd = (p: string) => JSON.parse(readFileSync(D + readdirSync(D).find((f) => f.startsWith(p))!, "utf8"));
+const file = rd("convocation-games"), field = rd("convocation-sealed").event.field, pool = loadCardPool("data/cards").cards;
+const want: Record<number, number[]> = { 1583223998: [23, 25], 1135168866: [14], 938642002: [7, 9], 1210117001: [7, 9], 1217851555: [11, 13, 15, 17, 19] };
+for (const g of file.games) { const T = want[g.spec.seed]; if (!T) continue; const caps: any[] = [];
+  await replayThenPlay(pool, [0, 1].map((i) => expandDecklist(g.spec.players[i].decklist)) as never, g.log, g.log.filter((e: any) => e.t === "ACTION").length, null, [new RandomAgent(1), new RandomAgent(2)] as never, 1, g.spec.rules, [], undefined, ((q: any, v: any) => { if (q.player === 1 && q.purpose === "declareAttacker" && T.includes(v.turn) && !v.combat.attackers.length) caps.push([structuredClone(q), structuredClone(v)]); }) as never);
+  for (const [q, v] of caps) { const a: any = new HeuristicAgent(1, pool, difficultyProfile("master", field.find((f: any) => f.name === g.opponent).archetype, g.spec.players[1 - 1].decklist, g.spec.players[1].decklist));
+    const set: string[] = []; let acts = q.actions; for (;;) { const z = await a.attackChoice({ ...v, combat: { ...v.combat, attackers: [...set] } }, { ...q, actions: acts }); if (z.type !== "declareAttacker") break; set.push(z.objectId); acts = acts.filter((x: any) => x.objectId !== z.objectId); }
+    console.log(g.spec.seed, "T" + v.turn, set.map((i) => v.battlefield.find((b: any) => b.id === i).cardId).join("+") || "stays home"); } }

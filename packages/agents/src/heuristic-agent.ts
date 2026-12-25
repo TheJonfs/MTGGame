@@ -27,6 +27,9 @@ const CLIO_SLACK = 2;
 const REMOVAL_FLOOR = 2;
 import { simulateCombat, viewCreatures, type SimObject } from "./combat-sim.js";
 
+/** Book 209: what a point of extra return damage costs an attack, by archetype (mutable for the measuring scripts only). */
+export const RETURN_SWING: Record<"aggro" | "midrange" | "control", number> = { aggro: 0.3, midrange: 0.3, control: 0.3 };
+
 /**
  * HeuristicAgent v1 (S8 brief Parts 1–2; ADR-049..051): evaluator-scored
  * action policy with simulated combat and softmax selection (ADR-050).
@@ -2277,7 +2280,10 @@ export class HeuristicAgent implements Agent {
     // Book 194: our attackers' own attack triggers resolve first — what they kill or lift is gone before blocks
     const trig = this.profile.off?.includes("attacktrigger") ? null : this.attackTriggerRead(view, creatures, me, attackers);
     const atk = this.charged(view, trig?.creatures ?? creatures, attackers, "ATTACKS"), live = attackers.filter((id) => !atk.dead.has(id) && !trig?.dead.has(id));
-    const blocks = this.greedyBlocks(view, atk.creatures, live, opp, /*lethalChumps*/ false);
+    // Book 208 (`off: ["chumpmodel"]` — the first playtest package, seed 1583223998 turn 23): the defender blocks to live, as
+    // we do (book 11). The model never chumped, so a lone flier into one untapped Nighthawk at 1 life was priced as the win
+    // — and the attack with both, which was one, a shade lower.
+    const blocks = this.greedyBlocks(view, atk.creatures, live, opp, /*lethalChumps*/ !this.profile.off?.includes("chumpmodel"));
     const blk = this.charged(view, atk.creatures, blocks.map((b) => b.blocker), "BLOCKS");
     const outcome = await simulateCombat(blk.creatures, me, live, blocks, [view.life[0], view.life[1]]);
     for (const id of [...atk.dead, ...blk.dead, ...(trig?.dead ?? [])]) outcome.dead.add(id);
@@ -2376,7 +2382,14 @@ export class HeuristicAgent implements Agent {
     // Nighthawk, into his 13/13 Cobra; the Writ's at 7 its only 1/1 into exactly seven power): an attack that does
     // not win, after which the opponent's swing back through what we keep home is lethal — where staying home was not
     // — is all but refused. Deterrence (ADR-060.1) prices blocking value; it cannot see the last chump. Off: "crackback".
-    else if (!trig?.safe && !this.profile.off?.includes("crackback") && this.crackbackLethal(view, attackers, trig?.lifted.size ? { ...outcome, dead: new Set([...outcome.dead, ...trig.lifted]) } : outcome) && !this.crackbackLethal(view, [], null)) score -= 500;
+    else if (!trig?.safe) {
+      const after = trig?.lifted.size ? { ...outcome, dead: new Set([...outcome.dead, ...trig.lifted]) } : outcome;
+      if (!this.profile.off?.includes("crackback") && this.crackbackLethal(view, attackers, after) && !this.crackbackLethal(view, [], null)) score -= 500;
+      // Book 209 (`off: ["returnswing"]` — the same package, seed 1217851555 turns 13 and 15): short of lethal, what their next
+      // swing gains by our attack is paid for by the point. Deterrence prices a trade our blocker threatens; it said nothing of
+      // five more damage taken for three dealt.
+      else if (!this.profile.off?.includes("returnswing")) score -= Math.max(0, this.crackbackDamage(view, attackers, after) - this.crackbackDamage(view, [], null)) * RETURN_SWING[this.profile.archetype];
+    }
     this.simMemo.set(memoKey, score);
     return score;
   }

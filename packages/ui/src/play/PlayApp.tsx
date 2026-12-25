@@ -8,6 +8,7 @@ import { boardingPool, count, firstCall, keepBoardedDeck, newMatchRun, nextMatch
 import { DeckEditor, type DeckEditorHost } from "../components/DeckEditor";
 import { MatchController } from "./match-controller";
 import { PlayMatch, loadStops } from "./PlayMatch";
+import { FinalBoard } from "./final-board";
 import { cardName } from "../labels";
 
 /**
@@ -129,6 +130,8 @@ export function PlayApp({ onWatchReplay }: { onWatchReplay: (game: SavedGame) =>
     void c.start();
   };
   const [run, setRun] = useState<MatchRun | null>(null);
+  const board = useMemo(() => new FinalBoard(), []); // post-S77: the finished board, until the player moves on
+  const [, force] = useState(0);
   const [boarding, setBoarding] = useState<null | { draft: Decklist; notice: string | null }>(null);
   const rating = useMemo(() => loadConvocationData().rating, []);
   /** The next game of the match: the series' seed and starting player; the AI's deck sideboarded from game two. */
@@ -168,7 +171,7 @@ export function PlayApp({ onWatchReplay }: { onWatchReplay: (game: SavedGame) =>
   };
 
   if (screen === "setup" || !controller) return dev && devMenuEnabled() ? <DevSetup pool={pool} onStart={beginDev} /> : <SetupScreen pool={pool} oracle={oracle} onStart={(s) => begin(s)} {...(devMenuEnabled() ? { onDev: () => setDev(true) } : {})} />;
-  if (screen === "match") {
+  if (board.track(controller) || screen === "match") {
     return (
       <PlayMatch
         c={controller}
@@ -182,6 +185,7 @@ export function PlayApp({ onWatchReplay }: { onWatchReplay: (game: SavedGame) =>
           } else if (!run && lastSetup && controller.humanSeat === 0) recordPlayedGame(store(), controller, playedGameMeta(lastSetup.enemy, controller.seed, "single", 0));
           setScreen("end");
         }}
+        onContinue={() => { board.release(); force((n) => n + 1); }}
       />
     );
   }

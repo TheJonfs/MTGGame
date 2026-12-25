@@ -71,9 +71,14 @@ function PermanentsRow(props: BoardProps & { player: PlayerId; mirrored?: boolea
     const o = getObject(state, id);
     if (o.attachedTo && state.objects[o.attachedTo]) attachments.set(o.attachedTo, [...(attachments.get(o.attachedTo) ?? []), id]);
   }
+  // Post-S77 (the playtest's item 12): a creature staged but not confirmed keeps its place in the row, empty, so the
+  // others do not slide under the pointer. The engine's own combatants leave the row as before.
+  const local = new Set([...(props.stagedAttackers ?? []), ...(props.stagedBlocks ?? []).map((b) => b.blocker)]);
+  const engine = new Set([...state.combat.attackers, ...state.combat.blocks.map((b) => b.blocker)]);
+  const held = (id: string) => local.has(id) && !engine.has(id);
   const standalone = state.battlefield.filter((id) => {
     const o = getObject(state, id);
-    return o.controller === player && !inCombat.has(id) && !(o.attachedTo && state.objects[o.attachedTo]);
+    return o.controller === player && (!inCombat.has(id) || held(id)) && !(o.attachedTo && state.objects[o.attachedTo]);
   });
   const lands = standalone.filter((id) => ctx.defs.def(getObject(state, id).cardId).types.includes("Land"));
   const rest = standalone.filter((id) => !lands.includes(id));
@@ -87,7 +92,12 @@ function PermanentsRow(props: BoardProps & { player: PlayerId; mirrored?: boolea
   const creaturesRow = (
     <div className="zone-row">
       {rest.map((id) =>
-        attachments.has(id) ? (
+        held(id) ? (
+          <div className="host-group staged-away" key={id} aria-hidden>
+            {tile(id)}
+            {attachments.has(id) && <AttachStack ids={attachments.get(id)!} tile={tile} />}
+          </div>
+        ) : attachments.has(id) ? (
           <div className="host-group" key={id}>
             {tile(id)}
             <AttachStack ids={attachments.get(id)!} tile={tile} />
@@ -154,7 +164,7 @@ function CombatLane(props: BoardProps) {
           const attacker = state.objects[attackerId];
           const blockers = cv.blockersOf(attackerId);
           const attackerSlot = <div className="attacker-slot">{attacker && withAttachments(attackerId)}</div>;
-          const blockerSlot = <div className="blocker-slot">{blockers.map((b) => withAttachments(b))}</div>;
+          const blockerSlot = <div className={`blocker-slot${attackerOnTop ? " yours" : ""}`}>{blockers.map((b) => withAttachments(b))}</div>;
           return (
             <div className="combat-col" key={attackerId}>
               {attackerOnTop ? attackerSlot : blockerSlot}
@@ -198,8 +208,17 @@ export function Board(props: BoardProps) {
   // Seat convention: bottomSeat ("you") at the bottom, the other across the table.
   const bottom = props.bottomSeat ?? 0;
   const top = (bottom === 0 ? 1 : 0) as PlayerId;
+  // Post-S77 (item 12): the bottom seat's side stays where it is when the combat zone grows. Spare height is the zone's
+  // (theme.css); on a board already taller than its window the scroll takes up the difference instead.
+  const board = useRef<HTMLDivElement>(null), mine = useRef<HTMLDivElement>(null), was = useRef<number | null>(null);
+  useLayoutEffect(() => {
+    if (!board.current || !mine.current) return;
+    const at = mine.current.offsetTop;
+    if (was.current !== null && at !== was.current) board.current.scrollTop += at - was.current;
+    was.current = at;
+  });
   return (
-    <div className="board">
+    <div className="board" ref={board}>
       {!props.hideOpponentHand && (
         <>
           <div className="row-label">Opponent hand ({ctx.state.players[top].hand.length})</div>
@@ -209,7 +228,7 @@ export function Board(props: BoardProps) {
       <div className="row-label">Opponent battlefield</div>
       <PermanentsRow {...props} player={top} mirrored />
       <CombatLane {...props} />
-      <div className="row-label">Your battlefield</div>
+      <div className="row-label" ref={mine}>Your battlefield</div>
       <PermanentsRow {...props} player={bottom} />
       <div className="row-label">Your hand ({ctx.state.players[bottom].hand.length})</div>
       <HandRow {...props} player={bottom} faceDown={false} />

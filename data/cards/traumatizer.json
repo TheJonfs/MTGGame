@@ -14,7 +14,7 @@
   "keywords": [
     "flying"
   ],
-  "text": "Flying\\nWhenever a creature you control deals damage to a player, that player mills twice that many cards.",
+  "text": "Flying\nWhenever a creature you control deals damage to a player, that player mills twice that many cards.",
   "abilities": [
     {
       "kind": "triggered",

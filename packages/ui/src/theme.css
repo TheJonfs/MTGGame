@@ -136,8 +136,10 @@ body {
 /* Combat lane — S11 (note 4): a persistent red zone between the battlefields */
 .combat-lane {
   border: 2px dashed rgba(181, 67, 47, 0.75); border-radius: 8px; padding: 6px 10px;
-  background: rgba(181, 67, 47, 0.16); min-height: 58px; margin: 6px 0;
-  transition: background 0.2s ease, min-height 0.2s ease;
+  background: rgba(181, 67, 47, 0.16); min-height: 58px;
+  /* post-S77 (item 12): the board's spare height sits above and below the zone, so your side stays put when it fills */
+  margin: auto 0;
+  transition: background 0.2s ease;
   /* S16 (Chris): the lane is a flex child of the board column — without this it SHRINKS to fit and its
      combatants spill visually into the battlefield rows (the "attackers never move into the red zone" report). */
   flex-shrink: 0;
@@ -149,6 +151,8 @@ body {
 .combat-col { display: flex; flex-direction: column; gap: 4px; align-items: center; }
 .combat-col .attacker-slot, .combat-col .blocker-slot { min-height: 86px; display: flex; gap: 3px; }
 .combat-col .attacker-slot:empty, .combat-col .blocker-slot:empty { min-height: 40px; }
+.combat-col .blocker-slot.yours:empty { min-height: 86px; } /* room for your blockers before you pick them */
+.host-group.staged-away { visibility: hidden; }
 .lane-title { font-family: var(--serif); font-size: 11px; color: var(--parchment); margin-bottom: 3px; }
 
 /* Hand */
@@ -369,6 +373,15 @@ body {
   color: var(--parchment); background: var(--danger); border-color: var(--ink);
 }
 .play-prompt { gap: 8px; }
+/* post-S77: a label never breaks in two (the bar grew a line, and the board moved, when "until they act" did); the prompt's words give way */
+.play-prompt button, .play-prompt .turn-chip { white-space: nowrap; flex-shrink: 0; }
+/* the message takes what the buttons leave, two lines of it; a longer one scrolls rather than grow the bar */
+.play-prompt .prompt-text { flex: 1 1 60px; min-width: 0; line-height: 1.2; max-height: 2.4em; overflow-y: auto; }
+.play-prompt { min-height: 50px; box-sizing: border-box; }
+.play-prompt .turn-chip { box-sizing: border-box; min-width: 106px; text-align: center; }
+.play-prompt button:disabled { opacity: 0.45; cursor: default; }
+.play-prompt button.primary { font-variant-numeric: tabular-nums; }
+.play-prompt button.take-back { flex-shrink: 1; min-width: 88px; overflow: hidden; text-overflow: ellipsis; }
 .play-prompt .prompt-text { font-family: var(--serif); font-size: 13px; font-weight: 600; }
 .play-prompt button.primary { background: var(--brass); color: var(--parchment); border-color: var(--ink); }
 .play-prompt button.danger { border-color: var(--danger); color: var(--danger); }
@@ -418,6 +431,9 @@ body {
 
 /* Play dialogs */
 .play-dialog { max-width: 640px; max-height: 80vh; overflow-y: auto; }
+/* post-S77 (item 17: Arc Mage's discard): room for five cards abreast, and Confirm always in view */
+.play-dialog.of-cards { max-width: min(860px, 94vw); max-height: 90vh; max-height: 90dvh; }
+.dialog-foot { position: sticky; bottom: -14px; z-index: 1; margin: 8px -18px -14px; padding: 8px 18px 12px; display: flex; align-items: center; gap: 8px; background: var(--parchment) url("/panel-parchment.png"); background-size: 512px; border-top: 1px solid var(--ink-soft); }
 .dialog-cards { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
 .dialog-list { display: flex; flex-direction: column; gap: 4px; }
 .dialog-option { cursor: pointer; padding: 4px; border-radius: 6px; border: 2px solid transparent; text-align: center; font-size: 12px; }
@@ -461,6 +477,7 @@ button.primary { background: var(--brass); color: var(--parchment); border: 1.5p
 .play-log .log-line { padding: 0.5px 0; border-bottom: 1px dotted rgba(74, 64, 56, 0.15); }
 .dialog-cards .frame { flex: none; }         /* no flex squish (aspect fix) */
 .dialog-cards .printed-scan { width: 130px; flex: none; }
+.dialog-source .printed-scan { width: 130px; flex: none; } /* post-S77: it stood 240 wide and pushed the choice off the screen */
 
 
 /* ---------- World (S13): cartography + shell ---------- */
@@ -537,7 +554,13 @@ button.primary { background: var(--brass); color: var(--parchment); border: 1.5p
 .editor-pane > .flyout-title:first-child { position: sticky; top: -8px; z-index: 2; margin: -8px -8px 6px; padding: 8px 8px 4px; background: #f6efdc; border-bottom: 1px solid var(--ink-soft); }
 .editor-grid { display: flex; flex-wrap: wrap; gap: 8px; }
 .editor-card { position: relative; cursor: pointer; }
+.editor-card .editor-colours { position: absolute; left: -4px; bottom: -4px; display: flex; gap: 1px; padding: 1px 2px; font-size: 13px; background: var(--parchment); border: 1.5px solid var(--ink); border-radius: 10px; }
+.shade-filter { display: inline-flex; gap: 2px; }
+.shade-filter button { display: inline-flex; padding: 2px 3px; font-size: 17px; line-height: 1; background: none; border: 1.5px solid transparent; border-radius: 6px; cursor: pointer; opacity: 0.6; }
+.shade-filter button:hover { opacity: 1; }
+.shade-filter button.on { opacity: 1; border-color: var(--ink); background: rgba(176, 138, 62, 0.35); }
 .editor-card:hover .frame { outline: 2.5px solid var(--brass); }
+.editor-card.picked .frame, .editor-card.picked .printed-scan { outline: 3px solid var(--brass); }
 .editor-card .editor-count { position: absolute; right: -4px; top: -6px; background: var(--parchment); border: 1.5px solid var(--ink); border-radius: 10px; font-size: 11px; font-weight: 700; padding: 0 6px; font-family: var(--serif); }
 .basics-row { display: flex; gap: 6px; flex-wrap: wrap; }
 .basics-row button, .sell-chip { font-size: 11px; padding: 3px 8px; }
@@ -777,12 +800,18 @@ button.chrome-tab:hover:not(:disabled) { background: #f4ecd8; }
 .layout-compact .phase-chip { width: 26px; height: 28px; font-size: 16px; }
 .layout-compact .play-app .play-ribbon .seed { display: none; }
 .layout-compact .transport { padding: 4px 10px; }
+.layout-compact .play-prompt { gap: 4px; flex-wrap: wrap; }
+.layout-compact .play-prompt button { padding: 4px 7px; }
+.layout-compact .play-prompt button.take-back { min-width: 80px; }
+.layout-compact .play-prompt .undo-what { display: none; } /* its title says what comes back */
+.layout-compact .play-prompt { min-height: 41px; }
+.layout-compact .play-dialog.of-cards { max-height: 96vh; max-height: 96dvh; }
+.layout-compact .play-dialog .printed-scan { width: 104px; }
+.layout-compact .play-prompt .hold-toggle { max-width: 58px; line-height: 1.1; }
 /* The board: empty rows and an empty combat zone hold no height; labels and gaps shrink. */
 .layout-compact .board { padding: 4px 10px; gap: 3px; }
 .layout-compact .row-label { font-size: 10.5px; margin: 0; line-height: 13px; }
 .layout-compact .zone-row:empty { min-height: 0; }
-/* Spare height goes above and below the combat zone (auto margins), so your side stays at the bottom. */
-.layout-compact .combat-lane { margin: auto 0; }
 .layout-compact .combat-lane.empty { min-height: 0; padding: 1px 8px; }
 .layout-compact .combat-lane.empty .lane-title { font-size: 10px; margin: 0; }
 /* The hand: one row that scrolls sideways, cards a little smaller (room kept for the castable glow). */

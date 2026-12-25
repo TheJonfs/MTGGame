@@ -93,6 +93,21 @@ describe("a Sealed Convocation of eight (S48 Part 3)", () => {
     expect(pairingOf(r, 0)!.a).toBe(0);
   });
 
+  it("post-S77 — a Limited match starts from the registered deck: a card sided in between games is out again once the match is recorded, a field series leaves it in, and a save from before the change stays as built", () => {
+    const e = register(fresh(48)), me = e.field[0]!, plains = me.deck.find((x) => cards.get(x.cardId)!.supertypes?.includes("Basic"))!;
+    const spare = me.sideboard.find((x) => !me.deck.some((d) => d.cardId === x.cardId))!;
+    const sided = registerDeck(e, 0, [...me.deck.map((x) => (x === plains ? { ...x, count: x.count - 1 } : { ...x })), { cardId: spare.cardId, count: 1 }], cards);
+    if (!sided.ok) throw new Error(sided.problems.join("; "));
+    expect(sided.event.field[0]!.deck).not.toEqual(me.deck);
+    const done = { seed: 1, bestOf: 3, games: [], wins: [2, 0], draws: 0, done: true, winner: 0 } as never;
+    const mine = pairingOf(e, 0)!, other = e.pairings.find((p) => p.a !== 0)!;
+    expect(recordSeries(sided.event, other.a, other.b!, done).field[0]!.deck).toEqual(sided.event.field[0]!.deck);
+    const after = recordSeries(deserializeEvent(serializeEvent(sided.event))!, mine.a, mine.b!, done).field[0]!;
+    expect([after.deck, after.sideboard, after.colors]).toEqual([me.deck, me.sideboard, me.colors]);
+    const { limitedDeck: _none, ...old } = sided.event;
+    expect(recordSeries(old, mine.a, mine.b!, done).field[0]!.deck).toEqual(sided.event.field[0]!.deck);
+  });
+
   it("a full event headless — three Swiss rounds, no rematch, the standings add up, the ledger's line; the same seed is the same event", async () => {
     let e = register(fresh(48));
     for (let round = 1; round <= 3; round++) {

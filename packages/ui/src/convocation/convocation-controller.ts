@@ -425,8 +425,9 @@ export class ConvocationController {
     const e = this.event!, s = this.series!, opp = this.opponentSeat()!;
     const game = s.nextGame(choice), me = e.field[0]!, setup = seriesSetup(e, 0, opp, this.knobs);
     const them = game.index === 0 ? e.field[opp]! : seatForGame(e, opp, 0, { cards: this.pool, rating: this.rating }); // S49: the AI sideboards from game two
+    const pace = this.storage?.getItem("shandalar-ai-delay"); // post-S77: the pacing chosen in the match menu, as the other modes keep it
     const m = new MatchController(this.pool, {
-      humanSeat: 0, seed: game.seed,
+      humanSeat: 0, seed: game.seed, ...(pace ? { aiDelayMs: Number(pace) } : {}),
       custom: {
         human: { name: me.name, decklist: me.deck },
         enemy: { name: them.name, decklist: them.deck, difficulty: "master", archetype: them.archetype, ...(them.face ? { portrait: them.face } : {}) },
@@ -486,11 +487,14 @@ export class ConvocationController {
     };
   }
 
+  /** Post-S77: the page still shows the final board. Tables that would play on this thread (and freeze it) wait. */
+  boardCleared: (() => Promise<void>) | null = null;
   /** The human's series is done: record it, then the field's series (headless, here), then the standings. */
   private async finishSeries(): Promise<void> {
     const opp = this.opponentSeat()!, e = this.event!;
     this.set(e.phase === "bracket" ? recordBracketSeries(e, 0, opp, this.series!.state()) : recordSeries(e, 0, opp, this.series!.state()));
     this.screen = { kind: "field" }; this.emit();
+    if (e.phase === "bracket" || !this.workers()) await this.boardCleared?.();
     if (e.phase === "bracket") await this.finishBracketRound(); else await this.finishRound();
   }
   private async finishRound(): Promise<void> {

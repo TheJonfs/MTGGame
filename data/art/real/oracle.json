@@ -3120,5 +3120,19 @@
     "art_crop": "https://cards.scryfall.io/art_crop/front/2/2/228a2bb7-d9f0-47b5-a0d9-2adf1b33e995.jpg?1783946240",
     "normal": "https://cards.scryfall.io/normal/front/2/2/228a2bb7-d9f0-47b5-a0d9-2adf1b33e995.jpg?1783946240",
     "via": "default oldest-highres"
+  },
+  "shocking_sharpshooter": {
+    "scryfallId": "4a10342d-ca04-4d1e-bca9-79f531951a16",
+    "set": "tdm",
+    "set_name": "Tarkir: Dragonstorm",
+    "collector_number": "121",
+    "artist": "Warren Mahy",
+    "name": "Shocking Sharpshooter",
+    "mana_cost": "{1}{R}",
+    "type_line": "Creature — Human Archer",
+    "oracle_text": "Reach\nWhenever another creature you control enters, this creature deals 1 damage to target opponent.",
+    "art_crop": "",
+    "normal": "",
+    "via": "text only (our art)"
   }
 }

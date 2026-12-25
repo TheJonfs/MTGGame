@@ -411,6 +411,7 @@ Resolved per `docs/art/printings.md`; regenerate with `pnpm art:fetch`. Flagged 
 | serra_angel | lea | 39 | Douglas Shuler | f8ac5006-91bd-4803-93da-f87cf196dd2f |
 | shadow_summoning | ltr | 226 | Campbell White | ec0984b2-bed6-41b1-9087-2cfd16749037 |
 | shock | sth | 98 | Randy Gallegos | f9b2ff2a-6dfe-4635-8da2-22d525e82b94 |
+| shocking_sharpshooter | tdm | 121 | Warren Mahy | 4a10342d-ca04-4d1e-bca9-79f531951a16 |
 | siege_gang_commander | scg | 103 | Christopher Moeller | 92e78cec-aaf9-4fe8-887b-b7e356d63315 |
 | sign_in_blood | m10 | 112 | Howard Lyon | 1975ed97-acb8-4bb6-804a-e5da725d876e |
 | skirk_prospector | ons | 230 | Doug Chaffee | eb545dcd-3a7a-46a7-9c35-d28faebc6d17 |

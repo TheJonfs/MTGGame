@@ -5,6 +5,7 @@ import { shapeName, opponentColors, parleyLines, describeDeckRule, strongholdCon
 import { loadOracle, loadPool, loadWorldCatalog, type OracleEntry, type SavedGame } from "../engine-bridge";
 import { CardFrame } from "../components/CardFrame";
 import { PlayMatch, loadStops } from "../play/PlayMatch";
+import { FinalBoard } from "../play/final-board";
 import { WorldController, type NewGameChoice } from "./world-controller";
 import { audio, townMusicCue, strongholdSplashCue, type MusicCue } from "../audio/audio";
 import { COROLLA_DECKS } from "@shandalar/sim/corolla-decks";
@@ -1814,6 +1815,7 @@ export function WorldApp({ onWatchReplay, paused = false }: { onWatchReplay: (ga
   });
 
   const c = controller;
+  const board = useRef(new FinalBoard()).current; // post-S77: the finished duel's board, until the player moves on
   const download = () => {
     const blob = new Blob([c.saveText()], { type: "application/json" });
     const a = document.createElement("a");
@@ -1826,18 +1828,19 @@ export function WorldApp({ onWatchReplay, paused = false }: { onWatchReplay: (ga
     onWatchReplay(saved as SavedGame);
   };
 
+  const dueling = c.screen.kind === "duel" || c.screen.kind === "dungeonDuel" || c.screen.kind === "siegeDuel" || c.screen.kind === "corollaDuel" || c.screen.kind === "courtDuel" ? c.screen.match : null;
+  const finished = board.track(dueling), table = dueling ?? finished;
+  if (table) {
+    if (lastDuel.current?.match !== table) {
+      table.stops = loadStops();
+      lastDuel.current = { match: table };
+    }
+    return <PlayMatch c={table} pool={pool} oracle={oracle} onGameOver={() => { /* WorldController.finishDuel takes over */ }} onContinue={() => { board.release(); force((n) => n + 1); }} />;
+  }
   // S39: the flood's two screens come BEFORE the start fallback — there is no world yet while the salvage is chosen.
   if (c.screen.kind === "flood") return <FloodScene c={c} />;
   if (c.screen.kind === "salvage") return <SalvageScreen c={c} pool={pool} oracle={oracle} />;
   if (c.screen.kind === "start" || !c.world) return <StartScreen c={c} onStart={(choice) => c.newGame(choice)} />;
-  if (c.screen.kind === "duel" || c.screen.kind === "dungeonDuel" || c.screen.kind === "siegeDuel" || c.screen.kind === "corollaDuel" || c.screen.kind === "courtDuel") {
-    const m = c.screen.match;
-    if (lastDuel.current?.match !== m) {
-      m.stops = loadStops();
-      lastDuel.current = { match: m };
-    }
-    return <PlayMatch c={m} pool={pool} oracle={oracle} onGameOver={() => { /* WorldController.finishDuel takes over */ }} />;
-  }
   if (c.screen.kind === "duelResult") {
     const saved = c.screen.record.saved;
     return <DuelResultScreen c={c} pool={pool} oracle={oracle} onWatch={() => watch(saved)} />;

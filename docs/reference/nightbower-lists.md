@@ -4,50 +4,52 @@
 
 ## The table of record
 
-12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/nightbower/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-14; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/nightbower/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-25; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| Corona Midrange | Corona Midrange (R W g) | midrange | 64.6 | 61 | +1.1 | registered |
-| the Muster | Boros Weenie (W R) | aggro | 63.3 | 61 | −5.7 | built |
-| Mardu Control | Usher Control (W B R) | midrange | 56.5 | 55 | +0.0 | registered, guided |
-| Sultai Reeve (working name) | Sultai Control (U B g) | control | 55.8 | 56 | −2.4 | registered |
-| Hydro Rock | Hydro Rock (B G u) | midrange | 54.9 | 55 | +0.5 | registered, guided |
-| the Rabble | Mono-Red Goblins (R) | aggro | 54.5 | 53 | −8.1 | registered |
-| Gr Drakonyx | Gr Drakonyx (G R) | midrange | 53.5 | 53 | +2.3 | registered, guided |
-| the Pall | Usher Combo (B w r) | midrange | 49.9 | 50 | −3.4 | registered |
-| Grixis Abyss | Grixis Abyss (U B r) | midrange | 49.0 | 47 | +0.0 | registered, guided |
-| Sultai Mill (working name) | Sultai Mill (U B g) | control | 35.2 | 40 | +0.3 | built |
-| Bant Silt | Bant Mill Walls (U w g) | control | 33.6 | 34 | +9.6 | registered |
-| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 29.1 | 34 | +5.1 | registered |
+| the Muster | Boros Weenie (W R) | aggro | 64.0 | 61 | −5.8 | built |
+| Corona Midrange | Corona Midrange (R W g) | midrange | 63.7 | 61 | −0.3 | registered |
+| Mardu Control | Usher Control (W B R) | midrange | 57.6 | 54 | +0.8 | registered, guided |
+| Sultai Reeve (working name) | Sultai Control (U B g) | control | 55.0 | 55 | −1.6 | registered |
+| Hydro Rock | Hydro Rock (B G u) | midrange | 54.8 | 56 | −0.3 | registered, guided |
+| the Rabble | Mono-Red Goblins (R) | aggro | 53.9 | 53 | −7.5 | registered |
+| Gr Drakonyx | Gr Drakonyx (G R) | midrange | 53.6 | 54 | +0.7 | registered, guided |
+| the Pall | Usher Combo (B w r) | midrange | 50.5 | 49 | −1.8 | registered |
+| Grixis Abyss | Grixis Abyss (U B r) | midrange | 49.2 | 46 | +2.1 | registered, guided |
+| Sultai Mill (working name) | Sultai Mill (U B g) | control | 35.1 | 40 | −2.5 | built |
+| Bant Silt | Bant Mill Walls (U w g) | control | 34.5 | 35 | +10.1 | registered |
+| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 28.3 | 34 | +5.9 | registered |
 
 Archived (kept in the data, out of the field): none.
 
 ## Among the lists above 50 (S71a — a reading lens, not the draw)
 
-The 7 lists above 50 in matches, counted against one another only. A list that gains most of its record from the bottom of the field falls here; the field's seat draw still reads the whole table.
+The 8 lists above 50 in matches, counted against one another only. A list that gains most of its record from the bottom of the field falls here; the field's seat draw still reads the whole table.
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | Corona Midrange | 62.1 ± 5.0 | 64.6 | −2.5 |
-| 2 | the Muster | 55.1 ± 5.1 | 63.3 | −8.2 |
-| 3 | Mardu Control | 48.9 ± 5.2 | 56.5 | −7.6 |
-| 4 | Gr Drakonyx | 47.6 ± 5.2 | 53.5 | −5.9 |
-| 5 | Hydro Rock | 45.7 ± 5.1 | 54.9 | −9.2 |
-| 6 | Sultai Reeve (working name) | 45.4 ± 5.1 | 55.8 | −10.4 |
-| 7 | the Rabble | 45.1 ± 5.1 | 54.5 | −9.4 |
+| 1 | Corona Midrange | 61.3 ± 4.7 | 63.7 | −2.4 |
+| 2 | the Muster | 57.7 ± 4.7 | 64.0 | −6.3 |
+| 3 | Mardu Control | 51.7 ± 4.8 | 57.6 | −5.9 |
+| 4 | Gr Drakonyx | 49.2 ± 4.8 | 53.6 | −4.4 |
+| 5 | Hydro Rock | 46.4 ± 4.8 | 54.8 | −8.4 |
+| 6 | the Rabble | 45.1 ± 4.8 | 53.9 | −8.8 |
+| 7 | Sultai Reeve (working name) | 45.0 ± 4.8 | 55.0 | −10.0 |
+| 8 | the Pall | 43.6 ± 4.7 | 50.5 | −6.9 |
 
 Head to head (the row list's matches won, %):
 
-| | corona | muster | marducontrol | drakonyx | hydrorock | reeve | rabble |
-|---|---|---|---|---|---|---|---|
-| **corona** | — | 63 | 58 | 59 | 62 | 57 | 73 |
-| **muster** | 37 | — | 58 | 68 | 52 | 48 | 68 |
-| **marducontrol** | 42 | 42 | — | 47 | 57 | 58 | 48 |
-| **drakonyx** | 41 | 32 | 53 | — | 59 | 48 | 53 |
-| **hydrorock** | 38 | 48 | 43 | 41 | — | 60 | 43 |
-| **reeve** | 43 | 52 | 42 | 53 | 40 | — | 43 |
-| **rabble** | 27 | 33 | 52 | 47 | 57 | 57 | — |
+| | corona | muster | marducontrol | drakonyx | hydrorock | rabble | reeve | pall |
+|---|---|---|---|---|---|---|---|---|
+| **corona** | — | 55 | 58 | 58 | 63 | 72 | 55 | 68 |
+| **muster** | 45 | — | 58 | 68 | 55 | 66 | 50 | 62 |
+| **marducontrol** | 42 | 42 | — | 45 | 57 | 55 | 62 | 60 |
+| **drakonyx** | 43 | 32 | 55 | — | 57 | 52 | 48 | 58 |
+| **hydrorock** | 37 | 45 | 43 | 43 | — | 45 | 62 | 50 |
+| **rabble** | 28 | 34 | 45 | 48 | 55 | — | 57 | 48 |
+| **reeve** | 45 | 50 | 38 | 52 | 38 | 43 | — | 48 |
+| **pall** | 32 | 38 | 40 | 42 | 50 | 52 | 52 | — |
 
 ## Staples (ADR-170)
 
@@ -55,9 +57,20 @@ Nonland cards outside the restricted list that more than half of the 12 active l
 
 The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6 · Control Magic 6 · Rampaging Baloths 6 · Reaper's Forerunner 6 · The Meathook Massacre 6 · Abyssalume 5.
 
+## the Muster — Boros Weenie (W R)
+
+`muster` · aggro · game one 61 · matches 64.0
+
+- **Lands (25):** 1 Hearthspire · 7 Mountain · 14 Plains · 1 Plateau · 1 Sacred Foundry · 1 Secluded Steppe
+- **Creatures (21):** 1 Angel of the Ruins · 1 Artisan of Kozilek · 1 Burnfallow Exuberant · 1 Captain of the Watch · 1 Corontzasol · 1 Dawnwing Marshal · 1 Emeria Angel · 1 Flametongue Kavu · 1 Guttersnipe · 1 Karmic Mentor · 1 Lumen, the Hearth Fire · 1 Rage Cobra · 1 Restoration Angel · 1 Reya Dawnbringer · 1 Savannah Lions · 1 Seasoned Pyromancer · 1 Serra Angel · 1 Siege-Gang Commander · 1 Soul Warden · 1 Vigil Keeper · 1 Wall of Reverence
+- **Other (14):** 1 Angelic Destiny · 1 Correspondence · 1 Discontinuous Flash · 1 Foxglove Dose · 1 Glorious Anthem · 1 Intuitive Mastery · 1 Lightning Bolt · 1 Molten Rain · 1 Powerstone Minefield · 1 Raise the Alarm · 1 Sacred Helix · 1 Swords to Plowshares · 1 Terrain Collapse · 1 Wrath of God
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S77 seed: open's the Muster, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Mox Pearl, 1 Mox Ruby, 1 Secluded Steppe, 1 Swords to Plowshares, 2 Dawnwing Marshal, 2 Emeria Angel, 2 Vigil Keeper, 3 Flametongue Kavu, 3 Glorious Anthem, 3 Lightning Bolt, 3 Plateau, 3 Raise the Alarm, 3 Sacred Foundry, 3 Savannah Lions, 3 Soul Warden; +1 Angel of the Ruins, 1 Angelic Destiny, 1 Artisan of Kozilek, 1 Burnfallow Exuberant, 1 Captain of the Watch, 1 Corontzasol, 1 Correspondence, 1 Discontinuous Flash, 1 Foxglove Dose, 1 Guttersnipe, 1 Intuitive Mastery, 1 Karmic Mentor, 1 Lumen, the Hearth Fire, 1 Molten Rain, 1 Powerstone Minefield, 1 Rage Cobra, 1 Restoration Angel, 1 Reya Dawnbringer, 1 Sacred Helix, 1 Seasoned Pyromancer, 1 Serra Angel, 1 Siege-Gang Commander, 1 Terrain Collapse, 1 Wall of Reverence, 1 Wrath of God, 3 Mountain, 7 Plains. The fifteen: none registered (the field builds one).
+
 ## Corona Midrange — Corona Midrange (R W g)
 
-`corona` · midrange · game one 61 · matches 64.6
+`corona` · midrange · game one 61 · matches 63.7
 
 - **Lands (27):** 1 Burnfallow · 1 Hearthspire · 11 Mountain · 9 Plains · 1 Plateau · 1 Sacred Foundry · 1 Shevelport · 1 Taiga · 1 Valakut, the Molten Pinnacle
 - **Creatures (19):** 1 Banishing Cleric · 1 Burnfallow Exuberant · 1 Captain of the Watch · 1 Corontzasol · 1 Daunting Terror · 1 Domain Pouncer · 1 Drakuseth, Maw of Flames · 1 Emeria Angel · 1 Flametongue Kavu · 1 Lumen, the Hearth Fire · 1 Rage Cobra · 1 Revivalist · 1 Reya Dawnbringer · 1 Seasoned Pyromancer · 1 Serra Angel · 1 Siege-Gang Commander · 1 Storm Shaman · 1 The Ruby Tyrant · 1 Wall of Reverence
@@ -67,20 +80,9 @@ The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6
 - **History:**
   - contributed — S77 seed: naya's Corona Midrange, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Corontzasol, 1 Foxglove Dose, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby, 1 Swords to Plowshares, 1 Taiga, 2 Banishing Cleric, 2 Lumen, the Hearth Fire, 2 Pyroclasm, 2 Sacred Helix, 2 Wall of Reverence, 3 Burnfallow Exuberant, 3 Highland Ritual, 3 Plateau, 3 Sacred Foundry, 3 Storm Shaman, 3 Valakut, the Molten Pinnacle; +1 Angelic Destiny, 1 Captain of the Watch, 1 Correspondence, 1 Daunting Terror, 1 Discontinuous Flash, 1 Domain Pouncer, 1 Drakuseth, Maw of Flames, 1 Emeria Angel, 1 Flametongue Kavu, 1 Glorious Anthem, 1 Intuitive Mastery, 1 Molten Rain, 1 Powerstone Minefield, 1 Rage Cobra, 1 Revivalist, 1 Reya Dawnbringer, 1 Seasoned Pyromancer, 1 Serra Angel, 1 Siege-Gang Commander, 1 Terrain Collapse, 1 The Ruby Tyrant, 1 Wrath of God, 7 Mountain, 8 Plains. The fifteen: −2 Powerstone Minefield, 2 Wrath of God, 3 Flametongue Kavu, 3 Terrain Collapse; +1 Angel of the Ruins, 1 Artisan of Kozilek, 1 Char, 1 Dawnwing Marshal, 1 Disenchant, 1 Faerie Macabre, 1 Goblin Grenade, 1 Guttersnipe, 1 Karmic Mentor, 1 Lightning Bolt.
 
-## the Muster — Boros Weenie (W R)
-
-`muster` · aggro · game one 61 · matches 63.3
-
-- **Lands (25):** 1 Hearthspire · 7 Mountain · 14 Plains · 1 Plateau · 1 Sacred Foundry · 1 Secluded Steppe
-- **Creatures (21):** 1 Angel of the Ruins · 1 Artisan of Kozilek · 1 Burnfallow Exuberant · 1 Captain of the Watch · 1 Corontzasol · 1 Dawnwing Marshal · 1 Emeria Angel · 1 Flametongue Kavu · 1 Guttersnipe · 1 Karmic Mentor · 1 Lumen, the Hearth Fire · 1 Rage Cobra · 1 Restoration Angel · 1 Reya Dawnbringer · 1 Savannah Lions · 1 Seasoned Pyromancer · 1 Serra Angel · 1 Siege-Gang Commander · 1 Soul Warden · 1 Vigil Keeper · 1 Wall of Reverence
-- **Other (14):** 1 Angelic Destiny · 1 Correspondence · 1 Discontinuous Flash · 1 Foxglove Dose · 1 Glorious Anthem · 1 Intuitive Mastery · 1 Lightning Bolt · 1 Molten Rain · 1 Powerstone Minefield · 1 Raise the Alarm · 1 Sacred Helix · 1 Swords to Plowshares · 1 Terrain Collapse · 1 Wrath of God
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S77 seed: open's the Muster, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Mox Pearl, 1 Mox Ruby, 1 Secluded Steppe, 1 Swords to Plowshares, 2 Dawnwing Marshal, 2 Emeria Angel, 2 Vigil Keeper, 3 Flametongue Kavu, 3 Glorious Anthem, 3 Lightning Bolt, 3 Plateau, 3 Raise the Alarm, 3 Sacred Foundry, 3 Savannah Lions, 3 Soul Warden; +1 Angel of the Ruins, 1 Angelic Destiny, 1 Artisan of Kozilek, 1 Burnfallow Exuberant, 1 Captain of the Watch, 1 Corontzasol, 1 Correspondence, 1 Discontinuous Flash, 1 Foxglove Dose, 1 Guttersnipe, 1 Intuitive Mastery, 1 Karmic Mentor, 1 Lumen, the Hearth Fire, 1 Molten Rain, 1 Powerstone Minefield, 1 Rage Cobra, 1 Restoration Angel, 1 Reya Dawnbringer, 1 Sacred Helix, 1 Seasoned Pyromancer, 1 Serra Angel, 1 Siege-Gang Commander, 1 Terrain Collapse, 1 Wall of Reverence, 1 Wrath of God, 3 Mountain, 7 Plains. The fifteen: none registered (the field builds one).
-
 ## Mardu Control — Usher Control (W B R)
 
-`marducontrol` · midrange · game one 55 · matches 56.5
+`marducontrol` · midrange · game one 54 · matches 57.6
 
 - **Lands (24):** 1 Badlands · 1 Blood Crypt · 1 Cairnbrand · 1 Godless Shrine · 3 Mountain · 1 Obsidian Observatory · 7 Plains · 1 Plateau · 1 Sacred Foundry · 1 Scrubland · 6 Swamp
 - **Creatures (24):** 1 Blood Artist · 1 Burnfallow Exuberant · 1 Captain of the Watch · 1 Corontzasol · 1 Drana, Kalastria Bloodchief · 1 Dread Presence · 1 Emeria Angel · 1 Flametongue Kavu · 1 Glory Hound · 1 Hypnotic Specter · 1 Isaura, the Levy · 1 Lumen, the Hearth Fire · 1 Meliyan, the Torment · 1 Restoration Angel · 1 Reya Dawnbringer · 1 Seasoned Pyromancer · 1 Serra Angel · 1 Siege-Gang Commander · 1 Soul Warden · 1 Tainted Phoenix · 1 The Jet Witch · 1 The Usher · 1 Vampire Nighthawk · 1 Vigil Keeper
@@ -105,7 +107,7 @@ The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6
 
 ## Sultai Reeve (working name) — Sultai Control (U B g)
 
-`reeve` · control · game one 56 · matches 55.8
+`reeve` · control · game one 55 · matches 55.0
 
 - **Lands (26):** 1 Bayou · 5 Forest · 5 Island · 1 Nightbower · 1 Overgrown Tomb · 8 Swamp · 1 Tropical Island · 1 Underground Sea · 1 Volmaw · 1 Watery Grave · 1 Wrackroot
 - **Creatures (16):** 1 Abyssalume · 1 Clio, Lady of the Depths · 1 Drana, Kalastria Bloodchief · 1 Dread Presence · 1 Hydroilaur · 1 Mystic Snake · 1 Poison-Tip Archer · 1 Rampaging Baloths · 1 Reaper's Forerunner · 1 Seraphina, the Initiative · 1 The Emerald Keeper · 1 The Jet Witch · 1 The Reeve · 1 Titania, Protector of Argoth · 1 Wall of Blossoms · 1 Zinnia, the Undertow
@@ -117,7 +119,7 @@ The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6
 
 ## Hydro Rock — Hydro Rock (B G u)
 
-`hydrorock` · midrange · game one 55 · matches 54.9
+`hydrorock` · midrange · game one 56 · matches 54.8
 
 - **Lands (28):** 1 Bayou · 1 Breeding Pool · 7 Forest · 4 Island · 1 Nightbower · 1 Overgrown Tomb · 9 Swamp · 1 Tropical Island · 1 Underground Sea · 1 Volmaw · 1 Wrackroot
 - **Creatures (22):** 1 Abyssalume · 1 Clio, Lady of the Depths · 1 Clutch Guard · 1 Daunting Terror · 1 Domain Pouncer · 1 Drana, Kalastria Bloodchief · 1 Dread Presence · 1 Hydroilaur · 1 Mystic Snake · 1 Order Druid · 1 Poison-Tip Archer · 1 Rampaging Baloths · 1 Reaper's Forerunner · 1 Revivalist · 1 Seedborn Muse · 1 Seraphina, the Initiative · 1 The Emerald Keeper · 1 The Jet Witch · 1 The Reeve · 1 Titania, Protector of Argoth · 1 Vampire Nighthawk · 1 Zinnia, the Undertow
@@ -131,7 +133,7 @@ The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6
 
 ## the Rabble — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 53 · matches 54.5
+`rabble` · aggro · game one 53 · matches 53.9
 
 - **Lands (22):** 1 Badlands · 1 Cairnbrand · 18 Mountain · 1 Tallyflame Court · 1 Volcanic Island
 - **Creatures (18):** 1 Artisan of Kozilek · 1 Boggart Brute · 1 Burnfallow Exuberant · 1 Dragon Mage · 1 Drakuseth, Maw of Flames · 1 Flametongue Kavu · 1 Goblin Chieftain · 1 Goblin Matron · 1 Guttersnipe · 1 Rage Cobra · 1 Raging Goblin · 1 Seasoned Pyromancer · 1 Shocking Sharpshooter · 1 Siege-Gang Commander · 1 Storm Shaman · 1 The Ruby Tyrant · 1 Wall of Razors · 1 Young Pyromancer
@@ -143,7 +145,7 @@ The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6
 
 ## Gr Drakonyx — Gr Drakonyx (G R)
 
-`drakonyx` · midrange · game one 53 · matches 53.5
+`drakonyx` · midrange · game one 54 · matches 53.6
 
 - **Lands (26):** 1 Burnfallow · 13 Forest · 9 Mountain · 1 Stomping Ground · 1 Taiga · 1 Valakut, the Molten Pinnacle
 - **Creatures (33):** 1 Artisan of Kozilek · 1 Baru, Wurmspeaker · 1 Birds of Paradise · 1 Burnfallow Exuberant · 1 Clutch Guard · 1 Daunting Terror · 1 Domain Pouncer · 1 Dragon Mage · 1 Drakonyx · 1 Drakuseth, Maw of Flames · 1 Dungrove Elder · 1 Flametongue Kavu · 1 Gaean Wurm · 1 Glory Hound · 1 Goblin Chieftain · 1 Guttersnipe · 1 Manaba · 1 Order Druid · 1 Pelakka Wurm · 1 Penumbra Wurm · 1 Rage Cobra · 1 Rampaging Baloths · 1 Reaper's Forerunner · 1 Seasoned Pyromancer · 1 Seedborn Muse · 1 Siege-Gang Commander · 1 The Emerald Keeper · 1 The Ruby Tyrant · 1 Titania, Protector of Argoth · 1 Voracious Cobra · 1 Wall of Razors · 1 Young Pyromancer · 1 Yuloke, the Animus
@@ -158,7 +160,7 @@ The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6
 
 ## the Pall — Usher Combo (B w r)
 
-`pall` · midrange · game one 50 · matches 49.9
+`pall` · midrange · game one 49 · matches 50.5
 
 - **Lands (25):** 1 Badlands · 1 Blood Crypt · 1 Cairnbrand · 1 Godless Shrine · 4 Mountain · 7 Plains · 1 Scrubland · 9 Swamp
 - **Creatures (20):** 1 Angel of the Ruins · 1 Artisan of Kozilek · 1 Blood Artist · 1 Burnfallow Exuberant · 1 Corontzasol · 1 Dawnwing Marshal · 1 Drana, Kalastria Bloodchief · 1 Emeria Angel · 1 Flametongue Kavu · 1 Hypnotic Specter · 1 Isaura, the Levy · 1 Lumen, the Hearth Fire · 1 Meliyan, the Torment · 1 Tainted Phoenix · 1 The Jet Witch · 1 The Usher · 1 Typhoid Rats · 1 Vampire Nighthawk · 1 Vigil Keeper · 1 Wall of Reverence
@@ -171,7 +173,7 @@ The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6
 
 ## Grixis Abyss — Grixis Abyss (U B r)
 
-`abyssalume` · midrange · game one 47 · matches 49.0
+`abyssalume` · midrange · game one 46 · matches 49.2
 
 - **Lands (28):** 1 Badlands · 1 Barren Moor · 1 Cairnbrand · 6 Island · 1 Lonely Sandbar · 5 Mountain · 8 Swamp · 1 Tallyflame Court · 1 Underground Sea · 1 Volcanic Island · 1 Volmaw · 1 Watery Grave
 - **Creatures (18):** 1 Abyssalume · 1 Clio, Lady of the Depths · 1 Clutch Guard · 1 Daunting Terror · 1 Drakuseth, Maw of Flames · 1 Drana, Kalastria Bloodchief · 1 Dread Presence · 1 Faerie Formation · 1 Flametongue Kavu · 1 Glory Hound · 1 Meliyan, the Torment · 1 Revivalist · 1 Tainted Phoenix · 1 The Jet Witch · 1 The Ruby Tyrant · 1 The Stoker · 1 Tidewall · 1 Vampire Nighthawk
@@ -193,7 +195,7 @@ The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6
 
 ## Sultai Mill (working name) — Sultai Mill (U B g)
 
-`mill` · control · game one 40 · matches 35.2
+`mill` · control · game one 40 · matches 35.1
 
 - **Lands (25):** 1 Bayou · 4 Forest · 8 Island · 1 Nightbower · 5 Swamp · 1 Thawing Glaciers · 1 Tropical Island · 1 Underground Sea · 1 Volmaw · 1 Watery Grave · 1 Wrackroot
 - **Creatures (23):** 1 Abyssalume · 1 Arcanis the Omnipotent · 1 Baru, Wurmspeaker · 1 Clio, Lady of the Depths · 1 Dungrove Elder · 1 Faerie Formation · 1 Hedron Crab · 1 Hydroilaur · 1 Hypnotic Specter · 1 Mystic Snake · 1 Pelakka Wurm · 1 Poison-Tip Archer · 1 Rampaging Baloths · 1 Reaper's Forerunner · 1 Seraphina, the Initiative · 1 Silt Spirit · 1 The Jet Witch · 1 The Reeve · 1 The Sapphire Sage · 1 Tidewall · 1 Traumatizer · 1 Vampire Nighthawk · 1 Zinnia, the Undertow
@@ -204,7 +206,7 @@ The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6
 
 ## Bant Silt — Bant Mill Walls (U w g)
 
-`silt` · control · game one 34 · matches 33.6
+`silt` · control · game one 35 · matches 34.5
 
 - **Lands (26):** 1 Breeding Pool · 7 Forest · 6 Island · 5 Plains · 1 Ranksmere · 1 Savannah · 1 Shevelport · 1 Temple Garden · 1 Tropical Island · 1 Tundra · 1 Wrackroot
 - **Creatures (32):** 1 Arcane Collector · 1 Arcanis the Omnipotent · 1 Birds of Paradise · 1 Captain of the Watch · 1 Clutch Guard · 1 Domain Pouncer · 1 Dungrove Elder · 1 Emeria Angel · 1 Faerie Formation · 1 Faldor, the Muster · 1 Frondland Felidar · 1 Glory Hound · 1 Hedron Crab · 1 Manaba · 1 Mystic Snake · 1 Ovna, the Enchantress · 1 Pelakka Wurm · 1 Rampaging Baloths · 1 Reaper's Forerunner · 1 Revivalist · 1 Reya Dawnbringer · 1 Serra Angel · 1 Silt Spirit · 1 The Emerald Keeper · 1 The Sapphire Sage · 1 The Sower · 1 Tidewall · 1 Titania, Protector of Argoth · 1 Traumatizer · 1 Wall of Reverence · 1 Whelkin · 1 Zinnia, the Undertow
@@ -216,7 +218,7 @@ The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6
 
 ## Countersnake — Four-Colour Countersnake (G U w b)
 
-`countersnake` · midrange · game one 34 · matches 29.1
+`countersnake` · midrange · game one 34 · matches 28.3
 
 - **Lands (23):** 1 Bayou · 4 Forest · 5 Island · 1 Obsidian Observatory · 2 Plains · 1 Savannah · 1 Shevelport · 5 Swamp · 1 Tropical Island · 1 Underground Sea · 1 Wrackroot
 - **Creatures (26):** 1 Abyssalume · 1 Birds of Paradise · 1 Clio, Lady of the Depths · 1 Deadly Recluse · 1 Faerie Formation · 1 Faldor, the Muster · 1 Frondland Felidar · 1 Hydroilaur · 1 Isaura, the Levy · 1 Mystic Snake · 1 Ovna, the Enchantress · 1 Poison-Tip Archer · 1 Rampaging Baloths · 1 Reaper's Forerunner · 1 Restoration Angel · 1 Seraphina, the Initiative · 1 The Dredger · 1 The Emerald Keeper · 1 The Jet Witch · 1 The Reeve · 1 The Sower · 1 The Warden · 1 Tidewall · 1 Wall of Blossoms · 1 Whelkin · 1 Zinnia, the Undertow

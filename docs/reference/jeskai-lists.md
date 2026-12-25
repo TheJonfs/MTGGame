@@ -4,48 +4,50 @@
 
 ## The table of record
 
-12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/jeskai/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-14; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/jeskai/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-25; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| Jeskai Theft (working name) | Jeskai Theft (W R u) | midrange | 69.7 | 62 | +3.6 | registered |
-| the Watch (Mardu) | Boros Tokens (W R) | aggro | 65.5 | 62 | +2.8 | built |
-| the Rabble (Naya) | Mono-Red Goblins (R) | aggro | 63.7 | 63 | −1.9 | built |
-| Jeskai Sweepers (working name) | Jeskai Control (U W r) | control | 59.2 | 51 | +1.6 | registered |
-| the Muster | Boros Weenie (W R) | aggro | 57.3 | 57 | −2.7 | built |
-| the Warband (Chris's list to test against the Muster) | Boros Goblins (R w) | aggro | 56.7 | 54 | −4.7 | built |
-| the Aerie | Azorius Skies (W U) | midrange | 49.6 | 52 | +0.4 | registered, guided |
-| the Kiln | Izzet Spells (U R) | midrange | 47.5 | 45 | +1.8 | registered |
-| Jeskai Locks (working name) | Azorius Control (W U) | control | 41.6 | 44 | −4.0 | registered |
-| Sacred Minefield | Jeskai Minefield Control (U R W) | control | 39.8 | 43 | +3.6 | registered, guided |
-| the Tally | Izzet Sparks (U R) | aggro | 36.2 | 41 | −1.7 | built |
-| UR Pyroclasm Control | Izzet Control (U R) | control | 13.1 | 26 | −0.9 | built |
+| Jeskai Theft (working name) | Jeskai Theft (W R u) | midrange | 69.2 | 62 | +2.8 | registered |
+| the Watch (Mardu) | Boros Tokens (W R) | aggro | 66.7 | 62 | +3.7 | built |
+| the Rabble (Naya) | Mono-Red Goblins (R) | aggro | 64.3 | 63 | −2.7 | built |
+| Jeskai Sweepers (working name) | Jeskai Control (U W r) | control | 59.5 | 52 | +0.6 | registered |
+| the Warband (Chris's list to test against the Muster) | Boros Goblins (R w) | aggro | 56.4 | 53 | −1.8 | built |
+| the Muster | Boros Weenie (W R) | aggro | 55.9 | 56 | −0.6 | built |
+| the Aerie | Azorius Skies (W U) | midrange | 50.5 | 52 | +0.2 | registered, guided |
+| the Kiln | Izzet Spells (U R) | midrange | 44.9 | 45 | +0.1 | registered |
+| Jeskai Locks (working name) | Azorius Control (W U) | control | 42.0 | 44 | −4.7 | registered |
+| Sacred Minefield | Jeskai Minefield Control (U R W) | control | 39.7 | 43 | +3.2 | registered, guided |
+| the Tally | Izzet Sparks (U R) | aggro | 37.4 | 41 | −3.2 | built |
+| UR Pyroclasm Control | Izzet Control (U R) | control | 13.3 | 26 | +0.3 | built |
 
 Archived (kept in the data, out of the field): none.
 
 ## Among the lists above 50 (S71a — a reading lens, not the draw)
 
-The 6 lists above 50 in matches, counted against one another only. A list that gains most of its record from the bottom of the field falls here; the field's seat draw still reads the whole table.
+The 7 lists above 50 in matches, counted against one another only. A list that gains most of its record from the bottom of the field falls here; the field's seat draw still reads the whole table.
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | the Watch (Mardu) | 63.0 ± 5.5 | 65.5 | −2.5 |
-| 2 | Jeskai Theft (working name) | 53.3 ± 5.6 | 69.7 | −16.4 |
-| 3 | the Rabble (Naya) | 50.7 ± 5.7 | 63.7 | −13.0 |
-| 4 | Jeskai Sweepers (working name) | 48.3 ± 5.7 | 59.2 | −10.9 |
-| 5 | the Muster | 45.3 ± 5.6 | 57.3 | −12.0 |
-| 6 | the Warband (Chris's list to test against the Muster) | 39.3 ± 5.5 | 56.7 | −17.4 |
+| 1 | the Watch (Mardu) | 59.2 ± 5.1 | 66.7 | −7.5 |
+| 2 | Jeskai Theft (working name) | 57.5 ± 5.1 | 69.2 | −11.7 |
+| 3 | the Rabble (Naya) | 53.1 ± 5.2 | 64.3 | −11.2 |
+| 4 | Jeskai Sweepers (working name) | 52.2 ± 5.2 | 59.5 | −7.3 |
+| 5 | the Muster | 47.5 ± 5.2 | 55.9 | −8.4 |
+| 6 | the Warband (Chris's list to test against the Muster) | 40.8 ± 5.1 | 56.4 | −15.6 |
+| 7 | the Aerie | 39.7 ± 5.1 | 50.5 | −10.8 |
 
 Head to head (the row list's matches won, %):
 
-| | watch | theft | rabble | sweepers | muster | warband |
-|---|---|---|---|---|---|---|
-| **watch** | — | 60 | 72 | 53 | 55 | 75 |
-| **theft** | 40 | — | 37 | 68 | 68 | 53 |
-| **rabble** | 28 | 63 | — | 47 | 48 | 67 |
-| **sweepers** | 47 | 32 | 53 | — | 58 | 52 |
-| **muster** | 45 | 32 | 52 | 42 | — | 57 |
-| **warband** | 25 | 47 | 33 | 48 | 43 | — |
+| | watch | theft | rabble | sweepers | muster | warband | skies |
+|---|---|---|---|---|---|---|---|
+| **watch** | — | 60 | 72 | 50 | 60 | 75 | 38 |
+| **theft** | 40 | — | 38 | 68 | 68 | 53 | 77 |
+| **rabble** | 28 | 62 | — | 50 | 52 | 67 | 60 |
+| **sweepers** | 50 | 32 | 50 | — | 58 | 53 | 70 |
+| **muster** | 40 | 32 | 48 | 42 | — | 57 | 67 |
+| **warband** | 25 | 47 | 33 | 47 | 43 | — | 50 |
+| **skies** | 62 | 23 | 40 | 30 | 33 | 50 | — |
 
 ## Staples (ADR-170)
 
@@ -55,7 +57,7 @@ The most played: Lightning Bolt 9 · Flametongue Kavu 9 · Counterspell 8 · Con
 
 ## Jeskai Theft (working name) — Jeskai Theft (W R u)
 
-`theft` · midrange · game one 62 · matches 69.7
+`theft` · midrange · game one 62 · matches 69.2
 
 - **Lands (22):** 4 Plateau · 3 Tundra · 3 Volcanic Island · 2 Sacred Foundry · 2 Hallowed Fountain · 1 Steam Vents · 1 Tallyflame Court · 1 Hearthspire · 2 Plains · 2 Island · 1 Mountain
 - **Creatures (12):** 3 Lumen, the Hearth Fire · 4 Restoration Angel · 3 Flametongue Kavu · 2 The Bailiff
@@ -67,7 +69,7 @@ The most played: Lightning Bolt 9 · Flametongue Kavu 9 · Counterspell 8 · Con
 
 ## the Watch (Mardu) — Boros Tokens (W R)
 
-`watch` · aggro · game one 62 · matches 65.5
+`watch` · aggro · game one 62 · matches 66.7
 
 - **Lands (19):** 4 Sacred Foundry · 4 Plateau · 1 Hearthspire · 4 Plains · 6 Mountain
 - **Creatures (18):** 4 Soul Warden · 4 Young Pyromancer · 1 Flametongue Kavu · 1 Dawnwing Marshal · 3 Vigil Keeper · 4 Captain of the Watch · 1 Lumen, the Hearth Fire
@@ -78,7 +80,7 @@ The most played: Lightning Bolt 9 · Flametongue Kavu 9 · Counterspell 8 · Con
 
 ## the Rabble (Naya) — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 63 · matches 63.7
+`rabble` · aggro · game one 63 · matches 64.3
 
 - **Lands (20):** 20 Mountain
 - **Creatures (18):** 4 Raging Goblin · 4 Goblin Chieftain · 4 Seasoned Pyromancer · 4 Flametongue Kavu · 2 Siege-Gang Commander
@@ -89,7 +91,7 @@ The most played: Lightning Bolt 9 · Flametongue Kavu 9 · Counterspell 8 · Con
 
 ## Jeskai Sweepers (working name) — Jeskai Control (U W r)
 
-`sweepers` · control · game one 51 · matches 59.2
+`sweepers` · control · game one 52 · matches 59.5
 
 - **Lands (24):** 1 Library of Alexandria · 1 Tallyflame Court · 4 Tundra · 3 Volcanic Island · 3 Plateau · 2 Hallowed Fountain · 1 Steam Vents · 1 Sacred Foundry · 4 Island · 1 Hearthspire · 3 Plains
 - **Creatures (6):** 3 Flametongue Kavu · 3 Serra Angel
@@ -99,20 +101,9 @@ The most played: Lightning Bolt 9 · Flametongue Kavu 9 · Counterspell 8 · Con
 - **History:**
   - contributed — S67 seed (the planner's): built by the implementer — the sweeper control the Open never got: Wrath, Pyroclasm and the Wave behind Counterspell, Absorb and Swords; Control Magic and the Kavu; Serra Angels to finish. S73a (ADR-201, the High Grounds): 1 hearthspire for 1 plains.
 
-## the Muster — Boros Weenie (W R)
-
-`muster` · aggro · game one 57 · matches 57.3
-
-- **Lands (22):** 4 Plateau · 4 Sacred Foundry · 1 Hearthspire · 7 Plains · 4 Mountain · 2 Secluded Steppe
-- **Creatures (21):** 4 Savannah Lions · 4 Soul Warden · 2 Suntail Hawk · 1 Fencing Ace · 3 Vigil Keeper · 3 Emeria Angel · 4 Flametongue Kavu
-- **Other (17):** 1 Black Lotus · 1 Mox Pearl · 1 Mox Ruby · 4 Raise the Alarm · 4 Glorious Anthem · 4 Lightning Bolt · 2 Swords to Plowshares
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S67 seed (the planner's): the Open's Muster whole, with S67's three Vigil Keepers for three Fencing Aces (Part 1). S73a (ADR-201, the High Grounds): 1 hearthspire for 1 plains.
-
 ## the Warband (Chris's list to test against the Muster) — Boros Goblins (R w)
 
-`warband` · aggro · game one 54 · matches 56.7
+`warband` · aggro · game one 53 · matches 56.4
 
 - **Lands (22):** 4 Plateau · 4 Sacred Foundry · 1 Hearthspire · 11 Mountain · 2 Plains
 - **Creatures (22):** 4 Skirk Prospector · 4 Goblin Piker · 4 Goblin Chieftain · 2 Boggart Brute · 3 Siege-Gang Commander · 3 Lumen, the Hearth Fire · 2 Flametongue Kavu
@@ -121,9 +112,20 @@ The most played: Lightning Bolt 9 · Flametongue Kavu 9 · Counterspell 8 · Con
 - **History:**
   - contributed — S67 seed (the planner's): the Open's Warband whole. S73a (ADR-201, the High Grounds): 1 hearthspire for 1 mountain.
 
+## the Muster — Boros Weenie (W R)
+
+`muster` · aggro · game one 56 · matches 55.9
+
+- **Lands (22):** 4 Plateau · 4 Sacred Foundry · 1 Hearthspire · 7 Plains · 4 Mountain · 2 Secluded Steppe
+- **Creatures (21):** 4 Savannah Lions · 4 Soul Warden · 2 Suntail Hawk · 1 Fencing Ace · 3 Vigil Keeper · 3 Emeria Angel · 4 Flametongue Kavu
+- **Other (17):** 1 Black Lotus · 1 Mox Pearl · 1 Mox Ruby · 4 Raise the Alarm · 4 Glorious Anthem · 4 Lightning Bolt · 2 Swords to Plowshares
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S67 seed (the planner's): the Open's Muster whole, with S67's three Vigil Keepers for three Fencing Aces (Part 1). S73a (ADR-201, the High Grounds): 1 hearthspire for 1 plains.
+
 ## the Aerie — Azorius Skies (W U)
 
-`skies` · midrange · game one 52 · matches 49.6
+`skies` · midrange · game one 52 · matches 50.5
 
 - **Lands (21):** 4 Hallowed Fountain · 4 Tundra · 5 Plains · 8 Island
 - **Creatures (25):** 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Plumecreed Escort · 4 Restoration Angel · 2 Traumatizer · 2 Karmic Mentor · 2 Serra Angel · 2 Emeria Angel · 1 Faerie Formation
@@ -136,7 +138,7 @@ The most played: Lightning Bolt 9 · Flametongue Kavu 9 · Counterspell 8 · Con
 
 ## the Kiln — Izzet Spells (U R)
 
-`kiln` · midrange · game one 45 · matches 47.5
+`kiln` · midrange · game one 45 · matches 44.9
 
 - **Lands (19):** 1 Tallyflame Court · 4 Volcanic Island · 4 Steam Vents · 1 Library of Alexandria · 5 Mountain · 4 Island
 - **Creatures (21):** 3 Flametongue Kavu · 4 Tidewall · 3 Odile, the Tallyflame · 3 The Ruby Tyrant · 4 Guttersnipe · 4 Young Pyromancer
@@ -148,7 +150,7 @@ The most played: Lightning Bolt 9 · Flametongue Kavu 9 · Counterspell 8 · Con
 
 ## Jeskai Locks (working name) — Azorius Control (W U)
 
-`locks` · control · game one 44 · matches 41.6
+`locks` · control · game one 44 · matches 42.0
 
 - **Lands (22):** 4 Tundra · 4 Hallowed Fountain · 7 Island · 6 Plains · 1 Library of Alexandria
 - **Creatures (9):** 4 Serra Angel · 1 Arcanis the Omnipotent · 2 Karmic Mentor · 2 Faerie Formation
@@ -160,7 +162,7 @@ The most played: Lightning Bolt 9 · Flametongue Kavu 9 · Counterspell 8 · Con
 
 ## Sacred Minefield — Jeskai Minefield Control (U R W)
 
-`minefield` · control · game one 43 · matches 39.8
+`minefield` · control · game one 43 · matches 39.7
 
 - **Lands (23):** 1 Tallyflame Court · 1 Library of Alexandria · 4 Steam Vents · 4 Volcanic Island · 4 Tundra · 4 Plateau · 3 Hallowed Fountain · 2 Sacred Foundry
 - **Creatures (4):** 4 Tidewall
@@ -176,7 +178,7 @@ The most played: Lightning Bolt 9 · Flametongue Kavu 9 · Counterspell 8 · Con
 
 ## the Tally — Izzet Sparks (U R)
 
-`tally` · aggro · game one 41 · matches 36.2
+`tally` · aggro · game one 41 · matches 37.4
 
 - **Lands (22):** 4 Volcanic Island · 4 Steam Vents · 8 Mountain · 4 Island · 1 Tallyflame Court · 1 Forgotten Cave
 - **Creatures (12):** 4 Young Pyromancer · 4 Guttersnipe · 4 Flametongue Kavu
@@ -187,7 +189,7 @@ The most played: Lightning Bolt 9 · Flametongue Kavu 9 · Counterspell 8 · Con
 
 ## UR Pyroclasm Control — Izzet Control (U R)
 
-`urcontrol` · control · game one 26 · matches 13.1
+`urcontrol` · control · game one 26 · matches 13.3
 
 - **Lands (24):** 4 Steam Vents · 11 Island · 9 Mountain
 - **Creatures (15):** 4 Flametongue Kavu · 4 Wall of Air · 4 Traumatizer · 3 Air Elemental

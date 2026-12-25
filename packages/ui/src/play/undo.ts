@@ -25,6 +25,8 @@ export class UndoLedger {
     if (top && top.actions === actions) { top.label = label; return; } // the same decision, answered again after a take-back
     this.marks.push({ actions, seal: this.seal, label });
   }
+  /** The gesture's last answer names it: a manual payment's first tap made the mark, the spell it paid for is what comes back. */
+  relabel(label: string): void { const m = this.top(); if (m) m.label = label; }
   /** The decision that can be taken back now, or null. */
   top(): UndoMark | null { const m = this.marks[this.marks.length - 1]; return m && m.seal === this.seal ? m : null; }
   pop(): UndoMark | null { const m = this.top(); if (m) this.marks.pop(); return m; }

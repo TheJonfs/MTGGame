@@ -125,7 +125,7 @@ function numericCollector(c: string): number {
   return Number.isFinite(n) ? n : Infinity;
 }
 
-async function resolve(cardId: string, name: string): Promise<{ printing: Printing; via: string } | { flag: string }> {
+async function resolve(cardId: string, name: string, textOnly = false): Promise<{ printing: Printing; via: string } | { flag: string }> {
   const override = OVERRIDES[cardId];
   if (override) {
     const prints = await search(`!"${name}" set:${override.set}`);
@@ -140,6 +140,9 @@ async function resolve(cardId: string, name: string): Promise<{ printing: Printi
   }
   const prints = await search(`!"${name}" lang:en game:paper`);
   const pick = prints.find((p) => p.image_status === "highres_scan" && p.image_uris?.art_crop);
+  // Post-S77 (Shocking Sharpshooter): a card that wears our own art and printed face needs no scan — only its Oracle text,
+  // without which its rules-text frame showed the keyword line alone.
+  if (!pick && textOnly && prints[0]) return { printing: { ...prints[0], image_uris: {} }, via: "text only (our art)" };
   if (!pick) return { flag: `no highres English printing found for "${name}"` };
   return { printing: pick, via: "default oldest-highres" };
 }
@@ -168,7 +171,7 @@ async function main() {
 
     let entry = oracle[cardId] as Record<string, string> | undefined;
     if (!entry) {
-      const resolved = await resolve(cardId, def.name);
+      const resolved = await resolve(cardId, def.name, !!def.art?.asset && !!def.printedAsset);
       if ("flag" in resolved) {
         flags.push(`${cardId}: ${resolved.flag}`);
         continue;

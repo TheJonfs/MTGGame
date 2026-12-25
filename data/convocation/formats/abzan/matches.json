@@ -1,78 +1,78 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-14",
+ "when": "2026-12-25",
  "matchesAPairing": 60,
  "byList": {
   "abzantokens": {
-   "matches": 43.8,
-   "gameOne": 49,
-   "later": 44.6,
+   "matches": 44.3,
+   "gameOne": 49.7,
+   "later": 44.8,
    "n": 600
   },
   "auras": {
-   "matches": 52.3,
-   "gameOne": 51.5,
+   "matches": 51.8,
+   "gameOne": 50.7,
    "later": 50.9,
    "n": 600
   },
   "bfh": {
-   "matches": 37.8,
-   "gameOne": 39.5,
-   "later": 44,
+   "matches": 38,
+   "gameOne": 39.3,
+   "later": 44.1,
    "n": 600
   },
   "bw": {
-   "matches": 46.3,
-   "gameOne": 45.8,
-   "later": 48.1,
+   "matches": 44.5,
+   "gameOne": 45,
+   "later": 46.9,
    "n": 600
   },
   "bwmassacrats": {
-   "matches": 49.2,
-   "gameOne": 45.2,
-   "later": 52.1,
+   "matches": 47.5,
+   "gameOne": 42.8,
+   "later": 51.8,
    "n": 600
   },
   "chancel": {
-   "matches": 59.3,
-   "gameOne": 56,
-   "later": 57.7,
+   "matches": 61.5,
+   "gameOne": 56.7,
+   "later": 59.5,
    "n": 600
   },
   "levy": {
-   "matches": 53.7,
-   "gameOne": 50.7,
-   "later": 52.5,
+   "matches": 54.7,
+   "gameOne": 52.3,
+   "later": 52.2,
    "n": 600
   },
   "roll": {
-   "matches": 55.7,
-   "gameOne": 56.7,
-   "later": 52.4,
+   "matches": 56.2,
+   "gameOne": 58,
+   "later": 52.6,
    "n": 600
   },
   "thicket": {
-   "matches": 47,
-   "gameOne": 48.3,
-   "later": 48,
+   "matches": 46.8,
+   "gameOne": 48,
+   "later": 47.9,
    "n": 600
   },
   "warden": {
-   "matches": 56,
-   "gameOne": 58,
-   "later": 50.9,
+   "matches": 55.5,
+   "gameOne": 57.3,
+   "later": 50.8,
    "n": 600
   },
   "wskies": {
-   "matches": 48.8,
-   "gameOne": 49.3,
-   "later": 49,
+   "matches": 49.2,
+   "gameOne": 50.2,
+   "later": 48.8,
    "n": 600
   }
  },
  "byPair": {
   "abzantokens|auras": {
-   "w": 19,
+   "w": 20,
    "n": 60
   },
   "abzantokens|bfh": {
@@ -80,7 +80,7 @@
    "n": 60
   },
   "abzantokens|bw": {
-   "w": 25,
+   "w": 28,
    "n": 60
   },
   "abzantokens|bwmassacrats": {
@@ -88,7 +88,7 @@
    "n": 60
   },
   "abzantokens|chancel": {
-   "w": 25,
+   "w": 24,
    "n": 60
   },
   "abzantokens|levy": {
@@ -100,7 +100,7 @@
    "n": 60
   },
   "abzantokens|thicket": {
-   "w": 29,
+   "w": 28,
    "n": 60
   },
   "abzantokens|warden": {
@@ -108,19 +108,19 @@
    "n": 60
   },
   "abzantokens|wskies": {
-   "w": 32,
+   "w": 33,
    "n": 60
   },
   "auras|abzantokens": {
-   "w": 41,
+   "w": 40,
    "n": 60
   },
   "auras|bfh": {
-   "w": 35,
+   "w": 37,
    "n": 60
   },
   "auras|bw": {
-   "w": 37,
+   "w": 36,
    "n": 60
   },
   "auras|bwmassacrats": {
@@ -128,15 +128,15 @@
    "n": 60
   },
   "auras|chancel": {
-   "w": 26,
+   "w": 24,
    "n": 60
   },
   "auras|levy": {
-   "w": 37,
+   "w": 38,
    "n": 60
   },
   "auras|roll": {
-   "w": 29,
+   "w": 28,
    "n": 60
   },
   "auras|thicket": {
@@ -144,7 +144,7 @@
    "n": 60
   },
   "auras|warden": {
-   "w": 26,
+   "w": 25,
    "n": 60
   },
   "auras|wskies": {
@@ -156,15 +156,15 @@
    "n": 60
   },
   "bfh|auras": {
-   "w": 25,
+   "w": 23,
    "n": 60
   },
   "bfh|bw": {
-   "w": 19,
+   "w": 20,
    "n": 60
   },
   "bfh|bwmassacrats": {
-   "w": 23,
+   "w": 24,
    "n": 60
   },
   "bfh|chancel": {
@@ -176,11 +176,11 @@
    "n": 60
   },
   "bfh|roll": {
-   "w": 14,
+   "w": 15,
    "n": 60
   },
   "bfh|thicket": {
-   "w": 32,
+   "w": 30,
    "n": 60
   },
   "bfh|warden": {
@@ -188,7 +188,7 @@
    "n": 60
   },
   "bfh|wskies": {
-   "w": 21,
+   "w": 23,
    "n": 60
   },
   "bwmassacrats|abzantokens": {
@@ -200,11 +200,11 @@
    "n": 60
   },
   "bwmassacrats|bfh": {
-   "w": 37,
+   "w": 36,
    "n": 60
   },
   "bwmassacrats|bw": {
-   "w": 19,
+   "w": 16,
    "n": 60
   },
   "bwmassacrats|chancel": {
@@ -212,7 +212,7 @@
    "n": 60
   },
   "bwmassacrats|levy": {
-   "w": 29,
+   "w": 26,
    "n": 60
   },
   "bwmassacrats|roll": {
@@ -224,59 +224,59 @@
    "n": 60
   },
   "bwmassacrats|warden": {
-   "w": 27,
+   "w": 22,
    "n": 60
   },
   "bwmassacrats|wskies": {
-   "w": 21,
-   "n": 60
-  },
-  "bw|abzantokens": {
-   "w": 35,
-   "n": 60
-  },
-  "bw|auras": {
    "w": 23,
    "n": 60
   },
-  "bw|bfh": {
-   "w": 41,
-   "n": 60
-  },
-  "bw|bwmassacrats": {
-   "w": 41,
-   "n": 60
-  },
-  "bw|chancel": {
-   "w": 18,
-   "n": 60
-  },
-  "bw|levy": {
-   "w": 19,
-   "n": 60
-  },
-  "bw|roll": {
-   "w": 27,
-   "n": 60
-  },
-  "bw|thicket": {
-   "w": 25,
-   "n": 60
-  },
-  "bw|warden": {
-   "w": 17,
-   "n": 60
-  },
-  "bw|wskies": {
+  "bw|abzantokens": {
    "w": 32,
    "n": 60
   },
+  "bw|auras": {
+   "w": 24,
+   "n": 60
+  },
+  "bw|bfh": {
+   "w": 40,
+   "n": 60
+  },
+  "bw|bwmassacrats": {
+   "w": 44,
+   "n": 60
+  },
+  "bw|chancel": {
+   "w": 17,
+   "n": 60
+  },
+  "bw|levy": {
+   "w": 14,
+   "n": 60
+  },
+  "bw|roll": {
+   "w": 25,
+   "n": 60
+  },
+  "bw|thicket": {
+   "w": 22,
+   "n": 60
+  },
+  "bw|warden": {
+   "w": 19,
+   "n": 60
+  },
+  "bw|wskies": {
+   "w": 30,
+   "n": 60
+  },
   "chancel|abzantokens": {
-   "w": 35,
+   "w": 36,
    "n": 60
   },
   "chancel|auras": {
-   "w": 34,
+   "w": 36,
    "n": 60
   },
   "chancel|bfh": {
@@ -284,7 +284,7 @@
    "n": 60
   },
   "chancel|bw": {
-   "w": 42,
+   "w": 43,
    "n": 60
   },
   "chancel|bwmassacrats": {
@@ -292,11 +292,11 @@
    "n": 60
   },
   "chancel|levy": {
-   "w": 34,
+   "w": 35,
    "n": 60
   },
   "chancel|roll": {
-   "w": 32,
+   "w": 36,
    "n": 60
   },
   "chancel|thicket": {
@@ -304,11 +304,11 @@
    "n": 60
   },
   "chancel|warden": {
-   "w": 38,
+   "w": 41,
    "n": 60
   },
   "chancel|wskies": {
-   "w": 47,
+   "w": 48,
    "n": 60
   },
   "levy|abzantokens": {
@@ -316,7 +316,7 @@
    "n": 60
   },
   "levy|auras": {
-   "w": 23,
+   "w": 22,
    "n": 60
   },
   "levy|bfh": {
@@ -324,31 +324,31 @@
    "n": 60
   },
   "levy|bw": {
-   "w": 41,
+   "w": 46,
    "n": 60
   },
   "levy|bwmassacrats": {
-   "w": 31,
+   "w": 34,
    "n": 60
   },
   "levy|chancel": {
-   "w": 26,
+   "w": 25,
    "n": 60
   },
   "levy|roll": {
-   "w": 30,
+   "w": 28,
    "n": 60
   },
   "levy|thicket": {
-   "w": 39,
+   "w": 42,
    "n": 60
   },
   "levy|warden": {
-   "w": 29,
+   "w": 30,
    "n": 60
   },
   "levy|wskies": {
-   "w": 28,
+   "w": 26,
    "n": 60
   },
   "roll|abzantokens": {
@@ -356,15 +356,15 @@
    "n": 60
   },
   "roll|auras": {
-   "w": 31,
+   "w": 32,
    "n": 60
   },
   "roll|bfh": {
-   "w": 46,
+   "w": 45,
    "n": 60
   },
   "roll|bw": {
-   "w": 33,
+   "w": 35,
    "n": 60
   },
   "roll|bwmassacrats": {
@@ -372,19 +372,19 @@
    "n": 60
   },
   "roll|chancel": {
-   "w": 28,
+   "w": 24,
    "n": 60
   },
   "roll|levy": {
-   "w": 30,
+   "w": 32,
    "n": 60
   },
   "roll|thicket": {
-   "w": 31,
+   "w": 33,
    "n": 60
   },
   "roll|warden": {
-   "w": 29,
+   "w": 30,
    "n": 60
   },
   "roll|wskies": {
@@ -392,7 +392,7 @@
    "n": 60
   },
   "thicket|abzantokens": {
-   "w": 31,
+   "w": 32,
    "n": 60
   },
   "thicket|auras": {
@@ -400,11 +400,11 @@
    "n": 60
   },
   "thicket|bfh": {
-   "w": 28,
+   "w": 30,
    "n": 60
   },
   "thicket|bw": {
-   "w": 35,
+   "w": 38,
    "n": 60
   },
   "thicket|bwmassacrats": {
@@ -416,19 +416,19 @@
    "n": 60
   },
   "thicket|levy": {
-   "w": 21,
+   "w": 18,
    "n": 60
   },
   "thicket|roll": {
-   "w": 29,
+   "w": 27,
    "n": 60
   },
   "thicket|warden": {
-   "w": 35,
+   "w": 36,
    "n": 60
   },
   "thicket|wskies": {
-   "w": 20,
+   "w": 17,
    "n": 60
   },
   "warden|abzantokens": {
@@ -436,7 +436,7 @@
    "n": 60
   },
   "warden|auras": {
-   "w": 34,
+   "w": 35,
    "n": 60
   },
   "warden|bfh": {
@@ -444,35 +444,35 @@
    "n": 60
   },
   "warden|bw": {
-   "w": 43,
+   "w": 41,
    "n": 60
   },
   "warden|bwmassacrats": {
-   "w": 33,
+   "w": 38,
    "n": 60
   },
   "warden|chancel": {
-   "w": 22,
+   "w": 19,
    "n": 60
   },
   "warden|levy": {
-   "w": 31,
+   "w": 30,
    "n": 60
   },
   "warden|roll": {
-   "w": 31,
+   "w": 30,
    "n": 60
   },
   "warden|thicket": {
-   "w": 25,
+   "w": 24,
    "n": 60
   },
   "warden|wskies": {
-   "w": 49,
+   "w": 48,
    "n": 60
   },
   "wskies|abzantokens": {
-   "w": 28,
+   "w": 27,
    "n": 60
   },
   "wskies|auras": {
@@ -480,23 +480,23 @@
    "n": 60
   },
   "wskies|bfh": {
-   "w": 39,
+   "w": 37,
    "n": 60
   },
   "wskies|bw": {
-   "w": 28,
+   "w": 30,
    "n": 60
   },
   "wskies|bwmassacrats": {
-   "w": 39,
+   "w": 37,
    "n": 60
   },
   "wskies|chancel": {
-   "w": 13,
+   "w": 12,
    "n": 60
   },
   "wskies|levy": {
-   "w": 32,
+   "w": 34,
    "n": 60
   },
   "wskies|roll": {
@@ -504,11 +504,11 @@
    "n": 60
   },
   "wskies|thicket": {
-   "w": 40,
+   "w": 43,
    "n": 60
   },
   "wskies|warden": {
-   "w": 11,
+   "w": 12,
    "n": 60
   }
  }

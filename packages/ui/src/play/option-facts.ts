@@ -18,7 +18,7 @@ export function optionFacts(ctx: EngineCtx, id: string, you: PlayerId): { tag: O
   if (def.types.includes("Creature")) {
     const ch = characteristics(ctx, id);
     facts.push(`${ch.power}/${ch.toughness}${o.damage > 0 ? ` (${o.damage} damage)` : ""}`);
-    if (o.summoningSick) facts.push("summoning sick");
+    if (o.summoningSick && !ch.keywords.has("haste")) facts.push("summoning sick");
   }
   if (o.tapped) facts.push("tapped");
   for (const [k, n] of Object.entries(o.counters)) if (n > 0) facts.push(`${k} ×${n}`);

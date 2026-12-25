@@ -4,22 +4,22 @@
 
 ## The table of record
 
-12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/burnfallow/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-14; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/burnfallow/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-25; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| the Rabble | Mono-Red Goblins (R) | aggro | 79.2 | 68 | −1.3 | registered |
-| the Muster | Boros Weenie (W R) | aggro | 57.6 | 57 | −0.5 | built |
-| Gr Drakonyx | Gr Drakonyx (G R) | midrange | 56.4 | 57 | −2.4 | registered, guided |
-| Hydro Rock | Hydro Rock (B G u) | midrange | 56.1 | 52 | +4.7 | registered, guided |
-| Sultai Reeve (working name) | Sultai Control (U B g) | control | 55.8 | 55 | −4.7 | registered |
-| Mardu Control | Usher Control (W B R) | midrange | 55.5 | 50 | +1.8 | registered, guided |
-| the Pall | Usher Combo (B w r) | combo | 51.7 | 53 | −7.5 | registered |
-| Grixis Abyss | Grixis Abyss (U B r) | midrange | 46.7 | 49 | +2.9 | registered, guided |
-| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 38.0 | 44 | −1.0 | registered |
-| Sultai Mill (working name) | Sultai Mill (U B g) | control | 37.1 | 46 | −3.3 | built |
-| Corona Midrange | Corona Midrange (R W g) | midrange | 36.4 | 40 | −0.8 | registered |
-| Bant Silt | Bant Mill Walls (U w g) | control | 29.7 | 31 | +12.4 | registered |
+| the Rabble | Mono-Red Goblins (R) | aggro | 77.9 | 68 | −0.9 | registered |
+| the Muster | Boros Weenie (W R) | aggro | 58.3 | 56 | −0.4 | built |
+| Hydro Rock | Hydro Rock (B G u) | midrange | 56.8 | 52 | +4.9 | registered, guided |
+| Sultai Reeve (working name) | Sultai Control (U B g) | control | 56.4 | 55 | −5.2 | registered |
+| Mardu Control | Usher Control (W B R) | midrange | 55.8 | 49 | +3.3 | registered, guided |
+| Gr Drakonyx | Gr Drakonyx (G R) | midrange | 55.3 | 56 | −4.1 | registered, guided |
+| the Pall | Usher Combo (B w r) | combo | 51.1 | 53 | −8.0 | registered |
+| Grixis Abyss | Grixis Abyss (U B r) | midrange | 46.4 | 48 | +2.6 | registered, guided |
+| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 38.9 | 45 | −0.5 | registered |
+| Sultai Mill (working name) | Sultai Mill (U B g) | control | 36.8 | 46 | −3.4 | built |
+| Corona Midrange | Corona Midrange (R W g) | midrange | 36.5 | 40 | −0.6 | registered |
+| Bant Silt | Bant Mill Walls (U w g) | control | 29.8 | 32 | +12.2 | registered |
 
 Archived (kept in the data, out of the field): none.
 
@@ -29,25 +29,25 @@ The 7 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | the Rabble | 77.5 ± 4.3 | 79.2 | −1.7 |
-| 2 | the Muster | 52.8 ± 5.2 | 57.6 | −4.8 |
-| 3 | Sultai Reeve (working name) | 51.4 ± 5.2 | 55.8 | −4.4 |
-| 4 | Gr Drakonyx | 47.8 ± 5.2 | 56.4 | −8.6 |
-| 5 | Mardu Control | 45.0 ± 5.1 | 55.5 | −10.5 |
-| 6 | the Pall | 38.6 ± 5.0 | 51.7 | −13.1 |
-| 7 | Hydro Rock | 36.9 ± 5.0 | 56.1 | −19.2 |
+| 1 | the Rabble | 75.6 ± 4.4 | 77.9 | −2.3 |
+| 2 | the Muster | 53.6 ± 5.2 | 58.3 | −4.7 |
+| 3 | Sultai Reeve (working name) | 52.8 ± 5.2 | 56.4 | −3.6 |
+| 4 | Gr Drakonyx | 47.2 ± 5.2 | 55.3 | −8.1 |
+| 5 | Mardu Control | 45.6 ± 5.1 | 55.8 | −10.2 |
+| 6 | the Pall | 38.1 ± 5.0 | 51.1 | −13.0 |
+| 7 | Hydro Rock | 37.2 ± 5.0 | 56.8 | −19.6 |
 
 Head to head (the row list's matches won, %):
 
 | | rabble | muster | reeve | drakonyx | marducontrol | pall | hydrorock |
 |---|---|---|---|---|---|---|---|
-| **rabble** | — | 70 | 88 | 87 | 72 | 70 | 78 |
-| **muster** | 30 | — | 38 | 57 | 60 | 82 | 50 |
-| **reeve** | 12 | 62 | — | 58 | 48 | 70 | 58 |
-| **drakonyx** | 13 | 43 | 42 | — | 58 | 72 | 58 |
-| **marducontrol** | 28 | 40 | 52 | 42 | — | 45 | 63 |
-| **pall** | 30 | 18 | 30 | 28 | 55 | — | 70 |
-| **hydrorock** | 22 | 50 | 42 | 42 | 37 | 30 | — |
+| **rabble** | — | 70 | 88 | 82 | 68 | 68 | 77 |
+| **muster** | 30 | — | 40 | 60 | 63 | 80 | 48 |
+| **reeve** | 12 | 60 | — | 65 | 48 | 72 | 60 |
+| **drakonyx** | 18 | 40 | 35 | — | 60 | 72 | 58 |
+| **marducontrol** | 32 | 37 | 52 | 40 | — | 50 | 63 |
+| **pall** | 32 | 20 | 28 | 28 | 50 | — | 70 |
+| **hydrorock** | 23 | 52 | 40 | 42 | 37 | 30 | — |
 
 ## Staples (ADR-170)
 
@@ -57,7 +57,7 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 
 ## the Rabble — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 68 · matches 79.2
+`rabble` · aggro · game one 68 · matches 77.9
 
 - **Lands (22):** 1 Cairnbrand · 20 Mountain · 1 Tallyflame Court
 - **Creatures (18):** 4 Flametongue Kavu · 4 Goblin Chieftain · 4 Raging Goblin · 4 Seasoned Pyromancer · 2 Siege-Gang Commander
@@ -69,7 +69,7 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 
 ## the Muster — Boros Weenie (W R)
 
-`muster` · aggro · game one 57 · matches 57.6
+`muster` · aggro · game one 56 · matches 58.3
 
 - **Lands (25):** 1 Hearthspire · 4 Mountain · 20 Plains
 - **Creatures (21):** 3 Dawnwing Marshal · 3 Emeria Angel · 4 Flametongue Kavu · 4 Savannah Lions · 4 Soul Warden · 3 Vigil Keeper
@@ -78,24 +78,9 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 - **History:**
   - contributed — S77 seed: open's the Muster, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Mox Pearl, 1 Mox Ruby, 2 Secluded Steppe, 4 Plateau, 4 Sacred Foundry; +13 Plains. The fifteen: none registered (the field builds one).
 
-## Gr Drakonyx — Gr Drakonyx (G R)
-
-`drakonyx` · midrange · game one 57 · matches 56.4
-
-- **Lands (26):** 1 Burnfallow · 17 Forest · 8 Mountain
-- **Creatures (33):** 4 Birds of Paradise · 4 Burnfallow Exuberant · 4 Drakonyx · 4 Flametongue Kavu · 4 Manaba · 4 Order Druid · 1 Pelakka Wurm · 1 Rampaging Baloths · 4 Reaper's Forerunner · 3 The Emerald Keeper
-- **Other (1):** 1 Savage Twister
-- **Its fifteen (registered):** 4 Voracious Cobra · 4 Pyroclasm · 4 Seasoned Pyromancer · 3 The Ruby Tyrant
-- **Its sideboard guide** (the whole plan: the general rules do not run after it):
-  - against wide: 4 Pyroclasm in for Birds of Paradise
-  - against wide: 4 Voracious Cobra in for Manaba
-  - against wide: 3 The Ruby Tyrant in for The Emerald Keeper
-- **History:**
-  - contributed — S77 seed: temur's Gr Drakonyx, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby, 4 Stomping Ground, 4 Taiga, 4 Valakut, the Molten Pinnacle; +1 Savage Twister, 13 Forest, 2 Mountain. The fifteen: carried whole.
-
 ## Hydro Rock — Hydro Rock (B G u)
 
-`hydrorock` · midrange · game one 52 · matches 56.1
+`hydrorock` · midrange · game one 52 · matches 56.8
 
 - **Lands (28):** 12 Forest · 1 Nightbower · 13 Swamp · 1 Volmaw · 1 Wrackroot
 - **Creatures (22):** 2 Hydroilaur · 1 Mystic Snake · 4 Order Druid · 2 Rampaging Baloths · 3 Reaper's Forerunner · 1 Seedborn Muse · 2 Seraphina, the Initiative · 3 The Jet Witch · 1 The Reeve · 3 Vampire Nighthawk
@@ -109,7 +94,7 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 
 ## Sultai Reeve (working name) — Sultai Control (U B g)
 
-`reeve` · control · game one 55 · matches 55.8
+`reeve` · control · game one 55 · matches 56.4
 
 - **Lands (26):** 7 Forest · 11 Island · 1 Nightbower · 5 Swamp · 1 Volmaw · 1 Wrackroot
 - **Creatures (16):** 4 Clio, Lady of the Depths · 4 Reaper's Forerunner · 2 Seraphina, the Initiative · 2 The Reeve · 4 Wall of Blossoms
@@ -121,7 +106,7 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 
 ## Mardu Control — Usher Control (W B R)
 
-`marducontrol` · midrange · game one 50 · matches 55.5
+`marducontrol` · midrange · game one 49 · matches 55.8
 
 - **Lands (24):** 1 Cairnbrand · 3 Mountain · 1 Obsidian Observatory · 8 Plains · 11 Swamp
 - **Creatures (24):** 4 Blood Artist · 3 Lumen, the Hearth Fire · 3 Restoration Angel · 4 Soul Warden · 3 The Jet Witch · 3 The Usher · 4 Vampire Nighthawk
@@ -144,9 +129,24 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 - **History:**
   - contributed — S77 seed: open's Mardu Control, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Blood Crypt, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 1 Sacred Foundry, 4 Badlands, 4 Godless Shrine, 4 Plateau, 4 Scrubland; +1 Sacred Helix, 11 Swamp, 3 Mountain, 8 Plains. The fifteen: carried whole.
 
+## Gr Drakonyx — Gr Drakonyx (G R)
+
+`drakonyx` · midrange · game one 56 · matches 55.3
+
+- **Lands (26):** 1 Burnfallow · 17 Forest · 8 Mountain
+- **Creatures (33):** 4 Birds of Paradise · 4 Burnfallow Exuberant · 4 Drakonyx · 4 Flametongue Kavu · 4 Manaba · 4 Order Druid · 1 Pelakka Wurm · 1 Rampaging Baloths · 4 Reaper's Forerunner · 3 The Emerald Keeper
+- **Other (1):** 1 Savage Twister
+- **Its fifteen (registered):** 4 Voracious Cobra · 4 Pyroclasm · 4 Seasoned Pyromancer · 3 The Ruby Tyrant
+- **Its sideboard guide** (the whole plan: the general rules do not run after it):
+  - against wide: 4 Pyroclasm in for Birds of Paradise
+  - against wide: 4 Voracious Cobra in for Manaba
+  - against wide: 3 The Ruby Tyrant in for The Emerald Keeper
+- **History:**
+  - contributed — S77 seed: temur's Gr Drakonyx, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby, 4 Stomping Ground, 4 Taiga, 4 Valakut, the Molten Pinnacle; +1 Savage Twister, 13 Forest, 2 Mountain. The fifteen: carried whole.
+
 ## the Pall — Usher Combo (B w r)
 
-`pall` · combo · game one 53 · matches 51.7
+`pall` · combo · game one 53 · matches 51.1
 
 - **Lands (25):** 1 Cairnbrand · 2 Mountain · 1 Plains · 21 Swamp
 - **Creatures (20):** 4 Blood Artist · 4 The Jet Witch · 4 The Usher · 4 Typhoid Rats · 4 Vampire Nighthawk
@@ -159,7 +159,7 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 
 ## Grixis Abyss — Grixis Abyss (U B r)
 
-`abyssalume` · midrange · game one 49 · matches 46.7
+`abyssalume` · midrange · game one 48 · matches 46.4
 
 - **Lands (28):** 1 Cairnbrand · 9 Island · 2 Mountain · 14 Swamp · 1 Tallyflame Court · 1 Volmaw
 - **Creatures (18):** 2 Abyssalume · 4 Clio, Lady of the Depths · 1 Drana, Kalastria Bloodchief · 2 Flametongue Kavu · 3 The Jet Witch · 3 Tidewall · 3 Vampire Nighthawk
@@ -181,7 +181,7 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 
 ## Countersnake — Four-Colour Countersnake (G U w b)
 
-`countersnake` · midrange · game one 44 · matches 38.0
+`countersnake` · midrange · game one 45 · matches 38.9
 
 - **Lands (23):** 8 Forest · 8 Island · 1 Obsidian Observatory · 3 Plains · 1 Shevelport · 1 Swamp · 1 Wrackroot
 - **Creatures (26):** 4 Birds of Paradise · 3 Clio, Lady of the Depths · 2 Deadly Recluse · 2 Mystic Snake · 4 Reaper's Forerunner · 4 Restoration Angel · 3 The Sower · 2 Tidewall · 2 Wall of Blossoms
@@ -193,7 +193,7 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 
 ## Sultai Mill (working name) — Sultai Mill (U B g)
 
-`mill` · control · game one 46 · matches 37.1
+`mill` · control · game one 46 · matches 36.8
 
 - **Lands (25):** 20 Island · 1 Nightbower · 2 Swamp · 1 Volmaw · 1 Wrackroot
 - **Creatures (23):** 4 Clio, Lady of the Depths · 4 Hedron Crab · 4 Silt Spirit · 4 Tidewall · 4 Traumatizer · 3 Zinnia, the Undertow
@@ -204,7 +204,7 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 
 ## Corona Midrange — Corona Midrange (R W g)
 
-`corona` · midrange · game one 40 · matches 36.4
+`corona` · midrange · game one 40 · matches 36.5
 
 - **Lands (27):** 1 Burnfallow · 1 Hearthspire · 15 Mountain · 9 Plains · 1 Shevelport
 - **Creatures (19):** 3 Banishing Cleric · 4 Burnfallow Exuberant · 2 Corontzasol · 3 Lumen, the Hearth Fire · 4 Storm Shaman · 3 Wall of Reverence
@@ -216,7 +216,7 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 
 ## Bant Silt — Bant Mill Walls (U w g)
 
-`silt` · control · game one 31 · matches 29.7
+`silt` · control · game one 32 · matches 29.8
 
 - **Lands (26):** 3 Forest · 16 Island · 4 Plains · 1 Ranksmere · 1 Shevelport · 1 Wrackroot
 - **Creatures (32):** 3 Arcane Collector · 4 Birds of Paradise · 4 Hedron Crab · 3 Manaba · 4 Silt Spirit · 1 The Sower · 4 Tidewall · 4 Traumatizer · 2 Wall of Reverence · 3 Whelkin

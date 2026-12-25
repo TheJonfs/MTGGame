@@ -3,14 +3,23 @@ import type { CardDef } from "@shandalar/cards";
 import { cardColors } from "@shandalar/cards";
 import { BASIC_LANDS, deckStats, isBasic, spares } from "@shandalar/world";
 import type { OracleEntry } from "../engine-bridge";
-import { CardFrame } from "./CardFrame";
+import { CardFrame, ManaChip } from "./CardFrame";
+import { SHADES, inShades } from "./shades";
 import { FloatingCardInspector } from "../world/FloatingCardInspector";
 
 import type { DeckEditorHost } from "./deck-editor-host";
 export type { DeckEditorHost } from "./deck-editor-host";
 
+/** Post-S77 (item 20): a card's colours in words of the mana symbols, on every card of the editor — the printed faces
+ * keep them only in the frame and a cost a few pixels high. Lands and colourless cards wear none. */
+function ColourBadge({ def }: { def: CardDef }) {
+  const colours = cardColors(def);
+  return colours.length ? <div className="editor-colours">{colours.map((s) => <ManaChip key={s} sym={s} />)}</div> : null;
+}
+
 export function DeckEditor({ host: h, pool, oracle }: { host: DeckEditorHost; pool: Map<string, CardDef>; oracle: Record<string, OracleEntry> }) {
-  const [filter, setFilter] = useState<"all" | "W" | "U" | "B" | "R" | "G" | "Creature" | "Instant" | "Sorcery" | "Enchantment" | "Artifact" | "Land">("all");
+  const [filter, setFilter] = useState<"all" | "Creature" | "Instant" | "Sorcery" | "Enchantment" | "Artifact" | "Land">("all");
+  const [shades, setShades] = useState<ReadonlySet<string>>(new Set()); // post-S77 (item 20): the colours shown; none picked = all
   const [sort, setSort] = useState<"name" | "cost" | "colour">("cost");
   const [search, setSearch] = useState("");
   const [printed, setPrinted] = useState(true); // S14 round 1 (Chris): printed by default in the editor too
@@ -29,8 +38,8 @@ export function DeckEditor({ host: h, pool, oracle }: { host: DeckEditorHost; po
     const def = pool.get(id);
     if (!def) return false;
     if (search && !def.name.toLowerCase().includes(search.toLowerCase())) return false;
+    if (!inShades(def, shades)) return false;
     if (filter === "all") return true;
-    if (["W", "U", "B", "R", "G"].includes(filter)) return cardColors(def).includes(filter as "W");
     return (def.types as string[]).includes(filter);
   };
   const order = (a: string, b: string) => {
@@ -47,6 +56,7 @@ export function DeckEditor({ host: h, pool, oracle }: { host: DeckEditorHost; po
     <div key={id} className="editor-card" onClick={onClick} onMouseEnter={() => setInspect(id)} title={label}>
       <div className="editor-slot"><CardFrame def={pool.get(id)!} oracle={oracle[id]} showPrinted={printed} /></div>
       <div className="editor-count">×{n}</div>
+      <ColourBadge def={pool.get(id)!} />
     </div>
   );
   const maxCurve = Math.max(1, ...stats.curve);
@@ -79,8 +89,14 @@ export function DeckEditor({ host: h, pool, oracle }: { host: DeckEditorHost; po
         <span style={{ fontSize: 11, color: "var(--ink-soft)" }}>{Object.entries(stats.types).filter(([t]) => t !== "Land").map(([t, n]) => `${t} ${n}`).join(" · ")}</span>
         <span style={{ flex: 1 }} />
         <input type="text" placeholder="search" value={search} onChange={(e) => setSearch(e.target.value)} style={{ width: 110 }} />
+        <span className="shade-filter" role="group" aria-label="colours shown">
+          {SHADES.map(([s, word]) => (
+            <button key={s} className={shades.has(s) ? "on" : ""} aria-pressed={shades.has(s)} aria-label={word} title={`${word} cards — pick several to see them together, none to see all`}
+              onClick={() => setShades((was) => { const next = new Set(was); if (!next.delete(s)) next.add(s); return next; })}><ManaChip sym={s} /></button>
+          ))}
+        </span>
         <select value={filter} onChange={(e) => setFilter(e.target.value as typeof filter)}>
-          {["all", "W", "U", "B", "R", "G", "Creature", "Instant", "Sorcery", "Enchantment", "Artifact", "Land"].map((f) => <option key={f} value={f}>{f}</option>)}
+          {["all", "Creature", "Instant", "Sorcery", "Enchantment", "Artifact", "Land"].map((f) => <option key={f} value={f}>{f === "all" ? "all types" : f}</option>)}
         </select>
         <select value={sort} onChange={(e) => setSort(e.target.value as typeof sort)}>
           <option value="cost">by cost</option><option value="name">by name</option><option value="colour">by colour</option>

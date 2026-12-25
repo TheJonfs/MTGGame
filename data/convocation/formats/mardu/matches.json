@@ -1,78 +1,78 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-14",
+ "when": "2026-12-25",
  "matchesAPairing": 60,
  "byList": {
   "brremoval": {
-   "matches": 36.7,
-   "gameOne": 42.6,
-   "later": 40.7,
+   "matches": 35.6,
+   "gameOne": 41.7,
+   "later": 40.1,
    "n": 660
   },
   "burn": {
-   "matches": 40.7,
-   "gameOne": 40.8,
-   "later": 44.2,
+   "matches": 40.5,
+   "gameOne": 42,
+   "later": 43.7,
    "n": 660
   },
   "chancel": {
-   "matches": 53.9,
-   "gameOne": 53.3,
-   "later": 51.2,
+   "matches": 56.1,
+   "gameOne": 54.4,
+   "later": 52.8,
    "n": 660
   },
   "levy": {
-   "matches": 41.9,
-   "gameOne": 43.3,
-   "later": 44.3,
+   "matches": 41.8,
+   "gameOne": 41.5,
+   "later": 45.7,
    "n": 660
   },
   "marducontrol": {
-   "matches": 69.6,
-   "gameOne": 57.7,
-   "later": 65.6,
+   "matches": 69.7,
+   "gameOne": 57.9,
+   "later": 65.5,
    "n": 660
   },
   "muster": {
-   "matches": 45.4,
-   "gameOne": 44.8,
-   "later": 48.7,
+   "matches": 45.6,
+   "gameOne": 45.9,
+   "later": 48.3,
    "n": 660
   },
   "pall": {
-   "matches": 53.6,
+   "matches": 53,
    "gameOne": 61.7,
-   "later": 47.7,
+   "later": 46.8,
    "n": 660
   },
   "rabble": {
-   "matches": 60.1,
+   "matches": 60.3,
    "gameOne": 54.2,
-   "later": 58.8,
+   "later": 59,
    "n": 660
   },
   "roll": {
-   "matches": 40.8,
-   "gameOne": 43.9,
-   "later": 43.9,
+   "matches": 41.7,
+   "gameOne": 45.2,
+   "later": 44.3,
    "n": 660
   },
   "warband": {
-   "matches": 47.3,
-   "gameOne": 48,
-   "later": 49.2,
+   "matches": 47.4,
+   "gameOne": 47.3,
+   "later": 49.6,
    "n": 660
   },
   "watch": {
-   "matches": 61.8,
-   "gameOne": 54.5,
-   "later": 60.1,
+   "matches": 60.6,
+   "gameOne": 54,
+   "later": 59.2,
    "n": 660
   },
   "witch": {
-   "matches": 48.2,
-   "gameOne": 55.2,
-   "later": 46.2,
+   "matches": 47.7,
+   "gameOne": 54.2,
+   "later": 45.8,
    "n": 660
   }
  },
@@ -82,11 +82,11 @@
    "n": 60
   },
   "brremoval|chancel": {
-   "w": 15,
+   "w": 13,
    "n": 60
   },
   "brremoval|levy": {
-   "w": 31,
+   "w": 30,
    "n": 60
   },
   "brremoval|marducontrol": {
@@ -102,15 +102,15 @@
    "n": 60
   },
   "brremoval|rabble": {
-   "w": 17,
+   "w": 14,
    "n": 60
   },
   "brremoval|roll": {
-   "w": 27.5,
+   "w": 26.5,
    "n": 60
   },
   "brremoval|warband": {
-   "w": 32.5,
+   "w": 30.5,
    "n": 60
   },
   "brremoval|watch": {
@@ -118,7 +118,7 @@
    "n": 60
   },
   "brremoval|witch": {
-   "w": 16,
+   "w": 18,
    "n": 60
   },
   "burn|brremoval": {
@@ -126,19 +126,19 @@
    "n": 60
   },
   "burn|chancel": {
-   "w": 21,
+   "w": 19,
    "n": 60
   },
   "burn|levy": {
-   "w": 30.5,
+   "w": 35,
    "n": 60
   },
   "burn|marducontrol": {
-   "w": 22,
+   "w": 21,
    "n": 60
   },
   "burn|muster": {
-   "w": 21.5,
+   "w": 22,
    "n": 60
   },
   "burn|pall": {
@@ -146,51 +146,51 @@
    "n": 60
   },
   "burn|rabble": {
-   "w": 10.5,
+   "w": 10,
    "n": 60
   },
   "burn|roll": {
-   "w": 36,
+   "w": 37.5,
    "n": 60
   },
   "burn|warband": {
-   "w": 26,
+   "w": 20.5,
    "n": 60
   },
   "burn|watch": {
-   "w": 9,
+   "w": 10,
    "n": 60
   },
   "burn|witch": {
-   "w": 32,
+   "w": 32.5,
    "n": 60
   },
   "chancel|brremoval": {
-   "w": 45,
+   "w": 47,
    "n": 60
   },
   "chancel|burn": {
-   "w": 39,
-   "n": 60
-  },
-  "chancel|levy": {
-   "w": 33,
-   "n": 60
-  },
-  "chancel|marducontrol": {
-   "w": 17,
-   "n": 60
-  },
-  "chancel|muster": {
    "w": 41,
    "n": 60
   },
+  "chancel|levy": {
+   "w": 36,
+   "n": 60
+  },
+  "chancel|marducontrol": {
+   "w": 18,
+   "n": 60
+  },
+  "chancel|muster": {
+   "w": 39,
+   "n": 60
+  },
   "chancel|pall": {
-   "w": 15,
+   "w": 17,
    "n": 60
   },
   "chancel|rabble": {
-   "w": 24,
+   "w": 27,
    "n": 60
   },
   "chancel|roll": {
@@ -198,27 +198,27 @@
    "n": 60
   },
   "chancel|warband": {
-   "w": 38,
-   "n": 60
-  },
-  "chancel|watch": {
-   "w": 30,
-   "n": 60
-  },
-  "chancel|witch": {
    "w": 39,
    "n": 60
   },
+  "chancel|watch": {
+   "w": 33,
+   "n": 60
+  },
+  "chancel|witch": {
+   "w": 38,
+   "n": 60
+  },
   "levy|brremoval": {
-   "w": 29,
+   "w": 30,
    "n": 60
   },
   "levy|burn": {
-   "w": 29.5,
+   "w": 25,
    "n": 60
   },
   "levy|chancel": {
-   "w": 27,
+   "w": 24,
    "n": 60
   },
   "levy|marducontrol": {
@@ -226,23 +226,23 @@
    "n": 60
   },
   "levy|muster": {
-   "w": 22,
+   "w": 27,
    "n": 60
   },
   "levy|pall": {
-   "w": 26,
+   "w": 29,
    "n": 60
   },
   "levy|rabble": {
-   "w": 20,
+   "w": 21,
    "n": 60
   },
   "levy|roll": {
-   "w": 35,
+   "w": 31,
    "n": 60
   },
   "levy|warband": {
-   "w": 26,
+   "w": 27,
    "n": 60
   },
   "levy|watch": {
@@ -258,11 +258,11 @@
    "n": 60
   },
   "marducontrol|burn": {
-   "w": 38,
+   "w": 39,
    "n": 60
   },
   "marducontrol|chancel": {
-   "w": 43,
+   "w": 42,
    "n": 60
   },
   "marducontrol|levy": {
@@ -270,19 +270,19 @@
    "n": 60
   },
   "marducontrol|muster": {
-   "w": 48,
+   "w": 47,
    "n": 60
   },
   "marducontrol|pall": {
-   "w": 32,
+   "w": 34,
    "n": 60
   },
   "marducontrol|rabble": {
-   "w": 40.5,
+   "w": 40,
    "n": 60
   },
   "marducontrol|roll": {
-   "w": 45,
+   "w": 47,
    "n": 60
   },
   "marducontrol|warband": {
@@ -290,7 +290,7 @@
    "n": 60
   },
   "marducontrol|watch": {
-   "w": 38,
+   "w": 36,
    "n": 60
   },
   "marducontrol|witch": {
@@ -302,27 +302,27 @@
    "n": 60
   },
   "muster|burn": {
-   "w": 38.5,
-   "n": 60
-  },
-  "muster|chancel": {
-   "w": 19,
-   "n": 60
-  },
-  "muster|levy": {
    "w": 38,
    "n": 60
   },
+  "muster|chancel": {
+   "w": 21,
+   "n": 60
+  },
+  "muster|levy": {
+   "w": 33,
+   "n": 60
+  },
   "muster|marducontrol": {
-   "w": 12,
+   "w": 13,
    "n": 60
   },
   "muster|pall": {
-   "w": 25,
+   "w": 27,
    "n": 60
   },
   "muster|rabble": {
-   "w": 20,
+   "w": 19,
    "n": 60
   },
   "muster|roll": {
@@ -334,7 +334,7 @@
    "n": 60
   },
   "muster|watch": {
-   "w": 18,
+   "w": 21,
    "n": 60
   },
   "muster|witch": {
@@ -350,19 +350,19 @@
    "n": 60
   },
   "pall|chancel": {
-   "w": 45,
+   "w": 43,
    "n": 60
   },
   "pall|levy": {
-   "w": 34,
+   "w": 31,
    "n": 60
   },
   "pall|marducontrol": {
-   "w": 28,
+   "w": 26,
    "n": 60
   },
   "pall|muster": {
-   "w": 35,
+   "w": 33,
    "n": 60
   },
   "pall|rabble": {
@@ -374,11 +374,11 @@
    "n": 60
   },
   "pall|warband": {
-   "w": 28,
+   "w": 30,
    "n": 60
   },
   "pall|watch": {
-   "w": 18,
+   "w": 21,
    "n": 60
   },
   "pall|witch": {
@@ -386,27 +386,27 @@
    "n": 60
   },
   "rabble|brremoval": {
-   "w": 43,
+   "w": 46,
    "n": 60
   },
   "rabble|burn": {
-   "w": 49.5,
+   "w": 50,
    "n": 60
   },
   "rabble|chancel": {
-   "w": 36,
+   "w": 33,
    "n": 60
   },
   "rabble|levy": {
-   "w": 40,
+   "w": 39,
    "n": 60
   },
   "rabble|marducontrol": {
-   "w": 19.5,
+   "w": 20,
    "n": 60
   },
   "rabble|muster": {
-   "w": 40,
+   "w": 41,
    "n": 60
   },
   "rabble|pall": {
@@ -418,11 +418,11 @@
    "n": 60
   },
   "rabble|warband": {
-   "w": 35.5,
+   "w": 35,
    "n": 60
   },
   "rabble|watch": {
-   "w": 16,
+   "w": 17,
    "n": 60
   },
   "rabble|witch": {
@@ -430,11 +430,11 @@
    "n": 60
   },
   "roll|brremoval": {
-   "w": 32.5,
+   "w": 33.5,
    "n": 60
   },
   "roll|burn": {
-   "w": 24,
+   "w": 22.5,
    "n": 60
   },
   "roll|chancel": {
@@ -442,11 +442,11 @@
    "n": 60
   },
   "roll|levy": {
-   "w": 25,
+   "w": 29,
    "n": 60
   },
   "roll|marducontrol": {
-   "w": 15,
+   "w": 13,
    "n": 60
   },
   "roll|muster": {
@@ -462,31 +462,31 @@
    "n": 60
   },
   "roll|warband": {
-   "w": 23,
+   "w": 24,
    "n": 60
   },
   "roll|watch": {
-   "w": 27,
+   "w": 28,
    "n": 60
   },
   "roll|witch": {
-   "w": 27,
+   "w": 29,
    "n": 60
   },
   "warband|brremoval": {
-   "w": 27.5,
+   "w": 29.5,
    "n": 60
   },
   "warband|burn": {
-   "w": 34,
+   "w": 39.5,
    "n": 60
   },
   "warband|chancel": {
-   "w": 22,
+   "w": 21,
    "n": 60
   },
   "warband|levy": {
-   "w": 34,
+   "w": 33,
    "n": 60
   },
   "warband|marducontrol": {
@@ -498,23 +498,23 @@
    "n": 60
   },
   "warband|pall": {
-   "w": 32,
+   "w": 30,
    "n": 60
   },
   "warband|rabble": {
-   "w": 24.5,
+   "w": 25,
    "n": 60
   },
   "warband|roll": {
-   "w": 37,
+   "w": 36,
    "n": 60
   },
   "warband|watch": {
-   "w": 21,
+   "w": 20,
    "n": 60
   },
   "warband|witch": {
-   "w": 35,
+   "w": 34,
    "n": 60
   },
   "watch|brremoval": {
@@ -522,11 +522,11 @@
    "n": 60
   },
   "watch|burn": {
-   "w": 51,
+   "w": 50,
    "n": 60
   },
   "watch|chancel": {
-   "w": 30,
+   "w": 27,
    "n": 60
   },
   "watch|levy": {
@@ -534,43 +534,43 @@
    "n": 60
   },
   "watch|marducontrol": {
-   "w": 22,
+   "w": 24,
    "n": 60
   },
   "watch|muster": {
-   "w": 42,
-   "n": 60
-  },
-  "watch|pall": {
-   "w": 42,
-   "n": 60
-  },
-  "watch|rabble": {
-   "w": 44,
-   "n": 60
-  },
-  "watch|roll": {
-   "w": 33,
-   "n": 60
-  },
-  "watch|warband": {
    "w": 39,
    "n": 60
   },
+  "watch|pall": {
+   "w": 39,
+   "n": 60
+  },
+  "watch|rabble": {
+   "w": 43,
+   "n": 60
+  },
+  "watch|roll": {
+   "w": 32,
+   "n": 60
+  },
+  "watch|warband": {
+   "w": 40,
+   "n": 60
+  },
   "watch|witch": {
-   "w": 27,
-   "n": 60
-  },
-  "witch|brremoval": {
-   "w": 44,
-   "n": 60
-  },
-  "witch|burn": {
    "w": 28,
    "n": 60
   },
+  "witch|brremoval": {
+   "w": 42,
+   "n": 60
+  },
+  "witch|burn": {
+   "w": 27.5,
+   "n": 60
+  },
   "witch|chancel": {
-   "w": 21,
+   "w": 22,
    "n": 60
   },
   "witch|levy": {
@@ -594,15 +594,15 @@
    "n": 60
   },
   "witch|roll": {
-   "w": 33,
+   "w": 31,
    "n": 60
   },
   "witch|warband": {
-   "w": 25,
+   "w": 26,
    "n": 60
   },
   "witch|watch": {
-   "w": 33,
+   "w": 32,
    "n": 60
   }
  }

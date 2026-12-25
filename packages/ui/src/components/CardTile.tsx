@@ -27,6 +27,7 @@ export function CardTile({
   const def = ctx.defs.def(obj.cardId);
   const isCreature = def.types.includes("Creature");
   const chars = isCreature ? characteristics(ctx, obj.id) : null;
+  const sick = !!chars && obj.summoningSick && !chars.keywords.has("haste"); // CR 302.6 (post-S77): haste, printed or granted, is not sick
   const printedP = def.power ?? 0;
   const printedT = def.toughness ?? 0;
   const delta = chars ? chars.power + chars.toughness - printedP - printedT : 0;
@@ -34,7 +35,7 @@ export function CardTile({
     "tile",
     small ? "small" : "",
     obj.tapped ? "tapped" : "",
-    obj.summoningSick && isCreature ? "sick" : "",
+    sick ? "sick" : "",
     selected ? "selected" : "",
     controller ? `ctl-${controller}` : "",
     extraClass ?? "",
@@ -75,7 +76,7 @@ export function CardTile({
         </div>
       )}
       <div className="badges">
-        {obj.summoningSick && isCreature && <img src="/icons/status-sick.svg" alt="summoning sick" />}
+        {sick && <img src="/icons/status-sick.svg" alt="summoning sick" />}
         {plus > 0 && <img src="/icons/counter-plus.svg" alt={`+1/+1 x${plus}`} />}
         {minus > 0 && <img src="/icons/counter-minus.svg" alt={`-1/-1 x${minus}`} />}
         {Object.entries(obj.counters)

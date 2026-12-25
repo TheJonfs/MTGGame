@@ -1,0 +1,35 @@
+// Head to head: the pilot with a rule against the pilot without it, the same deal twice (the rule in seat 0, then in seat 1).
+// Copy to packages/world/src/_ab.mts. args: i/n deals offFor the "old" side  offForBoth  weights(a,m,c)  out
+import { writeFileSync } from "node:fs";
+import { loadCardPool } from "@shandalar/cards/loader";
+import { runMatch } from "@shandalar/engine";
+import { HeuristicAgent, difficultyProfile } from "@shandalar/agents";
+import { RETURN_SWING } from "../../agents/src/heuristic-agent.ts";
+import { readFileSync } from "node:fs";
+import { rollSealedPool } from "./packs.js";
+import { buildLimitedDeck } from "./limited-builder.js";
+import { limitedView } from "./rating.js";
+import { FORMAT_FIELD } from "@shandalar/sim/open-decks";
+const [si, sn] = process.argv[2]!.split("/").map(Number) as [number, number], N = Number(process.argv[3]);
+const list = (x?: string) => (x ?? "").split(",").filter((y) => y && y !== "-"), OLD = list(process.argv[4]), BOTH = list(process.argv[5]);
+const w = list(process.argv[6]).map(Number); if (w.length === 3) Object.assign(RETURN_SWING, { aggro: w[0], midrange: w[1], control: w[2] });
+const cards = loadCardPool("data/cards").cards, FORMATS = Object.keys(FORMAT_FIELD).filter((f) => Object.keys(FORMAT_FIELD[f]!).length >= 8);
+const base = Number(process.env.AB_SEED ?? 7000000);
+let r = (base + 7919 * (si + 1)) & 0x7fffffff; const rnd = (n: number) => { r = (r * 1103515245 + 12345) & 0x7fffffff; return (r >> 8) % n; };
+const SEALED: any[] = [];
+if (process.env.AB_FIELD === "sealed") { // forty-eight Sealed decks a shard, as the Convocation builds them
+  const rd = (f: string) => JSON.parse(readFileSync("data/convocation/" + f, "utf8")), set = rd("sets.json").sets.find((x: any) => x.id === "plane"), recipe = rd("recipes.json").recipes.find((x: any) => x.id === set.recipe), rating = limitedView(rd("card-rating.json"));
+  for (let i = 0; i < 48; i++) SEALED.push({ archetype: "midrange", decklist: buildLimitedDeck(rollSealedPool(set, recipe, cards, rd("sets.json").power, base + si * 1000 + i, 6).flat(), rating, cards, {}).deck });
+}
+const out: any[] = [];
+for (let g = 0; g < N; g++) {
+  const F: any = SEALED.length ? SEALED : FORMAT_FIELD[FORMATS[rnd(FORMATS.length)]!]!, keys = Object.keys(F), d = [F[keys[rnd(keys.length)]!]!, F[keys[rnd(keys.length)]!]!] as any[], seed = base + si * 100000 + g;
+  const win: number[] = [], arch: string[] = [];
+  for (const on of [0, 1]) {
+    const mk = (k: 0 | 1) => new HeuristicAgent(seed * 2 + k, cards, { ...difficultyProfile("master", d[k].archetype, d[1 - k].decklist, d[k].decklist), off: k === on ? BOTH : [...BOTH, ...OLD] });
+    const res = await runMatch({ seed, players: [{ name: "a", decklist: d[0].decklist, agent: "h" }, { name: "b", decklist: d[1].decklist, agent: "h" }], rules: { startingLife: 20, handSize: 7, mulligan: "london", maxTurns: 100 }, modifiers: [] }, cards, [mk(0), mk(1)]);
+    win.push(res.winner === null ? 0.5 : res.winner === on ? 1 : 0); arch.push(d[on].archetype);
+  }
+  out.push({ win, arch });
+}
+writeFileSync(process.argv[7]!, JSON.stringify(out));

@@ -1,0 +1,42 @@
+// Counting probe for books 208 (the lethal chump) and 209 (the return swing). Copy to packages/world/src/_probe.mts; args: shard/n games-per-shard
+import { writeFileSync } from "node:fs";
+import { loadCardPool } from "@shandalar/cards/loader";
+import { runMatch, type GameView, type ActionRequest, type Action, type Agent } from "@shandalar/engine";
+import { HeuristicAgent, difficultyProfile } from "@shandalar/agents";
+import { FORMAT_FIELD } from "@shandalar/sim/open-decks";
+import { simulateCombat } from "../../agents/src/combat-sim.ts";
+const [si, sn] = (process.argv[2] ?? "0/1").split("/").map(Number) as [number, number], G = Number(process.argv[3] ?? 10);
+const cards = loadCardPool("data/cards").cards, OFF = (process.argv[4] ?? "").split(",").filter(Boolean);
+const FORMATS = ["open", "peasant", "naya", "esper", "bodies", "nothing-dear"];
+let r = 7919 * (si + 1); const rnd = (n: number) => { r = (r * 1103515245 + 12345) & 0x7fffffff; return (r >> 8) % n; };
+const rows: any[] = []; let turnsAll = 0, games = 0;
+for (let g = 0; g < G; g++) {
+  const F = FORMAT_FIELD[FORMATS[rnd(FORMATS.length)]!]!, keys = Object.keys(F), a = F[keys[rnd(keys.length)]!]!, b = F[keys[rnd(keys.length)]!]!;
+  const pend: any[] = [null, null];
+  class W implements Agent {
+    constructor(private i: any, private seat: 0 | 1) {}
+    async chooseAction(v: GameView, q: ActionRequest): Promise<Action> {
+      const p = pend[this.seat]; if (p && v.turn > p.turn + 1) { p.lifeAfterTheirTurn = v.life[this.seat]; pend[this.seat] = null; }
+      const x = await this.i.chooseAction(v, q);
+      if (x.type === "declareAttacker" && v.combat.attackers.length === 0) {
+        // the whole planned set, asked of the pilot step by step (an all-out attack is never asked for its "done")
+        const me = this.seat, opp = 1 - me, set = [x.objectId as string]; let acts = q.actions.filter((z: any) => z.objectId !== x.objectId);
+        while (acts.length > 1) { const z = await this.i.attackChoice({ ...v, combat: { ...v.combat, attackers: [...set] } }, { ...q, actions: acts }); if (z.type !== "declareAttacker") break; set.push(z.objectId); acts = acts.filter((w: any) => w.objectId !== z.objectId); }
+        const cs = this.i.attackSimCreatures(v);
+        const run = async (s: string[], ch: boolean) => simulateCombat(cs, me, s, this.i.greedyBlocks(v, cs, s, opp, ch), [v.life[0], v.life[1]] as never);
+        const naive = await run(set, false), real = await run(set, true), kill = (o: any) => v.life[opp]! - o.playerDamage[opp] <= 0;
+        const able = q.actions.filter((z: any) => z.type === "declareAttacker").map((z: any) => z.objectId as string);
+        const all = kill(real) ? null : await run(able, true);
+        const row = { seed: g, si, turn: v.turn, arch: this.i.profile.archetype, life: v.life[me], opp: v.life[opp], n: set.length, able: able.length, naiveKill: kill(naive), realKill: kill(real), allKill: all ? kill(all) : null, dmg: real.playerDamage[opp], naiveDmg: naive.playerDamage[opp], home: this.i.crackbackDamage(v, [], null), away: this.i.crackbackDamage(v, set, real), lost: [...real.dead].filter((d) => cs.find((c: any) => c.id === d)?.controller === me).length, took: [...real.dead].filter((d) => cs.find((c: any) => c.id === d)?.controller !== me).length, lifeAfterTheirTurn: null as number | null, won: false, over: false, seat: me };
+        rows.push(row); pend[me] = row;
+      }
+      return x;
+    }
+  }
+  const seed = 500000 + si * 100000 + g, mk = (me: any, th: any, k: 0 | 1) => new W(new HeuristicAgent(seed * 2 + k, cards, { ...difficultyProfile("master", me.archetype, th.decklist, me.decklist), off: OFF }), k);
+  const start = rows.length;
+  const res = await runMatch({ seed, players: [{ name: "a", decklist: a.decklist, agent: "h" as never }, { name: "b", decklist: b.decklist, agent: "h" as never }], rules: { startingLife: 20, handSize: 7, mulligan: "london", maxTurns: 100 } }, cards, [mk(a, b, 0), mk(b, a, 1)]);
+  games++; turnsAll += res.turns;
+  for (const x of rows.slice(start)) { x.won = res.winner === x.seat; x.over = res.turns === x.turn; }
+}
+writeFileSync(process.argv[5] ?? `analysis/s77/combat/probe_${si}.json`, JSON.stringify({ games, turnsAll, rows }));

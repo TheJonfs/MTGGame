@@ -7,6 +7,7 @@ import { CardFrame } from "../components/CardFrame";
 import { FloatingCardInspector } from "../world/FloatingCardInspector";
 import { cardColors } from "@shandalar/cards";
 import { PlayMatch } from "../play/PlayMatch";
+import { FinalBoard } from "../play/final-board";
 import { ConvocationController, finishTitle, stageName } from "./convocation-controller";
 
 /**
@@ -390,6 +391,16 @@ function Prize({ c, pool, oracle }: { c: ConvocationController; pool: Map<string
   const staged = !!e.stages, allowance = staged ? keepAllowance(e) : 1, kept = staged ? e.keptCards ?? [] : e.kept ? [e.kept] : [];
   const prize = c.prize();
   const ground = c.groundPrize();
+  // Post-S77: a prize is picked, then confirmed — one click used to claim it.
+  const [pick, setPick] = useState<{ kind: "keep" | "ground"; id: string } | null>(null);
+  const card = (kind: "keep" | "ground", id: string) => (
+    <div key={id} className={`editor-card${pick?.kind === kind && pick.id === id ? " picked" : ""}`} title={pool.get(id)!.name} onClick={() => setPick({ kind, id })}><div className="editor-slot"><CardFrame def={pool.get(id)!} oracle={oracle[id]} showPrinted /></div></div>
+  );
+  const confirmPick = (kind: "keep" | "ground") => (
+    <button className="primary" style={{ marginTop: 8 }} disabled={pick?.kind !== kind} onClick={() => { if (pick?.kind !== kind) return; if (kind === "keep") c.keep(pick.id); else c.chooseGround(pick.id); setPick(null); }}>
+      {pick?.kind === kind ? `${kind === "keep" ? "Keep" : "Choose"} ${pool.get(pick.id)!.name}` : "Choose a card"}
+    </button>
+  );
   const ids = [...new Set(staged ? lastLimitedPool(e) : e.field[0]!.pool)].filter((id) => c.keepable(id)).sort((a, b) => pool.get(a)!.name.localeCompare(pool.get(b)!.name));
   return (
     <Page wide>
@@ -403,17 +414,19 @@ function Prize({ c, pool, oracle }: { c: ConvocationController; pool: Map<string
         <>
           <div className="flyout-title" style={{ marginTop: 14 }}>{ground.chosen.length >= ground.count ? `The High Ground${ground.chosen.length > 1 ? "s" : ""} ${ground.chosen.map((g) => pool.get(g)?.name ?? g).join(" and ")} go${ground.chosen.length > 1 ? "" : "es"} home with you.` : `The champion's prize: choose ${ground.count - ground.chosen.length === 1 ? (ground.count > 1 ? "a second" : "a") : "two"} High Ground${ground.count - ground.chosen.length > 1 ? "s" : ""}.${ground.chosen.length ? ` You have chosen ${ground.chosen.map((g) => pool.get(g)?.name ?? g).join(" and ")}.` : ""}`}</div>
           {ground.chosen.length < ground.count && (
-            <div className="editor-grid" style={{ marginTop: 6 }}>
-              {ground.choices.map((id) => <div key={id} className="editor-card" title={`choose ${pool.get(id)!.name}`} onClick={() => c.chooseGround(id)}><div className="editor-slot"><CardFrame def={pool.get(id)!} oracle={oracle[id]} showPrinted /></div></div>)}
-            </div>
+            <>
+              <div className="editor-grid" style={{ marginTop: 6 }}>{ground.choices.map((id) => card("ground", id))}</div>
+              {confirmPick("ground")}
+            </>
           )}
         </>
       )}
       <div className="flyout-title" style={{ marginTop: 14 }}>{allowance === 0 ? "The eight keep a card from their last Limited pool; you finished outside them." : kept.length ? `You keep ${kept.map((k) => pool.get(k)?.name ?? k).join(" and ")}.${kept.length < allowance ? " Choose one more." : ""}` : allowance === 2 ? "Keep two cards from your last draft" : staged ? "Keep one card from your last draft" : "Keep one card from your pool"}</div>
       {kept.length < allowance && (
-        <div className="editor-grid" style={{ maxHeight: 300, overflowY: "auto", marginTop: 6 }}>
-          {ids.map((id) => <div key={id} className="editor-card" title={`keep ${pool.get(id)!.name}`} onClick={() => c.keep(id)}><div className="editor-slot"><CardFrame def={pool.get(id)!} oracle={oracle[id]} showPrinted /></div></div>)}
-        </div>
+        <>
+          <div className="editor-grid" style={{ maxHeight: 300, overflowY: "auto", marginTop: 6 }}>{ids.map((id) => card("keep", id))}</div>
+          {confirmPick("keep")}
+        </>
       )}
       <div style={{ marginTop: 14, display: "flex", gap: 8 }}>
         <button className="primary" onClick={() => c.leave()}>Leave the hall</button>
@@ -431,6 +444,22 @@ export function ConvocationApp() {
   useEffect(() => c.subscribe(() => force((n) => n + 1)), [c]);
   (globalThis as { __cc?: ConvocationController }).__cc = c;
 
+  const board = useMemo(() => new FinalBoard(), []); // post-S77: the finished game's board, until the player moves on
+  c.boardCleared = () => board.clear();
+  const finished = board.track(c.screen.kind === "match" ? c.match : null);
+  const leaveBoard = () => { board.release(); force((n) => n + 1); };
+  if (finished) {
+    return (
+      <div style={{ height: "100%", display: "flex", flexDirection: "column" }}>
+        <div className="convocation-banner" style={{ padding: "5px 12px", background: "var(--ink)", color: "var(--parchment)", fontSize: 13, display: "flex", gap: 14 }}>
+          <b style={{ fontFamily: "var(--serif)" }}>The final board</b>
+          <span>against {finished.names[1]}</span>
+        </div>
+        <div style={{ flex: 1, minHeight: 0 }}><PlayMatch key={finished.seed} c={finished} pool={pool} oracle={oracle} onGameOver={() => { /* the controller's series takes over */ }} onContinue={leaveBoard} /></div>
+      </div>
+    );
+  }
+
   const k = c.screen.kind;
   if (k === "trophies") return <Trophies c={c} pool={pool} />;
   if (k === "door" || !c.event) return <Door c={c} />;
@@ -445,7 +474,7 @@ export function ConvocationApp() {
           {c.isStaged() && !c.screen.sideboarding && !c.registration() && <span style={{ opacity: 0.85 }}>{c.stageLabel()}</span>}
           {c.registration() && <span style={{ opacity: 0.85 }}>Decklists{c.registration()!.left > 1 ? ` (${c.registration()!.left} to register)` : ""}</span>}
           <b style={{ fontFamily: "var(--serif)" }}>{c.registration() ? `Register your deck for ${c.registration()!.formatName.replace(/^The /, "the ")} — it plays Day ${c.registration()!.days.join(" and Day ")}${c.registration()!.days.includes(c.event.stages!.length) ? ", and the Umbel" : ""}.` : c.screen.sideboarding ? "Between games" : c.isConstructed() ? `A Convocation — ${c.formatName()}.` : c.isDraft() ? "Forty-five picks. Build from them." : `A Convocation — Sealed, ${COUNT[c.event.field.length] ?? c.event.field.length} seats.`}</b>
-          <span>{c.registration() ? "As at the Pro Tour, the deck is registered before the first day and cannot change." : c.screen.sideboarding ? (c.isConstructed() ? "Change your deck from your registered seventy-five; sixty cards or more. Your next match starts from the registered sixty again." : "Change your deck from your pool; forty cards or more.") : c.buildingSide() ? "Up to fifteen cards beside the sixty — registered with it, and locked with it. Between games you may swap within the seventy-five." : c.isConstructed() ? "Every card the format allows is yours. Build sixty or more, take a suggestion, or bring a saved deck — then its sideboard." : c.isDraft() ? "Build at least forty cards from your picks; basic lands are free." : "Six packs are open. Build at least forty cards; basic lands are free."}</span>
+          <span>{c.registration() ? "As at the Pro Tour, the deck is registered before the first day and cannot change." : c.screen.sideboarding ? (c.isConstructed() ? "Change your deck from your registered seventy-five; sixty cards or more. Your next match starts from the registered sixty again." : "Change your deck from your pool; forty cards or more. Your next match starts from the registered deck again.") : c.buildingSide() ? "Up to fifteen cards beside the sixty — registered with it, and locked with it. Between games you may swap within the seventy-five." : c.isConstructed() ? "Every card the format allows is yours. Build sixty or more, take a suggestion, or bring a saved deck — then its sideboard." : c.isDraft() ? "Build at least forty cards from your picks; basic lands are free." : "Six packs are open. Build at least forty cards; basic lands are free."}</span>
           <span style={{ flex: 1 }} />
           {!c.screen.sideboarding && c.isConstructed() && (
             <button onClick={() => (c.buildingSide() ? c.toMainDeck() : c.toSideboard())} title="the two pages of a Constructed registration: the sixty, and the sideboard of up to fifteen">{c.buildingSide() ? "← the sixty" : `the sideboard (${c.sideboardCount()}/15) →`}</button>
@@ -478,11 +507,11 @@ export function ConvocationApp() {
         <div className="convocation-banner" style={{ padding: "5px 12px", background: "var(--ink)", color: "var(--parchment)", fontSize: 13, display: "flex", gap: 14 }}>
           <b style={{ fontFamily: "var(--serif)" }}>Game {s.games.length + 1} of 3</b>
           <SeriesLine c={c} />
-          <span>{c.match.spec.rules.startingPlayer === 0 ? "you play first" : "you draw first"}</span>
+          <span>{c.match.spec.rules.startingPlayer === 0 ? "you are on the play" : "you are on the draw"}</span>
           <span style={{ flex: 1 }} />
           <button className="linkish" title="download this game so far — the spec and every move — for a bug report or an AI decision to replay" onClick={() => { const e = c.event!, b = new Blob([c.match!.logSnapshot(`Convocation seed ${e.seed}, round ${e.round}${e.stages ? `, day ${(e.stage ?? 0) + 1}` : ""}`)], { type: "application/json" }), a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = `convocation-game-r${e.round}-t${c.match!.game.state.turn}.json`; a.click(); }}>save this game's log</button>
         </div>
-        <div style={{ flex: 1, minHeight: 0 }}><PlayMatch key={c.match.seed} c={c.match} pool={pool} oracle={oracle} onGameOver={() => { /* the controller's series takes over */ }} /></div>
+        <div style={{ flex: 1, minHeight: 0 }}><PlayMatch key={c.match.seed} c={c.match} pool={pool} oracle={oracle} onGameOver={() => { /* the controller's series takes over */ }} onContinue={leaveBoard} /></div>
       </div>
     );
   }

@@ -1,96 +1,96 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-14",
+ "when": "2026-12-25",
  "matchesAPairing": 60,
  "byList": {
   "aerie": {
-   "matches": 37.6,
-   "gameOne": 40.7,
-   "later": 41.8,
+   "matches": 38.3,
+   "gameOne": 40.9,
+   "later": 42.7,
    "n": 660
   },
   "bantsnake": {
-   "matches": 51.8,
-   "gameOne": 49.7,
-   "later": 52.1,
+   "matches": 52,
+   "gameOne": 50.6,
+   "later": 51.9,
    "n": 660
   },
   "dragons": {
-   "matches": 37.6,
-   "gameOne": 44.3,
-   "later": 41.1,
+   "matches": 37.4,
+   "gameOne": 43.1,
+   "later": 41.4,
    "n": 660
   },
   "emeraldsnakes": {
-   "matches": 73.4,
-   "gameOne": 64.6,
+   "matches": 72.7,
+   "gameOne": 63.8,
    "later": 65.1,
    "n": 660
   },
   "marducontrol": {
-   "matches": 65.2,
-   "gameOne": 58.6,
-   "later": 60.7,
-   "n": 660
-  },
-  "mbclio": {
-   "matches": 58.3,
-   "gameOne": 56.2,
-   "later": 55.2,
-   "n": 660
-  },
-  "mbmid": {
-   "matches": 35.5,
-   "gameOne": 40.5,
-   "later": 40.4,
-   "n": 660
-  },
-  "muster": {
-   "matches": 49.2,
-   "gameOne": 48.4,
-   "later": 48.9,
-   "n": 660
-  },
-  "rabble": {
-   "matches": 43.6,
-   "gameOne": 45.8,
-   "later": 45.6,
-   "n": 660
-  },
-  "reaperclio": {
-   "matches": 69.1,
-   "gameOne": 68.6,
+   "matches": 65,
+   "gameOne": 58.5,
    "later": 60.5,
    "n": 660
   },
+  "mbclio": {
+   "matches": 58,
+   "gameOne": 56.8,
+   "later": 54.9,
+   "n": 660
+  },
+  "mbmid": {
+   "matches": 35.7,
+   "gameOne": 40.8,
+   "later": 40.1,
+   "n": 660
+  },
+  "muster": {
+   "matches": 49.1,
+   "gameOne": 49.4,
+   "later": 48.4,
+   "n": 660
+  },
+  "rabble": {
+   "matches": 43.3,
+   "gameOne": 45.3,
+   "later": 45.2,
+   "n": 660
+  },
+  "reaperclio": {
+   "matches": 69.5,
+   "gameOne": 69.2,
+   "later": 61,
+   "n": 660
+  },
   "stampede": {
-   "matches": 51.9,
-   "gameOne": 48.6,
-   "later": 52.7,
+   "matches": 51.5,
+   "gameOne": 47.5,
+   "later": 52.5,
    "n": 660
   },
   "wurmspeaker": {
-   "matches": 27,
+   "matches": 27.4,
    "gameOne": 34,
-   "later": 35.8,
+   "later": 36.2,
    "n": 660
   }
  },
  "byPair": {
   "aerie|bantsnake": {
-   "w": 25,
+   "w": 20,
    "n": 60
   },
   "aerie|dragons": {
-   "w": 31,
+   "w": 34,
    "n": 60
   },
   "aerie|emeraldsnakes": {
-   "w": 13,
+   "w": 11,
    "n": 60
   },
   "aerie|marducontrol": {
-   "w": 17,
+   "w": 19,
    "n": 60
   },
   "aerie|mbclio": {
@@ -98,23 +98,23 @@
    "n": 60
   },
   "aerie|mbmid": {
-   "w": 25.5,
+   "w": 25,
    "n": 60
   },
   "aerie|muster": {
-   "w": 19,
+   "w": 24,
    "n": 60
   },
   "aerie|rabble": {
-   "w": 25.5,
+   "w": 25,
    "n": 60
   },
   "aerie|reaperclio": {
-   "w": 13,
+   "w": 14,
    "n": 60
   },
   "aerie|stampede": {
-   "w": 22,
+   "w": 24,
    "n": 60
   },
   "aerie|wurmspeaker": {
@@ -122,15 +122,15 @@
    "n": 60
   },
   "bantsnake|aerie": {
-   "w": 35,
+   "w": 40,
    "n": 60
   },
   "bantsnake|dragons": {
-   "w": 45,
+   "w": 43,
    "n": 60
   },
   "bantsnake|emeraldsnakes": {
-   "w": 21,
+   "w": 23,
    "n": 60
   },
   "bantsnake|marducontrol": {
@@ -138,23 +138,23 @@
    "n": 60
   },
   "bantsnake|mbclio": {
-   "w": 16,
+   "w": 17,
    "n": 60
   },
   "bantsnake|mbmid": {
-   "w": 28,
+   "w": 26,
    "n": 60
   },
   "bantsnake|muster": {
-   "w": 24,
+   "w": 26,
    "n": 60
   },
   "bantsnake|rabble": {
-   "w": 38,
+   "w": 35,
    "n": 60
   },
   "bantsnake|reaperclio": {
-   "w": 22,
+   "w": 21,
    "n": 60
   },
   "bantsnake|stampede": {
@@ -162,19 +162,19 @@
    "n": 60
   },
   "bantsnake|wurmspeaker": {
-   "w": 45,
+   "w": 44,
    "n": 60
   },
   "dragons|aerie": {
-   "w": 29,
+   "w": 26,
    "n": 60
   },
   "dragons|bantsnake": {
-   "w": 15,
+   "w": 17,
    "n": 60
   },
   "dragons|emeraldsnakes": {
-   "w": 6,
+   "w": 8,
    "n": 60
   },
   "dragons|marducontrol": {
@@ -182,15 +182,15 @@
    "n": 60
   },
   "dragons|mbclio": {
-   "w": 24,
+   "w": 26,
    "n": 60
   },
   "dragons|mbmid": {
-   "w": 43,
+   "w": 41,
    "n": 60
   },
   "dragons|muster": {
-   "w": 24,
+   "w": 23,
    "n": 60
   },
   "dragons|rabble": {
@@ -206,23 +206,23 @@
    "n": 60
   },
   "dragons|wurmspeaker": {
-   "w": 40,
-   "n": 60
-  },
-  "emeraldsnakes|aerie": {
-   "w": 47,
-   "n": 60
-  },
-  "emeraldsnakes|bantsnake": {
    "w": 39,
    "n": 60
   },
+  "emeraldsnakes|aerie": {
+   "w": 49,
+   "n": 60
+  },
+  "emeraldsnakes|bantsnake": {
+   "w": 37,
+   "n": 60
+  },
   "emeraldsnakes|dragons": {
-   "w": 54,
+   "w": 52,
    "n": 60
   },
   "emeraldsnakes|marducontrol": {
-   "w": 29,
+   "w": 30,
    "n": 60
   },
   "emeraldsnakes|mbclio": {
@@ -234,27 +234,27 @@
    "n": 60
   },
   "emeraldsnakes|muster": {
-   "w": 47,
+   "w": 46,
    "n": 60
   },
   "emeraldsnakes|rabble": {
-   "w": 44,
+   "w": 42.5,
    "n": 60
   },
   "emeraldsnakes|reaperclio": {
-   "w": 45,
+   "w": 41,
    "n": 60
   },
   "emeraldsnakes|stampede": {
-   "w": 42,
+   "w": 43,
    "n": 60
   },
   "emeraldsnakes|wurmspeaker": {
-   "w": 50,
+   "w": 52,
    "n": 60
   },
   "marducontrol|aerie": {
-   "w": 43,
+   "w": 41,
    "n": 60
   },
   "marducontrol|bantsnake": {
@@ -266,7 +266,7 @@
    "n": 60
   },
   "marducontrol|emeraldsnakes": {
-   "w": 31,
+   "w": 30,
    "n": 60
   },
   "marducontrol|mbclio": {
@@ -274,7 +274,7 @@
    "n": 60
   },
   "marducontrol|mbmid": {
-   "w": 46.5,
+   "w": 47,
    "n": 60
   },
   "marducontrol|muster": {
@@ -282,11 +282,11 @@
    "n": 60
   },
   "marducontrol|rabble": {
-   "w": 42.5,
+   "w": 44,
    "n": 60
   },
   "marducontrol|reaperclio": {
-   "w": 40,
+   "w": 39,
    "n": 60
   },
   "marducontrol|stampede": {
@@ -294,7 +294,7 @@
    "n": 60
   },
   "marducontrol|wurmspeaker": {
-   "w": 50,
+   "w": 51,
    "n": 60
   },
   "mbclio|aerie": {
@@ -302,11 +302,11 @@
    "n": 60
   },
   "mbclio|bantsnake": {
-   "w": 44,
+   "w": 43,
    "n": 60
   },
   "mbclio|dragons": {
-   "w": 36,
+   "w": 34,
    "n": 60
   },
   "mbclio|emeraldsnakes": {
@@ -318,11 +318,11 @@
    "n": 60
   },
   "mbclio|mbmid": {
-   "w": 44.5,
+   "w": 47,
    "n": 60
   },
   "mbclio|muster": {
-   "w": 37,
+   "w": 36,
    "n": 60
   },
   "mbclio|rabble": {
@@ -330,7 +330,7 @@
    "n": 60
   },
   "mbclio|reaperclio": {
-   "w": 20,
+   "w": 19,
    "n": 60
   },
   "mbclio|stampede": {
@@ -342,15 +342,15 @@
    "n": 60
   },
   "mbmid|aerie": {
-   "w": 34.5,
+   "w": 35,
    "n": 60
   },
   "mbmid|bantsnake": {
-   "w": 32,
+   "w": 34,
    "n": 60
   },
   "mbmid|dragons": {
-   "w": 17,
+   "w": 19,
    "n": 60
   },
   "mbmid|emeraldsnakes": {
@@ -358,19 +358,19 @@
    "n": 60
   },
   "mbmid|marducontrol": {
-   "w": 13.5,
+   "w": 13,
    "n": 60
   },
   "mbmid|mbclio": {
-   "w": 15.5,
+   "w": 13,
    "n": 60
   },
   "mbmid|muster": {
-   "w": 19.5,
+   "w": 17,
    "n": 60
   },
   "mbmid|rabble": {
-   "w": 30.5,
+   "w": 35,
    "n": 60
   },
   "mbmid|reaperclio": {
@@ -378,27 +378,27 @@
    "n": 60
   },
   "mbmid|stampede": {
-   "w": 22,
+   "w": 23,
    "n": 60
   },
   "mbmid|wurmspeaker": {
-   "w": 29,
+   "w": 26,
    "n": 60
   },
   "muster|aerie": {
-   "w": 41,
+   "w": 36,
    "n": 60
   },
   "muster|bantsnake": {
-   "w": 36,
+   "w": 34,
    "n": 60
   },
   "muster|dragons": {
-   "w": 36,
+   "w": 37,
    "n": 60
   },
   "muster|emeraldsnakes": {
-   "w": 13,
+   "w": 14,
    "n": 60
   },
   "muster|marducontrol": {
@@ -406,19 +406,19 @@
    "n": 60
   },
   "muster|mbclio": {
-   "w": 23,
+   "w": 24,
    "n": 60
   },
   "muster|mbmid": {
-   "w": 40.5,
+   "w": 43,
    "n": 60
   },
   "muster|rabble": {
-   "w": 36,
+   "w": 37,
    "n": 60
   },
   "muster|reaperclio": {
-   "w": 10,
+   "w": 11,
    "n": 60
   },
   "muster|stampede": {
@@ -426,15 +426,15 @@
    "n": 60
   },
   "muster|wurmspeaker": {
-   "w": 37,
+   "w": 36,
    "n": 60
   },
   "rabble|aerie": {
-   "w": 34.5,
+   "w": 35,
    "n": 60
   },
   "rabble|bantsnake": {
-   "w": 22,
+   "w": 25,
    "n": 60
   },
   "rabble|dragons": {
@@ -442,11 +442,11 @@
    "n": 60
   },
   "rabble|emeraldsnakes": {
-   "w": 16,
+   "w": 17.5,
    "n": 60
   },
   "rabble|marducontrol": {
-   "w": 17.5,
+   "w": 16,
    "n": 60
   },
   "rabble|mbclio": {
@@ -454,31 +454,31 @@
    "n": 60
   },
   "rabble|mbmid": {
-   "w": 29.5,
+   "w": 25,
    "n": 60
   },
   "rabble|muster": {
-   "w": 24,
+   "w": 23,
    "n": 60
   },
   "rabble|reaperclio": {
-   "w": 14,
+   "w": 15,
    "n": 60
   },
   "rabble|stampede": {
-   "w": 30.5,
+   "w": 31,
    "n": 60
   },
   "rabble|wurmspeaker": {
-   "w": 36,
+   "w": 35,
    "n": 60
   },
   "reaperclio|aerie": {
-   "w": 47,
+   "w": 46,
    "n": 60
   },
   "reaperclio|bantsnake": {
-   "w": 38,
+   "w": 39,
    "n": 60
   },
   "reaperclio|dragons": {
@@ -486,15 +486,15 @@
    "n": 60
   },
   "reaperclio|emeraldsnakes": {
-   "w": 15,
+   "w": 19,
    "n": 60
   },
   "reaperclio|marducontrol": {
-   "w": 20,
+   "w": 21,
    "n": 60
   },
   "reaperclio|mbclio": {
-   "w": 40,
+   "w": 41,
    "n": 60
   },
   "reaperclio|mbmid": {
@@ -502,23 +502,23 @@
    "n": 60
   },
   "reaperclio|muster": {
-   "w": 50,
+   "w": 49,
    "n": 60
   },
   "reaperclio|rabble": {
-   "w": 46,
+   "w": 45,
    "n": 60
   },
   "reaperclio|stampede": {
-   "w": 46,
+   "w": 44,
    "n": 60
   },
   "reaperclio|wurmspeaker": {
-   "w": 56,
+   "w": 57,
    "n": 60
   },
   "stampede|aerie": {
-   "w": 38,
+   "w": 36,
    "n": 60
   },
   "stampede|bantsnake": {
@@ -530,7 +530,7 @@
    "n": 60
   },
   "stampede|emeraldsnakes": {
-   "w": 18,
+   "w": 17,
    "n": 60
   },
   "stampede|marducontrol": {
@@ -542,7 +542,7 @@
    "n": 60
   },
   "stampede|mbmid": {
-   "w": 38,
+   "w": 37,
    "n": 60
   },
   "stampede|muster": {
@@ -550,11 +550,11 @@
    "n": 60
   },
   "stampede|rabble": {
-   "w": 29.5,
+   "w": 29,
    "n": 60
   },
   "stampede|reaperclio": {
-   "w": 14,
+   "w": 16,
    "n": 60
   },
   "stampede|wurmspeaker": {
@@ -566,19 +566,19 @@
    "n": 60
   },
   "wurmspeaker|bantsnake": {
-   "w": 15,
+   "w": 16,
    "n": 60
   },
   "wurmspeaker|dragons": {
-   "w": 20,
+   "w": 21,
    "n": 60
   },
   "wurmspeaker|emeraldsnakes": {
-   "w": 10,
+   "w": 8,
    "n": 60
   },
   "wurmspeaker|marducontrol": {
-   "w": 10,
+   "w": 9,
    "n": 60
   },
   "wurmspeaker|mbclio": {
@@ -586,19 +586,19 @@
    "n": 60
   },
   "wurmspeaker|mbmid": {
-   "w": 31,
+   "w": 34,
    "n": 60
   },
   "wurmspeaker|muster": {
-   "w": 23,
-   "n": 60
-  },
-  "wurmspeaker|rabble": {
    "w": 24,
    "n": 60
   },
+  "wurmspeaker|rabble": {
+   "w": 25,
+   "n": 60
+  },
   "wurmspeaker|reaperclio": {
-   "w": 4,
+   "w": 3,
    "n": 60
   },
   "wurmspeaker|stampede": {

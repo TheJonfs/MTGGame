@@ -219,7 +219,7 @@
 | Highland Ritual | R | Sorcery | {1}{R} | 2 |  |  | 1 | 12 | custom | Add {R} for each Mountain you control. Mountaincycling {2} |
 | Pyroclasm | R | Sorcery | {1}{R} | 2 |  |  | 2 | 18 |  | Pyroclasm deals 2 damage to each creature. |
 | Rage Cobra | R | Creature — Snake | {1}{R} | 2 | 2/2 |  | 2 | 18 | custom | Whenever an opponent gains life, put that many +1/+1 counters on target creature. |
-| Shocking Sharpshooter | R | Creature — Human Archer | {1}{R} | 2 | 1/3 | reach | 1 | 12 |  |  |
+| Shocking Sharpshooter | R | Creature — Human Archer | {1}{R} | 2 | 1/3 | reach | 1 | 12 |  | Reach Whenever another creature you control enters, this creature deals 1 damage to target opponent. |
 | Thundersnake | R | Creature — Elemental Snake | {R}{R} | 2 | 4/1 | trample, haste | 2 | 18 | custom | Trample, haste At the beginning of the end step, sacrifice Thundersnake. |
 | Wall of Razors | R | Creature — Wall | {1}{R} | 2 | 4/1 | defender, first strike | 2 | 18 |  | Defender (This creature can't attack.) First strike |
 | Young Pyromancer | R | Creature — Human Shaman | {1}{R} | 2 | 2/1 |  | 2 | 12 |  | Whenever you cast an instant or sorcery spell, create a 1/1 red Elemental creature token. |
@@ -286,7 +286,7 @@
 | Aven Fisher | U | Creature — Bird Soldier | {3}{U} | 4 | 2/2 | flying | 1 | 20 |  | Flying (This creature can't be blocked except by creatures with flying or reach.) When this creature dies, you may draw a card. |
 | Control Magic | U | Enchantment — Aura | {2}{U}{U} | 4 |  |  | 3 | 50 |  | Enchant creature You control enchanted creature. |
 | Mist Raven | U | Creature — Bird | {2}{U}{U} | 4 | 2/2 | flying | 2 | 30 |  | Flying When this creature enters, return target creature to its owner's hand. |
-| Traumatizer | U | Creature — Nightmare | {2}{U}{U} | 4 | 2/4 | flying | 2 | 30 | custom | Flying\nWhenever a creature you control deals damage to a player, that player mills twice that many cards. |
+| Traumatizer | U | Creature — Nightmare | {2}{U}{U} | 4 | 2/4 | flying | 2 | 30 | custom | Flying Whenever a creature you control deals damage to a player, that player mills twice that many cards. |
 | Wash Out | U | Sorcery | {3}{U} | 4 |  |  | 2 | 30 |  | Return all permanents of the color of your choice to their owners' hands. |
 | Air Elemental | U | Creature — Elemental | {3}{U}{U} | 5 | 4/4 | flying | 2 | 36 |  | Flying |
 | Faerie Formation | U | Creature — Faerie | {4}{U} | 5 | 5/4 | flying | 3 | 60 |  | Flying {3}{U}: Create a 1/1 blue Faerie creature token with flying. Draw a card. |

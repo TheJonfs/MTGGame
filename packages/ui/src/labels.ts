@@ -34,7 +34,7 @@ export function actionLabel(state: GameState, pool: Map<string, CardDef>, a: Act
   switch (a.type) {
     case "pass": return "Pass";
     case "playLand": return `Play ${name(a.objectId)}`;
-    case "castSpell": return `Cast ${name(a.objectId)}${a.x !== undefined ? ` (X=${a.x})` : ""}${a.mode !== undefined ? ` [mode ${a.mode + 1}]` : ""}${targets(a.targets)}`;
+    case "castSpell": return `Cast ${name(a.objectId)}${a.x !== undefined ? ` (X=${a.x})` : ""}${a.mode !== undefined ? ` — ${pool.get(state.objects[a.objectId]?.cardId ?? "")?.modes?.[a.mode]?.label ?? `mode ${a.mode + 1}`}` : ""}${targets(a.targets)}`;
     case "activateAbility": {
       // S29 (Arc Mage): a modal activation names its mode.
       const modeLabel = a.mode !== undefined ? (() => { const o = state.objects[a.objectId]; const ab = o ? pool.get(o.cardId)?.abilities?.[a.abilityIndex] : undefined; return ab && ab.kind === "activated" ? ab.modes?.[a.mode]?.label : undefined; })() : undefined;
@@ -91,6 +91,7 @@ export function eventLabel(
   you = 0,
 ): string | null {
   const who = (p: unknown) => (p === you ? "You" : "Opponent");
+  const does = (p: unknown, verb: string) => `${who(p)} ${verb}${p === you ? "" : "s"}`;
   switch (name) {
     case "DAMAGE": {
       const target = payload.target as { kind: string; player?: number; id?: string };
@@ -103,14 +104,16 @@ export function eventLabel(
 
       return `${cardName(pool, payload.sourceCardId as string)} deals ${payload.amount} damage to ${to}`;
     }
-    case "DIES": return `${cardName(pool, payload.cardId as string)} dies`;
+    // CR 700.4: only creatures and planeswalkers "die"; the engine's DIES entry covers every permanent
+    case "DIES": return `${cardName(pool, payload.cardId as string)} ${pool.get(payload.cardId as string)?.types.includes("Creature") ?? true ? "dies" : "goes to the graveyard"}`;
+    case "DISCARD": return `${does(payload.player, "discard")} ${cardName(pool, payload.cardId as string)}`;
     case "LIFE_CHANGE": {
       const delta = payload.delta as number;
-      return `${who(payload.player)} ${delta > 0 ? "gains" : "loses"} ${Math.abs(delta)} life (${payload.total})`;
+      return `${does(payload.player, delta > 0 ? "gain" : "lose")} ${Math.abs(delta)} life (${payload.total})`;
     }
     case "SPELL_CAST": return `${who(payload.controller)}: ${cardName(pool, payload.cardId as string)} cast`;
-    case "CARD_DRAWN": return `${who(payload.player)} draws a card`;
-    case "MILLED": return `${who(payload.player)} mills ${cardName(pool, payload.cardId as string)}`; // graveyards are public — naming it is fine
+    case "CARD_DRAWN": return `${does(payload.player, "draw")} a card`;
+    case "MILLED": return `${does(payload.player, "mill")} ${cardName(pool, payload.cardId as string)}`; // graveyards are public — naming it is fine
     // S22 r4 (Chris, item 6): a restricted search's find is revealed (CR 701.19.4) — the engine
     // only emits this for basicLand/subtype searches, never Demonic Tutor's anyCard.
     case "SEARCH_REVEAL": return `${who(payload.player)} reveal${payload.player === you ? "" : "s"} ${cardName(pool, payload.cardId as string)} — found by search`;

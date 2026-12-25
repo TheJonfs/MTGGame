@@ -1,5 +1,5 @@
 import { ArrayLog, SeededRng } from "@shandalar/core";
-import { cardColors, manaValue, parseManaCost, type CardDef, type ResolvedTarget } from "@shandalar/cards";
+import { cardColors, isManaAbility, manaValue, parseManaCost, type CardDef, type ResolvedTarget } from "@shandalar/cards";
 import { audio, castTypeSfxCue, enterSfxCue } from "../audio/audio.js";
 import { UNDO_ENABLED, UndoLedger } from "./undo.js";
 import { LoopRecorder, REPEAT_ENABLED, REPEAT_MAX_CYCLES, describeAction, fingerprint, objectSigs, type LoopOffer, type LoopStep } from "./repeat.js";
@@ -207,6 +207,17 @@ export type UiPhase =
   | { kind: "dialog"; request: ActionRequest; view: GameView; selected: number | null }
   | { kind: "gameOver"; result: MatchResult };
 
+/** A run of automatic passes. "myTurn" (ADR-059) ends at the player's next turn; "acts" (post-S77, the playtest's item 3)
+ * also ends the moment the opponent does something, and otherwise at the player's next first main phase. */
+export type FastForwardMode = "myTurn" | "acts";
+interface FastForward {
+  mode: FastForwardMode; sinceTurn: number; wasOwnTurn: boolean;
+  /** "acts": armed on the player's own turn with its first main phase reached — this turn's is not the one to stop at. */
+  mainSeen: boolean;
+  /** "turn:step" where it was armed: a menu stop on that step has been had. */
+  armedAt: string;
+}
+
 export class MatchController {
   /** The live game and its log. Post-S54: a take-back replaces both with a rewound game's (never cache them). */
   game: Game;
@@ -319,7 +330,7 @@ export class MatchController {
   /** Fast-forward to my next turn (ADR-059): auto-pass every priority window
    * until the human's next turn begins, any non-priority request arrives, or
    * an opponent stack item targets the human or their permanents. */
-  private ff: { sinceTurn: number; wasOwnTurn: boolean } | null = null;
+  private ff: FastForward | null = null;
 
   constructor(
     private readonly pool: Map<string, CardDef>,
@@ -906,8 +917,8 @@ export class MatchController {
   // ---------- S11: opponent-spell stop (request path + lone-pass path) ----------
 
   /** First opponent-controlled spell on the stack not yet paused for. */
-  private pendingOpponentSpell(): { id: string; sourceCardId: string } | null {
-    if (!this.stopOnOpponentSpells) return null;
+  private pendingOpponentSpell(always = false): { id: string; sourceCardId: string } | null {
+    if (!this.stopOnOpponentSpells && !always) return null;
     const item = this.game.state.stack.find(
       (s) => s.kind === "spell" && s.controller !== this.humanSeat && !this.seenStackItems.has(s.id),
     );
@@ -917,8 +928,8 @@ export class MatchController {
   /** S13: the combat moment worth a look, if we haven't paused for it yet —
    * attackers declared against me (DECLARE_ATTACKERS, I defend) or blocks
    * declared against my attack (DECLARE_BLOCKERS, I attack). */
-  private pendingCombatMoment(): { key: string; text: string } | null {
-    if (!this.stopOnCombat) return null;
+  private pendingCombatMoment(always = false): { key: string; text: string } | null {
+    if (!this.stopOnCombat && !always) return null;
     const st = this.game.state;
     // Post-S65 (Chris's hang: two attacking Goblin tokens sacrificed to Siege-Gang in the declare-attackers step): the
     // engine leaves a creature that left the battlefield in `combat.attackers` (its id stale; a token's object is gone),
@@ -961,11 +972,15 @@ export class MatchController {
    * opponent's spell is on the stack and this is a fresh sight of it, hold the
    * engine until the player clicks Continue. */
   private async onLonePass(player: PlayerId, view: GameView): Promise<void> {
-    if (player !== this.humanSeat || this.conceding || this.ff) return;
-    const oppSpell = this.pendingOpponentSpell();
-    const combatMoment = oppSpell ? null : this.pendingCombatMoment();
+    if (player !== this.humanSeat || this.conceding) return;
+    if (this.ff && this.ffArrived(view)) this.ff = null; // post-S77: a main phase with nothing to do is still the end of the run
+    if (this.ff?.mode === "myTurn") return;
+    const acts = this.ff !== null; // "until they act" shows their spells and combat whatever the menu says
+    const oppSpell = this.pendingOpponentSpell(acts);
+    const combatMoment = oppSpell ? null : this.pendingCombatMoment(acts);
     if (!oppSpell && !combatMoment) return;
     if (this.repeat) { if (!oppSpell) return; this.stopRepeat("the opponent responded"); } // post-S54: a repeat pauses for nothing but an answer
+    this.ff = null;
     this.markStackSeen();
     if (combatMoment) {
       this.combatSeen.add(combatMoment.key);
@@ -1111,9 +1126,11 @@ export class MatchController {
   /** Cast the staged spell now; auto-pay covers whatever the pool lacks. */
   castNow(hold = false): void {
     if (this.phase.kind !== "manualTap") return;
+    const paid = (this.manualTapPending?.tapped.length ?? 0) > 0, { action } = this.phase;
     this.manualTapPending = null;
     this.holdArmed = hold;
-    this.submit(this.phase.action);
+    if (paid && this.undoPending === null) this.undoLedger.relabel(this.describeAction(action));
+    this.submit(action);
   }
 
   // ---------- priority (ADR-058 auto-pass) ----------
@@ -1138,10 +1155,16 @@ export class MatchController {
   private enterPriority(view: GameView, request: ActionRequest): void {
     // Fast-forward (ADR-059): pass every window until my next turn — unless
     // an opponent stack item aims at me/mine (never skips a Duress).
+    let actedAbility: string | null = null;
+    let acted = false; // "until they act" ended on something they did: shown whatever the menu says
     if (this.ff) {
-      const reachedMyTurn =
-        view.activePlayer === this.humanSeat && (this.ff.wasOwnTurn ? view.turn > this.ff.sinceTurn : true);
-      if (reachedMyTurn || this.stackThreatensHuman()) {
+      const run = this.ff, acts = run.mode === "acts";
+      const menuStop = acts && view.activePlayer !== this.humanSeat && this.stops.has(view.step as Step) && run.armedAt !== `${view.turn}:${view.step}`;
+      if (acts) {
+        actedAbility = this.pendingOpponentAbility();
+        acted = actedAbility !== null || this.pendingOpponentSpell(true) !== null || this.pendingCombatMoment(true) !== null;
+      }
+      if (this.ffArrived(view) || acted || menuStop || (!acts && this.stackThreatensHuman())) {
         this.ff = null;
       } else {
         const pass = request.actions.find((a) => a.type === "pass");
@@ -1191,7 +1214,7 @@ export class MatchController {
         if (twin) activatable.set(objectId, activatable.get(twin)!);
       }
     }
-    const meaningful = MatchController.isMeaningful(castable, lands, activatable);
+    const meaningful = MatchController.isMeaningful(castable, lands, this.worthStopping(activatable, view));
     const anchorKey = `${view.turn}:${view.step}`;
     const ownTurnAnchor =
       view.activePlayer === request.player &&
@@ -1199,11 +1222,11 @@ export class MatchController {
       this.anchorSeen !== anchorKey;
     // S11: an opponent spell on the stack we haven't paused for yet stops
     // the flow (fast-forward deliberately skips this; targeting cancels FF).
-    const oppSpell = this.ff ? null : this.pendingOpponentSpell();
-    const combatMoment = this.ff ? null : this.pendingCombatMoment();
+    const oppSpell = this.ff ? null : this.pendingOpponentSpell(acted);
+    const combatMoment = this.ff ? null : this.pendingCombatMoment(acted);
     // r9: mana the player floated on purpose (a response-window tap) keeps the window open — passing would waste it.
     const floating = Object.values(this.game.state.players[this.humanSeat].manaPool).reduce((n, v) => n + v, 0) > 0;
-    const stopHere = this.stops.has(view.step as Step) || this.holdArmed || ownTurnAnchor || oppSpell !== null || combatMoment !== null || floating || this.undoForceStop;
+    const stopHere = this.stops.has(view.step as Step) || this.holdArmed || ownTurnAnchor || oppSpell !== null || combatMoment !== null || acted || floating || this.undoForceStop;
     this.undoForceStop = false;
     if (!meaningful && !stopHere) {
       const pass = request.actions.find((a) => a.type === "pass");
@@ -1216,12 +1239,36 @@ export class MatchController {
     this.holdArmed = false; // consumed by pausing
     this.markStackSeen();
     if (oppSpell) this.stopReason = `Opponent cast ${this.pool.get(oppSpell.sourceCardId)?.name ?? oppSpell.sourceCardId}.`;
+    else if (actedAbility) this.stopReason = `Opponent uses ${this.pool.get(actedAbility)?.name ?? actedAbility}'s ability.`;
     if (combatMoment) {
       this.combatSeen.add(combatMoment.key);
       this.stopReason = combatMoment.text;
     }
     this.phase = { kind: "priority", castable, lands, activatable, manaTappable: this.manaTaps(request, view), canPass: request.actions.some((a) => a.type === "pass") };
     this.emit();
+  }
+
+  /** Post-S77 (the playtest's item 3: Skirk Prospector paused every window): in a quiet window — nothing on the stack, no
+   * attack under way, not the player's own main phase — a mana ability is not a reason to stop when the player has
+   * nothing at instant speed for its mana. It stays on offer whenever the window does stop. */
+  private worthStopping(activatable: Map<string, Action[]>, view: GameView): Map<string, Action[]> {
+    if (activatable.size === 0 || view.stack.length > 0 || this.game.state.combat.attackers.length > 0) return activatable;
+    if (view.activePlayer === this.humanSeat && (view.step === "MAIN1" || view.step === "MAIN2")) return activatable;
+    const isMana = (a: Action): boolean => {
+      const ab = a.type === "activateAbility" ? viewAbilityAt(view, this.pool, a.objectId, a.abilityIndex) : undefined;
+      return !!ab && isManaAbility(ab);
+    };
+    const rest = new Map([...activatable].map(([id, as]) => [id, as.filter((a) => !isMana(a))] as const).filter(([, as]) => as.length > 0));
+    return rest.size === activatable.size || this.spendsAtInstantSpeed(view) ? activatable : rest;
+  }
+  /** Does the player hold or control anything that could use mana now? Generous: a doubt is a stop. */
+  private spendsAtInstantSpeed(view: GameView): boolean {
+    const ctx = this.game.ctx, st = this.game.state;
+    const paid = (id: string) => abilitiesOf(ctx, id).some(({ ability: a }) => a.kind === "activated" && !isManaAbility(a) && !!a.cost.mana && a.timing !== "sorcery" && !a.equip);
+    const mine = st.battlefield.filter((id) => st.objects[id]?.controller === this.humanSeat);
+    if (mine.some((id) => paid(id) || JSON.stringify(this.pool.get(st.objects[id]!.cardId)?.abilities ?? []).includes('"flash"'))) return true;
+    if (view.graveyardObjects[this.humanSeat].some((g) => paid(g.objectId))) return true;
+    return view.hand.some((h) => { const d = this.pool.get(h.cardId); return !!d && (d.types.includes("Instant") || !!d.keywords?.includes("flash") || paid(h.objectId)); });
   }
 
   /** The producers a click taps for mana in this window. r9: in a RESPONSE window (something on the stack) a producer
@@ -1253,28 +1300,62 @@ export class MatchController {
     if (this.phase.kind !== "priority") return;
     const p = this.human.current();
     if (!p) return;
-    this.ff = { sinceTurn: p.view.turn, wasOwnTurn: p.view.activePlayer === this.humanSeat };
+    this.arm("myTurn", p.view);
+  }
+
+  /** Post-S77 (the playtest's item 3): pass until the opponent casts a spell, activates an ability, aims a trigger at the
+   * player or their things, attacks or blocks — or until a decision of the player's, a menu stop on the opponent's turn,
+   * or the player's next first main phase. */
+  passUntilTheyAct(): void {
+    if (this.phase.kind !== "priority") return;
+    const p = this.human.current();
+    if (p) this.arm("acts", p.view);
+  }
+
+  private arm(mode: FastForwardMode, view: GameView): void {
+    const wasOwnTurn = view.activePlayer === this.humanSeat;
+    this.markStackSeen(); // what is on the stack now has been looked at
+    this.ff = { mode, sinceTurn: view.turn, wasOwnTurn, mainSeen: wasOwnTurn && !["UNTAP", "UPKEEP", "DRAW"].includes(view.step), armedAt: `${view.turn}:${view.step}` };
     this.pass();
+  }
+
+  /** The run has reached the turn it was running to. */
+  private ffArrived(view: GameView): boolean {
+    const run = this.ff!;
+    if (view.activePlayer !== this.humanSeat) return false;
+    if (run.mode === "myTurn") return run.wasOwnTurn ? view.turn > run.sinceTurn : true;
+    return !["UNTAP", "UPKEEP", "DRAW"].includes(view.step) && (view.turn > run.sinceTurn || !run.mainSeen);
+  }
+
+  /** The opponent's activated ability on the stack, or their trigger aimed at the player or their things, not yet seen. */
+  private pendingOpponentAbility(): string | null {
+    const item = this.game.state.stack.find((s) => s.controller !== this.humanSeat && !this.seenStackItems.has(s.id) && (s.kind === "ability" || (s.kind === "trigger" && this.threatensHuman(s))));
+    return item?.sourceCardId ?? null;
   }
 
   get fastForwarding(): boolean {
     return this.ff !== null;
   }
+  get fastForwardMode(): FastForwardMode | null {
+    return this.ff?.mode ?? null;
+  }
 
   /** An opponent-controlled stack item targeting the human or a human-controlled
    * permanent (full state is fair game here — ADR-059 hidden-info honesty). */
   private stackThreatensHuman(): boolean {
+    return this.game.state.stack.some((item) => this.threatensHuman(item));
+  }
+  private threatensHuman(item: Game["state"]["stack"][number]): boolean {
     const seat = this.humanSeat;
     const state = this.game.state;
-    return state.stack.some(
-      (item) =>
-        item.controller !== seat &&
-        item.targets.some(
-          (t) =>
-            (t.kind === "player" && t.player === seat) ||
-            (t.kind === "object" && state.objects[t.id]?.controller === seat) ||
-            (t.kind === "stackItem" && state.stack.some((s) => s.id === t.id && s.controller === seat)),
-        ),
+    return (
+      item.controller !== seat &&
+      item.targets.some(
+        (t) =>
+          (t.kind === "player" && t.player === seat) ||
+          (t.kind === "object" && state.objects[t.id]?.controller === seat) ||
+          (t.kind === "stackItem" && state.stack.some((s) => s.id === t.id && s.controller === seat)),
+      )
     );
   }
 

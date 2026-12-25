@@ -95,6 +95,9 @@ export interface ConvocationEvent {
   /** Post-S54 (Chris): the fifteen registered with each Constructed deck — locked with it; the deck and the fifteen
    * are the seventy-five a match is sideboarded within, and game one of every match is the registered sixty. */
   sideboards?: Record<string, Decklist>;
+  /** Post-S77 (the playtest's item 4): the Limited deck as registered from this stage's pool, and its colours — every
+   * match starts from it, as a Constructed match starts from the registered sixty. A save from before has none. */
+  limitedDeck?: { deck: Decklist; colors: string };
   registering?: string[];
   /** S49: a Top 8 follows the Swiss rounds (single elimination). */
   top8?: boolean;
@@ -363,6 +366,7 @@ export function registerDeck(event: ConvocationEvent, seat: number, deck: Deckli
   if (registered) event = { ...event, ...registered };
   // S53: a staged event keeps the human's pool and deck for each stage (the ledger lists every deck registered)
   const history = event.stages && opening ? [...(event.history ?? []).filter((h) => h.stage !== (event.stage ?? 0)), { stage: event.stage ?? 0, formatId: event.formatId, pool: [...event.field[0]!.pool], deck: deck.map((e) => ({ ...e })) }] : event.history;
+  if (opening && !constructed) event = { ...event, limitedDeck: { deck: deck.map((e) => ({ ...e })), colors: deckColors(deck, cards) } };
   const next: ConvocationEvent = { ...event, field, ...(history ? { history } : {}) };
   return { ok: true, event: opening ? pairRound(next) : next };
 }
@@ -437,9 +441,11 @@ export const resultOf = (event: ConvocationEvent, round: number, seat: number) =
 export const roundComplete = (event: ConvocationEvent) => event.pairings.every((p) => p.b === null || !!resultOf(event, event.round, p.a));
 
 /** Record a finished series of this round (a over b: seat 0 of the series is `a`). */
-/** Post-S54: the human's match is over — their seat is the registered sixty and fifteen again (a Constructed event;
- * a Limited deck stays as built, as before). */
+/** Post-S54: the human's match is over — their seat is the registered sixty and fifteen again (a Constructed event),
+ * or the Limited deck they registered from their pool (post-S77: a round-two swap used to stay in for round three). */
 function unsideboarded(event: ConvocationEvent, humans: boolean): ConvocationEvent {
+  const limited = humans && eventFormat(event.formatId).kind !== "constructed" ? event.limitedDeck : undefined;
+  if (limited) return { ...event, field: event.field.map((s, i) => (i === 0 ? { ...s, deck: limited.deck.map((e) => ({ ...e })), sideboard: sideboardOf(s.pool, limited.deck), colors: limited.colors } : s)) };
   const reg = humans ? event.decklists?.[event.formatId] : undefined;
   if (!reg || eventFormat(event.formatId).kind !== "constructed") return event;
   const side = event.sideboards?.[event.formatId] ?? [];

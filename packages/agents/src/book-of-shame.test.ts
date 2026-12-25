@@ -4,7 +4,7 @@ import { dirname, join } from "node:path";
 import { loadCardPool } from "@shandalar/cards/loader";
 import type { ActionRequest, GameView } from "@shandalar/engine";
 import { readdirSync, readFileSync } from "node:fs";
-import { HeuristicAgent } from "./heuristic-agent.js";
+import { HeuristicAgent, RETURN_SWING } from "./heuristic-agent.js";
 import { viewAbilityAt } from "./granted-view.js";
 import { bounceColorChoice, predictAction } from "./view-sim.js";
 import { DEFAULT_CONSTANTS } from "./evaluator.js";
@@ -3407,7 +3407,7 @@ describe("book of shame 194 (attacktrigger — concerns 116 and 117: the Reeve l
     const a = agent(), off = offAgent("attacktrigger");
     const v = mkView({ battlefield: [{ id: "hy", cardId: "hydroilaur", controller: 0 }, { id: "gb", cardId: "grizzly_bears", controller: 1 }], life: [6, 14], step: "DECLARE_ATTACKERS" });
     const bears = objectValue(pool, v.battlefield.find((o) => o.id === "gb")!);
-    expect((await score(a, v, ["hy"])) - (await score(off, v, ["hy"]))).toBeCloseTo(bears, 5); // the Bears die in the fight
+    expect((await score(a, v, ["hy"])) - (await score(off, v, ["hy"]))).toBeCloseTo(bears + 2 * RETURN_SWING.midrange, 5); // the Bears die in the fight — and (book 209) do not swing back for two
     expect([...a.attackTriggerRead(v, viewCreatures(v), 0, ["hy"])!.dead]).toEqual(["gb"]);
     // a creature that is not attacking reads nothing; a creature with no trigger reads nothing
     expect(a.attackTriggerRead(v, viewCreatures(v), 0, [])).toBeNull();
@@ -3616,5 +3616,32 @@ describe("book of shame 195 (heldanswer — concern 123: 169 of 599 Order Druids
     expect(a.lifeRecursionGated(at("END", 1, { life: [10, 20] }), act)).toBe(false);
     expect(a.lifeRecursionGated(at("END", 1, { hand: [1, 2, 3, 4, 5].map((i) => ({ objectId: `h${i}`, cardId: "swamp" })) }), act)).toBe(true); // a full hand wants nothing back
     expect(new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off: ["liferecur"] }).lifeRecursionGated(at("UPKEEP", 0), act)).toBe(false);
+  });
+  it("book of shame 208 (chumpmodel — the first playtest package, seed 1583223998 turn 23): the attack search's defender blocks to live — the flier alone into one untapped Nighthawk is no win at 1 life, the flier and the ground creature together are", async () => {
+    const a = agent(), old = new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off: ["chumpmodel"] });
+    const v = mkView({ step: "DECLARE_ATTACKERS", activePlayer: 0, life: [10, 1], battlefield: [{ id: "yv", cardId: "youthful_valkyrie", controller: 0 }, { id: "cw", cardId: "captain_of_the_watch", controller: 0 }, { id: "nh", cardId: "vampire_nighthawk", controller: 1 }] });
+    for (const o of v.battlefield) if (o.id === "yv") { o.power = 3; o.toughness = 3; o.keywords = ["flying", "trample"]; }
+    const score = (x: HeuristicAgent, set: string[]) => x.scoreAttackSet(v, viewCreatures(v), 0, set);
+    expect(await score(a, ["yv"])).toBeLessThan(500); // the Nighthawk blocks it
+    expect(await score(a, ["yv", "cw"])).toBeGreaterThan(500); // one of the two gets through: 3 against 1 life and 2 of lifelink
+    expect(await score(old, ["yv"])).toBeGreaterThan(await score(old, ["yv", "cw"])); // off: the lone flier looked the better win
+    // nobody left to block: the lone flier is the win it looks like
+    const open = { ...v, battlefield: v.battlefield.map((o) => (o.id === "nh" ? { ...o, tapped: true } : o)) };
+    expect(await agent().scoreAttackSet(open, viewCreatures(open), 0, ["yv"])).toBeGreaterThan(500); // a fresh agent: the simulation is memoised by turn
+  });
+  it("book of shame 209 (returnswing — the same package, seed 1217851555 turn 13): short of lethal, an attack pays for what it adds to their next swing — the one big blocker stays home before a 5/5 and two tokens", async () => {
+    const a = agent(), old = new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off: ["returnswing"] });
+    const v = mkView({ step: "DECLARE_ATTACKERS", activePlayer: 0, life: [22, 11], battlefield: [{ id: "ts", cardId: "treetop_snarespinner", controller: 0 }, { id: "g1", cardId: "goblin_1_1", controller: 1, tapped: true }, { id: "g2", cardId: "goblin_1_1", controller: 1, tapped: true }, { id: "gd", cardId: "gallows_djinn", controller: 1, summoningSick: true }] });
+    for (const o of v.battlefield) { if (o.id === "ts") { o.power = 3; o.toughness = 6; } }
+    expect(a.crackbackDamage(v, [], null)).toBe(2); // home, it stops the Djinn
+    expect(a.crackbackDamage(v, ["ts"], null)).toBe(7);
+    const on = await a.scoreAttackSet(v, viewCreatures(v), 0, ["ts"]), off = await old.scoreAttackSet(v, viewCreatures(v), 0, ["ts"]);
+    expect(off).toBeGreaterThan(0);
+    expect(on).toBeLessThan(0);
+    expect(off - on).toBeCloseTo(5 * RETURN_SWING.midrange, 5); // five more damage taken, by the point
+    // under Seedborn Muse it stands again to block: nothing to pay
+    const muse = { ...v, battlefield: [...v.battlefield, { ...v.battlefield[0]!, id: "sm", cardId: "seedborn_muse", power: 2, toughness: 4 }] };
+    const fresh = (off: string[]) => new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off });
+    expect(await fresh([]).scoreAttackSet(muse, viewCreatures(muse), 0, ["ts"])).toBeCloseTo(await fresh(["returnswing"]).scoreAttackSet(muse, viewCreatures(muse), 0, ["ts"]), 5);
   });
 });

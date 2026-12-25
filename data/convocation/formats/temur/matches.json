@@ -1,84 +1,84 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-14",
+ "when": "2026-12-25",
  "matchesAPairing": 60,
  "byList": {
   "drakonyx": {
-   "matches": 61.5,
-   "gameOne": 54,
-   "later": 59.1,
+   "matches": 61.7,
+   "gameOne": 53.6,
+   "later": 59.6,
    "n": 660
   },
   "emeraldsnakes": {
-   "matches": 66.3,
-   "gameOne": 63.9,
-   "later": 59.8,
+   "matches": 67.3,
+   "gameOne": 65.3,
+   "later": 60.2,
    "n": 660
   },
   "kiln": {
+   "matches": 32.7,
+   "gameOne": 38.7,
+   "later": 37.6,
+   "n": 660
+  },
+  "kindling": {
    "matches": 33.9,
    "gameOne": 39.6,
    "later": 38.3,
    "n": 660
   },
-  "kindling": {
-   "matches": 34.8,
-   "gameOne": 39.5,
-   "later": 39.2,
-   "n": 660
-  },
   "rabble": {
-   "matches": 61.6,
-   "gameOne": 61.4,
-   "later": 56.7,
+   "matches": 60.8,
+   "gameOne": 59.8,
+   "later": 57,
    "n": 660
   },
   "ramp": {
-   "matches": 61.8,
-   "gameOne": 52.9,
-   "later": 60.9,
+   "matches": 62.3,
+   "gameOne": 53.6,
+   "later": 60.8,
    "n": 660
   },
   "reaper": {
-   "matches": 74.4,
-   "gameOne": 70.9,
-   "later": 66.6,
+   "matches": 76.6,
+   "gameOne": 71.6,
+   "later": 68.8,
    "n": 660
   },
   "stompy": {
-   "matches": 50.1,
-   "gameOne": 46.1,
-   "later": 52.3,
+   "matches": 50.4,
+   "gameOne": 46,
+   "later": 52.5,
    "n": 660
   },
   "tally": {
-   "matches": 30.8,
-   "gameOne": 36.2,
-   "later": 35.4,
+   "matches": 31.7,
+   "gameOne": 37.4,
+   "later": 35.5,
    "n": 660
   },
   "temurcontrol": {
-   "matches": 42,
-   "gameOne": 45.6,
-   "later": 43.7,
+   "matches": 41.2,
+   "gameOne": 44.7,
+   "later": 43.1,
    "n": 660
   },
   "unwinder": {
-   "matches": 48.7,
+   "matches": 49,
    "gameOne": 49.6,
-   "later": 49,
+   "later": 49.1,
    "n": 660
   },
   "wurmspeaker": {
-   "matches": 34,
+   "matches": 32.3,
    "gameOne": 40.2,
-   "later": 38,
+   "later": 36.7,
    "n": 660
   }
  },
  "byPair": {
   "drakonyx|emeraldsnakes": {
-   "w": 27,
+   "w": 24,
    "n": 60
   },
   "drakonyx|kiln": {
@@ -86,7 +86,7 @@
    "n": 60
   },
   "drakonyx|kindling": {
-   "w": 47,
+   "w": 46.5,
    "n": 60
   },
   "drakonyx|rabble": {
@@ -94,23 +94,23 @@
    "n": 60
   },
   "drakonyx|ramp": {
-   "w": 30,
+   "w": 34,
    "n": 60
   },
   "drakonyx|reaper": {
-   "w": 31.5,
+   "w": 29,
    "n": 60
   },
   "drakonyx|stompy": {
-   "w": 34,
+   "w": 35,
    "n": 60
   },
   "drakonyx|tally": {
-   "w": 42.5,
+   "w": 41,
    "n": 60
   },
   "drakonyx|temurcontrol": {
-   "w": 34,
+   "w": 37,
    "n": 60
   },
   "drakonyx|unwinder": {
@@ -118,39 +118,39 @@
    "n": 60
   },
   "drakonyx|wurmspeaker": {
-   "w": 38,
+   "w": 39,
    "n": 60
   },
   "emeraldsnakes|drakonyx": {
-   "w": 33,
+   "w": 36,
    "n": 60
   },
   "emeraldsnakes|kiln": {
-   "w": 51,
+   "w": 50,
    "n": 60
   },
   "emeraldsnakes|kindling": {
-   "w": 45,
+   "w": 47.5,
    "n": 60
   },
   "emeraldsnakes|rabble": {
-   "w": 39.5,
+   "w": 40,
    "n": 60
   },
   "emeraldsnakes|ramp": {
-   "w": 23,
-   "n": 60
-  },
-  "emeraldsnakes|reaper": {
    "w": 21,
    "n": 60
   },
+  "emeraldsnakes|reaper": {
+   "w": 20,
+   "n": 60
+  },
   "emeraldsnakes|stompy": {
-   "w": 38,
+   "w": 39,
    "n": 60
   },
   "emeraldsnakes|tally": {
-   "w": 44,
+   "w": 46.5,
    "n": 60
   },
   "emeraldsnakes|temurcontrol": {
@@ -158,11 +158,11 @@
    "n": 60
   },
   "emeraldsnakes|unwinder": {
-   "w": 44,
+   "w": 42,
    "n": 60
   },
   "emeraldsnakes|wurmspeaker": {
-   "w": 48,
+   "w": 51,
    "n": 60
   },
   "kiln|drakonyx": {
@@ -170,35 +170,35 @@
    "n": 60
   },
   "kiln|emeraldsnakes": {
-   "w": 9,
+   "w": 10,
    "n": 60
   },
   "kiln|kindling": {
-   "w": 37,
+   "w": 34,
    "n": 60
   },
   "kiln|rabble": {
-   "w": 11,
+   "w": 10.5,
    "n": 60
   },
   "kiln|ramp": {
-   "w": 22,
+   "w": 21,
    "n": 60
   },
   "kiln|reaper": {
-   "w": 3,
+   "w": 4,
    "n": 60
   },
   "kiln|stompy": {
-   "w": 15,
+   "w": 13,
    "n": 60
   },
   "kiln|tally": {
-   "w": 33,
+   "w": 29,
    "n": 60
   },
   "kiln|temurcontrol": {
-   "w": 29,
+   "w": 31,
    "n": 60
   },
   "kiln|unwinder": {
@@ -206,27 +206,27 @@
    "n": 60
   },
   "kiln|wurmspeaker": {
-   "w": 33,
+   "w": 31,
    "n": 60
   },
   "kindling|drakonyx": {
-   "w": 13,
+   "w": 13.5,
    "n": 60
   },
   "kindling|emeraldsnakes": {
-   "w": 15,
+   "w": 12.5,
    "n": 60
   },
   "kindling|kiln": {
-   "w": 23,
+   "w": 26,
    "n": 60
   },
   "kindling|rabble": {
-   "w": 13,
+   "w": 14,
    "n": 60
   },
   "kindling|ramp": {
-   "w": 12.5,
+   "w": 12,
    "n": 60
   },
   "kindling|reaper": {
@@ -234,19 +234,19 @@
    "n": 60
   },
   "kindling|stompy": {
-   "w": 20,
+   "w": 16.5,
    "n": 60
   },
   "kindling|tally": {
-   "w": 51,
+   "w": 49,
    "n": 60
   },
   "kindling|temurcontrol": {
-   "w": 25.5,
+   "w": 24.5,
    "n": 60
   },
   "kindling|unwinder": {
-   "w": 23,
+   "w": 22,
    "n": 60
   },
   "kindling|wurmspeaker": {
@@ -258,23 +258,23 @@
    "n": 60
   },
   "rabble|emeraldsnakes": {
-   "w": 20.5,
+   "w": 20,
    "n": 60
   },
   "rabble|kiln": {
-   "w": 49,
+   "w": 49.5,
    "n": 60
   },
   "rabble|kindling": {
-   "w": 47,
+   "w": 46,
    "n": 60
   },
   "rabble|ramp": {
-   "w": 19,
+   "w": 17,
    "n": 60
   },
   "rabble|reaper": {
-   "w": 17,
+   "w": 14,
    "n": 60
   },
   "rabble|stompy": {
@@ -282,7 +282,7 @@
    "n": 60
   },
   "rabble|tally": {
-   "w": 56,
+   "w": 58,
    "n": 60
   },
   "rabble|temurcontrol": {
@@ -294,27 +294,27 @@
    "n": 60
   },
   "rabble|wurmspeaker": {
-   "w": 40,
+   "w": 39,
    "n": 60
   },
   "ramp|drakonyx": {
-   "w": 30,
+   "w": 26,
    "n": 60
   },
   "ramp|emeraldsnakes": {
-   "w": 37,
+   "w": 39,
    "n": 60
   },
   "ramp|kiln": {
-   "w": 38,
+   "w": 39,
    "n": 60
   },
   "ramp|kindling": {
-   "w": 47.5,
+   "w": 48,
    "n": 60
   },
   "ramp|rabble": {
-   "w": 41,
+   "w": 43,
    "n": 60
   },
   "ramp|reaper": {
@@ -322,11 +322,11 @@
    "n": 60
   },
   "ramp|stompy": {
-   "w": 39,
+   "w": 38,
    "n": 60
   },
   "ramp|tally": {
-   "w": 43.5,
+   "w": 44.5,
    "n": 60
   },
   "ramp|temurcontrol": {
@@ -334,23 +334,23 @@
    "n": 60
   },
   "ramp|unwinder": {
-   "w": 34,
+   "w": 35,
    "n": 60
   },
   "ramp|wurmspeaker": {
-   "w": 27,
+   "w": 28,
    "n": 60
   },
   "reaper|drakonyx": {
-   "w": 28.5,
+   "w": 31,
    "n": 60
   },
   "reaper|emeraldsnakes": {
-   "w": 39,
+   "w": 40,
    "n": 60
   },
   "reaper|kiln": {
-   "w": 57,
+   "w": 56,
    "n": 60
   },
   "reaper|kindling": {
@@ -358,7 +358,7 @@
    "n": 60
   },
   "reaper|rabble": {
-   "w": 43,
+   "w": 46,
    "n": 60
   },
   "reaper|ramp": {
@@ -366,15 +366,15 @@
    "n": 60
   },
   "reaper|stompy": {
-   "w": 44,
+   "w": 46.5,
    "n": 60
   },
   "reaper|tally": {
-   "w": 53,
+   "w": 52,
    "n": 60
   },
   "reaper|temurcontrol": {
-   "w": 51.5,
+   "w": 53,
    "n": 60
   },
   "reaper|unwinder": {
@@ -382,23 +382,23 @@
    "n": 60
   },
   "reaper|wurmspeaker": {
-   "w": 44,
+   "w": 50,
    "n": 60
   },
   "stompy|drakonyx": {
-   "w": 26,
+   "w": 25,
    "n": 60
   },
   "stompy|emeraldsnakes": {
-   "w": 22,
+   "w": 21,
    "n": 60
   },
   "stompy|kiln": {
-   "w": 45,
+   "w": 47,
    "n": 60
   },
   "stompy|kindling": {
-   "w": 40,
+   "w": 43.5,
    "n": 60
   },
   "stompy|rabble": {
@@ -406,15 +406,15 @@
    "n": 60
   },
   "stompy|ramp": {
-   "w": 21,
+   "w": 22,
    "n": 60
   },
   "stompy|reaper": {
-   "w": 16,
+   "w": 13.5,
    "n": 60
   },
   "stompy|tally": {
-   "w": 39,
+   "w": 37,
    "n": 60
   },
   "stompy|temurcontrol": {
@@ -426,55 +426,55 @@
    "n": 60
   },
   "stompy|wurmspeaker": {
-   "w": 43,
+   "w": 45,
    "n": 60
   },
   "tally|drakonyx": {
-   "w": 17.5,
+   "w": 19,
    "n": 60
   },
   "tally|emeraldsnakes": {
-   "w": 16,
+   "w": 13.5,
    "n": 60
   },
   "tally|kiln": {
-   "w": 27,
+   "w": 31,
    "n": 60
   },
   "tally|kindling": {
-   "w": 9,
+   "w": 11,
    "n": 60
   },
   "tally|rabble": {
-   "w": 4,
+   "w": 2,
    "n": 60
   },
   "tally|ramp": {
-   "w": 16.5,
+   "w": 15.5,
    "n": 60
   },
   "tally|reaper": {
-   "w": 7,
+   "w": 8,
    "n": 60
   },
   "tally|stompy": {
-   "w": 21,
+   "w": 23,
    "n": 60
   },
   "tally|temurcontrol": {
-   "w": 32,
+   "w": 33,
    "n": 60
   },
   "tally|unwinder": {
-   "w": 17.5,
+   "w": 18.5,
    "n": 60
   },
   "tally|wurmspeaker": {
-   "w": 35.5,
+   "w": 34.5,
    "n": 60
   },
   "temurcontrol|drakonyx": {
-   "w": 26,
+   "w": 23,
    "n": 60
   },
   "temurcontrol|emeraldsnakes": {
@@ -482,11 +482,11 @@
    "n": 60
   },
   "temurcontrol|kiln": {
-   "w": 31,
+   "w": 29,
    "n": 60
   },
   "temurcontrol|kindling": {
-   "w": 34.5,
+   "w": 35.5,
    "n": 60
   },
   "temurcontrol|rabble": {
@@ -498,7 +498,7 @@
    "n": 60
   },
   "temurcontrol|reaper": {
-   "w": 8.5,
+   "w": 7,
    "n": 60
   },
   "temurcontrol|stompy": {
@@ -506,7 +506,7 @@
    "n": 60
   },
   "temurcontrol|tally": {
-   "w": 28,
+   "w": 27,
    "n": 60
   },
   "temurcontrol|unwinder": {
@@ -514,7 +514,7 @@
    "n": 60
   },
   "temurcontrol|wurmspeaker": {
-   "w": 49,
+   "w": 50,
    "n": 60
   },
   "unwinder|drakonyx": {
@@ -522,7 +522,7 @@
    "n": 60
   },
   "unwinder|emeraldsnakes": {
-   "w": 16,
+   "w": 18,
    "n": 60
   },
   "unwinder|kiln": {
@@ -530,7 +530,7 @@
    "n": 60
   },
   "unwinder|kindling": {
-   "w": 37,
+   "w": 38,
    "n": 60
   },
   "unwinder|rabble": {
@@ -538,7 +538,7 @@
    "n": 60
   },
   "unwinder|ramp": {
-   "w": 26,
+   "w": 25,
    "n": 60
   },
   "unwinder|reaper": {
@@ -550,7 +550,7 @@
    "n": 60
   },
   "unwinder|tally": {
-   "w": 42.5,
+   "w": 41.5,
    "n": 60
   },
   "unwinder|temurcontrol": {
@@ -558,19 +558,19 @@
    "n": 60
   },
   "unwinder|wurmspeaker": {
-   "w": 48,
+   "w": 49,
    "n": 60
   },
   "wurmspeaker|drakonyx": {
-   "w": 22,
+   "w": 21,
    "n": 60
   },
   "wurmspeaker|emeraldsnakes": {
-   "w": 12,
+   "w": 9,
    "n": 60
   },
   "wurmspeaker|kiln": {
-   "w": 27,
+   "w": 29,
    "n": 60
   },
   "wurmspeaker|kindling": {
@@ -578,31 +578,31 @@
    "n": 60
   },
   "wurmspeaker|rabble": {
-   "w": 20,
+   "w": 21,
    "n": 60
   },
   "wurmspeaker|ramp": {
-   "w": 33,
+   "w": 32,
    "n": 60
   },
   "wurmspeaker|reaper": {
-   "w": 16,
+   "w": 10,
    "n": 60
   },
   "wurmspeaker|stompy": {
-   "w": 17,
+   "w": 15,
    "n": 60
   },
   "wurmspeaker|tally": {
-   "w": 24.5,
+   "w": 25.5,
    "n": 60
   },
   "wurmspeaker|temurcontrol": {
-   "w": 11,
+   "w": 10,
    "n": 60
   },
   "wurmspeaker|unwinder": {
-   "w": 12,
+   "w": 11,
    "n": 60
   }
  }
