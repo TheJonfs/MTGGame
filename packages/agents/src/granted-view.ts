@@ -1,4 +1,4 @@
-import type { ActivatedAbilityDef, AbilityDef, CardDef, Effect, Keyword } from "@shandalar/cards";
+import type { ActivatedAbilityDef, AbilityDef, CardDef, Effect, Keyword, ValueRef } from "@shandalar/cards";
 import type { GameView } from "@shandalar/engine";
 
 /**
@@ -8,8 +8,8 @@ import type { GameView } from "@shandalar/engine";
  * `def.abilities[abilityIndex]` lookup must use this instead, or granted abilities (the Stoker's
  * cycling, the Felidar's tapper) mis-resolve and slip past their pins (pin 13 rides on it).
  *
- * Known simplification: conditional statics (A4 staticActive) are treated as active — no current
- * granter is conditional; revisit if one arrives.
+ * Post-S77 (the basic-land cycle: "as long as you control two or more basic Mountains, this creature has … '{R}: …'"): a
+ * conditional grant is read by its condition when it counts permanents; any other condition is taken as holding.
  */
 export function viewAbilityAt(view: GameView, defs: Map<string, CardDef>, objectId: string, index: number): AbilityDef | undefined {
   const onBf = view.battlefield.find((o) => o.id === objectId);
@@ -26,7 +26,7 @@ export function viewAbilityAt(view: GameView, defs: Map<string, CardDef>, object
   for (const src of view.battlefield) {
     const sdef = defs.get(src.cardId);
     for (const ab of sdef?.abilities ?? []) {
-      if (ab.kind !== "static") continue;
+      if (ab.kind !== "static" || !conditionHolds(view, defs, src, ab.condition)) continue;
       for (const e of ab.effects as Effect[]) {
         if (e.type !== "grantAbility") continue;
         let applies = false;
@@ -45,6 +45,18 @@ export function viewAbilityAt(view: GameView, defs: Map<string, CardDef>, object
     }
   }
   return undefined;
+}
+
+/** The engine's staticActive for a COUNT condition, on what the view shows (printed types and subtypes). */
+export function conditionHolds(view: GameView, defs: Map<string, CardDef>, src: GameView["battlefield"][number], c: { value: ValueRef; atLeast?: number; atMost?: number } | undefined): boolean {
+  if (!c || c.value.ref !== "count" || c.value.predicate.attacking) return true;
+  const p = c.value.predicate, who = p.controller ?? "you";
+  const n = view.battlefield.filter((o) => {
+    const d = defs.get(o.cardId);
+    return !!d && (who === "any" || (o.controller === src.controller) === (who === "you")) && !(p.other && o.id === src.id)
+      && (!p.cardType || d.types.includes(p.cardType)) && (!p.subtype || !!d.subtypes?.includes(p.subtype)) && (!p.basic || !!d.supertypes?.includes("Basic"));
+  }).length;
+  return c.atMost !== undefined ? n <= c.atMost : n >= (c.atLeast ?? 0);
 }
 
 function battlefieldScopeIncludes(

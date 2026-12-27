@@ -1566,6 +1566,17 @@ describe("book of shame (permanent; ADR-049/-050 score orderings)", () => {
     expect(a.selfPumpGated(mkView({ battlefield: [...L, { id: "eb", cardId: "llanowar_elves", controller: 0 }] }), { type: "activateAbility", objectId: "eb", abilityIndex: 0, targets: [] })).toBe(false);
   });
 
+  it("book 90, amended (2026-12-26, the basic-land cycle's red card): a pump GRANTED to the creature is gated as a printed one — it was marked with its zone, slipped the gate and drained the lands in our own upkeep", () => {
+    const granter = { id: "t_granted_pump", name: "t", source: "custom", manaCost: "{2}{R}{R}", types: ["Creature"], subtypes: ["Elemental"], power: 3, toughness: 3, abilities: [{ kind: "static", effects: [{ type: "grantAbility", zone: "battlefield", scope: "self", ability: { kind: "activated", cost: { mana: "{R}" }, effects: [{ type: "modifyPT", power: 1, toughness: 0, scope: "self", duration: "UNTIL_END_OF_TURN" }] } }] }] } as unknown as Parameters<typeof pool.set>[1];
+    pool.set(granter.id, granter);
+    const a = agent();
+    const pump = { type: "activateAbility" as const, objectId: "p", abilityIndex: 1, targets: [] };
+    const v = (o: Parameters<typeof mkView>[0]) => mkView({ battlefield: [{ id: "l", cardId: "mountain", controller: 0 }, { id: "p", cardId: "grizzly_bears", controller: 0 }], ...o });
+    const at = (o: Parameters<typeof mkView>[0]) => { const w = v(o); w.battlefield[1] = { ...w.battlefield[1]!, cardId: granter.id, power: 3, toughness: 3 }; return w; };
+    expect(a.selfPumpGated(at({ step: "UPKEEP" }), pump)).toBe(true);
+    expect(a.selfPumpGated(at({ step: "DECLARE_BLOCKERS", combat: { attackers: ["p"], blocks: [] } }), pump)).toBe(false);
+  });
+
   it("book of shame 91 (S50, Seasoned Pyromancer): our own discard gives up a land first once the mana is comfortable; short of lands it keeps them; the graveyard's two Elementals wait for idle mana", async () => {
     const a = agent();
     const L = (n: number) => Array.from({ length: n }, (_, i) => ({ id: `l${i}`, cardId: "mountain", controller: 0 as const }));
@@ -3643,5 +3654,18 @@ describe("book of shame 195 (heldanswer — concern 123: 169 of 599 Order Druids
     const muse = { ...v, battlefield: [...v.battlefield, { ...v.battlefield[0]!, id: "sm", cardId: "seedborn_muse", power: 2, toughness: 4 }] };
     const fresh = (off: string[]) => new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off });
     expect(await fresh([]).scoreAttackSet(muse, viewCreatures(muse), 0, ["ts"])).toBeCloseTo(await fresh(["returnswing"]).scoreAttackSet(muse, viewCreatures(muse), 0, ["ts"]), 5);
+  });
+  it("book of shame 210 (pumpface — the basic-land cycle's red card, 18 kills missed in 800 games): an unblocked self-pumper takes the kill its open mana makes, spends mana no card in hand wants, and leaves mana one does want at the old score", () => {
+    const a = agent(), old = new HeuristicAgent(1, pool, { ...difficultyProfile("master", "midrange", []), off: ["pumpface"] });
+    const pump = { type: "activateAbility" as const, objectId: "wh", abilityIndex: 0, targets: [] };
+    const v = (foe: number, hand: string[] = [], over: Parameters<typeof mkView>[0] = {}) => mkView({ step: "DECLARE_BLOCKERS", activePlayer: 0, life: [20, foe], hand: hand.map((cardId, i) => ({ objectId: `h${i}`, cardId })), combat: { attackers: ["wh"], blocks: [] }, battlefield: [...Array.from({ length: 3 }, (_, i) => ({ id: `l${i}`, cardId: "mountain", controller: 0 as const })), { id: "wh", cardId: "furnace_whelp", controller: 0 }, { id: "x", cardId: "wall_of_air", controller: 1 }], ...over });
+    expect(a.selfPumpBonus(v(5), pump)).toBe(10); // two power and three Mountains: five
+    expect(a.selfPumpBonus(v(5, ["char"]), pump)).toBe(10); // the kill outranks the card in hand
+    expect(a.selfPumpBonus(v(6), pump)).toBe(0.6); // a point short: idle mana is still damage
+    expect(a.selfPumpBonus(v(6, ["char"]), pump)).toBe(0); // three mana the Char wants
+    expect(a.selfPumpBonus(v(6, ["shock"]), pump)).toBe(0.6); // one for the Shock, two for the Whelp
+    expect(a.selfPumpBonus(v(2), pump)).toBe(0); // the attack is already the win
+    expect(a.selfPumpBonus(v(5, [], { combat: { attackers: ["wh"], blocks: [{ blocker: "x", attacker: "wh" }] } }), pump)).toBe(0); // blocked: book 90's
+    expect(old.selfPumpBonus(v(5), pump)).toBe(0);
   });
 });

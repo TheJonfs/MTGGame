@@ -3,7 +3,7 @@ import type { Action } from "./actions.js";
 import { targetCombinations } from "./targeting.js";
 import { nextTimestamp, type PendingTrigger, type PlayerId, type StackItem } from "./state.js";
 import type { InterveningIf } from "@shandalar/cards";
-import { characteristics } from "./characteristics.js";
+import { characteristics, staticActive } from "./characteristics.js";
 
 /**
  * Triggered abilities (R-016). Triggers are collected from ZONE_CHANGE events
@@ -42,6 +42,9 @@ export function wireTriggerCollection(ctx: EngineCtx): void {
     abilityIndex: number,
     eventContext?: { objectId?: string; cardId?: string; player?: PlayerId; amount?: number; power?: number },
   ) => {
+    // Post-S77 (R-141): an ability the permanent has only while a condition holds — read now, as the event happens, never again.
+    const ability = ctx.defs.def(sourceCardId).abilities?.[abilityIndex];
+    if (ability?.kind === "triggered" && ability.onlyWhile && !staticActive(ctx, sourceId, ability.onlyWhile)) return;
     ctx.state.pendingTriggers.push({
       sourceId,
       sourceCardId,
@@ -433,6 +436,11 @@ export function wireTriggerCollection(ctx: EngineCtx): void {
       // Post-S71a (concern 39): the source's lifelink as it is now — if the damage kills it, its recoil is still its own
       // damage, and lifelink is read from its last-known information (CR 702.15b, 608.2h).
       const ll = characteristics(ctx, perm.id).keywords.has("lifelink");
+      // Post-S77 (R-128 amended): combat damage is dealt all at once (CR 510.2), so two blockers' damage is ONE event for the
+      // creature and triggers once, the amounts together (the enrage ruling). The triggers of each damage step are placed
+      // before the next step's damage, so one still pending here is this step's.
+      const same = ev.combat ? ctx.state.pendingTriggers.find((t) => t.sourceId === perm.id && t.abilityIndex === i) : undefined;
+      if (same) { same.eventContext = { ...same.eventContext, amount: (same.eventContext?.amount ?? 0) + ev.amount }; return; }
       pend(perm.id, perm.cardId, perm.controller, i, { objectId: perm.id, amount: ev.amount, ...(ll ? { sourceLifelink: true as const } : {}) });
     });
   });

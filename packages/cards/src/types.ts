@@ -596,6 +596,11 @@ export interface TriggeredAbilityDef {
    * nothing if false then), CR 603.4. A count of permanents the controller's predicate matches; `otherThanEvent`
    * leaves out the event's own object (the Mountain that entered). */
   interveningIf?: InterveningIf;
+  /** Post-S77 (R-141, Chris's basic-land cycle: "As long as you control two or more basic Islands, this creature has …
+   * 'Whenever this creature attacks, …'"): the permanent has this triggered ability only while the condition holds. Read
+   * when the event happens and not again — an ability on the stack is independent of its source (CR 113.7a) — which is
+   * what sets it apart from `interveningIf`. On self-triggers of a permanent on the battlefield only. */
+  onlyWhile?: StaticCondition;
   /** A10 word 7 (S22) — the punisher package: on resolution the stated player (the event's player,
    * else the controller's opponent) chooses to pay or let `effects` happen. Pay = lose that much life;
    * offered only at life STRICTLY above the cost (the ruled auto-resolve at life ≤ cost — ADR-014

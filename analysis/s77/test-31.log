@@ -1,0 +1,495 @@
+$ vitest run
+
+ RUN  v3.2.7 /Users/christopherjones/MTGGame
+
+(node:48063) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+stdout | packages/sim/src/s55-fuzz.test.ts > S55 fuzz — the Usher lists and the loop draw (fuzz-before-fixtures) > 5 games × every pair of the Usher lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates
+S55 fuzz: 350 games, 0 drawn
+
+ ✓ packages/sim/src/s55-fuzz.test.ts (2 tests) 42258ms
+   ✓ S55 fuzz — the Usher lists and the loop draw (fuzz-before-fixtures) > 5 games × every pair of the Usher lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates  40147ms
+   ✓ S55 fuzz — the Usher lists and the loop draw (fuzz-before-fixtures) > replay determinism — the Usher lists replay byte-identical  2110ms
+ ✓ packages/sim/src/replay.test.ts (3 tests) 45761ms
+   ✓ replay determinism (permanent fixture) > replay(log) reproduces byte-identical final state, x2 seeds on all ten pairings  3677ms
+   ✓ replay determinism (permanent fixture) > same seed twice produces identical games  352ms
+   ✓ fuzz (permanent; ADR-034/-055) > 50 games x 10 pairings: zero exceptions, every game terminates (FUZZ_FULL=1 for 500; CLI 1,000/pairing for the handoff)  41731ms
+stdout | packages/sim/src/s65-aura-entry-fuzz.test.ts > Post-S65 fuzz — an Aura entering attached (fuzz-before-fixtures) > 4 games × every pair of the three lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates
+Aura-entry fuzz: 108 games
+
+stdout | packages/sim/src/s59-manaba-fuzz.test.ts > Post-S59 fuzz — the Manaba (fuzz-before-fixtures) > 2 games × every pair of the four lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates
+Manaba fuzz: 96 games
+
+ ✓ packages/sim/src/s65-aura-entry-fuzz.test.ts (2 tests) 58839ms
+   ✓ Post-S65 fuzz — an Aura entering attached (fuzz-before-fixtures) > 4 games × every pair of the three lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates  46480ms
+   ✓ Post-S65 fuzz — an Aura entering attached (fuzz-before-fixtures) > replay determinism — the Aura-entry lists replay byte-identical  12358ms
+(node:48091) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/sim/src/s59-manaba-fuzz.test.ts (2 tests) 73485ms
+   ✓ Post-S59 fuzz — the Manaba (fuzz-before-fixtures) > 2 games × every pair of the four lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates  54745ms
+   ✓ Post-S59 fuzz — the Manaba (fuzz-before-fixtures) > replay determinism — the Manaba lists replay byte-identical  18739ms
+ ✓ packages/sim/src/s50-fuzz.test.ts (2 tests) 40940ms
+   ✓ S50 fuzz — red for Limited: the Kavu, the Whelp, the Sharpshooter, the Fodder, the Pyromancer, the Cobra (fuzz-before-fixtures) > 10 games × the two lists × six opponents × 2 seats, random; and heuristic at a third: zero exceptions, every game terminates  40454ms
+   ✓ S50 fuzz — red for Limited: the Kavu, the Whelp, the Sharpshooter, the Fodder, the Pyromancer, the Cobra (fuzz-before-fixtures) > replay determinism — the two lists replay byte-identical  485ms
+ ✓ packages/world/src/convocation-s54.test.ts (8 tests) 37461ms
+   ✓ the Convocation after S54 > S54 (ADR-158) — the field's strength: seeded by seat, every pilot master (Chris), builders about a quarter stock / half light / quarter heavy, Limited noise 0 / 0.2 / 0.4 by thirds; recorded on the seat and kept across stages; a noisy builder builds a different deck from the same cards  7535ms
+   ✓ the Convocation after S54 > S54 — the ledger line keeps the field's top sixteen and the player; the short Convocation runs headless to its Umbel in its Constructed format  27126ms
+   ✓ the Convocation after S54 > post-S58 (Chris: the Mardu decks 'feel overrepresented' — the Pall drew four seats of 31) — the cap: no list is more than a tenth of the field, whatever the seats' draws; the field is the same event for the same seed; without the cap the strongest list passes it  2468ms
+ ✓ packages/ui/src/play/match-controller.test.ts (16 tests) 35500ms
+   ✓ play-mode acceptance (headless; S10 DoD 1) > a scripted human plays complete games vs journeyman through the UI event path, both seats (S15: Growth/Tutor decks; searches through the dialog)  576ms
+   ✓ play-mode acceptance (headless; S10 DoD 1) > deploy playtest r8 (Chris: a Crab trigger aimed at the opponent milled him): from EITHER seat, clicking the opponent's plate mills the opponent's library, never ours — and the logged target is labelled relative to our seat  13427ms
+   ✓ play-mode acceptance (headless; S10 DoD 1) > S26 (the S25 r4 watch item, verified live): a cycling LAND with the drop open and mana up offers the play-or-cycle chooser; 'activate' cycles it, 'cast' plays it  6945ms
+   ✓ play-mode acceptance (headless; S10 DoD 1) > S26 r3 (Chris): a trigger's up-to-two targets (the Warden) are picked on the board successively — none, one, or two — with Done and Cancel, never a combination list  7131ms
+   ✓ deploy playtest r9 (Chris): targets in any order, a response-window tap, cancel takes the taps back, Clear clears > the Warden's up-to-two: the SECOND candidate first, then the first — both tapped (the enumerator's order is not the player's); Clear empties the staged attackers  7011ms
+ ✓ packages/world/src/event.test.ts (26 tests) 103944ms
+   ✓ the Limited builder (S48 Part 2) > over 150 sealed pools: forty cards, legal against the pool, at least fifteen lands, no third colour without two fixers, deterministic  3911ms
+   ✓ a Sealed Convocation of eight (S48 Part 3) > a full event headless — three Swiss rounds, no rematch, the standings add up, the ledger's line; the same seed is the same event  6019ms
+   ✓ a Sealed Convocation of eight (S48 Part 3) > saved and resumed mid-round — after the human's first game, and with the field's series half played — ends as the uninterrupted event  10005ms
+   ✓ a Sealed Convocation of eight (S48 Part 3) > sixteen seats, five rounds, a Top 8 (S49 Part 2) > a full event headless: five Swiss rounds of eight series with no rematch, the bracket seeded 1v8 / 4v5 / 2v7 / 3v6, three bracket rounds, the finish by the bracket for the eight and by the standings for the rest; saved and resumed in the bracket  14986ms
+   ✓ a Sealed Convocation of eight (S48 Part 3) > sixteen seats, five rounds, a Top 8 (S49 Part 2) > byes: fifteen seats — one bye a round to the lowest seat without one, never twice; a bye is a win of three points with no games  11818ms
+   ✓ a Sealed Convocation of eight (S48 Part 3) > the drafter's data (S49 Part 3) > a pod's draft: eight seats, forty-five picks each, deterministic by seed; picks one to three by rating alone; the colour bonus from pick four, a third colour cut at pick eight; the curve term from pick twenty  900ms
+   ✓ a Sealed Convocation of eight (S48 Part 3) > the draft event (S51 Part 1) > three packs, left-right-left, forty-five picks; then the picks are the pools, the seven AI decks are built, and the event stands at the build  461ms
+   ✓ a Sealed Convocation of eight (S48 Part 3) > the draft event (S51 Part 1) > a full draft event headless — the pod drafts, eight decks, five rounds, the Umbel — saved and resumed mid-draft and mid-round, ending as the uninterrupted event  47731ms
+   ✓ a Sealed Convocation of eight (S48 Part 3) > the Constructed event (S52 Part 2, ADR-152) > the Open at sixteen seats: fifteen select-and-repair decks, each a legal sixty with the list it came from; the player registers a suggested deck, a saved deck that passes, and is refused one that does not  6704ms
+   ✓ a Sealed Convocation of eight (S48 Part 3) > the drafter reads what is passed (S52 Part 3) — built, measured, and shipped switched off > switched off as shipped: the weights are zero, so a draft with the memory on is the draft without it  642ms
+   ✓ a Sealed Convocation of eight (S48 Part 3) > the drafter reads what is passed (S52 Part 3) — built, measured, and shipped switched off > post-S52 — the crowding penalty is off as shipped: a draft with it is the draft without it  593ms
+stdout | packages/sim/src/s66-hallow-fuzz.test.ts > S66 fuzz — R-115, a graveyard card to the bottom of its library (fuzz-before-fixtures) > 4 games × every pair of the six lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates
+Hallow fuzz: 432 games
+
+stdout | packages/world/src/convocation-sealed.test.ts > Post-S70 — a Convocation's Limited days > a Sealed day at the full 128 seats: every seat dealt and built, fast enough for the main thread
+Sealed day, 128 seats: 258 ms
+
+ ✓ packages/world/src/convocation-sealed.test.ts (3 tests) 39607ms
+   ✓ Post-S70 — a Convocation's Limited days > a Sealed first day, then a draft: runs headless to the Umbel; the Sealed pool is six packs, the decks forty  39344ms
+ ✓ packages/world/src/s62-peasant-event.test.ts (3 tests) 30866ms
+   ✓ Peasant at the door (S62, ADR-176) > a Constructed event in Peasant: every seat a Peasant list with a Peasant fifteen, no list on more than a tenth of the seats; played to a champion  5144ms
+   ✓ Peasant at the door (S62, ADR-176) > a short Convocation whose Constructed day is Peasant: the draft, then the Peasant day with Peasant lists; the four-day stages take Peasant on either Constructed day  25720ms
+ ✓ packages/world/src/world.test.ts (79 tests) 33595ms
+   ✓ world generator (invariant fuzz, ≥200 seeds) > every town reachable from the start, no orphan region, ≥2 towns, deterministic per seed; S16: colour coverage, uniform towns, home start, roamer spawn legality  19158ms
+   ✓ world generator (invariant fuzz, ≥200 seeds) > S23 rivers (playtest r1 ruling: FLAVOR, not barrier) — ribbons exist and never touch passability; ford marks sit only on passable non-road water; deterministic per seed  411ms
+   ✓ WorldState + world-save-v3 > new world: start a couple of steps outside the home colour's town (S23 r1), world life 10, gold 20, collection = starter deck + spares (provenance logged), deck legal, renown 0  496ms
+   ✓ acceptance journey (headless): walk → encounter → each parley branch → bookkeeping → save/load > fight: MatchSpec from world state (ante on, world life both sides via rules+modifier); result applies ante/gold/life; both outcomes observed across seeds  777ms
+   ✓ town shops (S13 Part 3 → S14 Part 3: depletion, restock, sell, buy-for-deck) > deploy playtest r3 (Chris): a shelf holds at most shopMaxArtifacts artifacts, and a restock draws cards NOT in the lineup the player last saw (a card repeats in a town at most every other refresh)  516ms
+   ✓ lair fixed point (S14 round 1 prototype) > every world has one reachable lair with a resident; walking onto it opens the LAIR-DUNGEON threshold (S20 — the S14 certain-encounter became the front door); cleared lairs are ground; mox sites telegraph too  399ms
+   ✓ S20 Part 3+7 (dungeons, scripted acceptance): topology, escrow, interior life, empowerment, exits, save-v5 > generation: entry and guardian carved and connected; minions sit on carved chokepoints (never entry/guardian); treasures reachable; deterministic per (world, id)  305ms
+   ✓ S20 Part 3+7 (dungeons, scripted acceptance): topology, escrow, interior life, empowerment, exits, save-v5 > S21 r2 treasure economy: caches split gold/card/life/boon by knob weights; a life cache pays interior life NOW; a boon rides your side of every remaining interior duel  2182ms
+   ✓ S18 spawn tables (ADR-066/074, Chris's ring blends): spoke-bound beasts, beastShare, tier blend by ring; respawn uses the same table > signature opponents roam only their spoke; civilized rings carry no tier-3 beasts and wild rings no tier-1; the beast share tracks the knob; a spoke without a rolled tier falls to the nearest  3046ms
+stdout | packages/sim/src/s56-fuzz.test.ts > S56 fuzz — Protocol (fuzz-before-fixtures) > 4 games × every pair of the four lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates
+S56 fuzz: 192 games
+
+ ✓ packages/sim/src/s66-hallow-fuzz.test.ts (2 tests) 119846ms
+   ✓ S66 fuzz — R-115, a graveyard card to the bottom of its library (fuzz-before-fixtures) > 4 games × every pair of the six lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates  111295ms
+   ✓ S66 fuzz — R-115, a graveyard card to the bottom of its library (fuzz-before-fixtures) > replay determinism — the hallow lists replay byte-identical  8549ms
+ ✓ packages/sim/src/s56-fuzz.test.ts (2 tests) 27780ms
+   ✓ S56 fuzz — Protocol (fuzz-before-fixtures) > 4 games × every pair of the four lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates  23415ms
+   ✓ S56 fuzz — Protocol (fuzz-before-fixtures) > replay determinism — the Protocol lists replay byte-identical  4363ms
+(node:48118) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+stdout | packages/ui/src/world/world-controller.test.ts > S42b (S41 Deviation 9): the scripted PHASE-TWO stronghold run — the Tidelock Weir walked, every interior duel played live on the controller's own spec, the Bailiff's fall through the flood's hooks > the day-one salvage deck: entry through the gate → the interior at stronghold scale → the first duels fought live → a loss ejects and resets, nothing of the flood's recorded (six seeds; the floor deck does not take a stronghold — the S41/S42a sims' read, live)
+S42b scripted runs (salvage) — 4242: 1 duel(s), no lord, lost · 4243: 1 duel(s), no lord, lost · 4244: 1 duel(s), no lord, lost · 4245: 1 duel(s), no lord, lost · 4246: 1 duel(s), no lord, lost · 4247: 1 duel(s), no lord, lost
+
+stdout | packages/ui/src/world/world-controller.test.ts > S42b (S41 Deviation 9): the scripted PHASE-TWO stronghold run — the Tidelock Weir walked, every interior duel played live on the controller's own spec, the Bailiff's fall through the flood's hooks > a finished deck (salvage-WR+lords — the post-lords reference, within the Weir's WUR; its cards granted): the walk and the minions fought live on the controller's spec until the Bailiff is reached; his duel played live — and if he holds (he has, every seed: interior life carries and he sits at 30 + two basics + the law), the fall is applied as a scripted win so the ceremony's hooks are exercised: the lord's card, the seal, the golds to the shops, the chronicle's fall, the save
+S42b scripted runs (post-lords) — 4242: 1 duel(s), no lord, lost · 4243: 1 duel(s), no lord, lost · 4244: 3 duel(s), no lord, lost · 4245: 1 duel(s), no lord, lost · 4246: 1 duel(s), no lord, lost · 4247: 1 duel(s), no lord, lost · 4248: 2 duel(s), the Bailiff reached, guardian
+
+ ✓ packages/world/src/s69-triads-event.test.ts (8 tests) 26727ms
+   ✓ the shallow triads at the door (S69) > Sultai: a Constructed event — every seat one of its own lists (ADR-184), legal; played to a champion  7970ms
+   ✓ the shallow triads at the door (S69) > Abzan: a Constructed event — every seat one of its own lists (ADR-184), legal; played to a champion  6028ms
+   ✓ the shallow triads at the door (S69) > Temur: a Constructed event — every seat one of its own lists (ADR-184), legal; played to a champion  5509ms
+   ✓ the shallow triads at the door (S69) > Bant: a Constructed event — every seat one of its own lists (ADR-184), legal; played to a champion  7215ms
+ ✓ packages/ui/src/convocation/convocation-controller.test.ts (13 tests) 133433ms
+   ✓ the Convocation controller (S48) > the series over the match: the coin's winner chooses; a won game saves the series; a reload resumes it; sideboarding changes the next game's deck; the round ends at the standings  1066ms
+   ✓ the Convocation controller (S48) > the finish: three rounds, the prize screen, the ledger's line written once, a kept card, the save cleared on leaving  3568ms
+   ✓ the Convocation controller (S48) > S49 — sixteen seats, five rounds, the Top 8 with the human in it: the bracket's entrance (+4 / +6 / +8 life), a reload in the bracket, the win — 'first of sixteen', the ledger's line  12552ms
+   ✓ the Convocation controller (S48) > S49 — the human outside the eight watches the bracket resolve and takes the standings' finish; a human who loses the quarter-final finishes fifth to eighth  27913ms
+   ✓ the Convocation controller (S48) > S51 — the draft: a pod of eight, the pack in hand, a pick by click (no take-backs, nothing outside the pack), the pass, a reload mid-draft, forty-five picks into the build; then the event as before  2462ms
+   ✓ the Convocation controller (S48) > S52 (ADR-152) — the Open: the editor over the format's whole legal pool (the restricted at one, the laws absent), a suggested deck, a saved deck from the journey checked by the format, the field of fifteen, the event as before; the journey's save is read and never written  4856ms
+   ✓ the Convocation controller (S48) > post-S52 (Chris) — thirty-two seats: a draft is four pods (the player's live, three drafted at the start), the Open draws on all twelve lists, thirty-one different names and faces, sixteen pairings and no rematch in five rounds  32824ms
+   ✓ the Convocation controller (S48) > S53 — the full Convocation through the controller: the door's two Constructed days, a draft in the pod, the day's end (saved and reloaded there), the next day's build, the Umbel, the champion's title and two kept cards from the last draft, the trophy room  37860ms
+   ✓ the Convocation controller (S48) > post-S54 (Chris) — a Constructed sideboard: the build's first save leads to the sideboard's page (what the sixty leaves of each cap, a suggested fifteen); registered together; between games the deck is changed within the seventy-five; the next match starts from the registered sixty  10042ms
+stdout | packages/sim/src/s58-forerunner-fuzz.test.ts > Post-S58 fuzz — Reaper's Forerunner (fuzz-before-fixtures) > 4 games × every pair of the four lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates
+Forerunner fuzz: 192 games
+
+ ✓ packages/sim/src/s58-forerunner-fuzz.test.ts (2 tests) 22822ms
+   ✓ Post-S58 fuzz — Reaper's Forerunner (fuzz-before-fixtures) > 4 games × every pair of the four lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates  20515ms
+   ✓ Post-S58 fuzz — Reaper's Forerunner (fuzz-before-fixtures) > replay determinism — the Forerunner lists replay byte-identical  2305ms
+ ✓ packages/world/src/s67-triads-event.test.ts (6 tests) 24530ms
+   ✓ the deep triads at the door (S67) > Grixis: a Constructed event — every seat one of its own lists (ADR-184), legal; played to a champion  5232ms
+   ✓ the deep triads at the door (S67) > Jund: a Constructed event — every seat one of its own lists (ADR-184), legal; played to a champion  4922ms
+   ✓ the deep triads at the door (S67) > Jeskai: a Constructed event — every seat one of its own lists (ADR-184), legal; played to a champion  14370ms
+ ✓ packages/sim/src/s36-fuzz.test.ts (2 tests) 21132ms
+   ✓ S36 fuzz — the Glaciers, the Library, the Collector, the Angel; the five lists (fuzz-before-fixtures) > 3 games × 15 mages × 2 references × 2 seats + the starters' round-robin: zero exceptions, every game terminates  20637ms
+   ✓ S36 fuzz — the Glaciers, the Library, the Collector, the Angel; the five lists (fuzz-before-fixtures) > replay determinism — the decks with the new cards (Tessaly, Kessa, Corvane, Pell, Quill) replay byte-identical  494ms
+ ✓ packages/sim/src/s22-a10-fuzz.test.ts (4 tests) 20632ms
+   ✓ S22 batch fuzz — the lord decks under random play (fuzz-before-fixtures for Part 2) > 12 games x 5 lord-deck pairings: zero exceptions, every game terminates  13557ms
+   ✓ S22 batch fuzz — the lord decks under random play (fuzz-before-fixtures for Part 2) > lord-deck replay determinism (the lords' own request shapes replay byte-identical)  2310ms
+   ✓ S22 A10 synthetic fuzz (fuzz-before-fixtures) > 60 random games over the nine-word decks: zero exceptions, every game terminates  4128ms
+   ✓ S22 A10 synthetic fuzz (fuzz-before-fixtures) > replay determinism holds through the new request shapes (variable-target loop, unlessPay, optionalCost, cost picks)  635ms
+stdout | packages/ui/src/world/world-controller.test.ts > S43 (Part 4): the scripted phase-two stronghold run with a deck that EARNED its lairs — twenty seeds > salvage-WR+lords+lairs (three basic links in play, two life lairs on the maximum, life at the maximum): how often the run reaches the Bailiff, at what life, and his rate live (the read for ADR-134)
+S43 post-lairs runs — reached the Bailiff 18/20 (life at the lord: 13, 4, 18, 21, 17, 18, 19, 24, 14, 14, 27, 26, 18, 42, 21, 20, 40, 15); the Bailiff held 10/18 live; fell 8/20 · 4342:4d fell@13 · 4343:6d fell@4 · 4344:2d lost@18 · 4345:2d fell@21 · 4346:3d fell@17 · 4347:3d lost@18 · 4348:1d lost · 4349:2d lost@19 · 4350:2d lost@24 · 4351:2d lost@14 · 4352:3d lost · 4353:1d lost@14 · 4354:2d lost@27 · 4355:2d fell@26 · 4356:2d fell@18 · 4357:5d lost@42 · 4358:3d lost@21 · 4359:3d fell@20 · 4360:2d fell@40 · 4361:4d lost@15
+
+ ✓ packages/ui/src/world/world-controller.test.ts (27 tests) 20674ms
+   ✓ S42b (S41 Deviation 9): the scripted PHASE-TWO stronghold run — the Tidelock Weir walked, every interior duel played live on the controller's own spec, the Bailiff's fall through the flood's hooks > the day-one salvage deck: entry through the gate → the interior at stronghold scale → the first duels fought live → a loss ejects and resets, nothing of the flood's recorded (six seeds; the floor deck does not take a stronghold — the S41/S42a sims' read, live)  2053ms
+   ✓ S42b (S41 Deviation 9): the scripted PHASE-TWO stronghold run — the Tidelock Weir walked, every interior duel played live on the controller's own spec, the Bailiff's fall through the flood's hooks > a finished deck (salvage-WR+lords — the post-lords reference, within the Weir's WUR; its cards granted): the walk and the minions fought live on the controller's spec until the Bailiff is reached; his duel played live — and if he holds (he has, every seed: interior life carries and he sits at 30 + two basics + the law), the fall is applied as a scripted win so the ceremony's hooks are exercised: the lord's card, the seal, the golds to the shops, the chronicle's fall, the save  2400ms
+   ✓ S43 (Part 4): the scripted phase-two stronghold run with a deck that EARNED its lairs — twenty seeds > salvage-WR+lords+lairs (three basic links in play, two life lairs on the maximum, life at the maximum): how often the run reaches the Bailiff, at what life, and his rate live (the read for ADR-134)  11570ms
+   ✓ post-S43 (Chris's first flood): the powers ride into phase two; the tavern pours the flood's lore > a flood entered with five cuttings has all five powers unlocked; a phase-two tavern never names the Spire, the Bastion, a Mox door or the Vault  321ms
+   ✓ post-S43 (Chris's first flood): the powers ride into phase two; the tavern pours the flood's lore > a phase-two save made BEFORE the fix (no powers) gets them on load — the profile's cut colours, once, with a notice; a phase-one save is untouched  414ms
+   ✓ post-S43 (Chris's first flood): the flood's lairs are LAIR-DUNGEONS through the controller > the dev teleport → the threshold is a dungeon telegraph naming the lair → the run is the territory's colour → the resident guards the deep end at the phase-two row + the lair bonus with its entrance → the fall pays the prize room AND the manalink  686ms
+ ✓ packages/sim/src/s31-fuzz.test.ts (2 tests) 19466ms
+   ✓ S31 fuzz — the Traumatizer's new shape, the Artisan's words, the amended lists (fuzz-before-fixtures) > 3 games × 15 mages × 2 references × 2 seats + the starters' round-robin: zero exceptions, every game terminates  19043ms
+   ✓ S31 fuzz — the Traumatizer's new shape, the Artisan's words, the amended lists (fuzz-before-fixtures) > replay determinism — the decks with the new words (Tessaly, Pell, Corvane) replay byte-identical  422ms
+stdout | packages/sim/src/s65-shackle-fuzz.test.ts > Post-S65 fuzz — Tidal Shackle (fuzz-before-fixtures) > 4 games × every pair of the three lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates
+Shackle fuzz: 108 games
+
+ ✓ packages/sim/src/s40-fuzz.test.ts (3 tests) 18138ms
+   ✓ S40 fuzz — the flood's cards: ten legends, ten golds, five High Grounds, Char, Shadow Summoning (fuzz-before-fixtures) > 3 games × 10 lists × 2 references × 2 seats: zero exceptions, every game terminates  15907ms
+   ✓ S40 fuzz — the flood's cards: ten legends, ten golds, five High Grounds, Char, Shadow Summoning (fuzz-before-fixtures) > replay determinism — every flood list replays byte-identical (the court on its ground)  2197ms
+ ✓ packages/sim/src/s32-fuzz.test.ts (2 tests) 17457ms
+   ✓ S32 fuzz — the Escort, the Edict, the four lists and two starters (fuzz-before-fixtures) > 3 games × 15 mages × 2 references × 2 seats + the starters' round-robin: zero exceptions, every game terminates  17097ms
+   ✓ S32 fuzz — the Escort, the Edict, the four lists and two starters (fuzz-before-fixtures) > replay determinism — the decks with the new cards (Tessaly, Kessa, Corvane, Sorrel) replay byte-identical  359ms
+ ✓ packages/sim/src/s29-mage-fuzz.test.ts (2 tests) 16381ms
+   ✓ S29 mage fuzz — the fifteen decks under random play (fuzz-before-fixtures for Part 6) > 3 games × 15 mages × 2 references × 2 seats: zero exceptions, every game terminates  15768ms
+   ✓ S29 mage fuzz — the fifteen decks under random play (fuzz-before-fixtures for Part 6) > mage replay determinism — three decks with the new words replay byte-identical  611ms
+ ✓ packages/sim/src/s65-shackle-fuzz.test.ts (2 tests) 17897ms
+   ✓ Post-S65 fuzz — Tidal Shackle (fuzz-before-fixtures) > 4 games × every pair of the three lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates  13498ms
+   ✓ Post-S65 fuzz — Tidal Shackle (fuzz-before-fixtures) > replay determinism — the Shackle lists replay byte-identical  4397ms
+ ✓ packages/sim/src/s27-heart-fuzz.test.ts (2 tests) 16730ms
+   ✓ S27 heart fuzz — the Manafleur under random play (fuzz-before-fixtures for Part 1) > 12 games x 5 references x 3 law modes: zero exceptions, every game terminates  15646ms
+   ✓ S27 heart fuzz — the Manafleur under random play (fuzz-before-fixtures for Part 1) > heart replay determinism — the law sequence (random mode included) replays byte-identical  1082ms
+stdout | packages/sim/src/s65-foxglove-fuzz.test.ts > Post-S65 fuzz — Foxglove Dose (fuzz-before-fixtures) > 4 games × every pair of the three lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates
+Foxglove fuzz: 108 games
+
+ ✓ packages/sim/src/s65-foxglove-fuzz.test.ts (2 tests) 16128ms
+   ✓ Post-S65 fuzz — Foxglove Dose (fuzz-before-fixtures) > 4 games × every pair of the three lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates  14682ms
+   ✓ Post-S65 fuzz — Foxglove Dose (fuzz-before-fixtures) > replay determinism — the Foxglove lists replay byte-identical  1444ms
+stdout | packages/sim/src/s73a-legends-fuzz.test.ts > S73a fuzz — the five High Ground legends (fuzz-before-fixtures) > 1 games × 15 pairings × 2 seats × 2 agents
+s73a legends: 25 casts, 40 mode choices; modes hydroilaur:0×11 abyssalume:1×9 drakonyx:0×7 abyssalume:0×5 corontzasol:1×3 corontzasol:0×3 drakonyx:1×2
+
+ ✓ packages/sim/src/s70-grounds-fuzz.test.ts (2 tests) 14508ms
+   ✓ S70 fuzz — the still-pair High Grounds (fuzz-before-fixtures) > 1 games × 6 grounds × 4 lists × 2 seats: zero exceptions, every game terminates, the ability fires  13534ms
+   ✓ S70 fuzz — the still-pair High Grounds (fuzz-before-fixtures) > replay determinism — each ground's game replays byte-identical  973ms
+ ✓ packages/sim/src/s73a-legends-fuzz.test.ts (2 tests) 16360ms
+   ✓ S73a fuzz — the five High Ground legends (fuzz-before-fixtures) > 1 games × 15 pairings × 2 seats × 2 agents  10049ms
+   ✓ S73a fuzz — the five High Ground legends (fuzz-before-fixtures) > replay determinism — a game of each pairing replays byte-identical  6308ms
+ ✓ packages/sim/src/s26-corolla-fuzz.test.ts (2 tests) 10238ms
+   ✓ S26 Corolla fuzz — the still-pair court under random play (fuzz-before-fixtures for Part 1) > 12 games x 5 Corolla-deck pairings: zero exceptions, every game terminates  9406ms
+   ✓ S26 Corolla fuzz — the still-pair court under random play (fuzz-before-fixtures for Part 1) > Corolla-deck replay determinism (control changes, counter costs, draw and landfall triggers replay byte-identical)  831ms
+(node:48152) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/sim/src/s71a-hybrid-two-fuzz.test.ts (2 tests) 12786ms
+   ✓ Post-S71a fuzz — Domain Pouncer, Terrain Collapse, Clutch Guard, Revivalist, Daunting Terror, Discontinuous Flash, Intuitive Mastery, Command of the Depths and Glory Hound > 1 games × 18 runs × 2 seats × 2 agents  9432ms
+   ✓ Post-S71a fuzz — Domain Pouncer, Terrain Collapse, Clutch Guard, Revivalist, Daunting Terror, Discontinuous Flash, Intuitive Mastery, Command of the Depths and Glory Hound > replay determinism — a game of each run replays byte-identical  3353ms
+ ✓ packages/sim/src/s42a-fount-fuzz.test.ts (3 tests) 12158ms
+   ✓ S42a fuzz — the Cinquefont's tide and Time Walk's extra turns (fuzz-before-fixtures) > 4 games × 5 references × 2 seats: zero exceptions, every game terminates; the walk deck against itself too  10717ms
+   ✓ S42a fuzz — the Cinquefont's tide and Time Walk's extra turns (fuzz-before-fixtures) > replay determinism — the tide and the extra turns replay byte-identical  1234ms
+ ✓ packages/sim/src/ladder-smoke.test.ts (2 tests | 1 skipped) 13956ms
+   ✓ ladder mirror sanity (default tier; ADR-055) > heuristic vs sane, 20/cell mirrors: overall majority, no cell collapses  13955ms
+ ✓ packages/sim/src/s71a-correspondence-fuzz.test.ts (2 tests) 9523ms
+   ✓ Post-S71a fuzz — Correspondence (hybrid, the exchange) > 1 games × 4 pairings × 2 seats × 2 agents  6403ms
+   ✓ Post-S71a fuzz — Correspondence (hybrid, the exchange) > replay determinism — a game of each pairing replays byte-identical  3119ms
+ ✓ packages/world/src/convocation.test.ts (7 tests) 172669ms
+   ✓ the full Convocation (S53) > four stages headless: the pods of eight, the draft rounds inside them, the second draft's pods by the standings, the record carried, no rematch, one face a seat, the Umbel in the last format, the finish and its title  85537ms
+   ✓ the full Convocation (S53) > saved and resumed after every transition — inside a draft, between stages, in the bracket — the event ends as the uninterrupted one  87007ms
+ ✓ packages/world/src/s64-naya-event.test.ts (2 tests) 9690ms
+   ✓ Naya at the door (S64, ADR-181) > a Constructed event in Naya: every seat one of its own lists (ADR-184), legal; played to a champion  9685ms
+ ✓ packages/sim/src/s70-tier2-five-fuzz.test.ts (2 tests) 9686ms
+   ✓ Post-S70 fuzz — the five tier-2 creatures (fuzz-before-fixtures) > 1 games × 5 cards × 4 lists × 2 seats  9098ms
+   ✓ Post-S70 fuzz — the five tier-2 creatures (fuzz-before-fixtures) > replay determinism — a game of each replays byte-identical  588ms
+ ✓ packages/sim/src/s73-order-druid-fuzz.test.ts (2 tests) 8670ms
+   ✓ Post-S72 fuzz — the Order Druid (fuzz-before-fixtures) > 1 games × 6 pairings × 2 seats × 2 agents  5444ms
+   ✓ Post-S72 fuzz — the Order Druid (fuzz-before-fixtures) > replay determinism — a game of each pairing replays byte-identical  3225ms
+ ✓ packages/world/src/s65-esper-event.test.ts (2 tests) 7248ms
+   ✓ Esper at the door (S65) > a Constructed event in Esper: every seat one of its own lists (ADR-184), legal; played to a champion  7243ms
+ ✓ packages/ui/src/convocation/field-pool.test.ts (6 tests) 9406ms
+   ✓ the field's workers fail safe (post-S53) > the controller plays a round whose workers are broken on the main thread, with the same results as without workers  7067ms
+   ✓ the field's workers fail safe (post-S53) > S54 (Concern 6): a draft stage's other pods draft on the workers — the field the main thread would draft  2192ms
+(node:48166) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/world/src/matchup.test.ts (11 tests) 8962ms
+   ✓ S34 — the matchup resolver > prepareDuel carries the cell at each mode: Corvane (d3) fights at 14/1, 16/2, 20/2 with swamp then plains before the player's manalinks; the parley's enemy record names the entrance  368ms
+   ✓ S34 — the matchup resolver > fuzz: every mage at every mode through prepareDuel (random pilots), zero exceptions, the replay byte-exact (the entrance path live)  5182ms
+   ✓ S42b — the mage inversion: a phase-two world fields the flood lists > fuzz: the ten inverted mages through a phase-two world's prepareDuel at every mode (random pilots), zero exceptions, a replay byte-exact  2829ms
+ ✓ packages/sim/src/s42b-mage-inversion.test.ts (5 tests) 8304ms
+   ✓ S42b — the mage inversion: the ten flood lists > fuzz: 2 games × 10 flood lists × 2 references × 2 seats at the phase-two column — zero exceptions, every game terminates  7927ms
+   ✓ S42b — the mage inversion: the ten flood lists > replay determinism — three flood lists (the Lumberjack's, the reanimator's, the mill's) replay byte-identical with the entrance in play  356ms
+ ✓ packages/sim/src/s73-silt-spirit-fuzz.test.ts (2 tests) 6421ms
+   ✓ Post-S72 fuzz — the Silt Spirit (fuzz-before-fixtures) > 1 games × 6 pairings × 2 seats × 2 agents  4754ms
+   ✓ Post-S72 fuzz — the Silt Spirit (fuzz-before-fixtures) > replay determinism — a game of each pairing replays byte-identical  1663ms
+stdout | packages/world/src/flood-lairs.test.ts > S43 → post-S43 — the flood's lairs are LAIR-DUNGEONS: the threshold, the crawl's guardian at the phase-two row, the prize with the manalink (fuzz before fixtures: the fifteen guardian duels with the post-lords references as pilots, replays byte-exact) > fuzz: every lair's GUARDIAN duel on two maps (WR and UB pilots) terminates and replays byte-exact; a WIN pays the lair's link with the prize (once), a loss leaves the resident and pays nothing
+post-S43 lair-dungeon fuzz: 30 guardian duels, 2 won by the post-lords pilots
+
+ ✓ packages/sim/src/s73-storm-shaman-fuzz.test.ts (2 tests) 6136ms
+   ✓ Post-S72 fuzz — the Storm Shaman (fuzz-before-fixtures) > 1 games × 6 pairings × 2 seats × 2 agents  4065ms
+   ✓ Post-S72 fuzz — the Storm Shaman (fuzz-before-fixtures) > replay determinism — a game of each pairing replays byte-identical  2069ms
+ ✓ packages/sim/src/s55-loop-draw.test.ts (5 tests) 4900ms
+   ✓ S55 — the mandatory-loop draw (R-103) > a Reassembling Skeleton sacrificed and returned a hundred times by hand in one turn — the mill finding an empty library, so nothing moves but the mana paid — is not a loop: the lands tapped differ each time  4613ms
+stdout | packages/world/src/flood-lairs.test.ts > S43 — the quest board beside the lairs > a phase-two board posts every kind — retrievals too, now the lairs are dungeons with a prize room (post-S43) — and rolls manalinks of both kinds at tier 2+ (the phase-one rules, untouched)
+S43 quest board (one phase-two map, every town × 3 epochs): 102 offers, 19 pay a manalink (19%); kinds bounty, cardCourier, courier, retrieval
+
+ ✓ packages/world/src/flood-lairs.test.ts (6 tests) 5292ms
+   ✓ S43 (ADR-136) — the flood's lairs: generation > fifteen lairs per phase-two map — three per territory across its approach and wild rings, one of each kind, never on the civilized ring, never adjacent to the stronghold or the High Ground, reachable; a phase-one map keeps its five bestiary lairs  1581ms
+   ✓ S43 → post-S43 — the flood's lairs are LAIR-DUNGEONS: the threshold, the crawl's guardian at the phase-two row, the prize with the manalink (fuzz before fixtures: the fifteen guardian duels with the post-lords references as pilots, replays byte-exact) > fuzz: every lair's GUARDIAN duel on two maps (WR and UB pilots) terminates and replays byte-exact; a WIN pays the lair's link with the prize (once), a loss leaves the resident and pays nothing  2942ms
+ ✓ packages/sim/src/confession-fuzz.test.ts (2 tests) 4960ms
+   ✓ Post-S70 fuzz — Confession (fuzz-before-fixtures) > 1 games × 4 pairings × 2 seats × 2 agents  3809ms
+   ✓ Post-S70 fuzz — Confession (fuzz-before-fixtures) > replay determinism — a game of each pairing replays byte-identical  1149ms
+ ✓ packages/world/src/s66-mardu-event.test.ts (2 tests) 4394ms
+   ✓ Mardu at the door (S66) > a Constructed event in Mardu: every seat one of its own lists (ADR-184), legal; played to a champion  4389ms
+ ✓ packages/sim/src/s73-nyx-banisher-fuzz.test.ts (2 tests) 5836ms
+   ✓ Post-S72 fuzz — Nyxathid and the Banishing Cleric (fuzz-before-fixtures) > 1 games × 6 pairings × 2 seats × 2 agents  4470ms
+   ✓ Post-S72 fuzz — Nyxathid and the Banishing Cleric (fuzz-before-fixtures) > replay determinism — a game of each pairing replays byte-identical  1365ms
+ ✓ packages/sim/src/s25-court-fuzz.test.ts (2 tests) 5945ms
+   ✓ S25 court fuzz — the Mox court under random play (fuzz-before-fixtures for Part 1) > 12 games x 5 court-deck pairings: zero exceptions, every game terminates  5669ms
+ ✓ packages/ui/src/convocation/convocation-link.test.ts (3 tests) 6233ms
+   ✓ S59 — the journey and the Convocation over one storage (ADR-172) > a finish posts; the journey drains once; a reload between the post and the drain loses nothing; a page closed between the save and the delete applies nothing twice; another journey takes nothing  5939ms
+(node:48189) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/ui/src/play/undo.test.ts (7 tests) 3075ms
+   ✓ the take-back (post-S54, Chris — a misclick mid-loop cost a match) > fuzz: random play with random take-backs on real lists — every game ends, and its log replays to the very game that ended (a take-back leaves no trace in the log)  2957ms
+ ✓ packages/sim/src/s77-undead-gargantuan-fuzz.test.ts (2 tests) 2891ms
+   ✓ Post-S77 fuzz — Undead Gargantuan > 1 games × 5 lists × 2 seats: zero exceptions, every game terminates, it is cast and cycled  2587ms
+   ✓ Post-S77 fuzz — Undead Gargantuan > replay determinism — a Gargantuan game replays byte-identical  303ms
+ ✓ packages/sim/src/s77-blue-three-fuzz.test.ts (2 tests) 3292ms
+   ✓ Post-S77 fuzz — Snap, Merfolk Looter, Brainsurge > 1 games × 5 lists × 2 seats: zero exceptions, every game terminates, each card is used  3205ms
+ ✓ packages/sim/src/s23-fun-batch-fuzz.test.ts (2 tests) 4017ms
+   ✓ S23 fun-batch fuzz (fuzz-before-fixtures) > 60 random games over the batch decks: zero exceptions, every game terminates; every new word FIRES  3806ms
+ ✓ packages/world/src/flood.test.ts (17 tests) 3745ms
+   ✓ S41 (ADR-130): the flood's run — the court's duel, the falls, the golds, the Heart's gate > ADR-134 (S42b): the lords' rows by difficulty — Easy 30 + 1, Standard 30 + 2, Hard 34 + 3, the basics of the triad with the law's colour first; phase one's lords take no bonus  708ms
+   ✓ S41 (ADR-130): the flood's run — the court's duel, the falls, the golds, the Heart's gate > post-S43 (Chris's first flood; floodClockSlack ⚠): a phase-two world's first siege threat schedules from a longer grace, and its lords grow a life every 150 steps instead of 100; phase one's clocks are untouched  374ms
+   ✓ S41 (ADR-130): the flood's run — the court's duel, the falls, the golds, the Heart's gate > S44 (Part 3): the flood's sixteen rumours are installed and poured — every line reaches some phase-two tavern over the epochs; none in a phase-one world  785ms
+ ✓ packages/world/src/salvage.test.ts (9 tests) 3390ms
+   ✓ S39 — a phase-two world's first encounters with the yardsticks as pilots (fuzz before fixtures; replays byte-exact) > ten encounters each for salvage-WR and salvage-UB at the phase-two column: every duel terminates and replays exactly; the results apply  2953ms
+ ✓ packages/world/src/constructed-builder.test.ts (8 tests) 3765ms
+   ✓ the Constructed builder (S52) > S56 (ADR-164): an archived list stays in the data and is out of the field — the Loop is in the library with its flag, in no seat's candidates, in no strength table, and never a seat's list  577ms
+   ✓ the Constructed builder (S52) > the Open: every seed yields a legal sixty from one of the TWELVE Open lists; a seed is a deck; a quarter of the seats play their list as written, the rest tinker lightly or heavily  373ms
+   ✓ the Constructed builder (S52) > post-S52 — the plan rules: a four-of is never swapped out or cut; a swap's card shares an authored list with the card it replaces; the land-down move adds a card the deck already plays; off, the noise is S52's  959ms
+   ✓ the Constructed builder (S52) > Pauper and the five gates: every seed yields a deck the format's own check passes, and the rule is visibly met  1195ms
+   ✓ Peasant (S62, ADR-176): a second format with its own field > every seat of a Peasant field plays a Peasant list, legal in Peasant; no seat of the Open ever plays one; Pauper (no field of its own) still draws on the Open's  629ms
+ ✓ packages/sim/src/molten-rain-fuzz.test.ts (2 tests) 4514ms
+   ✓ Post-S70 fuzz — Molten Rain (fuzz-before-fixtures) > 1 games × 4 pairings × 2 seats × 2 agents  2931ms
+   ✓ Post-S70 fuzz — Molten Rain (fuzz-before-fixtures) > replay determinism — a game of each pairing replays byte-identical  1581ms
+ ✓ packages/sim/src/s77-wash-out-fuzz.test.ts (2 tests) 2163ms
+   ✓ Post-S77 fuzz — Wash Out > 1 games × 5 lists × 2 seats: zero exceptions, every game terminates, a colour is chosen  2078ms
+ ✓ packages/sim/src/s77-phyrexian-reclamation-fuzz.test.ts (2 tests) 2041ms
+   ✓ Post-S77 fuzz — Phyrexian Reclamation > 1 games × 5 lists × 2 seats: zero exceptions, every game terminates, it is cast and activated  1299ms
+   ✓ Post-S77 fuzz — Phyrexian Reclamation > replay determinism — a Reclamation game replays byte-identical  741ms
+ ✓ packages/world/src/corolla.test.ts (19 tests) 1981ms
+   ✓ S27 — the Heart, the chronicle, the legacy (ADR-093) > ADR-095 (S28): the legacy is five flags — a repeated colour compounds nothing; the union pays per flag; the fifth line fires once, on the fifth FLAG; a duplicate-colour chronicle migrates to the set-derived carry  413ms
+ ✓ packages/world/src/calyx.test.ts (4 tests) 2831ms
+   ✓ S41 (ADR-130): the phase-two map — the flood's strongholds, the Calyx, no phase-one sites > a phase-two map is a new map: the five strongholds carry the flood's names in their law's territory; no Mox court, no power dungeon, no Corolla, no Vault  848ms
+   ✓ S41 (ADR-130): the phase-two map — the flood's strongholds, the Calyx, no phase-one sites > the Calyx: deep water at the centre is impassable; five High Grounds stand in it, each carrying its court's id; the Heart's site is the centre  789ms
+   ✓ S41 (ADR-130): the phase-two map — the flood's strongholds, the Calyx, no phase-one sites > every ground is reachable from BOTH its pair's shores without crossing another colour's fords first… and everything is reachable from the start  972ms
+ ✓ packages/sim/src/s70-balance-wheel-fuzz.test.ts (2 tests) 2554ms
+   ✓ Post-S70 fuzz — Balance and Wheel of Fortune (fuzz-before-fixtures) > 1 games × 2 cards × 4 lists × 2 seats: zero exceptions, every game terminates, the card is cast  2354ms
+ ✓ packages/sim/src/s70-thought-replacement-fuzz.test.ts (2 tests) 2493ms
+   ✓ Post-S70 fuzz — Thought Replacement (fuzz-before-fixtures) > 1 games × 4 lists × 2 seats: zero exceptions, every game terminates, the card is cast  2365ms
+ ✓ packages/world/src/series.test.ts (5 tests) 2576ms
+   ✓ MatchSeries — best-of-three over single games (S47 Part 4) > plays to a majority; the loser of the last game takes the play; the same seed is the same series  2221ms
+ ✓ packages/sim/src/s70-earthrise.test.ts (2 tests) 2934ms
+   ✓ Post-S70 — Earthrise (the green restricted card) > fuzz: four copies in Emerald Snakes and Temur Ramp (Temur's), random play, both seats — zero exceptions, cast  2929ms
+(node:48226) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/sim/src/s70-valakut-fuzz.test.ts (2 tests) 878ms
+   ✓ Post-S70 fuzz — Valakut, the Molten Pinnacle with Burnfallow > 1 games × 4 lists × 2 seats: zero exceptions, every game terminates, the trigger is offered  742ms
+ ✓ packages/engine/test/s20-solver.test.ts (7 tests) 1131ms
+   ✓ S20 — the payment solver (ADR-004 second amendment) > replay: a full game on dual-heavy decks replays byte-identically (the solver is state-pure)  1064ms
+ ✓ packages/sim/src/s77-cloudshift-fuzz.test.ts (2 tests) 1090ms
+   ✓ Post-S77 fuzz — Cloudshift > 1 games × 5 lists × 2 seats: zero exceptions, every game terminates, it is cast  951ms
+ ✓ packages/world/src/phase.test.ts (7 tests) 1087ms
+   ✓ S38 Part 1 — the resolver's phase column > a world's phase: newWorld defaults to 1 (and takes 2); a prepared duel at phase 2 carries the column's life and entrance  398ms
+ ✓ packages/ui/src/world/corolla-controller.test.ts (6 tests) 916ms
+ ✓ packages/sim/src/s77-frontier-outpost-fuzz.test.ts (2 tests) 1375ms
+   ✓ Post-S77 fuzz — Frontier Outpost > 1 games × 5 lists × 2 seats: zero exceptions, every game terminates, the granted ability is used  987ms
+   ✓ Post-S77 fuzz — Frontier Outpost > replay determinism — an Outpost game replays byte-identical  386ms
+ ✓ packages/sim/src/no-peeking.test.ts (2 tests) 1772ms
+   ✓ no-peeking (permanent; ADR-048) > seat views exclude opponent hand and both libraries, sampled across real games  1696ms
+ ✓ packages/world/src/powers.test.ts (17 tests) 1672ms
+ ✓ packages/sim/src/s33-entrance.test.ts (3 tests) 924ms
+   ✓ S33 — the mage entrance rides the Heart's roots path (permanentOnBattlefield) > one and two basics enter untapped under the mage before turn one, are the mage's own, and fire no landfall  448ms
+   ✓ S33 — the mage entrance rides the Heart's roots path (permanentOnBattlefield) > the entrance is in the spec, so the replay reproduces it byte-exact (two basics)  322ms
+ ✓ packages/world/src/spawn-pin.test.ts (3 tests) 681ms
+   ✓ spawn pin (S37): the default mageSpawnWeight / mageSpawnRamp reproduce the S36 tables exactly > world generation and the roamer roster at three seeds — the same catalog ids as S36  667ms
+ ✓ packages/sim/src/viewer-replay.test.ts (1 test) 933ms
+   ✓ viewer prefix replay (permanent fixture, S6) > replayToDecision: final state matches, every sampled decision offers the taken action  932ms
+ ✓ packages/sim/src/s58-replay.test.ts (1 test) 910ms
+   ✓ replayThenPlay (S58) > replayed to its end it is the game that was played; from an earlier decision the agents finish it, the same seed the same way; from decision 0 nothing of the log is used  909ms
+ ✓ packages/sim/src/s70-highland-ritual-fuzz.test.ts (2 tests) 923ms
+   ✓ Post-S70 fuzz — Highland Ritual (fuzz-before-fixtures) > 1 games × 4 lists × 2 seats: zero exceptions, every game terminates, the card is used  723ms
+ ✓ packages/sim/src/viewer-spotchecks.test.ts (3 tests) 806ms
+   ✓ viewer spot-checks (S6 brief DoD 3) > Siege-Gang activation (seed 300 A-B, decision 247): a sacrifice choice among Goblins  362ms
+ ✓ packages/sim/src/s77-clique-caller-fuzz.test.ts (2 tests) 613ms
+   ✓ Post-S77 fuzz — Clique Caller > 1 games × 5 opponents × 2 seats: zero exceptions, every game terminates, Faeries are made  521ms
+ ✓ packages/world/src/sideboard-s56.test.ts (10 tests) 517ms
+   ✓ broader sideboarding (S56) > each shape comes in against the list it is for, and not otherwise  421ms
+(node:48250) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/ui/src/parse-gate.test.ts (1 test) 308ms
+   ✓ UI parse gate (Babel, the Vite-transform parser class) > every packages/ui/src file parses  307ms
+ ✓ packages/world/src/packs.test.ts (7 tests) 385ms
+(node:48257) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/world/src/legality.test.ts (12 tests) 153ms
+ ✓ packages/world/src/convocation-link.test.ts (4 tests) 524ms
+   ✓ S59 — the Convocation's link to the journey (ADR-172) > the clock: the Convocation sits every convocationInterval steps (1000); an invitation stands until the next sitting — a window, not a stock  358ms
+ ✓ packages/ui/src/play/stack-target.test.ts (1 test) 326ms
+   ✓ a spell on the stack can be picked as a target > with two spells on the stack a Counterspell enters targeting, both stack items are legal picks, and clicking one stages the cast at it  324ms
+ ✓ packages/world/src/s75-rule-words.test.ts (11 tests) 453ms
+   ✓ S75 — the five draft gates > the builder never emits an illegal list under any of them — the sixty and its fifteen, twenty seeds a gate  401ms
+ ✓ packages/world/src/s63-format-plumbing.test.ts (2 tests) 290ms
+(node:48263) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/ui/src/convocation/ground-prize.test.ts (3 tests) 313ms
+(node:48267) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/sim/src/s71a-hybrid-two.test.ts (37 tests) 115ms
+(node:48271) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/ui/src/play/flow-s77.test.ts (14 tests) 189ms
+ ✓ packages/sim/src/s73a-legends-cards.test.ts (24 tests) 92ms
+ ✓ packages/world/src/s73-forced-build.test.ts (4 tests) 131ms
+ ✓ packages/ui/src/play/repeat.test.ts (5 tests) 151ms
+ ✓ packages/ui/src/play/log-snapshot.test.ts (1 test) 77ms
+(node:48281) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:48283) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/ui/src/play/play-roster.test.ts (3 tests) 127ms
+(node:48285) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/engine/test/s40-flood.test.ts (25 tests) 96ms
+ ✓ packages/engine/test/s16-scenarios.test.ts (10 tests) 95ms
+ ✓ packages/engine/test/s17-amendments.test.ts (13 tests) 69ms
+ ✓ packages/ui/src/play/menace-offer.test.ts (3 tests) 91ms
+ ✓ packages/ui/src/play/block-after-attack.test.ts (1 test) 52ms
+ ✓ packages/ui/src/play/clear-staged.test.ts (2 tests) 97ms
+ ✓ packages/agents/src/book-of-shame.test.ts (232 tests) 245ms
+(node:48291) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/ui/src/play/tap-for-mana.test.ts (3 tests) 55ms
+ ✓ packages/engine/test/s31-anchors.test.ts (12 tests) 56ms
+ ✓ packages/engine/test/s36-blue-road.test.ts (7 tests) 71ms
+ ✓ packages/engine/test/s17-cards.test.ts (15 tests) 69ms
+ ✓ packages/engine/test/s46-open.test.ts (10 tests) 69ms
+ ✓ packages/engine/test/s22-a10.test.ts (29 tests) 78ms
+ ✓ packages/world/src/field-metrics.test.ts (5 tests) 77ms
+ ✓ packages/sim/src/s62-cards.test.ts (9 tests) 136ms
+ ✓ packages/engine/test/s26-corolla.test.ts (18 tests) 70ms
+ ✓ packages/engine/test/s4-scenarios.test.ts (20 tests) 78ms
+ ✓ packages/engine/test/s73-nyx-banisher.test.ts (21 tests) 76ms
+ ✓ packages/engine/test/s42a-fount.test.ts (9 tests) 78ms
+ ✓ packages/engine/test/s5-scenarios.test.ts (21 tests) 85ms
+ ✓ packages/engine/test/s15-scenarios.test.ts (6 tests) 91ms
+ ✓ packages/sim/src/basics-cycle.test.ts (6 tests) 56ms
+ ✓ packages/agents/src/s40-flood-book.test.ts (15 tests) 67ms
+(node:48326) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/cards/src/loader.test.ts (11 tests) 71ms
+ ✓ packages/engine/test/s29-mages.test.ts (8 tests) 71ms
+ ✓ packages/engine/test/s2-scenarios.test.ts (19 tests) 65ms
+ ✓ packages/sim/src/s71a-correspondence.test.ts (5 tests) 52ms
+ ✓ packages/ui/src/play/target-order.test.ts (3 tests) 42ms
+ ✓ packages/world/src/s67-guides.test.ts (3 tests) 67ms
+ ✓ packages/engine/test/s38-heart-persist.test.ts (4 tests) 56ms
+ ✓ packages/engine/test/s20-a8-legends.test.ts (7 tests) 56ms
+ ✓ packages/engine/test/s28-one-drops.test.ts (7 tests) 48ms
+ ✓ packages/engine/test/s25-court.test.ts (13 tests) 71ms
+ ✓ packages/engine/test/s50-red.test.ts (11 tests) 58ms
+ ✓ packages/sim/src/s56-cards.test.ts (8 tests) 79ms
+ ✓ packages/engine/test/s3-scenarios.test.ts (23 tests) 61ms
+(node:48349) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/sim/src/s77-frontier-outpost.test.ts (8 tests) 50ms
+ ✓ packages/ui/src/play/feedback-s77.test.ts (4 tests) 41ms
+ ✓ packages/sim/src/s70-grounds.test.ts (6 tests) 57ms
+ ✓ packages/sim/src/s55-cards.test.ts (5 tests) 27ms
+ ✓ packages/engine/test/s22b-laws.test.ts (11 tests) 56ms
+ ✓ packages/engine/test/s23-fun-batch.test.ts (9 tests) 50ms
+ ✓ packages/sim/src/s63-collar.test.ts (7 tests) 44ms
+ ✓ packages/world/src/reference-docs.test.ts (5 tests) 55ms
+ ✓ packages/sim/src/s65-foxglove.test.ts (5 tests) 33ms
+ ✓ packages/engine/test/s32-escort-edict.test.ts (8 tests) 59ms
+ ✓ packages/sim/src/s64-mentor.test.ts (7 tests) 79ms
+ ✓ packages/engine/test/s45-tier3.test.ts (10 tests) 54ms
+ ✓ packages/engine/test/multi-target-fizzle.test.ts (2 tests) 56ms
+ ✓ packages/engine/test/s73-source-power.test.ts (5 tests) 66ms
+ ✓ packages/engine/test/r8-crab-seats.test.ts (4 tests) 50ms
+ ✓ packages/engine/test/s20-a9.test.ts (5 tests) 31ms
+ ✓ packages/sim/src/s58-forerunner-cards.test.ts (8 tests) 55ms
+ ✓ packages/sim/src/s77-wash-out.test.ts (4 tests) 43ms
+ ✓ packages/sim/src/s70-valakut.test.ts (4 tests) 46ms
+ ✓ packages/engine/test/high-ground-self-pay.test.ts (2 tests) 50ms
+ ✓ packages/engine/test/s27-heart.test.ts (8 tests) 65ms
+ ✓ packages/sim/src/s66-warder.test.ts (3 tests) 28ms
+ ✓ packages/engine/test/s30-floor.test.ts (7 tests) 69ms
+ ✓ packages/engine/test/scenarios.test.ts (14 tests) 54ms
+ ✓ packages/engine/test/ante.test.ts (7 tests) 34ms
+ ✓ packages/engine/test/units.test.ts (14 tests) 39ms
+ ✓ packages/sim/src/s77-blue-three.test.ts (5 tests) 28ms
+ ✓ packages/sim/src/molten-rain.test.ts (4 tests) 24ms
+ ✓ packages/engine/test/s8-scenarios.test.ts (4 tests) 41ms
+ ✓ packages/sim/src/s77-cloudshift.test.ts (3 tests) 31ms
+(node:48410) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/sim/src/s74-control-order.test.ts (2 tests) 48ms
+ ✓ packages/world/src/open-format.test.ts (4 tests) 49ms
+ ✓ packages/ui/src/play/auto-aim.test.ts (3 tests) 52ms
+ ✓ packages/sim/src/s70-highland-ritual.test.ts (5 tests) 27ms
+ ✓ packages/sim/src/s77-clique-caller.test.ts (3 tests) 40ms
+ ✓ packages/sim/src/s70-tier2-five.test.ts (5 tests) 30ms
+(node:48419) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/engine/test/usher-stolen-guest.test.ts (2 tests) 65ms
+ ✓ packages/ui/src/play/ability-label.test.ts (7 tests) 34ms
+ ✓ packages/sim/src/s71a-hybrid.test.ts (4 tests) 31ms
+ ✓ packages/sim/src/s70-thought-replacement.test.ts (3 tests) 17ms
+ ✓ packages/engine/test/view-sickness.test.ts (1 test) 26ms
+ ✓ packages/world/src/s73-casting-colours.test.ts (4 tests) 29ms
+(node:48433) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/sim/src/s66-hallow.test.ts (5 tests) 33ms
+ ✓ packages/ui/src/play/choose-ability.test.ts (1 test) 34ms
+(node:48438) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/sim/src/greatest-power-draw.test.ts (3 tests) 24ms
+ ✓ packages/ui/src/play/match-run.test.ts (6 tests) 47ms
+ ✓ packages/ui/src/components/registry-batches.test.ts (3 tests) 34ms
+ ✓ packages/ui/src/play/stale-attacker.test.ts (1 test) 21ms
+(node:48444) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/sim/src/s65-aura-entry.test.ts (5 tests) 41ms
+ ✓ packages/ui/src/play/choose-mode.test.ts (1 test) 19ms
+ ✓ packages/sim/src/s65-shackle.test.ts (3 tests) 46ms
+ ✓ packages/world/src/vintage.test.ts (5 tests) 37ms
+ ✓ packages/world/src/rating-compute.test.ts (9 tests) 27ms
+ ✓ packages/sim/src/s77-undead-gargantuan.test.ts (5 tests) 38ms
+ ✓ packages/sim/src/s77-phyrexian-reclamation.test.ts (2 tests) 31ms
+ ✓ packages/sim/src/s70-balance-wheel.test.ts (4 tests) 39ms
+ ✓ packages/sim/src/s59-manaba-cards.test.ts (2 tests) 29ms
+ ✓ packages/sim/src/s68-meathook.test.ts (1 test) 24ms
+(node:48467) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/world/src/s73-landdeck.test.ts (5 tests) 26ms
+ ✓ packages/core/src/rng.test.ts (7 tests) 6ms
+ ✓ packages/world/src/knobs.test.ts (5 tests) 13ms
+ ✓ packages/ui/src/components/in-play.test.ts (1 test) 16ms
+ ✓ packages/ui/src/play/option-facts.test.ts (1 test) 19ms
+(node:48478) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ packages/ui/src/audio/audio.test.ts (9 tests) 7ms
+ ✓ packages/sim/src/s65-trace.test.ts (1 test) 9ms
+ ✓ packages/ui/src/play/play-decks.test.ts (3 tests) 14ms
+ ✓ packages/agents/src/effect-classification.test.ts (2 tests) 3ms
+ ✓ packages/ui/src/seen.test.ts (3 tests) 4ms
+ ✓ packages/ui/src/layout-mode.test.ts (2 tests) 2ms
+ ✓ packages/ui/src/labels.test.ts (2 tests) 3ms
+ ↓ packages/sim/src/sane-smoke.test.ts (1 test | 1 skipped)
+stdout | packages/sim/src/s62-fuzz.test.ts > S62 fuzz — the ten cards of ADR-177 and the two after (fuzz-before-fixtures) > 4 games × every pair of the ten lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates
+S62 fuzz: 1200 games
+
+ ✓ packages/sim/src/s62-fuzz.test.ts (2 tests) 255405ms
+   ✓ S62 fuzz — the ten cards of ADR-177 and the two after (fuzz-before-fixtures) > 4 games × every pair of the ten lists (mirrors included) × 2 seats, random; heuristic at a half: zero exceptions, every game terminates  253494ms
+   ✓ S62 fuzz — the ten cards of ADR-177 and the two after (fuzz-before-fixtures) > replay determinism — the S62 lists replay byte-identical  1910ms
+
+ Test Files  205 passed | 1 skipped (206)
+      Tests  1534 passed | 2 skipped (1536)
+   Start at  19:21:40
+   Duration  255.97s (transform 3.75s, setup 0ms, collect 31.79s, tests 1785.10s, environment 26ms, prepare 11.40s)
+

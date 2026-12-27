@@ -377,6 +377,11 @@ function validateAbility(a: unknown, err: (m: string) => void, warnings: string[
         if (a.zone === "stack" && (a.event !== "SPELL_CAST" || (isRecord(a.condition) && a.condition.source !== undefined && a.condition.source !== "self"))) err(`stack-zone triggers are SPELL_CAST with source self — "when you cast this spell" (S31)`);
       }
       // Post-S70 (R-120): the intervening if — a count and a floor.
+      if (a.onlyWhile !== undefined) {
+        const c = a.onlyWhile;
+        if (!isRecord(c) || !isAnyValueRef(c.value) || Number.isInteger(c.atLeast) === Number.isInteger(c.atMost)) err(`onlyWhile must be {value: <ref>, atLeast: n} or {value: <ref>, atMost: n} (R-141)`);
+        if (!["ATTACKS", "BLOCKS", "DEALT_DAMAGE"].includes(a.event as string) || (isRecord(a.condition) && a.condition.source !== undefined && a.condition.source !== "self")) err(`onlyWhile lives only on a permanent's own ATTACKS, BLOCKS or DEALT_DAMAGE trigger (R-141)`);
+      }
       if (a.interveningIf !== undefined) {
         const iff = a.interveningIf as { count?: unknown; atLeast?: unknown; otherThanEvent?: unknown };
         if (!isRecord(iff.count)) err(`interveningIf needs a "count" predicate (R-120)`);

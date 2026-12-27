@@ -1,0 +1,99 @@
+{
+  "id": "master_of_the_islands",
+  "name": "Master of the Islands",
+  "source": "custom",
+  "manaCost": "{2}{U}{U}",
+  "types": [
+    "Creature"
+  ],
+  "subtypes": [
+    "Drake"
+  ],
+  "power": 3,
+  "toughness": 3,
+  "text": "As long as you control two or more basic Islands, this creature has flying and \"Whenever this creature attacks, draw a card, then discard a card.\"\nAs long as you control four or more basic Islands, this creature gets +2/+2.",
+  "abilities": [
+    {
+      "kind": "static",
+      "condition": {
+        "value": {
+          "ref": "count",
+          "predicate": {
+            "cardType": "Land",
+            "subtype": "Island",
+            "basic": true
+          }
+        },
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "grantKeyword",
+          "keyword": "flying",
+          "scope": "self",
+          "duration": "WHILE_SOURCE_ON_BATTLEFIELD"
+        }
+      ]
+    },
+    {
+      "kind": "static",
+      "condition": {
+        "value": {
+          "ref": "count",
+          "predicate": {
+            "cardType": "Land",
+            "subtype": "Island",
+            "basic": true
+          }
+        },
+        "atLeast": 4
+      },
+      "effects": [
+        {
+          "type": "modifyPT",
+          "power": 2,
+          "toughness": 2,
+          "scope": "self",
+          "duration": "WHILE_SOURCE_ON_BATTLEFIELD"
+        }
+      ]
+    },
+    {
+      "kind": "triggered",
+      "event": "ATTACKS",
+      "condition": {
+        "source": "self"
+      },
+      "onlyWhile": {
+        "value": {
+          "ref": "count",
+          "predicate": {
+            "cardType": "Land",
+            "subtype": "Island",
+            "basic": true
+          }
+        },
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "draw",
+          "count": 1,
+          "who": "you"
+        },
+        {
+          "type": "discard",
+          "count": 1,
+          "who": "you",
+          "mode": "ownerChooses"
+        }
+      ]
+    }
+  ],
+  "art": {
+    "asset": "/custom-art/master_of_the_islands.png",
+    "fallback": "rendered"
+  },
+  "printedAsset": "master_of_the_islands.jpg",
+  "shopTier": 2
+}

@@ -1,0 +1,74 @@
+{
+  "id": "lord_of_the_swamps",
+  "name": "Lord of the Swamps",
+  "source": "custom",
+  "manaCost": "{2}{B}{B}",
+  "types": [
+    "Creature"
+  ],
+  "subtypes": [
+    "Vampire"
+  ],
+  "power": 3,
+  "toughness": 3,
+  "text": "As long as you control two or more basic Swamps, this creature has menace and lifelink.\nAs long as you control four or more basic Swamps, this creature gets +2/+2.",
+  "abilities": [
+    {
+      "kind": "static",
+      "condition": {
+        "value": {
+          "ref": "count",
+          "predicate": {
+            "cardType": "Land",
+            "subtype": "Swamp",
+            "basic": true
+          }
+        },
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "grantKeyword",
+          "keyword": "menace",
+          "scope": "self",
+          "duration": "WHILE_SOURCE_ON_BATTLEFIELD"
+        },
+        {
+          "type": "grantKeyword",
+          "keyword": "lifelink",
+          "scope": "self",
+          "duration": "WHILE_SOURCE_ON_BATTLEFIELD"
+        }
+      ]
+    },
+    {
+      "kind": "static",
+      "condition": {
+        "value": {
+          "ref": "count",
+          "predicate": {
+            "cardType": "Land",
+            "subtype": "Swamp",
+            "basic": true
+          }
+        },
+        "atLeast": 4
+      },
+      "effects": [
+        {
+          "type": "modifyPT",
+          "power": 2,
+          "toughness": 2,
+          "scope": "self",
+          "duration": "WHILE_SOURCE_ON_BATTLEFIELD"
+        }
+      ]
+    }
+  ],
+  "art": {
+    "asset": "/custom-art/lord_of_the_swamps.png",
+    "fallback": "rendered"
+  },
+  "printedAsset": "lord_of_the_swamps.jpg",
+  "shopTier": 2
+}

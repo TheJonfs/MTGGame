@@ -1,0 +1,66 @@
+// The five full cards of the basic-land cycle in real lists: each list against its format's others, with the card and
+// with what it replaces, on the same deals (opponent, seed, seat). Counts what the pilot does with the card.
+// Copy to packages/world/src/_full.mts. args: shard games-per-arm outdir [config filter]
+import { writeFileSync } from "node:fs";
+import { loadCardPool } from "@shandalar/cards/loader";
+import type { CardDef } from "@shandalar/cards";
+import { runMatch } from "@shandalar/engine";
+import { HeuristicAgent, difficultyProfile } from "@shandalar/agents";
+import { FORMAT_FIELD } from "@shandalar/sim/open-decks";
+const si = Number(process.argv[2]), N = Number(process.argv[3]), dir = process.argv[4]!, only = process.argv[5] ?? "", OFF = (process.env.OFF ?? "").split(",").filter(Boolean);
+const cards = loadCardPool("data/cards").cards, WHILE = "WHILE_SOURCE_ON_BATTLEFIELD";
+const n = (subtype: string, atLeast: number) => ({ value: { ref: "count", predicate: { cardType: "Land", subtype, basic: true } }, atLeast });
+// PLAIN=1: the keyword and the size alone, without the longer ability (what the ability is worth in the same games)
+const mk = (id: string, name: string, c: string, land: string, sub: string, kws: string[], granted0: object[], more0: object[], granted = process.env.PLAIN ? [] : granted0, more = process.env.PLAIN ? more0.map((m) => ({ ...m, effects: [{ type: "gainLife", amount: 0, who: "you" }] })) : more0) => cards.set(id, { id, name, source: "custom", manaCost: `{2}{${c}}{${c}}`, types: ["Creature"], subtypes: [sub], power: 3, toughness: 3, shopTier: 2, abilities: [
+  { kind: "static", condition: n(land, 2), effects: [...kws.map((keyword) => ({ type: "grantKeyword", keyword, scope: "self", duration: WHILE })), ...granted] },
+  { kind: "static", condition: n(land, 4), effects: [{ type: "modifyPT", power: 2, toughness: 2, scope: "self", duration: WHILE }] }, ...more] } as unknown as CardDef);
+mk("king_of_the_plains", "King of the Plains", "W", "Plains", "Cat", ["vigilance", "first strike"], [], []);
+mk("lord_of_the_swamps", "Lord of the Swamps", "B", "Swamp", "Vampire", ["menace", "lifelink"], [], []);
+mk("master_of_the_islands", "Master of the Islands", "U", "Island", "Drake", ["flying"], [], [{ kind: "triggered", event: "ATTACKS", condition: { source: "self" }, onlyWhile: n("Island", 2), effects: [{ type: "draw", count: 1, who: "you" }, { type: "discard", count: 1, who: "you", mode: "ownerChooses" }] }]);
+mk("primal_of_the_mountains", "Primal of the Mountains", "R", "Mountain", "Elemental", ["haste"], [{ type: "grantAbility", zone: "battlefield", scope: "self", ability: { kind: "activated", cost: { mana: "{R}" }, effects: [{ type: "modifyPT", power: 1, toughness: 0, scope: "self", duration: "UNTIL_END_OF_TURN" }] } }], []);
+mk("alpha_of_the_forests", "Alpha of the Forests", "G", "Forest", "Snake", ["reach"], [], [{ kind: "triggered", event: "DEALT_DAMAGE", onlyWhile: n("Forest", 2), effects: [{ type: "createToken", tokenId: "snake_1_1_g", count: 1, who: "you" }] }]);
+const W = "king_of_the_plains", B = "lord_of_the_swamps", U = "master_of_the_islands", R = "primal_of_the_mountains", G = "alpha_of_the_forests";
+const CONFIGS: [string, string, string, string, Record<string, number>][] = [ // tag, card, format, list, what goes out
+  ["W-mono", W, "peasant", "wskies", { restoration_angel: 4 }], ["W-two", W, "peasant", "skies", { restoration_angel: 4 }],
+  ["B-mono", B, "peasant", "mbc", { nekrataal: 4 }], ["B-two", B, "peasant", "br", { nekrataal: 4 }],
+  ["U-mono", U, "esper", "tempo", { traumatizer: 4 }], ["U-two", U, "jeskai", "urcontrol", { traumatizer: 4 }],
+  ["R-goblins", R, "naya", "rabble", { flametongue_kavu: 4 }], ["R-spells", R, "temur", "kindling", { furnace_whelp: 2, arc_mage: 2 }], ["R-two", R, "peasant", "tokens", { flametongue_kavu: 3 }],
+  ["G-auras", G, "bant", "auras", { penumbra_wurm: 2, centaur_courser: 2 }], ["G-wurms", G, "naya", "wurms", { treetop_snarespinner: 2, prey_upon: 2 }], ["G-two", G, "temur", "emeraldsnakes", { gaean_wurm: 4 }],
+];
+for (const [tag, card, fmt, key, out] of CONFIGS) {
+  if (only && !only.split(",").some((x) => tag.startsWith(x))) continue;
+  const F = FORMAT_FIELD[fmt]!, base = F[key]!, opps = Object.keys(F).filter((k) => k !== key), BASIC = { W: "plains", B: "swamp", U: "island", R: "mountain", G: "forest" }[tag[0]!]!;
+  const with_: { cardId: string; count: number }[] = []; let k = 0;
+  for (const e of base.decklist) { const less = out[e.cardId] ?? 0; k += less; if (e.count > less) with_.push({ cardId: e.cardId, count: e.count - less }); }
+  if (k !== Object.values(out).reduce((a, b) => a + b, 0)) throw new Error(tag); with_.push({ cardId: card, count: k });
+  const res: Record<string, unknown> = {};
+  for (const [arm, deck] of [["old", base.decklist], ["new", with_]] as const) {
+    const wins: number[] = [], c: Record<string, number> = {}, add = (x: string, by = 1) => { c[x] = (c[x] ?? 0) + by; }, thrown: Record<string, number> = {};
+    for (let g = 0; g < N; g++) {
+      const o = F[opps[(si * 7 + g) % opps.length]!]!, seat = (g >> 1) % 2 as 0 | 1, seed = 5500000 + si * 100000 + g, seen = new Set<string>(); let turn = -1, castThis = false, pumped = 0;
+      const inner = new HeuristicAgent(seed * 2 + 1, cards, { ...difficultyProfile("master", base.archetype, o.decklist, deck as never), ...(OFF.length ? { off: OFF } : {}) } as never);
+      const me = { chooseAction: async (v: any, q: any) => {
+        const mine = v.battlefield.filter((b: any) => b.controller === v.you && b.cardId === card), basics = v.battlefield.filter((b: any) => b.controller === v.you && b.cardId === BASIC).length;
+        if (v.activePlayer === v.you && v.turn !== turn) { turn = v.turn; for (const _ of mine) { add("turnsOut"); if (basics >= 4) add("turnsFull"); if (basics >= 2) add("turnsTwo"); } }
+        for (const s of v.stack) if (s.cardId === card && s.kind === "trigger" && s.controller === v.you && !seen.has(s.id)) { seen.add(s.id); add("triggers"); }
+        const a: any = await inner.chooseAction(v, q), is = (x: string) => mine.some((b: any) => b.id === x);
+        if (a.type === "castSpell" && v.hand.find((h: any) => h.objectId === a.objectId)?.cardId === card) { add("cast"); add("castTurn", Math.ceil(v.turn / 2)); castThis = true; if (basics >= 4) add("castFull"); if (basics >= 2) add("castTwo"); }
+        if (a.type === "declareAttacker" && is(a.objectId)) add("attacks"); if (a.type === "declareBlocker" && is(a.blocker)) add("blocks");
+        if (a.type === "activateAbility" && is(a.objectId)) { add("pumps"); add("pump@" + v.step + (v.activePlayer === v.you ? "" : "-opp")); pumped++; }
+        if (tag[0] === "R" && v.step === "DECLARE_BLOCKERS" && v.activePlayer === v.you && v.stack.length === 0 && a.type === "pass") for (const m of mine) if (v.combat.attackers.includes(m.id)) {
+          const bl = v.combat.blocks.filter((b: any) => b.attacker === m.id).length, up = v.battlefield.filter((b: any) => b.controller === v.you && !b.tapped && b.cardId === BASIC).length;
+          add(bl ? "swingBlocked" : "swingFree"); if (!bl) { add("freeManaLeft", up); const pw = v.battlefield.find((b: any) => b.id === m.id).power, foe = v.life[1 - v.you], held = v.hand.filter((h: any) => { const d = cards.get(h.cardId)!; return !d.types.includes("Land") && [...d.manaCost.matchAll(/\{([^}]+)\}/g)].reduce((x, y) => x + (/^\d+$/.test(y[1]!) ? Number(y[1]) : 1), 0) <= up; }).length;
+            if (up > 0) { add(held ? "leftWithACastableCard" : "leftWithNothingToCast"); add("leftAt" + Math.min(up, 6)); if (pw < foe && pw + up >= foe) add("MISSED LETHAL"); } }
+        }
+        if (tag[0] === "U" && a.type === "discard" && q.purpose === "discard" && v.step === "DECLARE_ATTACKERS") { const id = v.hand.find((h: any) => h.objectId === a.objectId)?.cardId, L = (x: string) => cards.get(x)!.types.includes("Land"), key2 = `${L(id) ? "land" : "spell"} | hand ${v.hand.filter((h: any) => L(h.cardId)).length ? "has land" : "no land"} | lands out ${v.battlefield.filter((b: any) => b.controller === v.you && L(b.cardId)).length >= 6 ? "6+" : "<6"}`; thrown[key2] = (thrown[key2] ?? 0) + 1; if (!L(id)) thrown["= " + id] = (thrown["= " + id] ?? 0) + 1; }
+        return a;
+      } };
+      const them = new HeuristicAgent(seed * 2 + 2, cards, difficultyProfile("master", o.archetype, deck as never, o.decklist));
+      const P = [{ name: "me", decklist: deck, agent: "h" }, { name: "them", decklist: o.decklist, agent: "h" }];
+      const m = await runMatch({ seed, players: seat === 0 ? [P[0]!, P[1]!] : [P[1]!, P[0]!], rules: { startingLife: 20, handSize: 7, mulligan: "london", maxTurns: 100 }, modifiers: [] } as never, cards, (seat === 0 ? [me, them] : [them, me]) as never);
+      const w = m.winner === null ? 0.5 : m.winner === seat ? 1 : 0; wins.push(w); if (castThis) { add("castGames"); add("castGameWins", w); }
+    }
+    res[arm] = { wins, c, thrown };
+  }
+  writeFileSync(`${dir}/${tag}_${si}.json`, JSON.stringify(res));
+}

@@ -451,7 +451,7 @@ export class HeuristicAgent implements Agent {
     }
     if (this.misfireGated(view, action, pred.view)) return -Infinity; // post-S65 (book 137): a spell that leaves its target of theirs alive and no worse is not cast
     const hosted = this.equipOnHost(view, action, pred.view);
-    return evaluate(pred.view, this.profile, this.defs) + pred.adjustment - (hosted ? 0.25 : 0) - misaim + this.wheelSpendBonus(view, action) + this.harvestSwingBonus(view, action) + this.lifegainPayoffBonus(view, action) + this.hallowAnswerBonus(view, action) + this.entersKillBonus(view, action) + this.entersModesBonus(view, action) + this.lockStealBonus(view, action) + this.planBonus(view, action) + this.againstPlanBonus(view, action) + this.loopCastBonus(view, action) + this.untapSpellBonus(view, action) + this.holdKeptBonus(view, action) + this.landHitBonus(view, action) + this.endStepTapBonus(view, action, pred.view, pred.adjustment) + this.deckClockBonus(view, action, pred.view);
+    return evaluate(pred.view, this.profile, this.defs) + pred.adjustment - (hosted ? 0.25 : 0) - misaim + this.wheelSpendBonus(view, action) + this.harvestSwingBonus(view, action) + this.lifegainPayoffBonus(view, action) + this.hallowAnswerBonus(view, action) + this.entersKillBonus(view, action) + this.entersModesBonus(view, action) + this.lockStealBonus(view, action) + this.planBonus(view, action) + this.againstPlanBonus(view, action) + this.loopCastBonus(view, action) + this.untapSpellBonus(view, action) + this.holdKeptBonus(view, action) + this.landHitBonus(view, action) + this.endStepTapBonus(view, action, pred.view, pred.adjustment) + this.deckClockBonus(view, action, pred.view) + this.selfPumpBonus(view, action);
   }
 
   /** S46 (Vitalist — the brief's "a term, not a rule"): while we control a LIFE_GAINED payoff (the shape: a trigger on
@@ -3548,7 +3548,7 @@ export class HeuristicAgent implements Agent {
     const src = view.battlefield.find((b) => b.id === action.objectId);
     if (!src || src.controller !== view.you || src.power === null || src.toughness === null) return false;
     const ab = viewAbilityAt(view, this.defs, action.objectId, action.abilityIndex);
-    if (!ab || ab.kind !== "activated" || !ab.cost.mana || ab.cost.tap || ab.cost.sacrifice || ab.equip || ab.modes || ab.zone) return false;
+    if (!ab || ab.kind !== "activated" || !ab.cost.mana || ab.cost.tap || ab.cost.sacrifice || ab.equip || ab.modes || (ab.zone && ab.zone !== "battlefield")) return false; // (a GRANTED pump is marked "battlefield": the red card of the basic-land cycle drained its lands in its own upkeep)
     const pump = ab.effects.length > 0 && ab.effects.every((e) => e.type === "modifyPT" && e.scope === "self" && e.duration === "UNTIL_END_OF_TURN" && typeof e.power === "number" && e.power > 0 && typeof e.toughness === "number" && e.toughness >= 0);
     if (!pump) return false;
     const toughUp = ab.effects.reduce((n, e) => n + (e.type === "modifyPT" && typeof e.toughness === "number" ? e.toughness : 0), 0);
@@ -3564,6 +3564,30 @@ export class HeuristicAgent implements Agent {
     if (!foe || foe.power === null || foe.toughness === null) return true;
     if (foe.power >= src.toughness - src.damage + toughUp) return true; // it dies anyway: never into that fight
     return src.power >= foe.toughness - foe.damage; // already enough to kill: no more
+  }
+
+  /** Book 210 (2026-12-26, the basic-land cycle's red card; Furnace Whelp's too): what a self-pump on an UNBLOCKED attacker
+   * is worth. The predictor's flat 0.2 won over passing five times in six under the softmax, so a run of pumps stopped
+   * early: 18 kills missed in 800 games with the mana open. Now: the damage through short of their life and the open mana
+   * enough to make it up — the win; short of that, mana no castable card in hand wants is damage; mana one does want
+   * keeps the old score. Off: "pumpface". Exposed. */
+  selfPumpBonus(view: GameView, action: Action): number {
+    if (action.type !== "activateAbility" || this.profile.off?.includes("pumpface") || view.activePlayer !== view.you || view.step !== "DECLARE_BLOCKERS") return 0;
+    const src = view.battlefield.find((b) => b.id === action.objectId);
+    const combat = view.combat ?? { attackers: [], blocks: [] };
+    if (!src || src.controller !== view.you || !combat.attackers.includes(src.id) || combat.blocks.some((b) => b.attacker === src.id)) return 0;
+    const ab = viewAbilityAt(view, this.defs, action.objectId, action.abilityIndex);
+    if (!ab || ab.kind !== "activated" || !ab.cost.mana || ab.cost.tap || ab.cost.sacrifice || ab.equip || ab.modes || (ab.zone && ab.zone !== "battlefield")) return 0;
+    if (ab.effects.length === 0 || !ab.effects.every((e) => e.type === "modifyPT" && e.scope === "self" && e.duration === "UNTIL_END_OF_TURN" && typeof e.power === "number" && e.power > 0)) return 0;
+    const each = ab.effects.reduce((n, e) => n + (e.type === "modifyPT" && typeof e.power === "number" ? e.power : 0), 0);
+    const cost = Math.max(1, manaValue(parseManaCost(ab.cost.mana))), open = this.manaSources(view).length + Object.values(view.manaPool).reduce((n, x) => n + x, 0);
+    const hits = (o: { keywords: string[] }) => (o.keywords.includes("double strike") ? 2 : 1);
+    const through = view.battlefield.filter((o) => combat.attackers.includes(o.id) && !combat.blocks.some((b) => b.attacker === o.id)).reduce((n, o) => n + (o.power ?? 0) * hits(o), 0);
+    const foe = view.life[1 - view.you]!;
+    if (through >= foe) return 0; // already the win
+    if (through + Math.floor(open / cost) * each * hits(src) >= foe) return 10;
+    const wanted = Math.max(0, ...view.hand.map((c) => { const d = this.def(c.cardId); return !d || d.types.includes("Land") || this.mv(c.cardId) > open ? 0 : this.mv(c.cardId); }));
+    return open - cost >= wanted ? 0.6 : 0;
   }
 
   /** S50 (book 91, Seasoned Pyromancer's second life — Mother Bear's word): a GRAVEYARD activation that only makes

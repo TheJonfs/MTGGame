@@ -33,6 +33,10 @@
    "added": "2026-08-23",
    "pool": 109
   },
+  "alpha_of_the_forests": {
+   "added": "2026-12-26",
+   "pool": 340
+  },
   "altar_of_dementia": {
    "added": "2026-09-05",
    "pool": 197
@@ -577,6 +581,10 @@
    "added": "2026-10-15",
    "pool": 283
   },
+  "king_of_the_plains": {
+   "added": "2026-12-26",
+   "pool": 340
+  },
   "law_intake": {
    "added": "2026-08-25",
    "pool": 171
@@ -621,6 +629,10 @@
    "added": "2026-10-12",
    "pool": 276
   },
+  "lord_of_the_swamps": {
+   "added": "2026-12-26",
+   "pool": 340
+  },
   "loxodon_warhammer": {
    "added": "2026-08-19",
    "pool": 44
@@ -640,6 +652,10 @@
   "master_decoy": {
    "added": "2026-08-23",
    "pool": 109
+  },
+  "master_of_the_islands": {
+   "added": "2026-12-26",
+   "pool": 340
   },
   "meliyan_the_torment": {
    "added": "2026-09-19",
@@ -800,6 +816,10 @@
   "prey_upon": {
    "added": "2026-08-19",
    "pool": 44
+  },
+  "primal_of_the_mountains": {
+   "added": "2026-12-26",
+   "pool": 340
   },
   "protocol": {
    "added": "2026-10-06",

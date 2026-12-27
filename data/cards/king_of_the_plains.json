@@ -1,0 +1,74 @@
+{
+  "id": "king_of_the_plains",
+  "name": "King of the Plains",
+  "source": "custom",
+  "manaCost": "{2}{W}{W}",
+  "types": [
+    "Creature"
+  ],
+  "subtypes": [
+    "Cat"
+  ],
+  "power": 3,
+  "toughness": 3,
+  "text": "As long as you control two or more basic Plains, this creature has vigilance and first strike.\nAs long as you control four or more basic Plains, this creature gets +2/+2.",
+  "abilities": [
+    {
+      "kind": "static",
+      "condition": {
+        "value": {
+          "ref": "count",
+          "predicate": {
+            "cardType": "Land",
+            "subtype": "Plains",
+            "basic": true
+          }
+        },
+        "atLeast": 2
+      },
+      "effects": [
+        {
+          "type": "grantKeyword",
+          "keyword": "vigilance",
+          "scope": "self",
+          "duration": "WHILE_SOURCE_ON_BATTLEFIELD"
+        },
+        {
+          "type": "grantKeyword",
+          "keyword": "first strike",
+          "scope": "self",
+          "duration": "WHILE_SOURCE_ON_BATTLEFIELD"
+        }
+      ]
+    },
+    {
+      "kind": "static",
+      "condition": {
+        "value": {
+          "ref": "count",
+          "predicate": {
+            "cardType": "Land",
+            "subtype": "Plains",
+            "basic": true
+          }
+        },
+        "atLeast": 4
+      },
+      "effects": [
+        {
+          "type": "modifyPT",
+          "power": 2,
+          "toughness": 2,
+          "scope": "self",
+          "duration": "WHILE_SOURCE_ON_BATTLEFIELD"
+        }
+      ]
+    }
+  ],
+  "art": {
+    "asset": "/custom-art/king_of_the_plains.png",
+    "fallback": "rendered"
+  },
+  "printedAsset": "king_of_the_plains.jpg",
+  "shopTier": 2
+}

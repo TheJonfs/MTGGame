@@ -20,13 +20,15 @@ const size = (d: { count: number }[]) => d.reduce((n, e) => n + e.count, 0);
  * rates too low to be played and so never re-measures. */
 describe("S73: the forced build", () => {
   it("a low-rated one-colour card is played in a deck of its colour, and the deck keeps its size", () => {
+    let declined = 0; // post-S77 (the basic-land cycle joined the packs, the pools rolled anew): a pool too far from black is declined — null, the function's own rule; 28 of 1,000 pools, 35 of 1,000 before the five
     for (let i = 0; i < 12; i++) {
       const pool = [...poolOf(i), "entomb"], plain = buildLimitedDeck(poolOf(i), rating, cards), forced = buildForcedDeck(pool, "entomb", rating, cards);
-      expect(forced, `pool ${i}`).not.toBeNull();
-      expect(forced!.deck.find((e) => e.cardId === "entomb")?.count ?? 0, `pool ${i}`).toBeGreaterThanOrEqual(1); // a pool that rolled its own copy plays both
-      expect(size(forced!.deck)).toBe(size(plain.deck));
-      expect([...forced!.colors, forced!.splash], `pool ${i}`).toContain("B"); // post-S77: the pair or its splash (Frontier Outpost joined the set, the pools rolled anew, and one splashes black for it)
+      if (forced === null) { declined++; continue; }
+      expect(forced.deck.find((e) => e.cardId === "entomb")?.count ?? 0, `pool ${i}`).toBeGreaterThanOrEqual(1); // a pool that rolled its own copy plays both
+      expect(size(forced.deck)).toBe(size(plain.deck));
+      expect([...forced.colors, forced.splash], `pool ${i}`).toContain("B"); // post-S77: the pair or its splash (Frontier Outpost joined the set, the pools rolled anew, and one splashes black for it)
     }
+    expect(declined).toBeLessThanOrEqual(1);
   });
   it("a colourless card is played whatever the pair", () => {
     const pool = [...poolOf(3), "altar_of_dementia"], forced = buildForcedDeck(pool, "altar_of_dementia", rating, cards)!;
