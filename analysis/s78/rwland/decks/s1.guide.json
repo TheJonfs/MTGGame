@@ -1,0 +1,1 @@
+{"rows": [{"in": "powerstone_minefield", "n": 4, "out": ["terrain_collapse"], "when": ["creatureDeck", "fewLarge", "control", "plan", "counters", "graveyard", "relics", "small", "someGraveyard", "large", "hexproof", "killers", "sweepers", "shrinks", "wide", "landdeck"]}], "only": true}

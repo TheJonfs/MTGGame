@@ -1,0 +1,58 @@
+# The Open's round-robin (S46) — 9100 games, master both, 20 life, no entrances; the ROW's win rate
+
+| | mill | undertow | undertowg | ubmill | abyssalume | rabble | stompy | kindling | corona | drakonyx | hydrorock | countersnake | writ | reeve | **mean** |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **mill** | — | 57 | 62 | 90 | 82 | 28 | 48 | 47 | 74 | 50 | 63 | 79 | 76 | 62 | **63** |
+| **undertow** | 43 | — | 53 | 82 | 85 | 37 | 39 | 39 | 72 | 56 | 58 | 78 | 67 | 62 | **59** |
+| **undertowg** | 38 | 47 | — | 84 | 83 | 30 | 41 | 48 | 75 | 51 | 65 | 74 | 73 | 61 | **59** |
+| **ubmill** | 10 | 18 | 16 | — | 23 | 7 | 23 | 5 | 36 | 27 | 22 | 33 | 26 | 19 | **20** |
+| **abyssalume** | 18 | 15 | 17 | 77 | — | 56 | 47 | 75 | 44 | 43 | 44 | 50 | 52 | 14 | **42** |
+| **rabble** | 72 | 63 | 70 | 93 | 43 | — | 59 | 78 | 42 | 48 | 66 | 59 | 68 | 58 | **63** |
+| **stompy** | 52 | 61 | 59 | 77 | 53 | 39 | — | 71 | 59 | 48 | 63 | 48 | 59 | 51 | **57** |
+| **kindling** | 53 | 61 | 52 | 95 | 25 | 20 | 29 | — | 20 | 37 | 50 | 39 | 41 | 35 | **43** |
+| **corona** | 26 | 28 | 25 | 64 | 56 | 58 | 41 | 79 | — | 50 | 43 | 34 | 47 | 29 | **45** |
+| **drakonyx** | 50 | 44 | 49 | 73 | 57 | 51 | 52 | 63 | 50 | — | 66 | 46 | 53 | 39 | **53** |
+| **hydrorock** | 37 | 42 | 35 | 78 | 56 | 34 | 37 | 50 | 57 | 34 | — | 63 | 66 | 35 | **48** |
+| **countersnake** | 21 | 22 | 26 | 67 | 50 | 40 | 52 | 61 | 66 | 54 | 37 | — | 46 | 24 | **44** |
+| **writ** | 24 | 33 | 27 | 74 | 48 | 32 | 41 | 59 | 53 | 47 | 34 | 54 | — | 12 | **41** |
+| **reeve** | 38 | 38 | 39 | 81 | 86 | 42 | 49 | 65 | 71 | 61 | 65 | 75 | 88 | — | **61** |
+
+Solvable (a list over 65% against the field): none. Under 35%: ubmill.
+Muster vs Warband: the Muster 0% (0 games).
+The Undertow's wins by library: 760 of 771 (99%).
+
+## Staples (ADR-170)
+
+In more than half of the 14 lists: none. The most played: Clio, Lady of the Depths 7 · Counterspell 7 · Tidewall 6 · Vampire Nighthawk 6 · Reaper's Forerunner 5 · Essence Scatter 5 · Hedron Crab 4 · Flametongue Kavu 4.
+
+## Restricted cards — % of the list's games in which it was cast (or, a land, played)
+
+- **mill**: nightbower 35% · volmaw 35% · wrackroot 37%
+- **abyssalume**: cairnbrand 49% · tallyflame_court 45%
+- **rabble**: cairnbrand 42%
+- **corona**: burnfallow 43% · hearthspire 43% · shevelport 44%
+- **drakonyx**: burnfallow 36%
+- **hydrorock**: nightbower 42%
+- **countersnake**: obsidian_observatory 48% · shevelport 50% · wrackroot 48%
+- **reeve**: nightbower 52% · volmaw 51% · wrackroot 49%
+
+## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)
+
+- **mill**: 
+- **undertow**: hedron_crab 73% · zinnia_the_undertow 0% · traumatizer 50%
+- **undertowg**: 
+- **ubmill**: 
+- **abyssalume**: 
+- **rabble**: 
+- **stompy**: 
+- **kindling**: 
+- **corona**: 
+- **drakonyx**: 
+- **hydrorock**: 
+- **countersnake**: 
+- **writ**: 
+- **reeve**: 
+
+## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play
+
+Assembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00.

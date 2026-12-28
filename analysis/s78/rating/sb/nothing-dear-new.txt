@@ -1,0 +1,182 @@
+
+muster — its fifteen: 2 disenchant, 1 domain_pouncer, 2 faerie_macabre, 2 lumen_the_hearth_fire, 3 sacred_helix, 2 tormods_crypt, 1 wall_of_reverence, 2 wrath_of_god
+  vs rabble: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs thicket: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs hexaura: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs tally: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs emeraldsnakes: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for raise_the_alarm  [blockers] wall_of_reverence for raise_the_alarm
+  vs levy: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs massocrafts: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for raise_the_alarm  [blockers] domain_pouncer for raise_the_alarm; wall_of_reverence for raise_the_alarm
+  vs mbclio: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace  [blockers] domain_pouncer for raise_the_alarm; wall_of_reverence for raise_the_alarm
+  vs br: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace  [blockers] wall_of_reverence for raise_the_alarm
+  vs minefield: nothing
+  vs undertow: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace  [blockers] domain_pouncer for raise_the_alarm; wall_of_reverence for raise_the_alarm
+  vs marducontrol: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+
+rabble — its fifteen (registered): 4 abrade, 4 tormods_crypt, 4 faerie_macabre, 3 pyroclasm
+  vs muster: nothing
+  vs thicket: nothing
+  vs hexaura: nothing
+  vs tally: nothing
+  vs emeraldsnakes: [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin
+  vs levy: nothing
+  vs massocrafts: [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin
+  vs mbclio: nothing
+  vs br: nothing
+  vs minefield: nothing
+  vs undertow: nothing
+  vs marducontrol: nothing
+
+thicket — its fifteen: 2 airship_crash, 1 clutch_guard, 1 disenchant, 1 domain_pouncer, 2 faerie_macabre, 3 swords_to_plowshares, 2 tormods_crypt, 1 wall_of_reverence, 2 wrath_of_god
+  vs muster: [relics] airship_crash for spirit_link; airship_crash for spirit_link  [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs rabble: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link
+  vs hexaura: [relics] airship_crash for spirit_link; airship_crash for spirit_link  [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+  vs tally: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link
+  vs emeraldsnakes: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link  [blockers] wall_of_reverence for blurred_mongoose
+  vs levy: [relics] airship_crash for spirit_link; airship_crash for spirit_link  [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+  vs massocrafts: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs mbclio: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs br: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link  [blockers] wall_of_reverence for blurred_mongoose
+  vs minefield: [relics] airship_crash for spirit_link; airship_crash for spirit_link
+  vs undertow: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs marducontrol: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link; swords_to_plowshares for spirit_link
+
+hexaura — its fifteen (registered): 4 tormods_crypt, 4 disenchant, 4 wall_of_blossoms, 3 retribution_of_the_meek
+  vs muster: nothing
+  vs rabble: nothing
+  vs thicket: nothing
+  vs tally: nothing
+  vs emeraldsnakes: [blockers] wall_of_blossoms for pacifism; wall_of_blossoms for pacifism
+  vs levy: nothing
+  vs massocrafts: nothing
+  vs mbclio: nothing
+  vs br: [blockers] wall_of_blossoms for pacifism; wall_of_blossoms for pacifism
+  vs minefield: nothing
+  vs undertow: nothing
+  vs marducontrol: nothing
+
+tally — its fifteen: 3 aetherbolt, 2 control_magic, 2 essence_scatter, 2 faerie_macabre, 2 pyroclasm, 1 tidewall, 2 tormods_crypt, 1 traumatizer
+  vs muster: [creatures] aetherbolt for brainstorm; aetherbolt for brainstorm; aetherbolt for brainstorm  [counters] control_magic for counterspell; control_magic for counterspell; tidewall for counterspell  [blockers] traumatizer for brainstorm
+  vs rabble: [creatures] aetherbolt for brainstorm; aetherbolt for brainstorm; aetherbolt for brainstorm  [counters] control_magic for counterspell; control_magic for counterspell; tidewall for counterspell
+  vs thicket: [creatures] aetherbolt for brainstorm; aetherbolt for brainstorm; aetherbolt for brainstorm  [counters] control_magic for counterspell; control_magic for counterspell; tidewall for counterspell
+  vs hexaura: [creatures] aetherbolt for brainstorm; aetherbolt for brainstorm; aetherbolt for brainstorm  [counters] control_magic for counterspell; control_magic for counterspell; tidewall for counterspell
+  vs emeraldsnakes: [creatures] aetherbolt for brainstorm; aetherbolt for brainstorm; aetherbolt for brainstorm  [counters] control_magic for counterspell; control_magic for counterspell; tidewall for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for storm_shaman
+  vs levy: [creatures] aetherbolt for brainstorm; aetherbolt for brainstorm; aetherbolt for brainstorm  [counters] control_magic for counterspell; control_magic for counterspell; tidewall for counterspell
+  vs massocrafts: [creatures] aetherbolt for brainstorm; aetherbolt for brainstorm; aetherbolt for brainstorm  [counters] control_magic for counterspell; control_magic for counterspell; tidewall for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for storm_shaman  [blockers] traumatizer for storm_shaman
+  vs mbclio: [creatures] aetherbolt for brainstorm; aetherbolt for brainstorm; aetherbolt for brainstorm  [counters] control_magic for counterspell; control_magic for counterspell; tidewall for counterspell  [blockers] traumatizer for brainstorm
+  vs br: [creatures] aetherbolt for brainstorm; aetherbolt for brainstorm; aetherbolt for brainstorm  [counters] control_magic for counterspell; control_magic for counterspell; tidewall for counterspell
+  vs minefield: nothing
+  vs undertow: [creatures] aetherbolt for brainstorm; aetherbolt for brainstorm; aetherbolt for brainstorm  [counters] control_magic for counterspell; control_magic for counterspell; tidewall for counterspell  [blockers] traumatizer for brainstorm
+  vs marducontrol: [creatures] aetherbolt for brainstorm; aetherbolt for brainstorm; aetherbolt for brainstorm  [counters] control_magic for counterspell; control_magic for counterspell; tidewall for counterspell
+
+emeraldsnakes — its fifteen (registered): 2 airship_crash, 2 foxglove_dose, 4 savage_twister, 2 tormods_crypt, 1 baru_wurmspeaker, 4 wall_of_razors
+  vs muster: [creatures] foxglove_dose for rancor; foxglove_dose for rancor
+  vs rabble: [creatures] foxglove_dose for rancor; foxglove_dose for rancor
+  vs thicket: [creatures] foxglove_dose for rancor; foxglove_dose for rancor
+  vs hexaura: [creatures] foxglove_dose for rancor; foxglove_dose for rancor
+  vs tally: [creatures] foxglove_dose for rancor; foxglove_dose for rancor
+  vs levy: [creatures] foxglove_dose for rancor; foxglove_dose for rancor
+  vs massocrafts: [creatures] foxglove_dose for rancor; foxglove_dose for rancor
+  vs mbclio: [creatures] foxglove_dose for rancor; foxglove_dose for rancor
+  vs br: [creatures] foxglove_dose for rancor; foxglove_dose for rancor  [blockers] wall_of_razors for gaean_wurm; wall_of_razors for gaean_wurm
+  vs minefield: nothing
+  vs undertow: [creatures] foxglove_dose for rancor; foxglove_dose for rancor
+  vs marducontrol: [creatures] foxglove_dose for rancor; foxglove_dose for rancor
+
+levy — its fifteen (registered): 1 swords_to_plowshares, 4 doom_blade, 2 faerie_macabre, 2 disenchant, 2 tormods_crypt, 2 wrath_of_god, 1 youthful_valkyrie, 1 shadow_summoning
+  vs muster: [guide] swords_to_plowshares for shadow_summoning
+  vs rabble: [guide] swords_to_plowshares for shadow_summoning
+  vs thicket: [guide] swords_to_plowshares for shadow_summoning
+  vs hexaura: nothing
+  vs tally: nothing
+  vs emeraldsnakes: [guide] swords_to_plowshares for shadow_summoning
+  vs massocrafts: [guide] swords_to_plowshares for shadow_summoning
+  vs mbclio: nothing
+  vs br: [guide] swords_to_plowshares for shadow_summoning
+  vs minefield: nothing
+  vs undertow: nothing
+  vs marducontrol: nothing
+
+massocrafts — its fifteen (registered): 2 the_meathook_massacre, 4 protocol, 4 mystic_snake, 2 seraphina_the_initiative, 2 the_jet_witch, 1 tormods_crypt
+  vs muster: nothing
+  vs rabble: nothing
+  vs thicket: nothing
+  vs hexaura: nothing
+  vs tally: nothing
+  vs emeraldsnakes: nothing
+  vs levy: nothing
+  vs mbclio: [guide] protocol for birds_of_paradise; protocol for birds_of_paradise; protocol for birds_of_paradise; protocol for birds_of_paradise; the_meathook_massacre for the_jet_witch; the_meathook_massacre for the_jet_witch
+  vs br: nothing
+  vs minefield: nothing
+  vs undertow: [guide] protocol for birds_of_paradise; protocol for birds_of_paradise; protocol for birds_of_paradise; protocol for birds_of_paradise; the_meathook_massacre for the_jet_witch; the_meathook_massacre for the_jet_witch
+  vs marducontrol: nothing
+
+mbclio — its fifteen (registered): 3 pyroclasm, 3 flametongue_kavu, 3 control_magic, 3 protocol, 3 unearth
+  vs muster: [guide] pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hypnotic_specter; flametongue_kavu for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for child_of_night
+  vs rabble: [guide] pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hypnotic_specter; flametongue_kavu for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for child_of_night
+  vs thicket: [guide] pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hypnotic_specter; flametongue_kavu for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for child_of_night
+  vs hexaura: nothing
+  vs tally: nothing
+  vs emeraldsnakes: [guide] pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hypnotic_specter; flametongue_kavu for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for child_of_night
+  vs levy: nothing
+  vs massocrafts: [guide] pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hypnotic_specter; flametongue_kavu for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for child_of_night; protocol for dark_ritual; protocol for dark_ritual; protoco
+  vs br: [guide] pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hypnotic_specter; flametongue_kavu for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for child_of_night
+  vs minefield: nothing
+  vs undertow: [guide] flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; protocol for hypnotic_specter; protocol for dark_ritual; protocol for dark_ritual
+  vs marducontrol: nothing
+
+br — its fifteen: 2 command_of_the_depths, 2 faerie_macabre, 4 phyrexian_purge, 2 pyroclasm, 1 shocking_sharpshooter, 1 the_jet_witch, 2 tormods_crypt, 1 wall_of_razors
+  vs muster: [creatures] phyrexian_purge for gravedigger; phyrexian_purge for gravedigger; phyrexian_purge for reassembling_skeleton  [blockers] shocking_sharpshooter for reassembling_skeleton
+  vs rabble: [creatures] phyrexian_purge for gravedigger; phyrexian_purge for gravedigger; phyrexian_purge for reassembling_skeleton
+  vs thicket: [creatures] phyrexian_purge for gravedigger; phyrexian_purge for gravedigger; phyrexian_purge for reassembling_skeleton
+  vs hexaura: [creatures] phyrexian_purge for gravedigger; phyrexian_purge for gravedigger; phyrexian_purge for reassembling_skeleton
+  vs tally: [creatures] phyrexian_purge for gravedigger; phyrexian_purge for gravedigger; phyrexian_purge for reassembling_skeleton
+  vs emeraldsnakes: [creatures] phyrexian_purge for gravedigger; phyrexian_purge for gravedigger; phyrexian_purge for reassembling_skeleton  [sweepers] pyroclasm for reassembling_skeleton; pyroclasm for typhoid_rats  [blockers] wall_of_razors for typhoid_rats
+  vs levy: [creatures] phyrexian_purge for gravedigger; phyrexian_purge for gravedigger; phyrexian_purge for reassembling_skeleton
+  vs massocrafts: [creatures] phyrexian_purge for gravedigger; phyrexian_purge for gravedigger; phyrexian_purge for reassembling_skeleton  [sweepers] pyroclasm for reassembling_skeleton; pyroclasm for typhoid_rats  [blockers] shocking_sharpshooter for typhoid_rats
+  vs mbclio: [creatures] phyrexian_purge for gravedigger; phyrexian_purge for gravedigger; phyrexian_purge for reassembling_skeleton  [blockers] shocking_sharpshooter for reassembling_skeleton
+  vs minefield: nothing
+  vs undertow: [creatures] phyrexian_purge for gravedigger; phyrexian_purge for gravedigger; phyrexian_purge for reassembling_skeleton  [blockers] shocking_sharpshooter for reassembling_skeleton
+  vs marducontrol: [creatures] phyrexian_purge for gravedigger; phyrexian_purge for gravedigger; phyrexian_purge for reassembling_skeleton
+
+minefield — its fifteen (registered): 4 foxglove_dose, 3 pyroclasm, 4 tormods_crypt, 3 faerie_macabre, 1 flametongue_kavu
+  vs muster: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for highland_ritual
+  vs rabble: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves
+  vs thicket: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for highland_ritual
+  vs hexaura: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for highland_ritual
+  vs tally: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves
+  vs emeraldsnakes: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for highland_ritual
+  vs levy: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves
+  vs massocrafts: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for highland_ritual
+  vs mbclio: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for highland_ritual
+  vs br: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for highland_ritual
+  vs undertow: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for highland_ritual
+  vs marducontrol: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for highland_ritual
+
+undertow — its fifteen: 1 clutch_guard, 2 command_of_the_depths, 1 control_magic, 1 essence_scatter, 2 faerie_macabre, 1 moaning_wall, 1 protocol, 3 tendrils_of_corruption, 2 tormods_crypt, 1 wall_of_air
+  vs muster: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] command_of_the_depths for counterspell; command_of_the_depths for counterspell; clutch_guard for counterspell  [creatureCounters] essence_scatter for counterspell  [blockers] wall_of_air for tome_scour
+  vs rabble: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] command_of_the_depths for counterspell; command_of_the_depths for counterspell; clutch_guard for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs thicket: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] command_of_the_depths for counterspell; command_of_the_depths for counterspell; clutch_guard for counterspell  [steal] control_magic for tome_scour; protocol for hedron_crab
+  vs hexaura: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] command_of_the_depths for counterspell; command_of_the_depths for counterspell; clutch_guard for counterspell
+  vs tally: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] command_of_the_depths for counterspell; command_of_the_depths for counterspell; clutch_guard for counterspell
+  vs emeraldsnakes: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] command_of_the_depths for counterspell; command_of_the_depths for counterspell; clutch_guard for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] control_magic for tome_scour; protocol for hedron_crab  [blockers] w
+  vs levy: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] command_of_the_depths for counterspell; command_of_the_depths for counterspell; clutch_guard for counterspell
+  vs massocrafts: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] command_of_the_depths for counterspell; command_of_the_depths for counterspell; clutch_guard for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] control_magic for tome_scour; protocol for hedron_crab  [blockers] wal
+  vs mbclio: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] command_of_the_depths for counterspell; command_of_the_depths for counterspell; clutch_guard for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] control_magic for tome_scour; protocol for hedron_crab  [blockers] wall_of_
+  vs br: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] command_of_the_depths for counterspell; command_of_the_depths for counterspell; clutch_guard for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] control_magic for tome_scour; protocol for hedron_crab  [blockers] wall_of_air 
+  vs minefield: nothing
+  vs marducontrol: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] command_of_the_depths for counterspell; command_of_the_depths for counterspell; clutch_guard for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] control_magic for tome_scour; protocol for hedron_crab
+
+marducontrol — its fifteen (registered): 3 tormods_crypt, 3 faerie_macabre, 3 pyroclasm, 2 flametongue_kavu, 1 phyrexian_purge, 1 sacred_helix, 2 wrath_of_god
+  vs muster: [guide] pyroclasm for soul_warden; pyroclasm for soul_warden; pyroclasm for soul_warden; flametongue_kavu for soul_warden; flametongue_kavu for blood_artist; wrath_of_god for blood_artist; wrath_of_god for blood_artist; sacred_helix for blood_artist
+  vs rabble: [guide] pyroclasm for swords_to_plowshares; pyroclasm for swords_to_plowshares; pyroclasm for vindicate; flametongue_kavu for vindicate; flametongue_kavu for vindicate; wrath_of_god for vindicate; wrath_of_god for phyrexian_purge; sacred_helix for phyrexian_purge
+  vs thicket: [guide] pyroclasm for swords_to_plowshares; pyroclasm for swords_to_plowshares; pyroclasm for vindicate; flametongue_kavu for vindicate; flametongue_kavu for vindicate; wrath_of_god for vindicate; wrath_of_god for phyrexian_purge; sacred_helix for phyrexian_purge
+  vs hexaura: nothing
+  vs tally: nothing
+  vs emeraldsnakes: [guide] pyroclasm for swords_to_plowshares; pyroclasm for swords_to_plowshares; pyroclasm for vindicate; flametongue_kavu for vindicate; flametongue_kavu for vindicate; wrath_of_god for vindicate; wrath_of_god for phyrexian_purge; sacred_helix for phyrexian_purge
+  vs levy: [guide] wrath_of_god for swords_to_plowshares; wrath_of_god for swords_to_plowshares; sacred_helix for vindicate
+  vs massocrafts: [guide] pyroclasm for soul_warden; pyroclasm for soul_warden; pyroclasm for soul_warden; flametongue_kavu for soul_warden; flametongue_kavu for blood_artist; wrath_of_god for blood_artist; wrath_of_god for blood_artist; sacred_helix for blood_artist
+  vs mbclio: [guide] wrath_of_god for swords_to_plowshares; wrath_of_god for swords_to_plowshares; sacred_helix for vindicate
+  vs br: [guide] pyroclasm for soul_warden; pyroclasm for soul_warden; pyroclasm for soul_warden; flametongue_kavu for soul_warden; flametongue_kavu for blood_artist; wrath_of_god for blood_artist; wrath_of_god for blood_artist; sacred_helix for blood_artist
+  vs minefield: [guide] wrath_of_god for swords_to_plowshares; wrath_of_god for swords_to_plowshares; sacred_helix for vindicate
+  vs undertow: [guide] wrath_of_god for swords_to_plowshares; wrath_of_god for swords_to_plowshares; sacred_helix for vindicate

@@ -1,0 +1,4 @@
+marducontrol  v altcorona  games 373 won 236 (63%)  by chain 24 (10% of wins)  Usher cast in 182, won 77% of those  a return in 36
+marducontrol  v corona     games 373 won 229 (61%)  by chain 48 (21% of wins)  Usher cast in 158, won 82% of those  a return in 61
+lumenclio     v altcorona  games 391 won 179 (46%)  by chain 42 (23% of wins)  Usher cast in 205, won 62% of those  a return in 60
+lumenclio     v corona     games 388 won 230 (59%)  by chain 72 (31% of wins)  Usher cast in 204, won 83% of those  a return in 87

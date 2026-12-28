@@ -1,0 +1,18 @@
+134 jobs, failed 0 225 s
+marducontrol base | field 82.8±1.8 (change +0.0±0.0) | top six 71.4±2.8 (change +0.0±0.0)
+     reeve 69, hydrorock 88, corona 69, funpolice 68, lumenclio 67, altcorona 68, silt 98, mill 93, undertow 93, drakonyx 95, abyssalume 80, rabble 83, levy 77, tollgate 93, sacredminefield 100, abzantokens 83
+marducontrol tyrant | field 66.4±2.3 (change -16.4±1.9) | top six 47.4±3.1 (change -23.9±2.8)
+     reeve 36, hydrorock 53, corona 48, funpolice 53, lumenclio 48, altcorona 47, silt 95, mill 77, undertow 80, drakonyx 93, abyssalume 60, rabble 74, levy 67, tollgate 62, sacredminefield 97, abzantokens 73
+marducontrol coro | field 70.4±2.2 (change -12.4±1.9) | top six 51.9±3.1 (change -19.4±2.7)
+     reeve 37, hydrorock 62, corona 59, funpolice 56, lumenclio 45, altcorona 53, silt 95, mill 83, undertow 80, drakonyx 95, abyssalume 65, rabble 75, levy 70, tollgate 80, sacredminefield 97, abzantokens 75
+lumenclio base | field 72.9±2.1 (change +0.0±0.0) | top six 58.3±2.9 (change +0.0±0.0)
+     reeve 71, hydrorock 83, corona 61, marducontrol 33, funpolice 61, altcorona 41, silt 90, mill 97, undertow 90, drakonyx 90, abyssalume 65, rabble 57, levy 73, tollgate 93, sacredminefield 100, abzantokens 62
+lumenclio drana-abyss | field 60.9±2.4 (change -12.0±2.3) | top six 40.9±3.0 (change -17.4±3.2)
+     reeve 51, hydrorock 61, corona 45, marducontrol 21, funpolice 37, altcorona 31, silt 83, mill 70, undertow 68, drakonyx 93, abyssalume 53, rabble 53, levy 63, tollgate 82, sacredminefield 100, abzantokens 62
+lumenclio tyrant | field 52.7±2.5 (change -20.2±2.3) | top six 32.3±2.9 (change -26.0±3.1)
+     reeve 40, hydrorock 42, corona 32, marducontrol 18, funpolice 32, altcorona 29, silt 78, mill 68, undertow 52, drakonyx 88, abyssalume 42, rabble 45, levy 57, tollgate 65, sacredminefield 100, abzantokens 55
+Mardu (Tyrant) v Clio (Drana, Abyssalume): 63±7
+marducontrol tyrant the_ruby_tyrant cast in 36% of games, won 61
+marducontrol coro corontzasol cast in 26% of games, won 70
+lumenclio drana-abyss abyssalume cast in 42% of games, won 72
+lumenclio tyrant the_ruby_tyrant cast in 23% of games, won 61

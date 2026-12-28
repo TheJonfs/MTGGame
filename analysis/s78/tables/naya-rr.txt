@@ -1,0 +1,60 @@
+# The Open's round-robin (S46) — 7800 games, master both, 20 life, no entrances; the ROW's win rate
+
+| | rabble | tollgate | snakes | muster | warband | tokens | auras | wurms | lifegain | stompy | emeraldsnakes | minefield | corona | **mean** |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **rabble** | — | 51 | 48 | 56 | 75 | 47 | 77 | 39 | 51 | 61 | 56 | 60 | 50 | **56** |
+| **tollgate** | 49 | — | 50 | 63 | 48 | 48 | 24 | 30 | 45 | 45 | 34 | 5 | 6 | **37** |
+| **snakes** | 51 | 50 | — | 49 | 41 | 50 | 71 | 56 | 60 | 46 | 40 | 67 | 47 | **52** |
+| **muster** | 44 | 37 | 51 | — | 53 | 49 | 50 | 60 | 50 | 53 | 37 | 32 | 40 | **46** |
+| **warband** | 25 | 52 | 59 | 47 | — | 35 | 63 | 65 | 59 | 54 | 40 | 50 | 46 | **50** |
+| **tokens** | 51 | 52 | 50 | 51 | 65 | — | 71 | 42 | 48 | 51 | 39 | 58 | 47 | **52** |
+| **auras** | 23 | 76 | 29 | 50 | 37 | 29 | — | 32 | 52 | 46 | 33 | 55 | 51 | **43** |
+| **wurms** | 59 | 70 | 44 | 40 | 35 | 58 | 68 | — | 48 | 40 | 29 | 78 | 38 | **51** |
+| **lifegain** | 49 | 55 | 40 | 50 | 41 | 52 | 48 | 52 | — | 59 | 23 | 57 | 30 | **46** |
+| **stompy** | 37 | 55 | 54 | 47 | 46 | 49 | 54 | 60 | 41 | — | 37 | 49 | 54 | **49** |
+| **emeraldsnakes** | 44 | 66 | 60 | 63 | 60 | 61 | 67 | 71 | 77 | 63 | — | 68 | 61 | **63** |
+| **minefield** | 40 | 95 | 33 | 68 | 50 | 42 | 45 | 22 | 43 | 51 | 32 | — | 36 | **46** |
+| **corona** | 50 | 94 | 53 | 60 | 54 | 53 | 49 | 62 | 70 | 46 | 39 | 64 | — | **58** |
+
+Solvable (a list over 65% against the field): none. Under 35%: none.
+Muster vs Warband: the Muster 53% (100 games).
+
+## Staples (ADR-170)
+
+In more than half of the 13 lists: Lightning Bolt (7 lists, 26 copies); Flametongue Kavu (7 lists, 21 copies). The most played: Lightning Bolt 7 · Flametongue Kavu 7 · Sacred Helix 6 · Lumen, the Hearth Fire 5 · Birds of Paradise 4 · Reaper's Forerunner 4 · The Emerald Keeper 4 · Hordeling Outburst 3.
+
+## Restricted cards — % of the list's games in which it was cast (or, a land, played)
+
+- **rabble**: mox_ruby 28% · black_lotus 27%
+- **tollgate**: hearthspire 43% · shevelport 44% · black_lotus 44% · mox_ruby 43% · mox_pearl 43% · mox_emerald 45%
+- **snakes**: black_lotus 27% · mox_pearl 26% · mox_ruby 26% · mox_emerald 29% · shevelport 27%
+- **muster**: hearthspire 26% · black_lotus 27% · mox_pearl 27% · mox_ruby 29%
+- **warband**: hearthspire 28% · black_lotus 28% · mox_ruby 29% · mox_pearl 29%
+- **tokens**: hearthspire 30% · black_lotus 29% · mox_ruby 31% · mox_pearl 29%
+- **auras**: shevelport 26% · black_lotus 23% · mox_emerald 27% · mox_pearl 26%
+- **wurms**: black_lotus 26% · mox_emerald 25%
+- **lifegain**: hearthspire 29% · black_lotus 28% · mox_ruby 31% · mox_pearl 30% · mox_emerald 30%
+- **stompy**: black_lotus 28% · mox_emerald 28% · mox_ruby 26%
+- **emeraldsnakes**: black_lotus 30% · mox_emerald 32% · mox_pearl 32% · mox_ruby 30% · shevelport 29%
+- **minefield**: earthrise 33% · black_lotus 40% · mox_emerald 38% · mox_pearl 37% · mox_ruby 38% · balance 34% · wheel_of_fortune 21% · library_of_alexandria 39% · burnfallow 39% · hearthspire 39% · shevelport 38%
+- **corona**: mox_pearl 31% · mox_ruby 31% · black_lotus 30% · mox_emerald 31% · library_of_alexandria 32% · hearthspire 34% · shevelport 34% · burnfallow 31%
+
+## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)
+
+- **rabble**: 
+- **tollgate**: 
+- **snakes**: 
+- **muster**: glorious_anthem 72% · vitalist 0% · emeria_angel 56%
+- **warband**: siege_gang_commander 40% · goblin_chieftain 68% · goblin_grenade 53%
+- **tokens**: 
+- **auras**: 
+- **wurms**: 
+- **lifegain**: 
+- **stompy**: 
+- **emeraldsnakes**: 
+- **minefield**: 
+- **corona**: 
+
+## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play
+
+Assembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00.

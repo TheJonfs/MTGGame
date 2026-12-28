@@ -1,0 +1,45 @@
+# The Open in matches (ADR-171) — 6300 best-of-three matches, 15520 games; game one on the registered sixties, games two and three sideboarded
+
+| list | matches | game one | games two and three | delta (later − game one) |
+|---|---|---|---|---|
+| **rabble** | 74.5 ± 2.9 | 69.3 ± 3.1 | 66.8 ± 2.7 | -2.5 |
+| **abyssalume** | 63.6 ± 3.3 | 57.0 ± 3.3 | 59.7 ± 2.7 | +2.6 |
+| **kindling** | 63.3 ± 3.3 | 58.0 ± 3.3 | 59.6 ± 2.7 | +1.6 |
+| **mbclio** | 58.8 ± 3.3 | 55.5 ± 3.4 | 56.4 ± 2.8 | +1.0 |
+| **clio** | 58.8 ± 3.3 | 57.8 ± 3.3 | 55.1 ± 2.8 | -2.7 |
+| **tally** | 50.6 ± 3.4 | 50.2 ± 3.4 | 49.5 ± 2.8 | -0.7 |
+| **br** | 47.0 ± 3.4 | 49.3 ± 3.4 | 48.8 ± 2.8 | -0.5 |
+| **kiln** | 46.4 ± 3.4 | 48.6 ± 3.4 | 47.4 ± 2.8 | -1.2 |
+| **massacrats** | 45.9 ± 3.4 | 44.9 ± 3.4 | 48.3 ± 2.7 | +3.5 |
+| **tempo** | 45.9 ± 3.4 | 48.4 ± 3.4 | 46.5 ± 2.8 | -1.9 |
+| **writ** | 44.5 ± 3.4 | 47.5 ± 3.4 | 45.2 ± 2.8 | -2.3 |
+| **ashen** | 42.4 ± 3.3 | 48.0 ± 3.4 | 43.3 ± 2.8 | -4.8 |
+| **mbc** | 42.0 ± 3.3 | 45.6 ± 3.4 | 43.9 ± 2.8 | -1.7 |
+| **monoblue** | 40.6 ± 3.3 | 39.0 ± 3.3 | 45.4 ± 2.8 | +6.4 |
+| **undertow** | 25.7 ± 3.0 | 30.8 ± 3.1 | 33.7 ± 2.7 | +2.9 |
+
+## The pairings that move most after sideboarding (the row list's side; each is its opponent's loss)
+
+| pairing | matches | game one | games two and three | delta |
+|---|---|---|---|---|
+| monoblue over ashen | 40 (60) | 22 | 52 (85) | +30 |
+| undertow over tempo | 48 (60) | 32 | 59 (94) | +27 |
+| tempo over rabble | 29 (60) | 19 | 43 (90) | +24 |
+| mbclio over clio | 58 (60) | 42 | 63 (86) | +21 |
+| massacrats over undertow | 53 (60) | 37 | 58 (90) | +21 |
+| br over ashen | 42 (60) | 33 | 53 (93) | +19 |
+| undertow over kindling | 27 (60) | 20 | 38 (81) | +18 |
+| massacrats over writ | 53 (60) | 38 | 56 (96) | +18 |
+| kindling over mbc | 63 (60) | 47 | 64 (88) | +17 |
+| rabble over ashen | 82 (60) | 62 | 79 (84) | +17 |
+| ashen over undertow | 63 (60) | 48 | 65 (91) | +17 |
+| br over massacrats | 23 (60) | 23 | 40 (96) | +16 |
+| monoblue over rabble | 12 (60) | 12 | 27 (81) | +15 |
+| tally over kiln | 54 (60) | 42 | 57 (89) | +15 |
+| clio over tally | 40 (60) | 33 | 48 (90) | +14 |
+| mbclio over kiln | 57 (60) | 43 | 58 (97) | +14 |
+| kindling over clio | 62 (60) | 46 | 60 (95) | +14 |
+| mbclio over rabble | 38 (60) | 33 | 47 (88) | +13 |
+| abyssalume over mbclio | 68 (60) | 55 | 68 (84) | +13 |
+| monoblue over br | 15 (60) | 13 | 26 (77) | +13 |
+

@@ -1,0 +1,132 @@
+
+sweep — its fifteen: 2 airship_crash, 1 drana_kalastria_bloodchief, 2 faerie_macabre, 3 phyrexian_purge, 1 poison_tip_archer, 1 putrefy, 2 savage_twister, 2 tormods_crypt, 1 wall_of_razors
+  vs ashen: [creatures] putrefy for prey_upon; phyrexian_purge for shocking_sharpshooter; phyrexian_purge for shocking_sharpshooter  [blockers] poison_tip_archer for rancor; shocking_sharpshooter for rancor
+  vs rabble: [creatures] putrefy for prey_upon; phyrexian_purge for shocking_sharpshooter; phyrexian_purge for shocking_sharpshooter
+  vs stompy: [relics] putrefy for prey_upon  [creatures] phyrexian_purge for shocking_sharpshooter; phyrexian_purge for shocking_sharpshooter; phyrexian_purge for shocking_sharpshooter
+  vs auras: [relics] putrefy for prey_upon  [creatures] phyrexian_purge for shocking_sharpshooter; phyrexian_purge for shocking_sharpshooter; phyrexian_purge for shocking_sharpshooter  [blockers] wall_of_razors for shocking_sharpshooter
+  vs emeraldsnakes: [creatures] putrefy for prey_upon; phyrexian_purge for shocking_sharpshooter; phyrexian_purge for shocking_sharpshooter  [sweepers] savage_twister for shocking_sharpshooter; savage_twister for shocking_sharpshooter  [blockers] wall_of_razors for rancor
+  vs wurmspeaker: [creatures] putrefy for prey_upon; phyrexian_purge for shocking_sharpshooter; phyrexian_purge for shocking_sharpshooter  [sweepers] savage_twister for shocking_sharpshooter; savage_twister for shocking_sharpshooter
+  vs kindling: [creatures] putrefy for prey_upon; phyrexian_purge for shocking_sharpshooter; phyrexian_purge for shocking_sharpshooter
+  vs reaper: [creatures] putrefy for prey_upon; phyrexian_purge for shocking_sharpshooter; phyrexian_purge for shocking_sharpshooter  [sweepers] savage_twister for shocking_sharpshooter; savage_twister for shocking_sharpshooter  [blockers] wall_of_razors for rancor
+  vs bfh: [relics] putrefy for prey_upon  [creatures] phyrexian_purge for shocking_sharpshooter; phyrexian_purge for shocking_sharpshooter; phyrexian_purge for shocking_sharpshooter
+  vs dragons: [creatures] putrefy for prey_upon; phyrexian_purge for shocking_sharpshooter; phyrexian_purge for shocking_sharpshooter  [blockers] poison_tip_archer for rancor; shocking_sharpshooter for rancor
+
+ashen — its fifteen: 2 drana_kalastria_bloodchief, 2 faerie_macabre, 1 mox_emerald, 4 phyrexian_purge, 2 pyroclasm, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors
+  vs sweep: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] wall_of_razors for typhoid_rats
+  vs rabble: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs stompy: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs auras: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] wall_of_razors for typhoid_rats
+  vs emeraldsnakes: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [sweepers] pyroclasm for typhoid_rats; pyroclasm for blood_artist  [blockers] wall_of_razors for blood_artist
+  vs wurmspeaker: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [sweepers] pyroclasm for typhoid_rats; pyroclasm for blood_artist
+  vs kindling: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs reaper: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] wall_of_razors for typhoid_rats
+  vs bfh: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs dragons: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] shocking_sharpshooter for typhoid_rats
+
+rabble — its fifteen (registered): 4 the_ruby_tyrant, 3 abrade, 4 tormods_crypt, 4 faerie_macabre
+  vs sweep: nothing
+  vs ashen: nothing
+  vs stompy: nothing
+  vs auras: nothing
+  vs emeraldsnakes: nothing
+  vs wurmspeaker: nothing
+  vs kindling: nothing
+  vs reaper: nothing
+  vs bfh: nothing
+  vs dragons: nothing
+
+stompy — its fifteen: 2 airship_crash, 1 earthrise, 2 faerie_macabre, 3 foxglove_dose, 3 savage_twister, 2 tormods_crypt, 1 wall_of_blossoms, 1 wall_of_razors
+  vs sweep: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser  [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for rumbling_baloth  [blockers] wall_of_razors for rumbling_baloth; wall_of_blossoms for rumbling_baloth
+  vs ashen: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs rabble: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs auras: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser  [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for rumbling_baloth  [blockers] wall_of_razors for rumbling_baloth; wall_of_blossoms for rumbling_baloth
+  vs emeraldsnakes: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] wall_of_razors for centaur_courser; wall_of_blossoms for rumbling_baloth
+  vs wurmspeaker: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs kindling: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs reaper: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] wall_of_razors for centaur_courser; wall_of_blossoms for rumbling_baloth
+  vs bfh: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser  [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for rumbling_baloth
+  vs dragons: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+
+auras — its fifteen: 4 airship_crash, 1 black_lotus, 1 deadly_recluse, 1 earthrise, 2 faerie_macabre, 1 mox_emerald, 1 mox_jet, 1 mox_ruby, 2 tormods_crypt, 1 treetop_snarespinner
+  vs sweep: [relics] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout  [creatures] airship_crash for gladecover_scout
+  vs ashen: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout  [blockers] treetop_snarespinner for gladecover_scout; deadly_recluse for centaur_courser
+  vs rabble: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout
+  vs stompy: [relics] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout  [creatures] airship_crash for gladecover_scout
+  vs emeraldsnakes: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout
+  vs wurmspeaker: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout
+  vs kindling: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout
+  vs reaper: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout
+  vs bfh: [relics] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout  [creatures] airship_crash for gladecover_scout
+  vs dragons: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout  [blockers] treetop_snarespinner for gladecover_scout; deadly_recluse for centaur_courser
+
+emeraldsnakes — its fifteen (registered): 2 airship_crash, 2 foxglove_dose, 2 savage_twister, 2 tormods_crypt, 2 pelakka_wurm, 2 penumbra_wurm, 1 baru_wurmspeaker, 2 wall_of_razors
+  vs sweep: [relics] airship_crash for elvish_visionary; airship_crash for elvish_visionary  [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary  [blockers] wall_of_razors for gaean_wurm; wall_of_razors for gaean_wurm
+  vs ashen: [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary; airship_crash for elvish_visionary
+  vs rabble: [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary; airship_crash for elvish_visionary
+  vs stompy: [relics] airship_crash for elvish_visionary; airship_crash for elvish_visionary  [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary
+  vs auras: [relics] airship_crash for elvish_visionary; airship_crash for elvish_visionary  [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary  [blockers] wall_of_razors for gaean_wurm; wall_of_razors for gaean_wurm
+  vs wurmspeaker: [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary; airship_crash for elvish_visionary
+  vs kindling: [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary; airship_crash for elvish_visionary
+  vs reaper: [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary; airship_crash for elvish_visionary  [blockers] wall_of_razors for elvish_visionary; wall_of_razors for gaean_wurm
+  vs bfh: [relics] airship_crash for elvish_visionary; airship_crash for elvish_visionary  [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary
+  vs dragons: [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary; airship_crash for elvish_visionary
+
+wurmspeaker — its fifteen: 4 airship_crash, 1 earthrise, 2 faerie_macabre, 1 mox_jet, 1 mox_ruby, 2 the_emerald_keeper, 2 tormods_crypt, 1 treetop_snarespinner, 1 wall_of_blossoms
+  vs sweep: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner  [blockers] wall_of_blossoms for wood_elves
+  vs ashen: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] treetop_snarespinner for wood_elves; treetop_snarespinner for wood_elves
+  vs rabble: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner
+  vs stompy: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner
+  vs auras: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner  [blockers] wall_of_blossoms for wood_elves
+  vs emeraldsnakes: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] wall_of_blossoms for treetop_snarespinner
+  vs kindling: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner
+  vs reaper: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] wall_of_blossoms for treetop_snarespinner
+  vs bfh: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner
+  vs dragons: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] treetop_snarespinner for wood_elves; treetop_snarespinner for wood_elves
+
+kindling — its fifteen: 2 daunting_terror, 2 faerie_macabre, 3 foxglove_dose, 1 mox_emerald, 1 mox_jet, 2 pyroclasm, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors
+  vs sweep: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+  vs ashen: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] shocking_sharpshooter for hordeling_outburst
+  vs rabble: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs stompy: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs auras: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+  vs emeraldsnakes: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+  vs wurmspeaker: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs reaper: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+  vs bfh: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs dragons: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] shocking_sharpshooter for hordeling_outburst
+
+reaper — its fifteen (registered): 3 tormods_crypt, 1 moss_viper, 1 deadly_recluse, 3 pyroclasm, 1 savage_twister, 2 char, 4 putrefy
+  vs sweep: [relics] putrefy for moss_viper; putrefy for moss_viper; putrefy for moss_viper  [creatures] putrefy for wall_of_blossoms; char for wall_of_blossoms; char for wall_of_blossoms  [blockers] wall_of_blossoms for manaba; wall_of_blossoms for manaba
+  vs ashen: [creatures] putrefy for moss_viper; putrefy for moss_viper; putrefy for moss_viper  [blockers] deadly_recluse for wall_of_blossoms
+  vs rabble: [creatures] putrefy for moss_viper; putrefy for moss_viper; putrefy for moss_viper
+  vs stompy: [relics] putrefy for moss_viper; putrefy for moss_viper; putrefy for moss_viper  [creatures] putrefy for wall_of_blossoms; char for wall_of_blossoms; char for wall_of_blossoms
+  vs auras: [relics] putrefy for moss_viper; putrefy for moss_viper; putrefy for moss_viper  [creatures] putrefy for wall_of_blossoms; char for wall_of_blossoms; char for wall_of_blossoms  [blockers] wall_of_blossoms for manaba; wall_of_blossoms for manaba
+  vs emeraldsnakes: [creatures] putrefy for moss_viper; putrefy for moss_viper; putrefy for moss_viper
+  vs wurmspeaker: [creatures] putrefy for moss_viper; putrefy for moss_viper; putrefy for moss_viper
+  vs kindling: [creatures] putrefy for moss_viper; putrefy for moss_viper; putrefy for moss_viper
+  vs bfh: [relics] putrefy for moss_viper; putrefy for moss_viper; putrefy for moss_viper  [creatures] putrefy for wall_of_blossoms; char for wall_of_blossoms; char for wall_of_blossoms
+  vs dragons: [creatures] putrefy for moss_viper; putrefy for moss_viper; putrefy for moss_viper  [blockers] deadly_recluse for wall_of_blossoms
+
+bfh — its fifteen (registered): 2 doom_blade, 2 deadly_recluse, 2 diabolic_edict, 2 prey_upon, 2 typhoid_rats, 4 gladecover_scout, 1 giant_growth
+  vs sweep: [creatures] doom_blade for deadly_recluse; doom_blade for deadly_recluse
+  vs ashen: [creatures] doom_blade for deadly_recluse; doom_blade for deadly_recluse  [blockers] deadly_recluse for elvish_visionary; deadly_recluse for elvish_visionary
+  vs rabble: [creatures] doom_blade for deadly_recluse; doom_blade for deadly_recluse
+  vs stompy: [creatures] doom_blade for deadly_recluse; doom_blade for deadly_recluse
+  vs auras: [creatures] doom_blade for deadly_recluse; doom_blade for deadly_recluse
+  vs emeraldsnakes: [creatures] doom_blade for deadly_recluse; doom_blade for deadly_recluse
+  vs wurmspeaker: [creatures] doom_blade for deadly_recluse; doom_blade for deadly_recluse
+  vs kindling: [creatures] doom_blade for deadly_recluse; doom_blade for deadly_recluse
+  vs reaper: [creatures] doom_blade for deadly_recluse; doom_blade for deadly_recluse
+  vs dragons: [creatures] doom_blade for deadly_recluse; doom_blade for deadly_recluse  [blockers] deadly_recluse for elvish_visionary; deadly_recluse for elvish_visionary
+
+dragons — its fifteen (registered): 4 savage_twister, 4 voracious_cobra, 4 pyroclasm, 3 seraphina_the_initiative
+  vs sweep: [guide] pyroclasm for shocking_sharpshooter; pyroclasm for shocking_sharpshooter; pyroclasm for shocking_sharpshooter; pyroclasm for shocking_sharpshooter; savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_ruby_tyrant
+  vs ashen: [guide] savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_ruby_tyrant; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; seraphina_the_initiative for manaba; seraphina_the_initiative for mana
+  vs rabble: [guide] pyroclasm for shocking_sharpshooter; pyroclasm for shocking_sharpshooter; pyroclasm for shocking_sharpshooter; pyroclasm for shocking_sharpshooter; savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_ruby_tyrant
+  vs stompy: [guide] savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_ruby_tyrant; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; seraphina_the_initiative for manaba; seraphina_the_initiative for man
+  vs auras: [guide] savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_ruby_tyrant; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; seraphina_the_initiative for manaba; seraphina_the_initiative for mana
+  vs emeraldsnakes: [guide] savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_ruby_tyrant; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; seraphina_the_initiative for manaba; seraphina_the_initiative 
+  vs wurmspeaker: [guide] savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_ruby_tyrant; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; seraphina_the_initiative for manaba; seraphina_the_initiative fo
+  vs kindling: [guide] pyroclasm for shocking_sharpshooter; pyroclasm for shocking_sharpshooter; pyroclasm for shocking_sharpshooter; pyroclasm for shocking_sharpshooter; savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_ruby_tyrant
+  vs reaper: [guide] savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_ruby_tyrant; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; seraphina_the_initiative for manaba; seraphina_the_initiative for man
+  vs bfh: [guide] savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_jet_witch; savage_twister for the_ruby_tyrant; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; voracious_cobra for shocking_sharpshooter; seraphina_the_initiative for manaba; seraphina_the_initiative for manaba

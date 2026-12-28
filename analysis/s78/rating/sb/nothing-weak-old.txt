@@ -1,0 +1,272 @@
+
+silt — its fifteen (registered): 4 wave_of_reckoning, 4 control_magic, 3 wall_of_blossoms, 2 airship_crash, 1 disenchant, 1 essence_scatter
+  vs mill: [counters] control_magic for absorb; control_magic for absorb  [sweepers] wave_of_reckoning for silt_spirit; wave_of_reckoning for silt_spirit  [steal] control_magic for silt_spirit; control_magic for silt_spirit
+  vs undertow: [counters] control_magic for absorb; control_magic for absorb  [sweepers] wave_of_reckoning for silt_spirit; wave_of_reckoning for silt_spirit  [steal] control_magic for silt_spirit; control_magic for silt_spirit
+  vs reeve: [counters] control_magic for absorb; control_magic for absorb  [steal] control_magic for silt_spirit; control_magic for silt_spirit
+  vs hydrorock: [counters] control_magic for absorb; control_magic for absorb  [steal] control_magic for silt_spirit; control_magic for silt_spirit
+  vs corona: [counters] control_magic for absorb; control_magic for absorb  [steal] control_magic for silt_spirit; control_magic for silt_spirit
+  vs drakonyx: [counters] control_magic for absorb; control_magic for absorb  [steal] control_magic for silt_spirit; control_magic for silt_spirit
+  vs abyssalume: [counters] control_magic for absorb; control_magic for absorb  [steal] control_magic for silt_spirit; control_magic for silt_spirit
+  vs rabble: [counters] control_magic for absorb; control_magic for absorb  [steal] control_magic for silt_spirit; control_magic for silt_spirit
+  vs marducontrol: [counters] control_magic for absorb; control_magic for absorb  [steal] control_magic for silt_spirit; control_magic for silt_spirit
+  vs levy: [steal] control_magic for silt_spirit; control_magic for silt_spirit
+  vs funpolice: [steal] control_magic for silt_spirit; control_magic for silt_spirit
+  vs lumenclio: [counters] control_magic for absorb; control_magic for absorb  [steal] control_magic for silt_spirit; control_magic for silt_spirit
+  vs tollgate: [steal] control_magic for silt_spirit; control_magic for silt_spirit
+  vs sacredminefield: nothing
+  vs abzantokens: [counters] control_magic for absorb; control_magic for absorb  [steal] control_magic for silt_spirit; control_magic for silt_spirit
+
+mill — its fifteen: 1 airship_crash, 1 control_magic, 2 essence_scatter, 1 poison_tip_archer, 1 protocol, 4 putrefy, 1 tendrils_of_corruption, 2 tormods_crypt, 1 undermine, 1 wall_of_blossoms
+  vs silt: [creatures] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell  [counters] putrefy for counterspell; control_magic for counterspell  [steal] protocol for silt_spirit  [blockers] poison_tip_archer for silt_spirit
+  vs undertow: [creatures] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell  [counters] putrefy for counterspell; control_magic for counterspell  [steal] protocol for silt_spirit  [blockers] poison_tip_archer for silt_spirit
+  vs reeve: [relics] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell  [creatures] putrefy for counterspell; tendrils_of_corruption for counterspell  [steal] control_magic for silt_spirit; protocol for silt_spirit
+  vs hydrorock: [creatures] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell  [counters] putrefy for counterspell; control_magic for counterspell  [steal] protocol for silt_spirit
+  vs corona: [creatures] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell  [counters] putrefy for counterspell; control_magic for counterspell  [steal] protocol for silt_spirit  [blockers] poison_tip_archer for silt_spirit
+  vs drakonyx: [creatures] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell  [counters] putrefy for counterspell; control_magic for counterspell  [steal] protocol for silt_spirit  [blockers] poison_tip_archer for silt_spirit
+  vs abyssalume: [creatures] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell  [counters] putrefy for counterspell; control_magic for counterspell  [steal] protocol for silt_spirit  [blockers] poison_tip_archer for silt_spirit
+  vs rabble: [creatures] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell  [counters] putrefy for counterspell; control_magic for counterspell  [steal] protocol for silt_spirit  [blockers] poison_tip_archer for silt_spirit
+  vs marducontrol: [creatures] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell  [counters] putrefy for counterspell; control_magic for counterspell  [steal] protocol for silt_spirit  [blockers] poison_tip_archer for silt_spirit
+  vs levy: [relics] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell  [steal] control_magic for silt_spirit; protocol for silt_spirit
+  vs funpolice: [steal] control_magic for silt_spirit; protocol for silt_spirit
+  vs lumenclio: [relics] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell  [creatures] putrefy for counterspell; tendrils_of_corruption for counterspell  [steal] control_magic for silt_spirit; protocol for silt_spirit
+  vs tollgate: [relics] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell  [steal] control_magic for silt_spirit; protocol for silt_spirit
+  vs sacredminefield: [relics] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell
+  vs abzantokens: [relics] putrefy for essence_scatter; putrefy for essence_scatter; putrefy for counterspell  [creatures] putrefy for counterspell; tendrils_of_corruption for counterspell  [steal] control_magic for silt_spirit; protocol for silt_spirit
+
+undertow — its fifteen: 1 control_magic, 2 daunting_terror, 2 essence_scatter, 1 moaning_wall, 1 protocol, 3 tendrils_of_corruption, 2 tormods_crypt, 2 undermine, 1 wall_of_air
+  vs silt: [creatures] tendrils_of_corruption for essence_scatter; tendrils_of_corruption for essence_scatter; tendrils_of_corruption for tome_scour  [counters] daunting_terror for counterspell; daunting_terror for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for tome_scour
+  vs mill: [creatures] tendrils_of_corruption for essence_scatter; tendrils_of_corruption for essence_scatter; tendrils_of_corruption for tome_scour  [counters] daunting_terror for counterspell; daunting_terror for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for tome_scour
+  vs reeve: [creatures] tendrils_of_corruption for essence_scatter; tendrils_of_corruption for essence_scatter; tendrils_of_corruption for tome_scour  [counters] daunting_terror for counterspell; daunting_terror for counterspell; control_magic for counterspell  [steal] protocol for tome_scour
+  vs hydrorock: [creatures] tendrils_of_corruption for essence_scatter; tendrils_of_corruption for essence_scatter; tendrils_of_corruption for tome_scour  [counters] daunting_terror for counterspell; daunting_terror for counterspell; control_magic for counterspell  [steal] protocol for tome_scour
+  vs corona: [creatures] tendrils_of_corruption for essence_scatter; tendrils_of_corruption for essence_scatter; tendrils_of_corruption for tome_scour  [counters] daunting_terror for counterspell; daunting_terror for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for tome_scour
+  vs drakonyx: [creatures] tendrils_of_corruption for essence_scatter; tendrils_of_corruption for essence_scatter; tendrils_of_corruption for tome_scour  [counters] daunting_terror for counterspell; daunting_terror for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for tome_scour
+  vs abyssalume: [creatures] tendrils_of_corruption for essence_scatter; tendrils_of_corruption for essence_scatter; tendrils_of_corruption for tome_scour  [counters] daunting_terror for counterspell; daunting_terror for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for tome_scour
+  vs rabble: [creatures] tendrils_of_corruption for essence_scatter; tendrils_of_corruption for essence_scatter; tendrils_of_corruption for tome_scour  [counters] daunting_terror for counterspell; daunting_terror for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for tome_scour
+  vs marducontrol: [creatures] tendrils_of_corruption for essence_scatter; tendrils_of_corruption for essence_scatter; tendrils_of_corruption for tome_scour  [counters] daunting_terror for counterspell; daunting_terror for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for tome_scour
+  vs levy: [steal] control_magic for tome_scour; protocol for tome_scour
+  vs funpolice: [steal] control_magic for tome_scour; protocol for tome_scour
+  vs lumenclio: [creatures] tendrils_of_corruption for essence_scatter; tendrils_of_corruption for essence_scatter; tendrils_of_corruption for tome_scour  [counters] daunting_terror for counterspell; daunting_terror for counterspell; control_magic for counterspell  [steal] protocol for tome_scour
+  vs tollgate: [steal] control_magic for tome_scour; protocol for tome_scour
+  vs sacredminefield: nothing
+  vs abzantokens: [creatures] tendrils_of_corruption for essence_scatter; tendrils_of_corruption for essence_scatter; tendrils_of_corruption for tome_scour  [counters] daunting_terror for counterspell; daunting_terror for counterspell; control_magic for counterspell  [steal] protocol for tome_scour
+
+reeve — its fifteen (registered): 3 tormods_crypt, 3 essence_scatter, 3 duress, 3 doom_blade, 2 airship_crash, 1 control_magic
+  vs silt: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] control_magic for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs mill: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] control_magic for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs undertow: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] control_magic for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell
+  vs hydrorock: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] control_magic for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs corona: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] control_magic for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell
+  vs drakonyx: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] control_magic for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs abyssalume: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] control_magic for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell
+  vs rabble: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] control_magic for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell
+  vs marducontrol: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] control_magic for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs levy: [steal] control_magic for wall_of_blossoms
+  vs funpolice: [steal] control_magic for wall_of_blossoms
+  vs lumenclio: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] control_magic for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell
+  vs tollgate: [steal] control_magic for wall_of_blossoms
+  vs sacredminefield: nothing
+  vs abzantokens: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] control_magic for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell
+
+hydrorock — its fifteen (registered): 2 putrefy, 2 the_meathook_massacre, 1 the_reeve, 1 drana_kalastria_bloodchief, 1 tendrils_of_corruption, 1 poison_tip_archer, 1 seraphina_the_initiative, 1 vampire_nighthawk, 2 airship_crash, 2 control_magic, 1 essence_scatter
+  vs silt: [creatures] putrefy for unearth; putrefy for unearth; tendrils_of_corruption for unearth  [steal] control_magic for unearth; control_magic for seedborn_muse  [blockers] poison_tip_archer for vampire_nighthawk
+  vs mill: [creatures] putrefy for unearth; putrefy for unearth; tendrils_of_corruption for unearth  [steal] control_magic for unearth; control_magic for seedborn_muse  [blockers] poison_tip_archer for vampire_nighthawk
+  vs undertow: [creatures] putrefy for unearth; putrefy for unearth; tendrils_of_corruption for unearth  [steal] control_magic for unearth; control_magic for seedborn_muse  [blockers] poison_tip_archer for vampire_nighthawk
+  vs reeve: [relics] putrefy for unearth; putrefy for unearth  [creatures] tendrils_of_corruption for unearth  [steal] control_magic for unearth; control_magic for seedborn_muse
+  vs corona: [creatures] putrefy for unearth; putrefy for unearth; tendrils_of_corruption for unearth  [steal] control_magic for unearth; control_magic for seedborn_muse  [blockers] poison_tip_archer for vampire_nighthawk
+  vs drakonyx: [creatures] putrefy for unearth; putrefy for unearth; tendrils_of_corruption for unearth  [steal] control_magic for unearth; control_magic for seedborn_muse  [blockers] poison_tip_archer for vampire_nighthawk
+  vs abyssalume: [creatures] putrefy for unearth; putrefy for unearth; tendrils_of_corruption for unearth  [steal] control_magic for unearth; control_magic for seedborn_muse  [blockers] poison_tip_archer for vampire_nighthawk
+  vs rabble: [creatures] putrefy for unearth; putrefy for unearth; tendrils_of_corruption for unearth  [steal] control_magic for unearth; control_magic for seedborn_muse  [blockers] poison_tip_archer for vampire_nighthawk
+  vs marducontrol: [creatures] putrefy for unearth; putrefy for unearth; tendrils_of_corruption for unearth  [steal] control_magic for unearth; control_magic for seedborn_muse  [blockers] poison_tip_archer for vampire_nighthawk
+  vs levy: [relics] putrefy for unearth; putrefy for unearth  [steal] control_magic for unearth; control_magic for unearth
+  vs funpolice: [steal] control_magic for unearth; control_magic for unearth
+  vs lumenclio: [relics] putrefy for unearth; putrefy for unearth  [creatures] tendrils_of_corruption for unearth  [steal] control_magic for unearth; control_magic for seedborn_muse
+  vs tollgate: [relics] putrefy for unearth; putrefy for unearth  [steal] control_magic for unearth; control_magic for unearth
+  vs sacredminefield: [relics] putrefy for unearth; putrefy for unearth
+  vs abzantokens: [relics] putrefy for unearth; putrefy for unearth  [creatures] tendrils_of_corruption for unearth  [steal] control_magic for unearth; control_magic for seedborn_muse
+
+corona — its fifteen (registered): 1 pyroclasm, 3 wrath_of_god, 3 powerstone_minefield, 4 terrain_collapse, 2 disenchant, 2 emeria_angel
+  vs silt: [sweepers] wrath_of_god for highland_ritual; wrath_of_god for highland_ritual
+  vs mill: [sweepers] wrath_of_god for highland_ritual; wrath_of_god for highland_ritual
+  vs undertow: [sweepers] wrath_of_god for highland_ritual; wrath_of_god for highland_ritual
+  vs reeve: nothing
+  vs hydrorock: nothing
+  vs drakonyx: nothing
+  vs abyssalume: nothing
+  vs rabble: nothing
+  vs marducontrol: nothing
+  vs levy: nothing
+  vs funpolice: nothing
+  vs lumenclio: nothing
+  vs tollgate: nothing
+  vs sacredminefield: nothing
+  vs abzantokens: nothing
+
+drakonyx — its fifteen (registered): 4 pyroclasm, 3 the_ruby_tyrant, 2 airship_crash, 2 correspondence, 3 foxglove_dose, 1 intuitive_mastery
+  vs silt: [sweepers] pyroclasm for baru_wurmspeaker; pyroclasm for pelakka_wurm
+  vs mill: [sweepers] pyroclasm for baru_wurmspeaker; pyroclasm for pelakka_wurm
+  vs undertow: [sweepers] pyroclasm for baru_wurmspeaker; pyroclasm for pelakka_wurm
+  vs reeve: nothing
+  vs hydrorock: nothing
+  vs corona: nothing
+  vs abyssalume: nothing
+  vs rabble: nothing
+  vs marducontrol: nothing
+  vs levy: nothing
+  vs funpolice: nothing
+  vs lumenclio: nothing
+  vs tollgate: nothing
+  vs sacredminefield: nothing
+  vs abzantokens: nothing
+
+abyssalume — its fifteen (registered): 2 foxglove_dose, 2 protocol, 2 nyxathid, 4 control_magic, 3 lightning_bolt, 2 essence_scatter
+  vs silt: [counters] control_magic for undermine; control_magic for undermine  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs mill: [counters] control_magic for undermine; control_magic for undermine  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs undertow: [counters] control_magic for undermine; control_magic for undermine  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs reeve: [counters] control_magic for undermine; control_magic for undermine  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs hydrorock: [counters] control_magic for undermine; control_magic for undermine  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs corona: [counters] control_magic for undermine; control_magic for undermine  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs drakonyx: [counters] control_magic for undermine; control_magic for undermine  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs rabble: [counters] control_magic for undermine; control_magic for undermine  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs marducontrol: [counters] control_magic for undermine; control_magic for undermine  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs levy: [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs funpolice: [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs lumenclio: [counters] control_magic for undermine; control_magic for undermine  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs tollgate: [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs sacredminefield: nothing
+  vs abzantokens: [counters] control_magic for undermine; control_magic for undermine  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+
+rabble — its fifteen (registered): 4 the_ruby_tyrant, 3 abrade, 4 tormods_crypt, 2 correspondence, 2 foxglove_dose
+  vs silt: [creatures] foxglove_dose for hordeling_outburst; foxglove_dose for hordeling_outburst
+  vs mill: [creatures] foxglove_dose for hordeling_outburst; foxglove_dose for hordeling_outburst
+  vs undertow: [creatures] foxglove_dose for hordeling_outburst; foxglove_dose for hordeling_outburst
+  vs reeve: [creatures] foxglove_dose for hordeling_outburst; foxglove_dose for hordeling_outburst
+  vs hydrorock: [creatures] foxglove_dose for hordeling_outburst; foxglove_dose for hordeling_outburst
+  vs corona: [creatures] foxglove_dose for hordeling_outburst; foxglove_dose for hordeling_outburst
+  vs drakonyx: [creatures] foxglove_dose for hordeling_outburst; foxglove_dose for hordeling_outburst
+  vs abyssalume: [creatures] foxglove_dose for hordeling_outburst; foxglove_dose for hordeling_outburst
+  vs marducontrol: [creatures] foxglove_dose for hordeling_outburst; foxglove_dose for hordeling_outburst
+  vs levy: nothing
+  vs funpolice: nothing
+  vs lumenclio: [creatures] foxglove_dose for hordeling_outburst; foxglove_dose for hordeling_outburst
+  vs tollgate: nothing
+  vs sacredminefield: nothing
+  vs abzantokens: [creatures] foxglove_dose for hordeling_outburst; foxglove_dose for hordeling_outburst
+
+marducontrol — its fifteen (registered): 3 tormods_crypt, 3 pyroclasm, 3 phyrexian_purge, 1 sacred_helix, 2 wrath_of_god, 2 disenchant, 1 drakuseth_maw_of_flames
+  vs silt: [creatures] sacred_helix for restoration_angel; phyrexian_purge for restoration_angel; phyrexian_purge for restoration_angel  [sweepers] wrath_of_god for vampire_nighthawk; wrath_of_god for vampire_nighthawk
+  vs mill: [creatures] sacred_helix for restoration_angel; phyrexian_purge for restoration_angel; phyrexian_purge for restoration_angel  [sweepers] wrath_of_god for vampire_nighthawk; wrath_of_god for vampire_nighthawk
+  vs undertow: [creatures] sacred_helix for restoration_angel; phyrexian_purge for restoration_angel; phyrexian_purge for restoration_angel  [sweepers] wrath_of_god for vampire_nighthawk; wrath_of_god for vampire_nighthawk
+  vs reeve: [creatures] sacred_helix for restoration_angel; phyrexian_purge for restoration_angel; phyrexian_purge for restoration_angel
+  vs hydrorock: [creatures] sacred_helix for restoration_angel; phyrexian_purge for restoration_angel; phyrexian_purge for restoration_angel
+  vs corona: [creatures] sacred_helix for restoration_angel; phyrexian_purge for restoration_angel; phyrexian_purge for restoration_angel
+  vs drakonyx: [creatures] sacred_helix for restoration_angel; phyrexian_purge for restoration_angel; phyrexian_purge for restoration_angel
+  vs abyssalume: [creatures] sacred_helix for restoration_angel; phyrexian_purge for restoration_angel; phyrexian_purge for restoration_angel
+  vs rabble: [creatures] sacred_helix for restoration_angel; phyrexian_purge for restoration_angel; phyrexian_purge for restoration_angel
+  vs levy: nothing
+  vs funpolice: nothing
+  vs lumenclio: [creatures] sacred_helix for restoration_angel; phyrexian_purge for restoration_angel; phyrexian_purge for restoration_angel
+  vs tollgate: nothing
+  vs sacredminefield: nothing
+  vs abzantokens: [creatures] sacred_helix for restoration_angel; phyrexian_purge for restoration_angel; phyrexian_purge for restoration_angel
+
+levy — its fifteen (registered): 1 swords_to_plowshares, 2 doom_blade, 2 drana_kalastria_bloodchief, 2 disenchant, 2 tormods_crypt, 2 wrath_of_god, 1 youthful_valkyrie, 1 shadow_summoning, 2 daunting_terror
+  vs silt: [creatures] swords_to_plowshares for raise_the_alarm; doom_blade for raise_the_alarm; doom_blade for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for glorious_anthem  [blockers] youthful_valkyrie for glorious_anthem
+  vs mill: [creatures] swords_to_plowshares for raise_the_alarm; doom_blade for raise_the_alarm; doom_blade for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for glorious_anthem  [blockers] youthful_valkyrie for glorious_anthem
+  vs undertow: [creatures] swords_to_plowshares for raise_the_alarm; doom_blade for raise_the_alarm; doom_blade for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for glorious_anthem  [blockers] youthful_valkyrie for glorious_anthem
+  vs reeve: [creatures] swords_to_plowshares for raise_the_alarm; doom_blade for raise_the_alarm; doom_blade for raise_the_alarm
+  vs hydrorock: [creatures] swords_to_plowshares for raise_the_alarm; doom_blade for raise_the_alarm; doom_blade for raise_the_alarm
+  vs corona: [creatures] swords_to_plowshares for raise_the_alarm; doom_blade for raise_the_alarm; doom_blade for raise_the_alarm  [blockers] youthful_valkyrie for raise_the_alarm
+  vs drakonyx: [creatures] swords_to_plowshares for raise_the_alarm; doom_blade for raise_the_alarm; doom_blade for raise_the_alarm  [blockers] youthful_valkyrie for raise_the_alarm
+  vs abyssalume: [creatures] swords_to_plowshares for raise_the_alarm; doom_blade for raise_the_alarm; doom_blade for raise_the_alarm  [blockers] youthful_valkyrie for raise_the_alarm
+  vs rabble: [creatures] swords_to_plowshares for raise_the_alarm; doom_blade for raise_the_alarm; doom_blade for raise_the_alarm  [blockers] youthful_valkyrie for raise_the_alarm
+  vs marducontrol: [creatures] swords_to_plowshares for raise_the_alarm; doom_blade for raise_the_alarm; doom_blade for raise_the_alarm  [blockers] youthful_valkyrie for raise_the_alarm
+  vs funpolice: nothing
+  vs lumenclio: [creatures] swords_to_plowshares for raise_the_alarm; doom_blade for raise_the_alarm; doom_blade for raise_the_alarm
+  vs tollgate: nothing
+  vs sacredminefield: nothing
+  vs abzantokens: [creatures] swords_to_plowshares for raise_the_alarm; doom_blade for raise_the_alarm; doom_blade for raise_the_alarm
+
+funpolice — its fifteen (registered): 4 tormods_crypt, 4 wrath_of_god, 3 the_meathook_massacre, 1 airship_crash, 2 control_magic, 1 essence_scatter
+  vs silt: [sweepers] wrath_of_god for molten_rain; wrath_of_god for molten_rain  [steal] control_magic for molten_rain; control_magic for molten_rain
+  vs mill: [sweepers] wrath_of_god for molten_rain; wrath_of_god for molten_rain  [steal] control_magic for molten_rain; control_magic for molten_rain
+  vs undertow: [sweepers] wrath_of_god for molten_rain; wrath_of_god for molten_rain  [steal] control_magic for molten_rain; control_magic for molten_rain
+  vs reeve: [steal] control_magic for molten_rain; control_magic for molten_rain
+  vs hydrorock: [steal] control_magic for molten_rain; control_magic for molten_rain
+  vs corona: [steal] control_magic for molten_rain; control_magic for molten_rain
+  vs drakonyx: [steal] control_magic for molten_rain; control_magic for molten_rain
+  vs abyssalume: [steal] control_magic for molten_rain; control_magic for molten_rain
+  vs rabble: [steal] control_magic for molten_rain; control_magic for molten_rain
+  vs marducontrol: [steal] control_magic for molten_rain; control_magic for molten_rain
+  vs levy: [steal] control_magic for molten_rain; control_magic for molten_rain
+  vs lumenclio: [steal] control_magic for molten_rain; control_magic for molten_rain
+  vs tollgate: [steal] control_magic for molten_rain; control_magic for molten_rain
+  vs sacredminefield: nothing
+  vs abzantokens: [steal] control_magic for molten_rain; control_magic for molten_rain
+
+lumenclio — its fifteen (registered): 3 tormods_crypt, 3 vigil_keeper, 3 pyroclasm, 3 wrath_of_god, 2 control_magic, 1 vampire_nighthawk
+  vs silt: [sweepers] wrath_of_god for confession; wrath_of_god for confession  [steal] control_magic for confession; control_magic for confession
+  vs mill: [sweepers] wrath_of_god for confession; wrath_of_god for confession  [steal] control_magic for confession; control_magic for confession
+  vs undertow: [sweepers] wrath_of_god for confession; wrath_of_god for confession  [steal] control_magic for confession; control_magic for confession
+  vs reeve: [steal] control_magic for confession; control_magic for confession
+  vs hydrorock: [steal] control_magic for confession; control_magic for confession
+  vs corona: [steal] control_magic for confession; control_magic for confession
+  vs drakonyx: [steal] control_magic for confession; control_magic for confession
+  vs abyssalume: [steal] control_magic for confession; control_magic for confession
+  vs rabble: [steal] control_magic for confession; control_magic for confession
+  vs marducontrol: [steal] control_magic for confession; control_magic for confession
+  vs levy: [steal] control_magic for confession; control_magic for confession
+  vs funpolice: [steal] control_magic for confession; control_magic for confession
+  vs tollgate: [steal] control_magic for confession; control_magic for confession
+  vs sacredminefield: nothing
+  vs abzantokens: [steal] control_magic for confession; control_magic for confession
+
+tollgate — its fifteen (registered): 3 tormods_crypt, 2 char, 2 disenchant, 2 savage_twister, 2 swords_to_plowshares, 2 airship_crash, 2 daunting_terror
+  vs silt: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms  [sweepers] savage_twister for wall_of_blossoms; savage_twister for drakuseth_maw_of_flames
+  vs mill: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms  [sweepers] savage_twister for wall_of_blossoms; savage_twister for drakuseth_maw_of_flames
+  vs undertow: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms  [sweepers] savage_twister for wall_of_blossoms; savage_twister for drakuseth_maw_of_flames
+  vs reeve: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms
+  vs hydrorock: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms
+  vs corona: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms
+  vs drakonyx: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms
+  vs abyssalume: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms
+  vs rabble: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms
+  vs marducontrol: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms
+  vs levy: nothing
+  vs funpolice: nothing
+  vs lumenclio: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms
+  vs sacredminefield: nothing
+  vs abzantokens: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms
+
+sacredminefield — its fifteen (registered): 1 pyroclasm, 2 counterspell, 3 wall_of_reverence, 2 wrath_of_god, 1 wave_of_reckoning, 3 absorb, 3 disenchant
+  vs silt: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; pyroclasm for counterspell; wave_of_reckoning for mind_stone
+  vs mill: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wave_of_reckoning for mind_stone
+  vs undertow: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wave_of_reckoning for mind_stone
+  vs reeve: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wave_of_reckoning for mind_stone
+  vs hydrorock: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wave_of_reckoning for mind_stone
+  vs corona: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wave_of_reckoning for mind_stone
+  vs drakonyx: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; pyroclasm for counterspell; wave_of_reckoning for mind_stone
+  vs abyssalume: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wave_of_reckoning for mind_stone
+  vs rabble: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; pyroclasm for counterspell; wave_of_reckoning for mind_stone
+  vs marducontrol: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wave_of_reckoning for mind_stone
+  vs levy: [guide] pyroclasm for counterspell; wave_of_reckoning for mind_stone
+  vs funpolice: nothing
+  vs lumenclio: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wave_of_reckoning for mind_stone
+  vs tollgate: nothing
+  vs abzantokens: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; pyroclasm for counterspell; wave_of_reckoning for mind_stone
+
+abzantokens — its fifteen: 2 drana_kalastria_bloodchief, 1 poison_tip_archer, 4 putrefy, 2 tormods_crypt, 3 vindicate, 1 wall_of_reverence, 2 wrath_of_god
+  vs silt: [creatures] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for glorious_anthem  [blockers] poison_tip_archer for glorious_anthem; wall_of_reverence for glorious_anthem
+  vs mill: [creatures] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for glorious_anthem  [blockers] poison_tip_archer for glorious_anthem; wall_of_reverence for glorious_anthem
+  vs undertow: [creatures] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for glorious_anthem  [blockers] poison_tip_archer for glorious_anthem; wall_of_reverence for glorious_anthem
+  vs reeve: [relics] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [creatures] putrefy for raise_the_alarm; vindicate for glorious_anthem; vindicate for glorious_anthem
+  vs hydrorock: [creatures] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm
+  vs corona: [creatures] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [blockers] poison_tip_archer for raise_the_alarm; wall_of_reverence for glorious_anthem
+  vs drakonyx: [creatures] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [blockers] poison_tip_archer for raise_the_alarm; wall_of_reverence for glorious_anthem
+  vs abyssalume: [creatures] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [blockers] poison_tip_archer for raise_the_alarm; wall_of_reverence for glorious_anthem
+  vs rabble: [creatures] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [blockers] poison_tip_archer for raise_the_alarm; wall_of_reverence for glorious_anthem
+  vs marducontrol: [creatures] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [blockers] poison_tip_archer for raise_the_alarm; wall_of_reverence for glorious_anthem
+  vs levy: [relics] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm
+  vs funpolice: nothing
+  vs lumenclio: [relics] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [creatures] putrefy for raise_the_alarm; vindicate for glorious_anthem; vindicate for glorious_anthem
+  vs tollgate: [relics] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm
+  vs sacredminefield: [relics] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm

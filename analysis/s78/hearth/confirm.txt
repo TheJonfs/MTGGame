@@ -1,0 +1,12 @@
+5 decks, 0 bad 
+110 jobs, failed 0 229 s
+cb_marducontrol 40.2 (+0.0±0.0) corona 28 drakon 35 hydror 30 silt 55 abyssa 28 rabble 42 muster 22 reeve 28 pall 52 counte 70 mill 52
+cn_marducontrol 72.4 (+32.2±5.6) corona 72 drakon 65 hydror 68 silt 90 abyssa 64 rabble 38 muster 85 reeve 55 pall 88 counte 90 mill 82
+cb_pall        30.9 (+0.0±0.0) corona 15 drakon 25 hydror 42 silt 48 abyssa 20 rabble 12 muster 15 reeve 22 marduc 48 counte 48 mill 45
+cn_pall        64.9 (+34.0±5.4) corona 68 drakon 57 hydror 70 silt 82 abyssa 55 rabble 44 muster 52 reeve 45 marduc 70 counte 88 mill 82
+cb_countersnake 25.1 (+0.0±0.0) corona 18 drakon 18 hydror 12 silt 40 abyssa 28 rabble 2 muster 22 reeve 6 marduc 30 pall 52 mill 48
+cn_countersnake 65.3 (+40.2±5.5) corona 57 drakon 65 hydror 57 silt 78 abyssa 56 rabble 38 muster 60 reeve 60 marduc 78 pall 90 mill 80
+cb_silt        29.5 (+0.0±0.0) corona 22 drakon 12 hydror 12 abyssa 28 rabble 15 muster 12 reeve 28 marduc 45 pall 52 counte 60 mill 38
+cn_silt        45.7 (+16.1±5.7) corona 48 drakon 32 hydror 31 abyssa 55 rabble 15 muster 36 reeve 12 marduc 60 pall 75 counte 75 mill 62
+cb_mill        30.9 (+0.0±0.0) corona 28 drakon 15 hydror 20 silt 62 abyssa 20 rabble 2 muster 20 reeve 18 marduc 48 pall 55 counte 52
+cn_mill        55.0 (+24.1±5.6) corona 60 drakon 42 hydror 48 silt 78 abyssa 55 rabble 20 muster 40 reeve 38 marduc 68 pall 78 counte 80

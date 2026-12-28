@@ -1,0 +1,63 @@
+# The Open's round-robin (S46) — 10500 games, master both, 20 life, no entrances; the ROW's win rate
+
+| | emeraldsnakes | reaperclio | marducontrol | massocrafts | thicket | wurmspeaker | stampede | minefield | dragons | rabble | countersnake | drakonyx | elder | mbmid | flashsnakes | **mean** |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **emeraldsnakes** | — | 55 | 56 | 71 | 67 | 69 | 60 | 84 | 66 | 67 | 67 | 53 | 47 | 71 | 59 | **64** |
+| **reaperclio** | 45 | — | 47 | 63 | 80 | 73 | 73 | 42 | 73 | 70 | 54 | 45 | 59 | 70 | 54 | **61** |
+| **marducontrol** | 44 | 53 | — | 62 | 39 | 72 | 64 | 77 | 73 | 53 | 48 | 45 | 32 | 63 | 47 | **55** |
+| **massocrafts** | 29 | 37 | 38 | — | 38 | 59 | 47 | 59 | 64 | 68 | 36 | 43 | 55 | 76 | 53 | **50** |
+| **thicket** | 33 | 20 | 61 | 62 | — | 30 | 36 | 65 | 54 | 35 | 44 | 36 | 37 | 50 | 23 | **42** |
+| **wurmspeaker** | 31 | 27 | 28 | 41 | 70 | — | 47 | 83 | 50 | 64 | 37 | 43 | 55 | 61 | 37 | **48** |
+| **stampede** | 40 | 27 | 36 | 53 | 64 | 53 | — | 66 | 71 | 56 | 52 | 39 | 37 | 51 | 52 | **50** |
+| **minefield** | 16 | 58 | 23 | 41 | 35 | 17 | 34 | — | 55 | 65 | 80 | 9 | 6 | 19 | 21 | **34** |
+| **dragons** | 34 | 27 | 27 | 36 | 46 | 50 | 29 | 45 | — | 46 | 40 | 33 | 40 | 41 | 43 | **38** |
+| **rabble** | 33 | 30 | 47 | 32 | 65 | 36 | 44 | 35 | 54 | — | 62 | 29 | 33 | 50 | 30 | **41** |
+| **countersnake** | 33 | 46 | 52 | 64 | 56 | 63 | 48 | 20 | 60 | 38 | — | 38 | 39 | 46 | 48 | **47** |
+| **drakonyx** | 47 | 55 | 55 | 57 | 64 | 57 | 60 | 91 | 67 | 71 | 62 | — | 45 | 63 | 51 | **60** |
+| **elder** | 53 | 41 | 68 | 45 | 63 | 45 | 62 | 94 | 60 | 67 | 61 | 55 | — | 76 | 60 | **61** |
+| **mbmid** | 29 | 30 | 37 | 24 | 50 | 38 | 47 | 79 | 59 | 50 | 53 | 37 | 22 | — | 37 | **42** |
+| **flashsnakes** | 41 | 46 | 53 | 47 | 77 | 63 | 48 | 79 | 57 | 70 | 52 | 49 | 40 | 63 | — | **56** |
+
+Solvable (a list over 65% against the field): none. Under 35%: minefield.
+Muster vs Warband: the Muster 0% (0 games).
+
+## Staples (ADR-170)
+
+In more than half of the 15 lists: Reaper's Forerunner (9 lists, 34 copies); Birds of Paradise (8 lists, 30 copies). The most played: Reaper's Forerunner 9 · Birds of Paradise 8 · Flametongue Kavu 7 · Manaba 6 · Savage Twister 6 · The Emerald Keeper 6 · Vampire Nighthawk 4 · Gaean Wurm 4.
+
+## Restricted cards — % of the list's games in which it was cast (or, a land, played)
+
+- **emeraldsnakes**: cairnbrand 31% · shevelport 33% · tallyflame_court 32% · wrackroot 33%
+- **reaperclio**: cairnbrand 32% · tallyflame_court 31% · wrackroot 31%
+- **marducontrol**: cairnbrand 28% · obsidian_observatory 29%
+- **massocrafts**: wrackroot 29%
+- **thicket**: shevelport 26%
+- **minefield**: burnfallow 36% · hearthspire 38% · shevelport 37%
+- **dragons**: cairnbrand 28%
+- **rabble**: cairnbrand 29% · tallyflame_court 28%
+- **countersnake**: ranksmere 31% · shevelport 32% · wrackroot 32%
+- **drakonyx**: burnfallow 25%
+- **mbmid**: cairnbrand 25% · nightbower 27% · obsidian_observatory 27% · volmaw 25%
+- **flashsnakes**: wrackroot 28% · shevelport 27% · nightbower 28% · tallyflame_court 30%
+
+## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)
+
+- **emeraldsnakes**: 
+- **reaperclio**: 
+- **marducontrol**: 
+- **massocrafts**: 
+- **thicket**: 
+- **wurmspeaker**: seedborn_muse 58% · rampaging_baloths 32% · gaean_wurm 50%
+- **stampede**: 
+- **minefield**: 
+- **dragons**: 
+- **rabble**: 
+- **countersnake**: 
+- **drakonyx**: 
+- **elder**: 
+- **mbmid**: 
+- **flashsnakes**: 
+
+## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play
+
+Assembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00.

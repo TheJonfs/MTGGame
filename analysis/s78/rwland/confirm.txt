@@ -1,0 +1,9 @@
+68 jobs, failed 0 168 s
+given                                            Mardu 50.2±4.0 (+0.0±0.0) | field 72.9 (+0.0±0.0)
+     silt 90 mill 78 undertow 72 reeve 46 hydrorock 65 corona 57 drakonyx 97 abyssalume 76 rabble 62 marducontrol 50 levy 54 funpolice 83 lumenclio 74 tollgate 92 sacredminefield 100 abzantokens 70
+no Rituals, Valakuts kept                        Mardu 61.0±3.9 (+10.8±4.6) | field 81.3 (+8.4±2.2)
+     silt 96 mill 84 undertow 86 reeve 62 hydrorock 77 corona 82 drakonyx 97 abyssalume 80 rabble 74 marducontrol 61 levy 70 funpolice 82 lumenclio 76 tollgate 98 sacredminefield 100 abzantokens 76
+no Rituals, Mountains                            Mardu 64.2±3.8 (+13.9±4.7) | field 84.0 (+11.1±2.3)
+     silt 95 mill 90 undertow 90 reeve 64 hydrorock 83 corona 84 drakonyx 96 abyssalume 91 rabble 72 marducontrol 64 levy 72 funpolice 90 lumenclio 79 tollgate 97 sacredminefield 99 abzantokens 76
+no Rituals, Mountains, 4 Foxglove for 2 Angels   Mardu 67.9±3.7 (+17.7±4.6) | field 84.8 (+11.9±2.2)
+     silt 98 mill 92 undertow 89 reeve 67 hydrorock 85 corona 88 drakonyx 98 abyssalume 87 rabble 78 marducontrol 68 levy 72 funpolice 85 lumenclio 81 tollgate 96 sacredminefield 99 abzantokens 74

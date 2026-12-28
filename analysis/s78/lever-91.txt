@@ -1,0 +1,2 @@
+grixis rabble primal1r flametongue_kavu:4:primal_of_the_mountains~gcost={1}{R}
+grixis kindling primal1r furnace_whelp:2:primal_of_the_mountains~gcost={1}{R};arc_mage:2:primal_of_the_mountains~gcost={1}{R}

@@ -1,0 +1,12 @@
+## grixis:rabble primal1r (flametongue_kavu:4:primal_of_the_mountains~gcost={1}{R}) seed 91
+matches 76.8 -> 64.8  -12.0 +/- 1.6   | game one 69.1 -> 61.2  -7.9 +/- 1.3   | later 69.6 -> 59.8  -9.8 +/- 2.3 (unpaired)   | n 2240
+by opponent: kindling 88->85 (-3), tally 91->86 (-4), mbc 94->86 (-8), mbclio 53->44 (-9), monoblue 89->79 (-10), kiln 88->77 (-11), clio 73->62 (-11), massacrats 52->41 (-12), undertow 96->82 (-14), ashen 78->64 (-14), abyssalume 52->37 (-15), br 62->46 (-16), writ 83->64 (-18), tempo 77->53 (-23)
+pairings lost clear of error: abyssalume -15+/-7, ashen -14+/-6, br -16+/-6, clio -11+/-6, kiln -11+/-6, massacrats -12+/-7, mbc -8+/-5, mbclio -9+/-8, monoblue -10+/-6, tempo -23+/-7, undertow -14+/-5, writ -18+/-7
+ADR-168: below (estimate -12.0, lower bound -13.6)
+
+## grixis:kindling primal1r (furnace_whelp:2:primal_of_the_mountains~gcost={1}{R};arc_mage:2:primal_of_the_mountains~gcost={1}{R}) seed 91
+matches 44.4 -> 64.5  +20.1 +/- 2.0   | game one 46.5 -> 60.6  +14.0 +/- 1.6   | later 45.7 -> 59.9  +14.2 +/- 2.4 (unpaired)   | n 2240
+by opponent: abyssalume 21->58 (+38), massacrats 25->60 (+35), mbclio 28->55 (+27), kiln 52->77 (+25), tempo 37->60 (+23), ashen 49->70 (+22), clio 42->62 (+20), writ 38->56 (+18), br 30->48 (+18), rabble 12->28 (+15), undertow 76->88 (+12), tally 81->91 (+10), monoblue 66->76 (+10), mbc 66->74 (+8)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +20.1, lower bound +18.1)
+

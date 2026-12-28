@@ -1,0 +1,240 @@
+
+br — its fifteen: 2 faerie_macabre, 2 loxodon_warhammer, 1 moaning_wall, 2 pyroclasm, 4 tendrils_of_corruption, 2 tormods_crypt, 1 unearth, 1 wall_of_razors
+  vs brdjinn: [creatures] tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for typhoid_rats  [blockers] moaning_wall for typhoid_rats; wall_of_razors for typhoid_rats
+  vs mbc: [creatures] tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for typhoid_rats
+  vs rabble: [creatures] tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for typhoid_rats
+  vs stompy: [creatures] tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for typhoid_rats  [blockers] moaning_wall for typhoid_rats; wall_of_razors for typhoid_rats
+  vs muster: [creatures] tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for typhoid_rats  [blockers] moaning_wall for typhoid_rats; wall_of_razors for typhoid_rats
+  vs tokens: [creatures] tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for typhoid_rats  [blockers] moaning_wall for typhoid_rats; wall_of_razors for typhoid_rats
+  vs skies: [creatures] tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for typhoid_rats
+  vs skieswall: [creatures] tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for typhoid_rats
+  vs bw: [creatures] tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for typhoid_rats
+  vs urcontrol: nothing
+  vs elder: [creatures] tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for typhoid_rats  [blockers] moaning_wall for typhoid_rats; wall_of_razors for typhoid_rats
+  vs naya: [creatures] tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for typhoid_rats
+  vs wskies: [creatures] tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for reassembling_skeleton; tendrils_of_corruption for typhoid_rats
+  vs wbbasilisk: [graveyards] faerie_macabre for reassembling_skeleton; tormods_crypt for reassembling_skeleton; faerie_macabre for typhoid_rats; tormods_crypt for typhoid_rats  [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for gravedigger
+
+brdjinn — its fifteen: 2 faerie_macabre, 2 loxodon_warhammer, 1 moaning_wall, 2 pyroclasm, 4 tendrils_of_corruption, 2 tormods_crypt, 1 unearth, 1 wall_of_razors
+  vs br: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats  [blockers] moaning_wall for typhoid_rats; wall_of_razors for child_of_night
+  vs mbc: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs rabble: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs stompy: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats  [blockers] moaning_wall for typhoid_rats; wall_of_razors for child_of_night
+  vs muster: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats  [blockers] moaning_wall for typhoid_rats; wall_of_razors for child_of_night
+  vs tokens: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats  [blockers] moaning_wall for typhoid_rats; wall_of_razors for child_of_night
+  vs skies: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs skieswall: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs bw: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs urcontrol: nothing
+  vs elder: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats  [blockers] moaning_wall for typhoid_rats; wall_of_razors for child_of_night
+  vs naya: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs wskies: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats  [sweepers] pyroclasm for typhoid_rats; pyroclasm for child_of_night
+  vs wbbasilisk: [graveyards] faerie_macabre for typhoid_rats; tormods_crypt for typhoid_rats; faerie_macabre for typhoid_rats; tormods_crypt for typhoid_rats  [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [sweepers] pyroclasm for child_of_night; pyroclasm for blood_artist
+
+mbc — its fifteen: 2 faerie_macabre, 2 lord_of_the_swamps, 2 loxodon_warhammer, 1 moaning_wall, 1 nyxathid, 2 tendrils_of_corruption, 1 terror, 2 tormods_crypt, 2 unearth
+  vs br: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood; terror for sign_in_blood  [blockers] moaning_wall for sign_in_blood
+  vs brdjinn: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood; terror for sign_in_blood  [blockers] moaning_wall for sign_in_blood
+  vs rabble: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood; terror for sign_in_blood
+  vs stompy: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood; terror for sign_in_blood  [blockers] moaning_wall for sign_in_blood
+  vs muster: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood; terror for sign_in_blood  [blockers] moaning_wall for sign_in_blood
+  vs tokens: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood; terror for sign_in_blood  [blockers] moaning_wall for sign_in_blood
+  vs skies: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood; terror for sign_in_blood
+  vs skieswall: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood; terror for sign_in_blood
+  vs bw: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood; terror for sign_in_blood
+  vs urcontrol: nothing
+  vs elder: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood; terror for sign_in_blood  [blockers] moaning_wall for sign_in_blood
+  vs naya: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood; terror for sign_in_blood
+  vs wskies: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood; terror for sign_in_blood
+  vs wbbasilisk: [graveyards] faerie_macabre for sign_in_blood; tormods_crypt for sign_in_blood; faerie_macabre for sign_in_blood; tormods_crypt for sign_in_blood  [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats; terror for typhoid_rats
+
+rabble — its fifteen: 2 faerie_macabre, 3 foxglove_dose, 2 loxodon_warhammer, 2 pyroclasm, 2 rage_cobra, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors
+  vs br: [creatures] foxglove_dose for goblin_piker; foxglove_dose for goblin_piker; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin  [blockers] wall_of_razors for raging_goblin
+  vs brdjinn: [creatures] foxglove_dose for goblin_piker; foxglove_dose for goblin_piker; foxglove_dose for raging_goblin  [blockers] wall_of_razors for raging_goblin
+  vs mbc: [creatures] foxglove_dose for goblin_piker; foxglove_dose for goblin_piker; foxglove_dose for raging_goblin
+  vs stompy: [creatures] foxglove_dose for goblin_piker; foxglove_dose for goblin_piker; foxglove_dose for raging_goblin  [blockers] wall_of_razors for raging_goblin
+  vs muster: [creatures] foxglove_dose for goblin_piker; foxglove_dose for goblin_piker; foxglove_dose for raging_goblin  [blockers] wall_of_razors for raging_goblin
+  vs tokens: [creatures] foxglove_dose for goblin_piker; foxglove_dose for goblin_piker; foxglove_dose for raging_goblin  [blockers] wall_of_razors for raging_goblin
+  vs skies: [creatures] foxglove_dose for goblin_piker; foxglove_dose for goblin_piker; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin  [blockers] shocking_sharpshooter for raging_goblin
+  vs skieswall: [creatures] foxglove_dose for goblin_piker; foxglove_dose for goblin_piker; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin  [blockers] shocking_sharpshooter for raging_goblin
+  vs bw: [creatures] foxglove_dose for goblin_piker; foxglove_dose for goblin_piker; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin  [blockers] shocking_sharpshooter for raging_goblin
+  vs urcontrol: [blockers] shocking_sharpshooter for goblin_piker
+  vs elder: [creatures] foxglove_dose for goblin_piker; foxglove_dose for goblin_piker; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin  [blockers] wall_of_razors for raging_goblin
+  vs naya: [creatures] foxglove_dose for goblin_piker; foxglove_dose for goblin_piker; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin  [blockers] shocking_sharpshooter for raging_goblin
+  vs wskies: [creatures] foxglove_dose for goblin_piker; foxglove_dose for goblin_piker; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin  [blockers] shocking_sharpshooter for raging_goblin
+  vs wbbasilisk: [graveyards] faerie_macabre for goblin_piker; tormods_crypt for goblin_piker; faerie_macabre for raging_goblin; tormods_crypt for raging_goblin  [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for goblin_matron  [sweepers] pyroclasm for goblin_matron; pyroclasm for goblin_matron  [blockers] shocking_sharpshooter for goblin_matron
+
+stompy — its fifteen: 2 airship_crash, 1 deadly_recluse, 2 faerie_macabre, 3 foxglove_dose, 2 loxodon_warhammer, 2 pyroclasm, 2 tormods_crypt, 1 wall_of_razors
+  vs br: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] wall_of_razors for centaur_courser
+  vs brdjinn: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] wall_of_razors for centaur_courser
+  vs mbc: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs rabble: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs muster: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser  [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for grizzly_bears  [blockers] wall_of_razors for grizzly_bears
+  vs tokens: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser  [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for grizzly_bears  [blockers] wall_of_razors for grizzly_bears
+  vs skies: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] deadly_recluse for centaur_courser
+  vs skieswall: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] deadly_recluse for centaur_courser
+  vs bw: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] deadly_recluse for centaur_courser
+  vs urcontrol: [blockers] deadly_recluse for centaur_courser
+  vs elder: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser  [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for grizzly_bears  [blockers] wall_of_razors for grizzly_bears
+  vs naya: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] deadly_recluse for centaur_courser
+  vs wskies: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] deadly_recluse for centaur_courser
+  vs wbbasilisk: [graveyards] faerie_macabre for centaur_courser; tormods_crypt for centaur_courser; faerie_macabre for centaur_courser; tormods_crypt for centaur_courser  [relics] airship_crash for grizzly_bears; airship_crash for grizzly_bears  [creatures] foxglove_dose for grizzly_bears; foxglove_dose for grizzly_bears; foxglove_dose for rumbling_baloth  [blockers] deadly_recluse for rumbling_b
+
+muster — its fifteen (registered): 1 blaze, 2 disenchant, 2 inspiring_overseer, 2 swords_to_plowshares, 1 tormods_crypt, 1 wall_of_reverence, 2 wave_of_reckoning, 1 youthful_valkyrie, 3 retribution_of_the_meek
+  vs br: [creatures] swords_to_plowshares for savannah_lions; swords_to_plowshares for savannah_lions; blaze for savannah_lions  [blockers] wall_of_reverence for savannah_lions
+  vs brdjinn: [creatures] swords_to_plowshares for savannah_lions; swords_to_plowshares for savannah_lions; blaze for savannah_lions  [blockers] wall_of_reverence for savannah_lions
+  vs mbc: [creatures] swords_to_plowshares for savannah_lions; swords_to_plowshares for savannah_lions; blaze for savannah_lions
+  vs rabble: [creatures] swords_to_plowshares for savannah_lions; swords_to_plowshares for savannah_lions; blaze for savannah_lions
+  vs stompy: [relics] disenchant for savannah_lions; disenchant for savannah_lions  [creatures] swords_to_plowshares for savannah_lions; swords_to_plowshares for savannah_lions  [blockers] wall_of_reverence for raise_the_alarm
+  vs tokens: [relics] disenchant for savannah_lions; disenchant for savannah_lions  [creatures] swords_to_plowshares for savannah_lions; swords_to_plowshares for savannah_lions  [blockers] wall_of_reverence for raise_the_alarm
+  vs skies: [creatures] swords_to_plowshares for savannah_lions; swords_to_plowshares for savannah_lions; blaze for savannah_lions  [blockers] youthful_valkyrie for savannah_lions; wall_of_reverence for raise_the_alarm
+  vs skieswall: [creatures] swords_to_plowshares for savannah_lions; swords_to_plowshares for savannah_lions; blaze for savannah_lions  [blockers] youthful_valkyrie for savannah_lions; wall_of_reverence for raise_the_alarm
+  vs bw: [creatures] swords_to_plowshares for savannah_lions; swords_to_plowshares for savannah_lions; blaze for savannah_lions  [blockers] youthful_valkyrie for savannah_lions; wall_of_reverence for raise_the_alarm
+  vs urcontrol: [blockers] youthful_valkyrie for savannah_lions; wall_of_reverence for savannah_lions
+  vs elder: [guide] retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for raise_the_alarm  [relics] disenchant for savannah_lions; disenchant for savannah_lions  [creatures] swords_to_plowshares for savannah_lions; swords_to_plowshares for savannah_lions  [blockers] wall_of_reverence for raise_the_alarm
+  vs naya: [creatures] swords_to_plowshares for savannah_lions; swords_to_plowshares for savannah_lions; blaze for savannah_lions  [blockers] youthful_valkyrie for savannah_lions; wall_of_reverence for raise_the_alarm
+  vs wskies: [creatures] swords_to_plowshares for savannah_lions; swords_to_plowshares for savannah_lions; blaze for savannah_lions  [sweepers] wave_of_reckoning for savannah_lions; wave_of_reckoning for raise_the_alarm  [blockers] youthful_valkyrie for raise_the_alarm; wall_of_reverence for raise_the_alarm
+  vs wbbasilisk: [graveyards] tormods_crypt for savannah_lions  [relics] disenchant for savannah_lions; disenchant for savannah_lions  [creatures] swords_to_plowshares for savannah_lions; swords_to_plowshares for raise_the_alarm  [sweepers] wave_of_reckoning for raise_the_alarm; wave_of_reckoning for raise_the_alarm  [blockers] youthful_valkyrie for raise_the_alarm; wall_of_reverence for fencing_a
+
+tokens — its fifteen: 2 disenchant, 2 faerie_macabre, 3 foxglove_dose, 2 loxodon_warhammer, 2 pyroclasm, 2 tormods_crypt, 1 wall_of_reverence, 1 youthful_valkyrie
+  vs br: [creatures] foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder  [sweepers] pyroclasm for dragon_fodder; pyroclasm for hordeling_outburst  [blockers] wall_of_reverence for hordeling_outburst
+  vs brdjinn: [creatures] foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder  [blockers] wall_of_reverence for dragon_fodder
+  vs mbc: [creatures] foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder
+  vs rabble: [creatures] foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder
+  vs stompy: [relics] disenchant for dragon_fodder; disenchant for dragon_fodder  [creatures] foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder; foxglove_dose for hordeling_outburst  [blockers] wall_of_reverence for hordeling_outburst
+  vs muster: [relics] disenchant for dragon_fodder; disenchant for dragon_fodder  [creatures] foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder; foxglove_dose for hordeling_outburst  [blockers] wall_of_reverence for hordeling_outburst
+  vs skies: [creatures] foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder  [blockers] youthful_valkyrie for dragon_fodder; wall_of_reverence for hordeling_outburst
+  vs skieswall: [creatures] foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder  [sweepers] pyroclasm for dragon_fodder; pyroclasm for hordeling_outburst  [blockers] youthful_valkyrie for hordeling_outburst; wall_of_reverence for hordeling_outburst
+  vs bw: [creatures] foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder  [blockers] youthful_valkyrie for dragon_fodder; wall_of_reverence for hordeling_outburst
+  vs urcontrol: [blockers] youthful_valkyrie for dragon_fodder; wall_of_reverence for dragon_fodder
+  vs elder: [relics] disenchant for dragon_fodder; disenchant for dragon_fodder  [creatures] foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder; foxglove_dose for hordeling_outburst  [blockers] wall_of_reverence for hordeling_outburst
+  vs naya: [creatures] foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder  [blockers] youthful_valkyrie for dragon_fodder; wall_of_reverence for hordeling_outburst
+  vs wskies: [creatures] foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder; foxglove_dose for dragon_fodder  [sweepers] pyroclasm for dragon_fodder; pyroclasm for hordeling_outburst  [blockers] youthful_valkyrie for hordeling_outburst; wall_of_reverence for hordeling_outburst
+  vs wbbasilisk: [graveyards] faerie_macabre for dragon_fodder; tormods_crypt for dragon_fodder; faerie_macabre for dragon_fodder; tormods_crypt for dragon_fodder  [relics] disenchant for hordeling_outburst; disenchant for hordeling_outburst  [creatures] foxglove_dose for hordeling_outburst; foxglove_dose for hordeling_outburst; foxglove_dose for young_pyromancer  [sweepers] pyroclasm for young_py
+
+skies — its fifteen (registered): 1 arcane_collector, 2 disenchant, 2 essence_scatter, 2 protocol, 1 tormods_crypt, 1 wall_of_air, 1 wall_of_reverence, 2 wave_of_reckoning, 3 retribution_of_the_meek
+  vs br: [counters] wall_of_reverence for counterspell; arcane_collector for counterspell; retribution_of_the_meek for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for dawnwing_marshal; protocol for dawnwing_marshal  [blockers] wall_of_air for dawnwing_marshal
+  vs brdjinn: [counters] wall_of_reverence for counterspell; arcane_collector for counterspell; retribution_of_the_meek for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for dawnwing_marshal; protocol for dawnwing_marshal  [blockers] wall_of_air for dawnwing_marshal
+  vs mbc: [counters] wall_of_reverence for counterspell; arcane_collector for counterspell; retribution_of_the_meek for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for dawnwing_marshal; protocol for dawnwing_marshal
+  vs rabble: [counters] wall_of_reverence for counterspell; arcane_collector for counterspell; retribution_of_the_meek for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for dawnwing_marshal; protocol for dawnwing_marshal
+  vs stompy: [counters] wall_of_reverence for counterspell; arcane_collector for counterspell; retribution_of_the_meek for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for dawnwing_marshal; protocol for dawnwing_marshal  [blockers] wall_of_air for dawnwing_marshal
+  vs muster: [counters] wall_of_reverence for counterspell; arcane_collector for counterspell; retribution_of_the_meek for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for dawnwing_marshal; protocol for dawnwing_marshal  [blockers] wall_of_air for dawnwing_marshal
+  vs tokens: [counters] wall_of_reverence for counterspell; arcane_collector for counterspell; retribution_of_the_meek for counterspell  [steal] protocol for dawnwing_marshal; protocol for dawnwing_marshal  [blockers] wall_of_air for dawnwing_marshal
+  vs skieswall: [counters] wall_of_reverence for counterspell; arcane_collector for counterspell; retribution_of_the_meek for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for dawnwing_marshal; protocol for dawnwing_marshal  [blockers] wall_of_air for dawnwing_marshal
+  vs bw: [counters] wall_of_reverence for counterspell; arcane_collector for counterspell; retribution_of_the_meek for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for dawnwing_marshal; protocol for dawnwing_marshal  [blockers] wall_of_air for dawnwing_marshal
+  vs urcontrol: [steal] protocol for dawnwing_marshal; protocol for dawnwing_marshal  [blockers] wall_of_reverence for dawnwing_marshal; wall_of_air for dawnwing_marshal
+  vs elder: [guide] retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares  [counters] wall_of_reverence for counterspell; arcane_collector for counterspell; wave_of_reckoning for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for dawnwing_marshal; protocol for dawnwin
+  vs naya: [counters] wall_of_reverence for counterspell; arcane_collector for counterspell; retribution_of_the_meek for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for dawnwing_marshal; protocol for dawnwing_marshal  [blockers] wall_of_air for dawnwing_marshal
+  vs wskies: [counters] wall_of_reverence for counterspell; arcane_collector for counterspell; retribution_of_the_meek for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for dawnwing_marshal; protocol for dawnwing_marshal  [blockers] wall_of_air for dawnwing_marshal
+  vs wbbasilisk: [graveyards] tormods_crypt for dawnwing_marshal  [counters] wall_of_reverence for counterspell; arcane_collector for counterspell; retribution_of_the_meek for counterspell  [sweepers] wave_of_reckoning for dawnwing_marshal; wave_of_reckoning for dawnwing_marshal  [creatureCounters] essence_scatter for counterspell  [steal] protocol for dawnwing_marshal; protocol for restoration_an
+
+skieswall — its fifteen (registered): 1 counterspell, 2 disenchant, 2 essence_scatter, 1 longbow_archer, 2 protocol, 1 tormods_crypt, 1 wall_of_reverence, 2 wave_of_reckoning, 3 retribution_of_the_meek
+  vs br: [sweepers] wave_of_reckoning for wall_of_air; wave_of_reckoning for wall_of_air  [steal] protocol for wall_of_air; protocol for wall_of_air  [blockers] wall_of_reverence for dawnwing_marshal; wall_of_air for dawnwing_marshal
+  vs brdjinn: [steal] protocol for wall_of_air; protocol for wall_of_air  [blockers] wall_of_reverence for dawnwing_marshal; wall_of_air for dawnwing_marshal
+  vs mbc: [steal] protocol for wall_of_air; protocol for wall_of_air
+  vs rabble: [steal] protocol for wall_of_air; protocol for wall_of_air
+  vs stompy: [steal] protocol for wall_of_air; protocol for wall_of_air  [blockers] wall_of_reverence for dawnwing_marshal; wall_of_air for dawnwing_marshal
+  vs muster: [steal] protocol for wall_of_air; protocol for wall_of_air  [blockers] wall_of_reverence for dawnwing_marshal; wall_of_air for dawnwing_marshal
+  vs tokens: [steal] protocol for wall_of_air; protocol for wall_of_air  [blockers] wall_of_reverence for dawnwing_marshal; wall_of_air for dawnwing_marshal
+  vs skies: [steal] protocol for wall_of_air; protocol for wall_of_air  [blockers] wall_of_reverence for dawnwing_marshal; longbow_archer for dawnwing_marshal
+  vs bw: [steal] protocol for wall_of_air; protocol for wall_of_air  [blockers] wall_of_reverence for dawnwing_marshal; longbow_archer for dawnwing_marshal
+  vs urcontrol: [steal] protocol for wall_of_air; protocol for wall_of_air  [blockers] wall_of_reverence for dawnwing_marshal; longbow_archer for dawnwing_marshal
+  vs elder: [guide] retribution_of_the_meek for pacifism; retribution_of_the_meek for pacifism; retribution_of_the_meek for swords_to_plowshares  [steal] protocol for wall_of_air; protocol for wall_of_air  [blockers] wall_of_reverence for dawnwing_marshal; wall_of_air for dawnwing_marshal
+  vs naya: [steal] protocol for wall_of_air; protocol for wall_of_air  [blockers] wall_of_reverence for dawnwing_marshal; longbow_archer for dawnwing_marshal
+  vs wskies: [sweepers] wave_of_reckoning for wall_of_air; wave_of_reckoning for wall_of_air  [steal] protocol for wall_of_air; protocol for wall_of_air  [blockers] wall_of_reverence for dawnwing_marshal; longbow_archer for dawnwing_marshal
+  vs wbbasilisk: [graveyards] tormods_crypt for wall_of_air  [sweepers] wave_of_reckoning for wall_of_air; wave_of_reckoning for wall_of_air  [steal] protocol for wall_of_air; protocol for dawnwing_marshal  [blockers] wall_of_reverence for dawnwing_marshal; longbow_archer for dawnwing_marshal
+
+bw — its fifteen (registered): 2 disenchant, 2 inspiring_overseer, 3 tendrils_of_corruption, 1 tormods_crypt, 1 wall_of_reverence, 2 wave_of_reckoning, 1 youthful_valkyrie, 3 retribution_of_the_meek
+  vs br: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] wall_of_reverence for child_of_night
+  vs brdjinn: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] wall_of_reverence for child_of_night
+  vs mbc: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night
+  vs rabble: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night
+  vs stompy: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] wall_of_reverence for child_of_night
+  vs muster: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] wall_of_reverence for child_of_night
+  vs tokens: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] wall_of_reverence for child_of_night
+  vs skies: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] youthful_valkyrie for child_of_night; wall_of_reverence for blood_artist
+  vs skieswall: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] youthful_valkyrie for child_of_night; wall_of_reverence for blood_artist
+  vs urcontrol: [blockers] youthful_valkyrie for child_of_night; wall_of_reverence for child_of_night
+  vs elder: [guide] retribution_of_the_meek for doom_blade; retribution_of_the_meek for doom_blade; retribution_of_the_meek for doom_blade  [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] wall_of_reverence for child_of_night
+  vs naya: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] youthful_valkyrie for child_of_night; wall_of_reverence for blood_artist
+  vs wskies: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] youthful_valkyrie for child_of_night; wall_of_reverence for blood_artist
+  vs wbbasilisk: [graveyards] tormods_crypt for child_of_night  [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] youthful_valkyrie for blood_artist; wall_of_reverence for blood_artist
+
+urcontrol — its fifteen: 2 essence_scatter, 2 faerie_macabre, 3 foxglove_dose, 2 loxodon_warhammer, 2 protocol, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors
+  vs br: [creatures] foxglove_dose for brainstorm; foxglove_dose for brainstorm; foxglove_dose for brainstorm  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; brainstorm for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for brainstorm; protocol for brainstorm  [blockers] wall_of_razors for air_elemental
+  vs brdjinn: [creatures] foxglove_dose for brainstorm; foxglove_dose for brainstorm; foxglove_dose for brainstorm  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; brainstorm for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for brainstorm; protocol for brainstorm  [blockers] wall_of_razors for air_elemental
+  vs mbc: [creatures] foxglove_dose for brainstorm; foxglove_dose for brainstorm; foxglove_dose for brainstorm  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; brainstorm for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for brainstorm; protocol for brainstorm
+  vs rabble: [creatures] foxglove_dose for brainstorm; foxglove_dose for brainstorm; foxglove_dose for brainstorm  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; brainstorm for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for brainstorm; protocol for brainstorm
+  vs stompy: [creatures] foxglove_dose for brainstorm; foxglove_dose for brainstorm; foxglove_dose for brainstorm  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; brainstorm for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for brainstorm; protocol for brainstorm  [blockers] wall_of_razors for air_elemental
+  vs muster: [creatures] foxglove_dose for brainstorm; foxglove_dose for brainstorm; foxglove_dose for brainstorm  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; brainstorm for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for brainstorm; protocol for brainstorm  [blockers] wall_of_razors for air_elemental
+  vs tokens: [creatures] foxglove_dose for brainstorm; foxglove_dose for brainstorm; foxglove_dose for brainstorm  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; brainstorm for counterspell  [steal] protocol for brainstorm; protocol for brainstorm  [blockers] wall_of_razors for air_elemental
+  vs skies: [creatures] foxglove_dose for brainstorm; foxglove_dose for brainstorm; foxglove_dose for brainstorm  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; brainstorm for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for brainstorm; protocol for brainstorm  [blockers] shocking_sharpshooter for air_elemental
+  vs skieswall: [creatures] foxglove_dose for brainstorm; foxglove_dose for brainstorm; foxglove_dose for brainstorm  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; brainstorm for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for brainstorm; protocol for brainstorm  [blockers] shocking_sharpshooter for air_elemental
+  vs bw: [creatures] foxglove_dose for brainstorm; foxglove_dose for brainstorm; foxglove_dose for brainstorm  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; brainstorm for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for brainstorm; protocol for brainstorm  [blockers] shocking_sharpshooter for air_elemental
+  vs elder: [creatures] foxglove_dose for brainstorm; foxglove_dose for brainstorm; foxglove_dose for brainstorm  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; brainstorm for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for brainstorm; protocol for brainstorm  [blockers] wall_of_razors for air_elemental
+  vs naya: [creatures] foxglove_dose for brainstorm; foxglove_dose for brainstorm; foxglove_dose for brainstorm  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; brainstorm for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for brainstorm; protocol for brainstorm  [blockers] shocking_sharpshooter for air_elemental
+  vs wskies: [creatures] foxglove_dose for brainstorm; foxglove_dose for brainstorm; foxglove_dose for brainstorm  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; brainstorm for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for brainstorm; protocol for brainstorm  [blockers] shocking_sharpshooter for air_elemental
+  vs wbbasilisk: [graveyards] faerie_macabre for brainstorm; tormods_crypt for brainstorm; faerie_macabre for brainstorm; tormods_crypt for brainstorm  [creatures] foxglove_dose for wall_of_air; foxglove_dose for wall_of_air; foxglove_dose for wall_of_air  [counters] loxodon_warhammer for counterspell; loxodon_warhammer for counterspell; wall_of_air for counterspell  [creatureCounters] essence_sca
+
+elder — its fifteen: 4 airship_crash, 2 alpha_of_the_forests, 1 deadly_recluse, 2 faerie_macabre, 2 loxodon_warhammer, 1 order_druid, 2 tormods_crypt, 1 treetop_snarespinner
+  vs br: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout
+  vs brdjinn: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout
+  vs mbc: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout
+  vs rabble: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout
+  vs stompy: [relics] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout  [creatures] airship_crash for gladecover_scout
+  vs muster: [relics] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout  [creatures] airship_crash for gladecover_scout
+  vs tokens: [relics] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout  [creatures] airship_crash for gladecover_scout
+  vs skies: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout  [blockers] deadly_recluse for gladecover_scout; treetop_snarespinner for centaur_courser
+  vs skieswall: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout  [blockers] deadly_recluse for gladecover_scout; treetop_snarespinner for centaur_courser
+  vs bw: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout  [blockers] deadly_recluse for gladecover_scout; treetop_snarespinner for centaur_courser
+  vs urcontrol: [blockers] deadly_recluse for gladecover_scout; treetop_snarespinner for gladecover_scout
+  vs naya: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout  [blockers] deadly_recluse for gladecover_scout; treetop_snarespinner for centaur_courser
+  vs wskies: [creatures] airship_crash for gladecover_scout; airship_crash for gladecover_scout; airship_crash for gladecover_scout  [blockers] deadly_recluse for gladecover_scout; treetop_snarespinner for centaur_courser
+  vs wbbasilisk: [graveyards] faerie_macabre for gladecover_scout; tormods_crypt for gladecover_scout; faerie_macabre for gladecover_scout; tormods_crypt for gladecover_scout  [relics] airship_crash for centaur_courser; airship_crash for centaur_courser; airship_crash for penumbra_wurm  [creatures] airship_crash for penumbra_wurm  [blockers] deadly_recluse for harmonize; treetop_snarespinner for h
+
+naya — its fifteen: 1 airship_crash, 2 disenchant, 2 faerie_macabre, 3 foxglove_dose, 1 loxodon_warhammer, 2 pyroclasm, 2 tormods_crypt, 1 wall_of_reverence, 1 youthful_valkyrie
+  vs br: [creatures] foxglove_dose for little_bear; foxglove_dose for little_bear; foxglove_dose for little_bear  [blockers] wall_of_reverence for reapers_forerunner
+  vs brdjinn: [creatures] foxglove_dose for little_bear; foxglove_dose for little_bear; foxglove_dose for little_bear  [blockers] wall_of_reverence for reapers_forerunner
+  vs mbc: [creatures] foxglove_dose for little_bear; foxglove_dose for little_bear; foxglove_dose for little_bear
+  vs rabble: [creatures] foxglove_dose for little_bear; foxglove_dose for little_bear; foxglove_dose for little_bear
+  vs stompy: [relics] disenchant for little_bear; disenchant for little_bear  [creatures] foxglove_dose for little_bear; foxglove_dose for reapers_forerunner; foxglove_dose for reapers_forerunner  [blockers] wall_of_reverence for reapers_forerunner
+  vs muster: [relics] disenchant for little_bear; disenchant for little_bear  [creatures] foxglove_dose for little_bear; foxglove_dose for reapers_forerunner; foxglove_dose for reapers_forerunner  [blockers] wall_of_reverence for reapers_forerunner
+  vs tokens: [relics] disenchant for little_bear; disenchant for little_bear  [creatures] foxglove_dose for little_bear; foxglove_dose for reapers_forerunner; foxglove_dose for reapers_forerunner  [blockers] wall_of_reverence for reapers_forerunner
+  vs skies: [creatures] foxglove_dose for little_bear; foxglove_dose for little_bear; foxglove_dose for little_bear  [blockers] youthful_valkyrie for reapers_forerunner; wall_of_reverence for reapers_forerunner
+  vs skieswall: [creatures] foxglove_dose for little_bear; foxglove_dose for little_bear; foxglove_dose for little_bear  [blockers] youthful_valkyrie for reapers_forerunner; wall_of_reverence for reapers_forerunner
+  vs bw: [creatures] foxglove_dose for little_bear; foxglove_dose for little_bear; foxglove_dose for little_bear  [blockers] youthful_valkyrie for reapers_forerunner; wall_of_reverence for reapers_forerunner
+  vs urcontrol: [blockers] youthful_valkyrie for little_bear; wall_of_reverence for little_bear
+  vs elder: [relics] disenchant for little_bear; disenchant for little_bear  [creatures] foxglove_dose for little_bear; foxglove_dose for reapers_forerunner; foxglove_dose for reapers_forerunner  [blockers] wall_of_reverence for reapers_forerunner
+  vs wskies: [creatures] foxglove_dose for little_bear; foxglove_dose for little_bear; foxglove_dose for little_bear  [blockers] youthful_valkyrie for reapers_forerunner; wall_of_reverence for reapers_forerunner
+  vs wbbasilisk: [graveyards] faerie_macabre for little_bear; tormods_crypt for little_bear; faerie_macabre for little_bear; tormods_crypt for reapers_forerunner  [relics] disenchant for reapers_forerunner; disenchant for reapers_forerunner  [creatures] foxglove_dose for reapers_forerunner; foxglove_dose for wall_of_blossoms; foxglove_dose for wall_of_blossoms  [blockers] youthful_valkyrie for wal
+
+wskies — its fifteen (registered): 2 captain_of_the_watch, 2 disenchant, 2 glorious_anthem, 1 longbow_archer, 2 pacifism, 1 savannah_lions, 1 tormods_crypt, 1 wave_of_reckoning, 3 retribution_of_the_meek
+  vs br: nothing
+  vs brdjinn: nothing
+  vs mbc: nothing
+  vs rabble: nothing
+  vs stompy: nothing
+  vs muster: nothing
+  vs tokens: nothing
+  vs skies: [blockers] longbow_archer for dazzling_angel
+  vs skieswall: [blockers] longbow_archer for dazzling_angel
+  vs bw: [blockers] longbow_archer for dazzling_angel
+  vs urcontrol: [blockers] longbow_archer for dazzling_angel
+  vs elder: [guide] retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares
+  vs naya: [blockers] longbow_archer for dazzling_angel
+  vs wbbasilisk: [graveyards] tormods_crypt for dazzling_angel  [sweepers] wave_of_reckoning for dazzling_angel  [blockers] longbow_archer for dazzling_angel
+
+wbbasilisk — its fifteen (registered): 4 nekrataal, 4 retribution_of_the_meek, 4 glorious_anthem, 3 dazzling_angel
+  vs br: nothing
+  vs brdjinn: nothing
+  vs mbc: nothing
+  vs rabble: nothing
+  vs stompy: nothing
+  vs muster: nothing
+  vs tokens: nothing
+  vs skies: nothing
+  vs skieswall: nothing
+  vs bw: nothing
+  vs urcontrol: nothing
+  vs elder: nothing
+  vs naya: nothing
+  vs wskies: nothing

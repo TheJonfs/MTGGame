@@ -1,0 +1,24 @@
+## burnfallow:rabble primal (flametongue_kavu:4:primal_of_the_mountains) seed 91
+matches 71.6 -> 75.3  +3.8 +/- 1.7   | game one 66.5 -> 67.3  +0.8 +/- 1.5   | later 65.8 -> 68.3  +2.5 +/- 2.6 (unpaired)   | n 1760
+by opponent: drakonyx 60->73 (+14), hydrorock 65->74 (+9), corona 64->72 (+9), marducontrol 68->75 (+8), abyssalume 61->68 (+7), pall 58->64 (+6), muster 57->57 (+0), reeve 76->75 (-0), silt 96->95 (-1), mill 98->96 (-2), countersnake 85->79 (-6)
+pairings lost clear of error: countersnake -6+/-4, mill -2+/-2
+ADR-168: CLEARS (estimate +3.8, lower bound +2.1); second seed owed
+
+## hearthspire:rabble primal (flametongue_kavu:3:primal_of_the_mountains) seed 91
+matches 72.6 -> 73.2  +0.6 +/- 1.7   | game one 67.0 -> 66.8  -0.3 +/- 1.4   | later 66.0 -> 66.4  +0.4 +/- 2.6 (unpaired)   | n 1760
+by opponent: corona 54->64 (+10), marducontrol 71->78 (+6), hydrorock 65->68 (+2), drakonyx 52->54 (+2), abyssalume 69->69 (+0), mill 92->92 (+0), pall 82->81 (-0), reeve 71->70 (-1), countersnake 94->91 (-2), silt 95->92 (-3), muster 54->45 (-8)
+pairings lost clear of error: muster -8+/-7, silt -3+/-3
+ADR-168: below (estimate +0.6, lower bound -1.1)
+
+## burnfallow:rabble primal (flametongue_kavu:4:primal_of_the_mountains) seed 173
+matches 73.9 -> 77.8  +3.9 +/- 1.6   | game one 66.5 -> 68.6  +2.1 +/- 1.6   | later 66.9 -> 69.6  +2.8 +/- 2.6 (unpaired)   | n 1760
+by opponent: marducontrol 69->79 (+10), abyssalume 70->79 (+9), drakonyx 62->71 (+9), corona 62->68 (+7), pall 65->71 (+6), muster 62->68 (+6), hydrorock 77->81 (+5), reeve 66->65 (-0), mill 97->96 (-1), silt 98->96 (-1), countersnake 87->79 (-8)
+pairings lost clear of error: countersnake -8+/-5
+ADR-168: CLEARS (estimate +3.9, lower bound +2.2); second seed owed
+
+## hearthspire:rabble primal (flametongue_kavu:3:primal_of_the_mountains) seed 173
+matches 73.1 -> 74.1  +1.0 +/- 1.7   | game one 65.1 -> 64.1  -0.9 +/- 1.5   | later 67.0 -> 67.9  +0.8 +/- 2.6 (unpaired)   | n 1760
+by opponent: marducontrol 64->72 (+8), corona 62->68 (+6), abyssalume 71->76 (+5), pall 89->90 (+1), hydrorock 67->68 (+1), drakonyx 58->59 (+1), mill 93->94 (+1), muster 55->54 (-1), silt 86->84 (-2), reeve 65->60 (-5), countersnake 95->90 (-5)
+pairings lost clear of error: countersnake -5+/-4
+ADR-168: below (estimate +1.0, lower bound -0.8)
+

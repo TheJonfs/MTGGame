@@ -1,0 +1,23 @@
+marducontrol games 1432 wins 1025 71.6%
+  no usher: 475 46.3% ±3.1 mean turn 16.0, opp life at start of last turn 4.6, >=10 life: 23, never damaged:0
+  usher seen, combat/burn finish: 227 22.1% ±2.5 mean turn 18.7, opp life at start of last turn 4.7, >=10 life: 17, never damaged:0
+  chain: 211 20.6% ±2.5 mean turn 18.4, opp life at start of last turn 13.9, >=10 life: 154, never damaged:24
+  usher drain finishes, no chain: 112 10.9% ±1.9 mean turn 17.0, opp life at start of last turn 5.6, >=10 life: 15, never damaged:0
+  games with any Usher returned 222 won 220
+  chain lengths [(1, 24), (2, 38), (3, 51), (4, 36), (5, 33), (6, 16), (7, 3), (8, 5), (9, 2), (10, 2), (11, 1)]
+  chain share g1 20.0 later 21.0
+  win rate of games without a chain finish 66.7
+  usher cast in 622 win pct then 87.3 ; ushers 2+ cast 159 ; chain|cast 33.1
+  by opp mill 39/76=51%, tollgate 22/71=31%, undertow 23/78=29%, reeve 15/54=28%, funpolice 17/63=27%, hydrorock 14/70=20%, sacredminefield 15/79=19%, abyssalume 13/69=19%, corona 10/61=16%, silt 12/76=16%, lumenclio 8/57=14%, rabble 7/59=12%, levy 6/62=10%, abzantokens 6/72=8%, drakonyx 4/78=5%
+lumenclio games 1441 wins 1010 70.1%
+  chain: 355 35.1% ±2.9 mean turn 16.9, opp life at start of last turn 15.8, >=10 life: 299, never damaged:86
+  no usher: 296 29.3% ±2.8 mean turn 18.8, opp life at start of last turn 4.9, >=10 life: 27, never damaged:1
+  usher seen, combat/burn finish: 228 22.6% ±2.6 mean turn 19.5, opp life at start of last turn 4.3, >=10 life: 17, never damaged:0
+  usher drain finishes, no chain: 115 11.4% ±2.0 mean turn 18.9, opp life at start of last turn 5.9, >=10 life: 25, never damaged:0
+  decked: 16 1.6% ±0.8 mean turn 30.8, opp life at start of last turn 16.0, >=10 life: 11, never damaged:2
+  games with any Usher returned 375 won 368
+  chain lengths [(1, 38), (2, 52), (3, 71), (4, 70), (5, 83), (6, 15), (7, 10), (8, 9), (9, 2), (10, 2), (11, 1), (12, 1), (13, 1)]
+  chain share g1 33.9 later 36.1
+  win rate of games without a chain finish 60.3
+  usher cast in 809 win pct then 86.3 ; ushers 2+ cast 264 ; chain|cast 43.5
+  by opp mill 51/77=66%, undertow 45/77=58%, funpolice 27/54=50%, reeve 26/60=43%, hydrorock 24/61=39%, tollgate 28/72=39%, sacredminefield 30/80=38%, corona 22/60=37%, marducontrol 17/49=35%, silt 25/78=32%, levy 17/62=27%, abyssalume 15/66=23%, abzantokens 11/74=15%, rabble 8/64=12%, drakonyx 9/76=12%

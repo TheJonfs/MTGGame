@@ -1,0 +1,43 @@
+# The Open in matches (ADR-171) — 4680 best-of-three matches, 11609 games; game one on the registered sixties, games two and three sideboarded
+
+| list | matches | game one | games two and three | delta (later − game one) |
+|---|---|---|---|---|
+| **emeraldsnakes** | 62.5 ± 3.5 | 65.6 ± 3.5 | 54.2 ± 3.0 | -11.4 |
+| **rabble** | 61.0 ± 3.6 | 54.4 ± 3.6 | 58.0 ± 2.9 | +3.6 |
+| **corona** | 60.3 ± 3.6 | 53.3 ± 3.6 | 59.8 ± 3.0 | +6.5 |
+| **tokens** | 55.1 ± 3.6 | 52.9 ± 3.6 | 53.8 ± 3.0 | +0.9 |
+| **stompy** | 53.1 ± 3.6 | 47.5 ± 3.6 | 54.8 ± 3.0 | +7.3 |
+| **snakes** | 50.1 ± 3.7 | 52.8 ± 3.6 | 48.8 ± 2.9 | -4.0 |
+| **minefield** | 48.3 ± 3.7 | 47.8 ± 3.6 | 48.9 ± 3.0 | +1.1 |
+| **lifegain** | 47.8 ± 3.6 | 48.1 ± 3.6 | 49.8 ± 3.0 | +1.6 |
+| **warband** | 45.0 ± 3.6 | 46.4 ± 3.6 | 46.5 ± 3.0 | +0.1 |
+| **auras** | 44.9 ± 3.6 | 43.9 ± 3.6 | 47.7 ± 3.0 | +3.8 |
+| **muster** | 44.0 ± 3.6 | 48.9 ± 3.7 | 44.8 ± 3.0 | -4.0 |
+| **wurms** | 43.9 ± 3.6 | 50.2 ± 3.7 | 43.7 ± 2.9 | -6.5 |
+| **tollgate** | 34.0 ± 3.5 | 38.2 ± 3.5 | 38.6 ± 3.0 | +0.4 |
+
+## The pairings that move most after sideboarding (the row list's side; each is its opponent's loss)
+
+| pairing | matches | game one | games two and three | delta |
+|---|---|---|---|---|
+| corona over wurms | 72 (60) | 45 | 75 (92) | +30 |
+| minefield over emeraldsnakes | 33 (60) | 18 | 48 (90) | +29 |
+| auras over lifegain | 68 (60) | 45 | 70 (89) | +25 |
+| stompy over warband | 50 (60) | 33 | 58 (95) | +25 |
+| corona over emeraldsnakes | 52 (60) | 35 | 60 (89) | +25 |
+| stompy over wurms | 52 (60) | 40 | 60 (91) | +20 |
+| lifegain over minefield | 45 (60) | 37 | 56 (94) | +20 |
+| minefield over snakes | 38 (60) | 30 | 49 (86) | +19 |
+| snakes over muster | 55 (60) | 40 | 59 (94) | +19 |
+| auras over emeraldsnakes | 23 (60) | 22 | 39 (84) | +18 |
+| corona over snakes | 67 (60) | 47 | 63 (98) | +17 |
+| corona over tokens | 48 (60) | 40 | 56 (84) | +16 |
+| lifegain over snakes | 35 (60) | 32 | 47 (95) | +16 |
+| lifegain over wurms | 77 (60) | 56 | 71 (92) | +15 |
+| stompy over snakes | 63 (60) | 48 | 63 (97) | +15 |
+| rabble over muster | 59 (60) | 45 | 59 (95) | +14 |
+| rabble over emeraldsnakes | 57 (60) | 45 | 59 (93) | +14 |
+| tollgate over stompy | 43 (60) | 37 | 50 (86) | +13 |
+| tokens over rabble | 51 (60) | 40 | 53 (90) | +13 |
+| stompy over muster | 50 (60) | 42 | 54 (90) | +13 |
+

@@ -1,0 +1,288 @@
+## hearthspire:muster both (corontzasol:1:banishing_cleric;powerstone_minefield:1:banishing_cleric;secluded_steppe:2:mountain) seed 91
+matches 62.4 -> 71.1  +8.6 +/- 2.5   | game one 60.8 -> 65.6  +4.9 +/- 2.4   | later 58.0 -> 64.4  +6.3 +/- 2.7 (unpaired)   | n 1760
+by opponent: mill 61->81 (+21), silt 65->82 (+18), hydrorock 62->75 (+12), abyssalume 64->77 (+12), reeve 52->61 (+9), countersnake 74->83 (+9), pall 86->91 (+6), marducontrol 66->68 (+2), drakonyx 65->67 (+2), corona 48->49 (+2), rabble 45->46 (+1)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +8.6, lower bound +6.1)
+
+## hearthspire:reeve three (forest:2:breeding_pool;island:1:breeding_pool;swamp:1:overgrown_tomb;island:1:watery_grave;titania_protector_of_argoth:1:vampire_nighthawk;glimpse_the_unthinkable:1:vampire_nighthawk;correspondence:1:vampire_nighthawk;discontinuous_flash:1:clutch_guard;the_emerald_keeper:1:hydroilaur) seed 91
+matches 58.6 -> 72.1  +13.5 +/- 2.8   | game one 56.9 -> 65.4  +8.6 +/- 2.9   | later 55.5 -> 65.2  +9.7 +/- 2.7 (unpaired)   | n 1760
+by opponent: drakonyx 44->66 (+22), corona 59->79 (+21), muster 48->68 (+20), marducontrol 64->81 (+17), hydrorock 48->63 (+15), pall 71->85 (+14), countersnake 79->92 (+14), abyssalume 63->77 (+14), mill 78->85 (+8), rabble 24->29 (+6), silt 67->67 (+0)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +13.5, lower bound +10.7)
+
+## hearthspire:hydrorock filler (glimpse_the_unthinkable:1:nekrataal;daunting_terror:1:nekrataal;the_emerald_keeper:1:nekrataal) seed 91
+matches 57.8 -> 63.1  +5.3 +/- 2.7   | game one 55.4 -> 59.1  +3.7 +/- 2.6   | later 54.8 -> 58.5  +3.7 +/- 2.7 (unpaired)   | n 1760
+by opponent: muster 38->55 (+18), corona 64->79 (+15), drakonyx 42->56 (+14), mill 73->78 (+5), reeve 52->56 (+4), rabble 33->36 (+2), pall 64->66 (+2), countersnake 76->78 (+2), marducontrol 57->58 (+1), abyssalume 64->63 (-1), silt 73->70 (-3)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +5.3, lower bound +2.6)
+
+## hearthspire:hydrorock fillerduals (glimpse_the_unthinkable:1:nekrataal;daunting_terror:1:nekrataal;the_emerald_keeper:1:nekrataal;forest:1:breeding_pool;swamp:2:watery_grave) seed 91
+matches 57.8 -> 65.9  +8.1 +/- 2.7   | game one 55.4 -> 60.5  +5.1 +/- 2.7   | later 54.8 -> 61.3  +6.5 +/- 2.7 (unpaired)   | n 1760
+by opponent: muster 38->56 (+19), drakonyx 42->59 (+17), corona 64->81 (+17), mill 73->85 (+12), marducontrol 57->63 (+6), silt 73->78 (+5), countersnake 76->81 (+5), pall 64->67 (+3), reeve 52->54 (+2), rabble 33->35 (+1), abyssalume 64->65 (+1)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +8.1, lower bound +5.4)
+
+## hearthspire:drakonyx cobrawurm (the_ruby_tyrant:1:rage_cobra;drakuseth_maw_of_flames:1:rage_cobra;titania_protector_of_argoth:1:rage_cobra;domain_pouncer:1:gaean_wurm;glory_hound:1:gaean_wurm;daunting_terror:1:gaean_wurm;clutch_guard:1:baru_wurmspeaker) seed 91
+matches 60.4 -> 69.1  +8.7 +/- 2.6   | game one 59.3 -> 65.9  +6.6 +/- 2.6   | later 56.2 -> 61.1  +4.9 +/- 2.7 (unpaired)   | n 1760
+by opponent: muster 35->54 (+19), pall 67->82 (+15), rabble 36->48 (+12), mill 69->81 (+12), hydrorock 58->69 (+11), marducontrol 67->77 (+10), corona 48->58 (+9), silt 83->88 (+5), countersnake 78->81 (+2), abyssalume 68->69 (+1), reeve 56->55 (-1)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +8.7, lower bound +6.1)
+
+## hearthspire:drakonyx all (the_ruby_tyrant:1:rage_cobra;drakuseth_maw_of_flames:1:rage_cobra;titania_protector_of_argoth:1:rage_cobra;domain_pouncer:1:gaean_wurm;glory_hound:1:gaean_wurm;daunting_terror:1:gaean_wurm;clutch_guard:1:baru_wurmspeaker;manaba:3:lightning_bolt) seed 91
+matches 60.4 -> 65.7  +5.3 +/- 2.7   | game one 59.3 -> 61.3  +2.0 +/- 2.7   | later 56.2 -> 60.5  +4.3 +/- 2.7 (unpaired)   | n 1760
+by opponent: muster 35->56 (+21), pall 67->82 (+15), marducontrol 67->81 (+14), corona 48->59 (+11), hydrorock 58->66 (+8), mill 69->74 (+5), silt 83->84 (+2), rabble 36->37 (+0), countersnake 78->77 (-1), abyssalume 68->63 (-5), reeve 56->45 (-11)
+pairings lost clear of error: reeve -11+/-9
+ADR-168: CLEARS (estimate +5.3, lower bound +2.7)
+
+## hearthspire:abyssalume dualcounter (barren_moor:2:blood_crypt;lonely_sandbar:2:steam_vents;glimpse_the_unthinkable:1:counterspell;correspondence:1:counterspell;experimental_overload:1:counterspell) seed 91
+matches 43.7 -> 60.4  +16.7 +/- 3.0   | game one 46.1 -> 56.2  +10.1 +/- 2.9   | later 45.4 -> 57.0  +11.6 +/- 2.7 (unpaired)   | n 1760
+by opponent: countersnake 54->82 (+29), drakonyx 32->56 (+24), hydrorock 36->56 (+21), muster 36->54 (+19), mill 57->73 (+16), reeve 37->52 (+15), marducontrol 48->61 (+14), rabble 18->31 (+13), pall 52->65 (+13), corona 41->52 (+12), silt 72->80 (+8)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +16.7, lower bound +13.7)
+
+## hearthspire:abyssalume all (barren_moor:2:blood_crypt;lonely_sandbar:2:steam_vents;glimpse_the_unthinkable:1:counterspell;correspondence:1:counterspell;experimental_overload:1:counterspell;meliyan_the_torment:1:nekrataal;drakuseth_maw_of_flames:1:nekrataal;the_stoker:1:nekrataal) seed 91
+matches 43.7 -> 62.0  +18.4 +/- 2.9   | game one 46.1 -> 58.9  +12.8 +/- 2.9   | later 45.4 -> 58.3  +12.9 +/- 2.7 (unpaired)   | n 1760
+by opponent: countersnake 54->83 (+30), drakonyx 32->53 (+21), pall 52->72 (+21), reeve 37->56 (+18), rabble 18->36 (+18), corona 41->59 (+18), marducontrol 48->65 (+17), muster 36->52 (+17), hydrorock 36->51 (+16), silt 72->86 (+14), mill 57->68 (+11)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +18.4, lower bound +15.4)
+
+## hearthspire:corona fillerangels (domain_pouncer:1:flametongue_kavu;daunting_terror:1:flametongue_kavu;correspondence:1:flametongue_kavu;wall_of_reverence:3:restoration_angel) seed 91
+matches 52.1 -> 63.9  +11.9 +/- 2.9   | game one 46.1 -> 53.1  +7.0 +/- 2.8   | later 53.6 -> 62.9  +9.3 +/- 2.7 (unpaired)   | n 1760
+by opponent: mill 44->73 (+29), silt 48->71 (+22), abyssalume 59->78 (+18), reeve 41->56 (+14), countersnake 66->81 (+14), marducontrol 53->66 (+13), pall 76->88 (+12), hydrorock 36->46 (+10), rabble 44->46 (+2), drakonyx 52->50 (-2), muster 52->50 (-2)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +11.9, lower bound +9.0)
+
+## hearthspire:corona all (domain_pouncer:1:flametongue_kavu;daunting_terror:1:flametongue_kavu;correspondence:1:flametongue_kavu;wall_of_reverence:3:restoration_angel;storm_shaman:3:primal_of_the_mountains) seed 91
+matches 52.1 -> 63.7  +11.6 +/- 2.8   | game one 46.1 -> 54.4  +8.3 +/- 2.8   | later 53.6 -> 62.3  +8.7 +/- 2.7 (unpaired)   | n 1760
+by opponent: mill 44->74 (+29), marducontrol 53->78 (+25), silt 48->69 (+20), abyssalume 59->77 (+18), countersnake 66->80 (+14), reeve 41->54 (+13), hydrorock 36->46 (+10), pall 76->84 (+9), muster 52->58 (+5), drakonyx 52->50 (-2), rabble 44->31 (-13)
+pairings lost clear of error: rabble -13+/-9
+ADR-168: CLEARS (estimate +11.6, lower bound +8.9)
+
+## burnfallow:muster red (plains:3:mountain) seed 91
+matches 56.0 -> 64.0  +8.0 +/- 1.8   | game one 57.0 -> 60.0  +3.0 +/- 1.4   | later 52.6 -> 59.3  +6.7 +/- 2.7 (unpaired)   | n 1760
+by opponent: countersnake 48->60 (+12), rabble 32->43 (+12), drakonyx 52->63 (+11), abyssalume 48->58 (+11), silt 72->81 (+8), corona 58->66 (+8), mill 70->77 (+7), marducontrol 64->71 (+6), reeve 36->41 (+6), pall 82->86 (+4), hydrorock 54->58 (+4)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +8.0, lower bound +6.2)
+
+## burnfallow:muster redder (plains:5:mountain) seed 91
+matches 56.0 -> 64.2  +8.2 +/- 2.0   | game one 57.0 -> 59.5  +2.5 +/- 1.6   | later 52.6 -> 60.1  +7.6 +/- 2.7 (unpaired)   | n 1760
+by opponent: countersnake 48->60 (+12), rabble 32->43 (+12), abyssalume 48->58 (+11), reeve 36->46 (+10), mill 70->79 (+9), marducontrol 64->73 (+9), hydrorock 54->61 (+7), corona 58->65 (+7), pall 82->88 (+6), drakonyx 52->58 (+6), silt 72->76 (+3)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +8.2, lower bound +6.2)
+
+## burnfallow:hydrorock twocolour (mystic_snake:1:drana_kalastria_bloodchief;the_reeve:1:drana_kalastria_bloodchief) seed 91
+matches 54.5 -> 56.2  +1.7 +/- 2.4   | game one 53.9 -> 56.2  +2.4 +/- 2.3   | later 53.1 -> 54.1  +1.1 +/- 2.7 (unpaired)   | n 1760
+by opponent: reeve 38->48 (+11), countersnake 68->74 (+6), pall 38->42 (+5), marducontrol 41->46 (+5), silt 79->82 (+3), corona 72->73 (+1), drakonyx 39->39 (+0), mill 81->81 (-1), muster 46->44 (-2), abyssalume 71->67 (-4), rabble 28->22 (-6)
+pairings lost clear of error: none
+ADR-168: below (estimate +1.7, lower bound -0.7)
+
+## burnfallow:hydrorock nekra (unearth:4:nekrataal) seed 91
+matches 54.5 -> 54.9  +0.3 +/- 2.1   | game one 53.9 -> 53.2  -0.7 +/- 1.7   | later 53.1 -> 54.3  +1.3 +/- 2.7 (unpaired)   | n 1760
+by opponent: muster 46->56 (+9), drakonyx 39->43 (+4), corona 72->75 (+3), countersnake 68->70 (+2), silt 79->79 (-1), rabble 28->26 (-1), mill 81->80 (-1), marducontrol 41->39 (-2), reeve 38->35 (-2), pall 38->34 (-3), abyssalume 71->66 (-5)
+pairings lost clear of error: none
+ADR-168: below (estimate +0.3, lower bound -1.7)
+
+## burnfallow:hydrorock druidelder (order_druid:4:dungrove_elder) seed 91
+matches 54.5 -> 56.5  +2.0 +/- 2.6   | game one 53.9 -> 53.9  -0.0 +/- 2.6   | later 53.1 -> 54.8  +1.8 +/- 2.7 (unpaired)   | n 1760
+by opponent: reeve 38->62 (+24), corona 72->83 (+11), marducontrol 41->50 (+9), pall 38->42 (+5), rabble 28->29 (+2), drakonyx 39->40 (+1), countersnake 68->69 (+1), abyssalume 71->71 (+0), muster 46->44 (-2), silt 79->71 (-9), mill 81->60 (-21)
+pairings lost clear of error: mill -21+/-8
+ADR-168: below (estimate +2.0, lower bound -0.7)
+
+## burnfallow:hydrorock twonekra (mystic_snake:1:drana_kalastria_bloodchief;the_reeve:1:drana_kalastria_bloodchief;unearth:4:nekrataal) seed 91
+matches 54.5 -> 59.5  +4.9 +/- 2.5   | game one 53.9 -> 56.2  +2.3 +/- 2.3   | later 53.1 -> 56.8  +3.7 +/- 2.7 (unpaired)   | n 1760
+by opponent: reeve 38->49 (+12), corona 72->83 (+11), muster 46->56 (+9), drakonyx 39->47 (+8), rabble 28->35 (+8), countersnake 68->72 (+5), silt 79->81 (+2), marducontrol 41->42 (+1), pall 38->38 (+0), mill 81->81 (-1), abyssalume 71->71 (-1)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +4.9, lower bound +2.5); second seed owed
+
+## burnfallow:reeve ub (forest:4:swamp;forest:3:island;wrackroot:1:swamp;reapers_forerunner:4:vampire_nighthawk;seraphina_the_initiative:2:drana_kalastria_bloodchief;the_reeve:2:abyssalume;wall_of_blossoms:4:silt_spirit;harmonize:1:the_meathook_massacre;putrefy:4:nekrataal) seed 91
+matches 57.8 -> 63.3  +5.5 +/- 2.8   | game one 57.1 -> 61.1  +4.1 +/- 2.7   | later 54.0 -> 58.9  +4.9 +/- 2.7 (unpaired)   | n 1760
+by opponent: mill 60->79 (+19), silt 63->81 (+18), countersnake 61->74 (+13), rabble 12->24 (+12), corona 78->83 (+6), muster 64->69 (+4), marducontrol 52->54 (+2), pall 61->62 (+1), drakonyx 64->64 (-1), abyssalume 58->54 (-4), hydrorock 62->52 (-11)
+pairings lost clear of error: hydrorock -11+/-11
+ADR-168: CLEARS (estimate +5.5, lower bound +2.7)
+
+## burnfallow:reeve ublord (forest:6:swamp;forest:1:island;wrackroot:1:swamp;reapers_forerunner:4:vampire_nighthawk;seraphina_the_initiative:2:drana_kalastria_bloodchief;the_reeve:2:abyssalume;wall_of_blossoms:4:silt_spirit;harmonize:1:the_meathook_massacre;putrefy:4:lord_of_the_swamps) seed 91
+matches 57.8 -> 60.9  +3.2 +/- 2.8   | game one 57.1 -> 59.0  +1.9 +/- 2.7   | later 54.0 -> 56.8  +2.8 +/- 2.7 (unpaired)   | n 1760
+by opponent: silt 63->80 (+17), rabble 12->26 (+14), mill 60->72 (+12), countersnake 61->66 (+5), marducontrol 52->54 (+2), pall 61->62 (+1), corona 78->78 (+1), muster 64->64 (-1), abyssalume 58->58 (-1), hydrorock 62->55 (-8), drakonyx 64->56 (-8)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +3.2, lower bound +0.3); second seed owed
+
+## burnfallow:marducontrol mana (swamp:2:mountain) seed 91
+matches 53.5 -> 58.9  +5.4 +/- 2.3   | game one 49.4 -> 52.3  +3.0 +/- 2.1   | later 53.9 -> 58.0  +4.1 +/- 2.7 (unpaired)   | n 1760
+by opponent: drakonyx 42->58 (+16), silt 71->81 (+11), hydrorock 59->66 (+7), reeve 48->54 (+6), mill 64->70 (+6), abyssalume 59->64 (+5), pall 56->59 (+3), corona 64->68 (+3), rabble 30->32 (+2), muster 36->37 (+1), countersnake 60->60 (+0)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +5.4, lower bound +3.1)
+
+## burnfallow:marducontrol mana3 (swamp:3:mountain) seed 91
+matches 53.5 -> 58.3  +4.8 +/- 2.5   | game one 49.4 -> 52.6  +3.2 +/- 2.3   | later 53.9 -> 57.3  +3.4 +/- 2.7 (unpaired)   | n 1760
+by opponent: drakonyx 42->55 (+13), silt 71->82 (+12), reeve 48->58 (+9), mill 64->74 (+9), abyssalume 59->63 (+4), hydrorock 59->62 (+4), muster 36->39 (+3), countersnake 60->63 (+3), rabble 30->31 (+1), corona 64->62 (-2), pall 56->51 (-4)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +4.8, lower bound +2.4); second seed owed
+
+## burnfallow:pall lord (typhoid_rats:4:lord_of_the_swamps) seed 91
+matches 49.5 -> 56.6  +7.1 +/- 2.8   | game one 53.5 -> 57.6  +4.1 +/- 2.8   | later 48.1 -> 52.7  +4.6 +/- 2.7 (unpaired)   | n 1760
+by opponent: marducontrol 44->62 (+18), rabble 30->42 (+12), drakonyx 24->36 (+11), silt 78->88 (+10), hydrorock 62->72 (+9), countersnake 38->45 (+8), muster 18->24 (+6), mill 57->62 (+6), corona 82->86 (+4), abyssalume 72->71 (-1), reeve 39->34 (-4)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +7.1, lower bound +4.3)
+
+## burnfallow:pall monolord (the_usher:4:drana_kalastria_bloodchief;sacred_helix:1:the_meathook_massacre;mountain:2:swamp;plains:1:swamp;cairnbrand:1:swamp;typhoid_rats:4:lord_of_the_swamps) seed 91
+matches 49.5 -> 60.0  +10.5 +/- 3.0   | game one 53.5 -> 53.0  -0.5 +/- 2.9   | later 48.1 -> 57.9  +9.8 +/- 2.7 (unpaired)   | n 1760
+by opponent: muster 18->58 (+40), countersnake 38->68 (+30), marducontrol 44->74 (+29), drakonyx 24->41 (+17), mill 57->70 (+13), reeve 39->51 (+12), rabble 30->38 (+8), hydrorock 62->63 (+1), silt 78->69 (-9), corona 82->70 (-12), abyssalume 72->58 (-14)
+pairings lost clear of error: abyssalume -14+/-10, corona -12+/-9
+ADR-168: CLEARS (estimate +10.5, lower bound +7.5)
+
+## burnfallow:drakonyx elder (manaba:4:dungrove_elder) seed 91
+matches 56.3 -> 66.2  +9.9 +/- 2.6   | game one 56.1 -> 62.2  +6.2 +/- 2.4   | later 53.5 -> 60.6  +7.1 +/- 2.7 (unpaired)   | n 1760
+by opponent: corona 39->61 (+22), reeve 36->57 (+21), rabble 24->40 (+17), abyssalume 51->64 (+13), marducontrol 58->68 (+9), countersnake 69->77 (+8), mill 71->79 (+8), muster 48->54 (+7), silt 88->93 (+6), hydrorock 61->65 (+4), pall 76->71 (-5)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +9.9, lower bound +7.3)
+
+## burnfallow:drakonyx elderbaloths (manaba:4:dungrove_elder;the_emerald_keeper:3:rampaging_baloths) seed 91
+matches 56.3 -> 65.4  +9.1 +/- 2.6   | game one 56.1 -> 61.2  +5.1 +/- 2.4   | later 53.5 -> 60.3  +6.8 +/- 2.7 (unpaired)   | n 1760
+by opponent: corona 39->69 (+31), reeve 36->51 (+16), abyssalume 51->67 (+16), marducontrol 58->68 (+10), rabble 24->31 (+8), hydrorock 61->69 (+8), countersnake 69->75 (+6), silt 88->93 (+6), muster 48->52 (+5), mill 71->76 (+4), pall 76->68 (-8)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +9.1, lower bound +6.5)
+
+## hearthspire:muster both (corontzasol:1:banishing_cleric;powerstone_minefield:1:banishing_cleric;secluded_steppe:2:mountain) seed 173
+matches 62.9 -> 71.0  +8.1 +/- 2.5   | game one 59.5 -> 67.5  +8.0 +/- 2.5   | later 58.8 -> 63.2  +4.3 +/- 2.7 (unpaired)   | n 1760
+by opponent: mill 63->79 (+16), silt 69->82 (+14), corona 49->59 (+10), hydrorock 62->71 (+9), drakonyx 53->61 (+8), rabble 38->45 (+7), reeve 61->68 (+7), pall 88->95 (+7), countersnake 72->79 (+7), abyssalume 66->68 (+2), marducontrol 71->72 (+1)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +8.1, lower bound +5.6)
+
+## hearthspire:reeve three (forest:2:breeding_pool;island:1:breeding_pool;swamp:1:overgrown_tomb;island:1:watery_grave;titania_protector_of_argoth:1:vampire_nighthawk;glimpse_the_unthinkable:1:vampire_nighthawk;correspondence:1:vampire_nighthawk;discontinuous_flash:1:clutch_guard;the_emerald_keeper:1:hydroilaur) seed 173
+matches 55.4 -> 73.1  +17.7 +/- 2.8   | game one 53.4 -> 65.8  +12.5 +/- 2.9   | later 54.0 -> 65.9  +11.9 +/- 2.7 (unpaired)   | n 1760
+by opponent: muster 39->69 (+29), hydrorock 45->73 (+28), abyssalume 56->77 (+20), drakonyx 48->68 (+20), corona 62->82 (+20), marducontrol 61->76 (+16), rabble 21->35 (+14), pall 68->81 (+14), silt 62->75 (+13), countersnake 80->91 (+11), mill 69->78 (+9)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +17.7, lower bound +14.9)
+
+## hearthspire:hydrorock filler (glimpse_the_unthinkable:1:nekrataal;daunting_terror:1:nekrataal;the_emerald_keeper:1:nekrataal) seed 173
+matches 55.8 -> 62.4  +6.6 +/- 2.7   | game one 54.6 -> 58.7  +4.1 +/- 2.6   | later 53.6 -> 58.1  +4.5 +/- 2.7 (unpaired)   | n 1760
+by opponent: drakonyx 32->53 (+21), muster 38->55 (+17), corona 58->73 (+15), silt 71->82 (+11), countersnake 73->82 (+9), rabble 22->31 (+9), mill 74->79 (+5), marducontrol 61->62 (+1), abyssalume 68->65 (-2), pall 61->58 (-4), reeve 55->46 (-10)
+pairings lost clear of error: reeve -10+/-9
+ADR-168: CLEARS (estimate +6.6, lower bound +4.0)
+
+## hearthspire:hydrorock fillerduals (glimpse_the_unthinkable:1:nekrataal;daunting_terror:1:nekrataal;the_emerald_keeper:1:nekrataal;forest:1:breeding_pool;swamp:2:watery_grave) seed 173
+matches 55.8 -> 67.3  +11.5 +/- 2.8   | game one 54.6 -> 63.0  +8.4 +/- 2.8   | later 53.6 -> 61.4  +7.8 +/- 2.7 (unpaired)   | n 1760
+by opponent: drakonyx 32->61 (+30), muster 38->58 (+19), corona 58->75 (+17), countersnake 73->88 (+14), silt 71->82 (+12), rabble 22->33 (+11), marducontrol 61->72 (+11), mill 74->82 (+8), reeve 55->59 (+3), pall 61->64 (+2), abyssalume 68->68 (+0)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +11.5, lower bound +8.8)
+
+## hearthspire:drakonyx cobrawurm (the_ruby_tyrant:1:rage_cobra;drakuseth_maw_of_flames:1:rage_cobra;titania_protector_of_argoth:1:rage_cobra;domain_pouncer:1:gaean_wurm;glory_hound:1:gaean_wurm;daunting_terror:1:gaean_wurm;clutch_guard:1:baru_wurmspeaker) seed 173
+matches 61.1 -> 66.7  +5.6 +/- 2.7   | game one 59.4 -> 63.7  +4.3 +/- 2.5   | later 56.5 -> 60.5  +3.9 +/- 2.7 (unpaired)   | n 1760
+by opponent: marducontrol 58->74 (+16), muster 47->60 (+13), silt 76->87 (+11), corona 46->56 (+11), abyssalume 61->69 (+8), pall 71->78 (+8), mill 72->76 (+4), rabble 42->42 (+0), hydrorock 68->67 (-2), countersnake 78->76 (-2), reeve 52->47 (-6)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +5.6, lower bound +2.9)
+
+## hearthspire:drakonyx all (the_ruby_tyrant:1:rage_cobra;drakuseth_maw_of_flames:1:rage_cobra;titania_protector_of_argoth:1:rage_cobra;domain_pouncer:1:gaean_wurm;glory_hound:1:gaean_wurm;daunting_terror:1:gaean_wurm;clutch_guard:1:baru_wurmspeaker;manaba:3:lightning_bolt) seed 173
+matches 61.1 -> 66.5  +5.5 +/- 2.7   | game one 59.4 -> 62.7  +3.3 +/- 2.6   | later 56.5 -> 60.5  +3.9 +/- 2.7 (unpaired)   | n 1760
+by opponent: marducontrol 58->82 (+24), pall 71->86 (+16), muster 47->57 (+10), abyssalume 61->71 (+10), corona 46->55 (+9), silt 76->81 (+5), rabble 42->47 (+4), mill 72->76 (+4), countersnake 78->74 (-4), reeve 52->46 (-6), hydrorock 68->56 (-13)
+pairings lost clear of error: hydrorock -13+/-9
+ADR-168: CLEARS (estimate +5.5, lower bound +2.7)
+
+## hearthspire:abyssalume dualcounter (barren_moor:2:blood_crypt;lonely_sandbar:2:steam_vents;glimpse_the_unthinkable:1:counterspell;correspondence:1:counterspell;experimental_overload:1:counterspell) seed 173
+matches 45.7 -> 62.0  +16.4 +/- 3.0   | game one 46.1 -> 56.2  +10.1 +/- 2.9   | later 47.3 -> 58.0  +10.7 +/- 2.7 (unpaired)   | n 1760
+by opponent: pall 54->80 (+26), marducontrol 41->66 (+24), hydrorock 32->55 (+22), muster 34->56 (+21), reeve 44->63 (+19), drakonyx 39->54 (+15), mill 61->76 (+15), countersnake 62->76 (+14), silt 65->77 (+12), rabble 23->29 (+6), corona 47->51 (+4)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +16.4, lower bound +13.4)
+
+## hearthspire:abyssalume all (barren_moor:2:blood_crypt;lonely_sandbar:2:steam_vents;glimpse_the_unthinkable:1:counterspell;correspondence:1:counterspell;experimental_overload:1:counterspell;meliyan_the_torment:1:nekrataal;drakuseth_maw_of_flames:1:nekrataal;the_stoker:1:nekrataal) seed 173
+matches 45.7 -> 61.8  +16.1 +/- 2.9   | game one 46.1 -> 56.3  +10.3 +/- 3.0   | later 47.3 -> 58.8  +11.5 +/- 2.7 (unpaired)   | n 1760
+by opponent: marducontrol 41->66 (+24), hydrorock 32->57 (+24), muster 34->57 (+23), pall 54->73 (+19), silt 65->82 (+18), drakonyx 39->56 (+17), countersnake 62->79 (+17), mill 61->76 (+15), reeve 44->53 (+9), rabble 23->30 (+7), corona 47->50 (+3)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +16.1, lower bound +13.1)
+
+## hearthspire:corona fillerangels (domain_pouncer:1:flametongue_kavu;daunting_terror:1:flametongue_kavu;correspondence:1:flametongue_kavu;wall_of_reverence:3:restoration_angel) seed 173
+matches 50.5 -> 63.5  +13.1 +/- 2.9   | game one 46.9 -> 52.8  +5.9 +/- 2.8   | later 51.8 -> 61.9  +10.1 +/- 2.7 (unpaired)   | n 1760
+by opponent: abyssalume 53->76 (+22), mill 42->64 (+22), silt 51->72 (+21), hydrorock 42->62 (+21), countersnake 61->81 (+20), marducontrol 51->68 (+17), reeve 38->55 (+17), pall 71->81 (+10), muster 51->54 (+3), rabble 40->38 (-2), drakonyx 54->47 (-8)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +13.1, lower bound +10.2)
+
+## hearthspire:corona all (domain_pouncer:1:flametongue_kavu;daunting_terror:1:flametongue_kavu;correspondence:1:flametongue_kavu;wall_of_reverence:3:restoration_angel;storm_shaman:3:primal_of_the_mountains) seed 173
+matches 50.5 -> 63.7  +13.2 +/- 2.8   | game one 46.9 -> 53.4  +6.4 +/- 2.8   | later 51.8 -> 62.0  +10.2 +/- 2.7 (unpaired)   | n 1760
+by opponent: mill 42->71 (+29), abyssalume 53->78 (+24), silt 51->72 (+22), marducontrol 51->72 (+21), reeve 38->58 (+20), hydrorock 42->61 (+19), countersnake 61->73 (+12), pall 71->81 (+9), muster 51->55 (+4), rabble 40->35 (-5), drakonyx 54->45 (-9)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +13.2, lower bound +10.4)
+
+## burnfallow:muster red (plains:3:mountain) seed 173
+matches 56.0 -> 62.8  +6.8 +/- 1.7   | game one 56.4 -> 58.5  +2.0 +/- 1.5   | later 53.0 -> 58.9  +5.9 +/- 2.7 (unpaired)   | n 1760
+by opponent: reeve 39->54 (+15), corona 52->62 (+10), abyssalume 43->53 (+10), drakonyx 48->56 (+8), silt 72->80 (+8), rabble 32->38 (+7), hydrorock 54->61 (+7), pall 76->80 (+4), marducontrol 69->73 (+4), countersnake 52->54 (+2), mill 76->78 (+1)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +6.8, lower bound +5.1)
+
+## burnfallow:muster redder (plains:5:mountain) seed 173
+matches 56.0 -> 63.8  +7.8 +/- 2.0   | game one 56.4 -> 58.4  +1.9 +/- 1.7   | later 53.0 -> 59.9  +7.0 +/- 2.7 (unpaired)   | n 1760
+by opponent: corona 52->68 (+15), abyssalume 43->54 (+11), reeve 39->49 (+10), silt 72->82 (+9), hydrorock 54->64 (+9), rabble 32->40 (+9), pall 76->84 (+8), drakonyx 48->53 (+5), countersnake 52->57 (+4), mill 76->80 (+4), marducontrol 69->71 (+2)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +7.8, lower bound +5.8)
+
+## burnfallow:hydrorock twocolour (mystic_snake:1:drana_kalastria_bloodchief;the_reeve:1:drana_kalastria_bloodchief) seed 173
+matches 55.2 -> 55.7  +0.5 +/- 2.5   | game one 54.2 -> 55.1  +0.9 +/- 2.4   | later 53.1 -> 53.0  -0.0 +/- 2.7 (unpaired)   | n 1760
+by opponent: pall 41->46 (+5), rabble 18->22 (+4), abyssalume 61->64 (+4), muster 46->48 (+2), mill 78->79 (+2), marducontrol 51->52 (+1), reeve 42->43 (+1), silt 82->81 (-1), countersnake 71->69 (-2), corona 75->70 (-5), drakonyx 44->38 (-6)
+pairings lost clear of error: none
+ADR-168: below (estimate +0.5, lower bound -2.0)
+
+## burnfallow:hydrorock nekra (unearth:4:nekrataal) seed 173
+matches 55.2 -> 56.6  +1.4 +/- 2.2   | game one 54.2 -> 55.0  +0.8 +/- 1.7   | later 53.1 -> 54.2  +1.1 +/- 2.7 (unpaired)   | n 1760
+by opponent: muster 46->62 (+16), rabble 18->24 (+6), drakonyx 44->48 (+4), countersnake 71->74 (+3), corona 75->78 (+2), mill 78->79 (+2), abyssalume 61->61 (+1), silt 82->81 (-1), pall 41->39 (-2), reeve 42->37 (-6), marducontrol 51->39 (-11)
+pairings lost clear of error: marducontrol -11+/-9
+ADR-168: below (estimate +1.4, lower bound -0.8)
+
+## burnfallow:hydrorock druidelder (order_druid:4:dungrove_elder) seed 173
+matches 55.2 -> 55.0  -0.2 +/- 2.6   | game one 54.2 -> 52.3  -1.9 +/- 2.6   | later 53.1 -> 54.3  +1.3 +/- 2.7 (unpaired)   | n 1760
+by opponent: reeve 42->56 (+13), rabble 18->26 (+7), corona 75->79 (+4), pall 41->40 (-1), muster 46->45 (-1), countersnake 71->70 (-1), mill 78->75 (-2), drakonyx 44->40 (-4), abyssalume 61->57 (-4), silt 82->77 (-5), marducontrol 51->41 (-10)
+pairings lost clear of error: marducontrol -10+/-9
+ADR-168: below (estimate -0.2, lower bound -2.8)
+
+## burnfallow:hydrorock twonekra (mystic_snake:1:drana_kalastria_bloodchief;the_reeve:1:drana_kalastria_bloodchief;unearth:4:nekrataal) seed 173
+matches 55.2 -> 56.9  +1.7 +/- 2.5   | game one 54.2 -> 55.1  +0.9 +/- 2.4   | later 53.1 -> 54.5  +1.5 +/- 2.7 (unpaired)   | n 1760
+by opponent: muster 46->58 (+12), corona 75->81 (+6), abyssalume 61->66 (+6), rabble 18->23 (+5), mill 78->81 (+4), countersnake 71->75 (+4), drakonyx 44->45 (+1), silt 82->80 (-2), pall 41->38 (-2), marducontrol 51->48 (-3), reeve 42->32 (-10)
+pairings lost clear of error: reeve -10+/-8
+ADR-168: below (estimate +1.7, lower bound -0.7)
+
+## burnfallow:reeve ub (forest:4:swamp;forest:3:island;wrackroot:1:swamp;reapers_forerunner:4:vampire_nighthawk;seraphina_the_initiative:2:drana_kalastria_bloodchief;the_reeve:2:abyssalume;wall_of_blossoms:4:silt_spirit;harmonize:1:the_meathook_massacre;putrefy:4:nekrataal) seed 173
+matches 60.0 -> 65.5  +5.5 +/- 2.7   | game one 57.2 -> 61.5  +4.3 +/- 2.7   | later 56.3 -> 60.4  +4.1 +/- 2.7 (unpaired)   | n 1760
+by opponent: rabble 15->34 (+20), mill 61->78 (+16), silt 66->82 (+16), drakonyx 57->67 (+10), muster 61->68 (+8), corona 82->87 (+5), countersnake 75->78 (+2), marducontrol 55->57 (+2), hydrorock 58->54 (-3), pall 69->64 (-5), abyssalume 61->51 (-9)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +5.5, lower bound +2.8)
+
+## burnfallow:reeve ublord (forest:6:swamp;forest:1:island;wrackroot:1:swamp;reapers_forerunner:4:vampire_nighthawk;seraphina_the_initiative:2:drana_kalastria_bloodchief;the_reeve:2:abyssalume;wall_of_blossoms:4:silt_spirit;harmonize:1:the_meathook_massacre;putrefy:4:lord_of_the_swamps) seed 173
+matches 60.0 -> 64.0  +4.0 +/- 2.7   | game one 57.2 -> 58.1  +0.9 +/- 2.7   | later 56.3 -> 60.2  +3.9 +/- 2.7 (unpaired)   | n 1760
+by opponent: silt 66->81 (+15), rabble 15->29 (+14), mill 61->74 (+13), marducontrol 55->64 (+9), drakonyx 57->61 (+4), muster 61->64 (+3), corona 82->85 (+3), countersnake 75->76 (+0), pall 69->67 (-2), hydrorock 58->51 (-7), abyssalume 61->52 (-8)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +4.0, lower bound +1.3); second seed owed
+
+## burnfallow:marducontrol mana (swamp:2:mountain) seed 173
+matches 51.6 -> 57.0  +5.4 +/- 2.3   | game one 49.3 -> 50.7  +1.4 +/- 2.1   | later 52.3 -> 56.9  +4.6 +/- 2.7 (unpaired)   | n 1760
+by opponent: muster 31->42 (+11), silt 75->84 (+9), corona 64->73 (+9), countersnake 54->62 (+8), hydrorock 49->56 (+6), reeve 45->49 (+4), mill 65->69 (+4), abyssalume 63->66 (+3), pall 48->51 (+3), drakonyx 42->44 (+2), rabble 32->31 (-1)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +5.4, lower bound +3.0)
+
+## burnfallow:marducontrol mana3 (swamp:3:mountain) seed 173
+matches 51.6 -> 58.4  +6.7 +/- 2.5   | game one 49.3 -> 50.2  +0.9 +/- 2.3   | later 52.3 -> 58.0  +5.7 +/- 2.7 (unpaired)   | n 1760
+by opponent: hydrorock 49->62 (+12), drakonyx 42->52 (+10), silt 75->84 (+9), muster 31->40 (+9), mill 65->72 (+8), reeve 45->52 (+7), corona 64->70 (+6), abyssalume 63->68 (+5), countersnake 54->58 (+4), pall 48->51 (+2), rabble 32->32 (+1)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +6.7, lower bound +4.2)
+
+## burnfallow:pall lord (typhoid_rats:4:lord_of_the_swamps) seed 173
+matches 49.9 -> 54.5  +4.6 +/- 2.8   | game one 52.3 -> 57.7  +5.4 +/- 2.8   | later 48.9 -> 51.1  +2.2 +/- 2.7 (unpaired)   | n 1760
+by opponent: hydrorock 59->69 (+9), marducontrol 52->60 (+8), silt 80->86 (+6), reeve 31->36 (+6), abyssalume 68->74 (+6), muster 24->29 (+5), drakonyx 26->31 (+5), rabble 31->35 (+4), countersnake 29->31 (+2), mill 69->70 (+1), corona 81->80 (-1)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +4.6, lower bound +1.9); second seed owed
+
+## burnfallow:pall monolord (the_usher:4:drana_kalastria_bloodchief;sacred_helix:1:the_meathook_massacre;mountain:2:swamp;plains:1:swamp;cairnbrand:1:swamp;typhoid_rats:4:lord_of_the_swamps) seed 173
+matches 49.9 -> 54.6  +4.7 +/- 3.0   | game one 52.3 -> 51.0  -1.3 +/- 2.9   | later 48.9 -> 53.8  +4.9 +/- 2.7 (unpaired)   | n 1760
+by opponent: countersnake 29->62 (+33), muster 24->46 (+22), reeve 31->48 (+17), marducontrol 52->68 (+17), drakonyx 26->35 (+9), rabble 31->38 (+7), mill 69->71 (+1), hydrorock 59->54 (-6), abyssalume 68->56 (-12), silt 80->62 (-18), corona 81->62 (-19)
+pairings lost clear of error: abyssalume -12+/-10, corona -19+/-10, silt -18+/-10
+ADR-168: CLEARS (estimate +4.7, lower bound +1.8); second seed owed
+
+## burnfallow:drakonyx elder (manaba:4:dungrove_elder) seed 173
+matches 58.5 -> 66.5  +8.0 +/- 2.6   | game one 59.0 -> 61.5  +2.4 +/- 2.5   | later 54.2 -> 61.7  +7.5 +/- 2.7 (unpaired)   | n 1760
+by opponent: corona 41->70 (+29), reeve 43->55 (+12), abyssalume 52->62 (+10), rabble 29->38 (+9), marducontrol 58->66 (+8), countersnake 69->77 (+8), muster 52->58 (+6), mill 79->83 (+4), hydrorock 56->61 (+4), silt 90->90 (+0), pall 74->72 (-2)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +8.0, lower bound +5.4)
+
+## burnfallow:drakonyx elderbaloths (manaba:4:dungrove_elder;the_emerald_keeper:3:rampaging_baloths) seed 173
+matches 58.5 -> 65.0  +6.5 +/- 2.6   | game one 59.0 -> 61.9  +2.8 +/- 2.5   | later 54.2 -> 60.1  +5.9 +/- 2.7 (unpaired)   | n 1760
+by opponent: corona 41->69 (+29), abyssalume 52->64 (+11), marducontrol 58->66 (+8), reeve 43->49 (+6), muster 52->58 (+6), countersnake 69->76 (+6), rabble 29->33 (+4), hydrorock 56->60 (+4), pall 74->74 (+0), mill 79->78 (-1), silt 90->88 (-2)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +6.5, lower bound +3.9)
+

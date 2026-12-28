@@ -1,0 +1,42 @@
+# The Open in matches (ADR-171) — 3960 best-of-three matches, 9705 games; game one on the registered sixties, games two and three sideboarded
+
+| list | matches | game one | games two and three | delta (later − game one) |
+|---|---|---|---|---|
+| **reaper** | 74.8 ± 3.3 | 68.7 ± 3.5 | 67.6 ± 3.0 | -1.1 |
+| **rabble** | 64.4 ± 3.7 | 56.5 ± 3.8 | 62.1 ± 3.1 | +5.6 |
+| **emeraldsnakes** | 64.2 ± 3.7 | 63.6 ± 3.7 | 58.2 ± 3.1 | -5.4 |
+| **ramp** | 58.1 ± 3.8 | 52.6 ± 3.8 | 57.2 ± 3.1 | +4.6 |
+| **drakonyx** | 57.5 ± 3.8 | 54.0 ± 3.8 | 55.4 ± 3.1 | +1.4 |
+| **kindling** | 56.4 ± 3.8 | 55.2 ± 3.8 | 53.7 ± 3.1 | -1.5 |
+| **stompy** | 46.7 ± 3.8 | 43.7 ± 3.8 | 50.1 ± 3.1 | +6.4 |
+| **unwinder** | 43.6 ± 3.8 | 48.3 ± 3.8 | 43.8 ± 3.2 | -4.5 |
+| **temurcontrol** | 39.9 ± 3.7 | 45.4 ± 3.8 | 41.4 ± 3.1 | -4.0 |
+| **tally** | 35.2 ± 3.6 | 37.1 ± 3.7 | 39.6 ± 3.1 | +2.5 |
+| **wurmspeaker** | 30.5 ± 3.5 | 38.3 ± 3.7 | 35.7 ± 3.0 | -2.6 |
+| **kiln** | 28.6 ± 3.4 | 36.7 ± 3.7 | 34.2 ± 3.1 | -2.5 |
+
+## The pairings that move most after sideboarding (the row list's side; each is its opponent's loss)
+
+| pairing | matches | game one | games two and three | delta |
+|---|---|---|---|---|
+| stompy over kiln | 78 (60) | 50 | 77 (91) | +27 |
+| reaper over kindling | 81 (60) | 57 | 78 (88) | +21 |
+| ramp over emeraldsnakes | 65 (60) | 47 | 66 (93) | +19 |
+| ramp over unwinder | 58 (60) | 43 | 61 (85) | +18 |
+| kiln over temurcontrol | 48 (60) | 38 | 56 (82) | +18 |
+| rabble over temurcontrol | 68 (60) | 55 | 73 (84) | +18 |
+| kindling over drakonyx | 48 (60) | 37 | 54 (93) | +17 |
+| wurmspeaker over kiln | 48 (60) | 38 | 55 (87) | +17 |
+| stompy over wurmspeaker | 75 (60) | 53 | 70 (93) | +17 |
+| drakonyx over kiln | 78 (60) | 60 | 75 (84) | +15 |
+| rabble over unwinder | 85 (60) | 67 | 82 (84) | +15 |
+| reaper over wurmspeaker | 83 (60) | 63 | 77 (90) | +13 |
+| stompy over unwinder | 50 (60) | 42 | 54 (92) | +13 |
+| rabble over kindling | 64 (60) | 52 | 64 (93) | +12 |
+| stompy over reaper | 24 (60) | 25 | 36 (87) | +11 |
+| ramp over reaper | 65 (60) | 53 | 64 (84) | +11 |
+| rabble over reaper | 31 (60) | 28 | 39 (88) | +11 |
+| unwinder over emeraldsnakes | 30 (60) | 28 | 39 (82) | +11 |
+| kiln over unwinder | 32 (60) | 32 | 42 (89) | +10 |
+| tally over emeraldsnakes | 24 (60) | 28 | 37 (89) | +10 |
+

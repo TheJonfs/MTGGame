@@ -1,0 +1,43 @@
+18 lists
+              collap marduc lumenc  reeve altcor corona hydror funpol   mean    ±
+collapse          --     62     83     71     73     90     91     82   78.9 2.3   vs the other 10: 89.2 {160}
+marducontrol      38     --     66     71     68     65     87     71   66.5 2.7   vs the other 10: 88.8 {160}
+lumenclio         17     34     --     72     41     67     79     61   53.0 2.7   vs the other 10: 84.2 {160}
+reeve             29     29     28     --     68     77     71     46   49.6 2.7   vs the other 10: 77.3 {160}
+altcorona         27     32     59     32     --     57     61     60   46.9 2.8   vs the other 10: 75.0 {160}
+corona            10     35     33     23     43     --     39     57   34.5 2.7   vs the other 10: 78.5 {160}
+hydrorock          9     13     21     29     39     61     --     35   29.5 2.5   vs the other 10: 77.5 {160}
+funpolice         18     29     39     54     40     43     65     --   41.1 2.8   vs the other 10: 71.0 {160}
+equilibrium, seven: collapse 100%
+equilibrium, all: collapse 100%
+resampled: Mardu alone (>=95%) 0.0033333333333333335 ; median Mardu share 0.0003324468085106383 {'collapse': 0.99, 'marducontrol': 0.0, 'lumenclio': 0.0, 'reeve': 0.0, 'altcorona': 0.0, 'corona': 0.0, 'hydrorock': 0.0, 'funpolice': 0.0}
+any list beats Mardu: [('collapse', 62, 160), ('corona', 35, 160), ('lumenclio', 34, 160), ('altcorona', 32, 160), ('reeve', 29, 160), ('rabble', 29, 60), ('funpolice', 29, 160), ('abyssalume', 25, 60), ('abzantokens', 23, 60), ('levy', 18, 60), ('hydrorock', 13, 160), ('tollgate', 10, 60), ('undertow', 3, 60), ('mill', 2, 60), ('silt', 2, 60), ('drakonyx', 0, 60), ('sacredminefield', 0, 60)]
+Mardu 0% of the seven: collapse 77 marducont 66 lumenclio 55 reeve 53 altcorona 49 funpolice 44 corona 37 hydrorock 35
+Mardu 10% of the seven: collapse 76 marducont 65 lumenclio 53 reeve 50 altcorona 48 funpolice 43 corona 36 hydrorock 33
+Mardu 25% of the seven: collapse 73 marducont 62 lumenclio 50 reeve 47 altcorona 45 funpolice 40 corona 36 hydrorock 29
+Mardu 50% of the seven: collapse 69 marducont 58 lumenclio 45 reeve 41 altcorona 41 funpolice 36 corona 36 hydrorock 24
+Mardu 75% of the seven: collapse 65 marducont 54 lumenclio 40 altcorona 37 corona 35 reeve 35 funpolice 33 hydrorock 19
+equilibrium without Mardu: collapse 100%
+resampled: Collapse alone (>=95%) 0.9966666666666667
+against Collapse: [('marducontrol', 38, 160), ('levy', 29, 160), ('reeve', 29, 160), ('altcorona', 27, 160), ('abzantokens', 21, 160), ('funpolice', 18, 160), ('lumenclio', 17, 160), ('undertow', 14, 160), ('rabble', 13, 160), ('mill', 12, 160), ('corona', 10, 160), ('abyssalume', 9, 160), ('hydrorock', 9, 160), ('silt', 4, 160), ('tollgate', 3, 160), ('drakonyx', 1, 160), ('sacredminefield', 1, 160)]
+equilibrium without Collapse: marducontrol 100%
+
+Collapse beside Corona and AltCorona, common opponents (same seeds, 91 and 173)
+collapse   85.4±1.3
+corona     64.8±1.7
+altcorona  66.3±1.8
+  hydrorock        collapse 91  corona 39  altcorona 61  n 160,160
+  lumenclio        collapse 83  corona 33  altcorona 59  n 160,160
+  reeve            collapse 71  corona 23  altcorona 32  n 160,160
+  abyssalume       collapse 91  corona 56  altcorona 72  n 160,160
+  mill             collapse 88  corona 54  altcorona 72  n 160,160
+  marducontrol     collapse 62  corona 35  altcorona 32  n 160,160
+  funpolice        collapse 82  corona 57  altcorona 60  n 160,160
+  undertow         collapse 86  corona 72  altcorona 70  n 160,160
+  silt             collapse 96  corona 86  altcorona 76  n 160,160
+  rabble           collapse 87  corona 81  altcorona 59  n 160,160
+  tollgate         collapse 97  corona 92  altcorona 89  n 160,160
+  drakonyx         collapse 99  corona 95  altcorona 89  n 160,160
+  abzantokens      collapse 79  corona 77  altcorona 66  n 160,160
+  sacredminefield  collapse 99  corona 99  altcorona 96  n 160,160
+  levy             collapse 71  corona 72  altcorona 60  n 160,160

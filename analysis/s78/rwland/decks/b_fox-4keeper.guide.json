@@ -1,0 +1,1 @@
+{"rows": [{"in": "foxglove_dose", "n": 4, "out": ["vigil_keeper"], "when": ["creatureDeck", "fewLarge", "control", "plan", "counters", "graveyard", "relics", "small", "someGraveyard", "large", "hexproof", "killers", "sweepers", "shrinks", "wide", "landdeck"]}], "only": true}

@@ -1,0 +1,10 @@
+72 jobs, failed 0 157 s
+A: 2 Rituals out, 4th Lumen, 4th Corontzasol                   Mardu 60.9 (+5.5±5.1) | other six 69.2 (+8.2±4.0) | lumenclio 72 reeve 55 hydrorock 78 rabble 62 levy 72 corona 76
+A + Valakuts to Mountains                                      Mardu 65.1 (+9.8±5.8) | other six 69.9 (+9.0±4.4) | lumenclio 70 reeve 51 hydrorock 80 rabble 68 levy 76 corona 74
+A + 2 Valakuts to Mountains                                    Mardu 61.9 (+6.5±5.5) | other six 69.4 (+8.5±4.4) | lumenclio 70 reeve 55 hydrorock 77 rabble 66 levy 72 corona 77
+A + a Plains to a Mountain                                     Mardu 60.9 (+5.5±5.4) | other six 71.3 (+10.4±4.1) | lumenclio 73 reeve 60 hydrorock 79 rabble 66 levy 74 corona 76
+A + 2 Angels to 2 Foxglove                                     Mardu 61.6 (+6.2±5.6) | other six 74.6 (+13.7±4.1) | lumenclio 79 reeve 57 hydrorock 77 rabble 67 levy 82 corona 84
+A + Valakuts to Mountains + 2 Foxglove                         Mardu 62.3 (+6.9±6.1) | other six 74.8 (+13.9±4.2) | lumenclio 82 reeve 58 hydrorock 81 rabble 70 levy 76 corona 82
+A + last 2 Rituals to 2 Tyrant                                 Mardu 59.4 (+4.0±5.8) | other six 65.5 (+4.6±4.5) | lumenclio 72 reeve 56 hydrorock 74 rabble 59 levy 67 corona 66
+A + last 2 Rituals to land + Tyrant, Valakuts to Mountains     Mardu 62.7 (+7.4±5.9) | other six 72.3 (+11.4±4.7) | lumenclio 78 reeve 60 hydrorock 80 rabble 62 levy 72 corona 82
+A + last 2 Rituals to 2 Foxglove, Valakuts to Mountains        Mardu 68.4 (+13.0±6.0) | other six 76.0 (+15.1±4.3) | lumenclio 85 reeve 69 hydrorock 81 rabble 72 levy 69 corona 80

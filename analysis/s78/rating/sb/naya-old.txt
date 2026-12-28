@@ -1,0 +1,182 @@
+
+rabble — its fifteen: 2 drakuseth_maw_of_flames, 3 foxglove_dose, 1 intuitive_mastery, 1 mox_emerald, 1 mox_pearl, 2 pyroclasm, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors, 1 wheel_of_fortune
+  vs tollgate: nothing
+  vs snakes: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for hordeling_outburst  [blockers] shocking_sharpshooter for hordeling_outburst
+  vs muster: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin  [blockers] wall_of_razors for raging_goblin
+  vs warband: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs tokens: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs auras: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs wurms: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for hordeling_outburst
+  vs lifegain: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs stompy: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs emeraldsnakes: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+  vs minefield: nothing
+  vs corona: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+
+tollgate — its fifteen (registered): 4 tormods_crypt, 2 reapers_forerunner, 2 char, 2 disenchant, 2 savage_twister, 2 swords_to_plowshares, 1 retribution_of_the_meek
+  vs rabble: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms
+  vs snakes: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms  [sweepers] savage_twister for wall_of_blossoms; savage_twister for reapers_forerunner
+  vs muster: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms  [blockers] wall_of_blossoms for reapers_forerunner; wall_of_blossoms for reapers_forerunner
+  vs warband: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms  [sweepers] savage_twister for wall_of_blossoms; savage_twister for reapers_forerunner
+  vs tokens: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms
+  vs auras: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms  [sweepers] savage_twister for wall_of_blossoms; savage_twister for reapers_forerunner
+  vs wurms: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms  [sweepers] savage_twister for wall_of_blossoms; savage_twister for reapers_forerunner
+  vs lifegain: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms  [sweepers] savage_twister for wall_of_blossoms; savage_twister for reapers_forerunner
+  vs stompy: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms  [sweepers] savage_twister for wall_of_blossoms; savage_twister for reapers_forerunner
+  vs emeraldsnakes: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms  [sweepers] savage_twister for wall_of_blossoms; savage_twister for reapers_forerunner  [blockers] wall_of_blossoms for reapers_forerunner; wall_of_blossoms for flametongue_kavu
+  vs minefield: nothing
+  vs corona: [creatures] swords_to_plowshares for wall_of_blossoms; swords_to_plowshares for wall_of_blossoms; char for wall_of_blossoms
+
+snakes — its fifteen (registered): 4 flametongue_kavu, 4 wrath_of_god, 2 char, 1 pyroclasm, 1 wave_of_reckoning, 1 sacred_helix, 2 airship_crash
+  vs rabble: [guide] flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; wrath_of_god for manaba; wrath_of_god for manaba; wrath_of_god for manaba; wrath_of_god for manaba; char for birds_of_paradise; char for birds_of_paradise; pyroclasm for birds_of_paradise  [creatures] sacred_helix for shocking_sharpshooter
+  vs tollgate: [guide] airship_crash for manaba; airship_crash for manaba
+  vs muster: [guide] flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; wrath_of_god for manaba; wrath_of_god for manaba; wrath_of_god for manaba; wrath_of_god for manaba; char for birds_of_paradise; char for birds_of_paradise; pyroclasm for birds_of_paradise  [creatures] sacred_helix for shocking_sharpshooter
+  vs warband: [guide] flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; wrath_of_god for manaba; wrath_of_god for manaba; wrath_of_god for manaba; wrath_of_god for manaba; char for birds_of_paradise; char for birds_of_paradise; pyroclasm for birds_of_paradise  [creatures] sacred_helix for shocking_sharpshooter
+  vs tokens: [guide] airship_crash for manaba; airship_crash for manaba  [creatures] sacred_helix for shocking_sharpshooter; char for shocking_sharpshooter; char for shocking_sharpshooter
+  vs auras: [guide] wrath_of_god for rage_cobra; wrath_of_god for rage_cobra; wrath_of_god for rage_cobra; wrath_of_god for rage_cobra; wave_of_reckoning for manaba; pyroclasm for manaba; airship_crash for manaba; airship_crash for manaba  [creatures] sacred_helix for shocking_sharpshooter; char for shocking_sharpshooter; char for shocking_sharpshooter
+  vs wurms: [guide] flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; wrath_of_god for manaba; wrath_of_god for manaba; wrath_of_god for manaba; wrath_of_god for manaba; char for birds_of_paradise; char for birds_of_paradise; pyroclasm for birds_of_paradise  [creatures] sacred_helix for shocking_sharpshooter  [sweepe
+  vs lifegain: [creatures] sacred_helix for shocking_sharpshooter; char for shocking_sharpshooter; char for shocking_sharpshooter
+  vs stompy: [guide] wrath_of_god for rage_cobra; wrath_of_god for rage_cobra; wrath_of_god for rage_cobra; wrath_of_god for rage_cobra; wave_of_reckoning for manaba; pyroclasm for manaba; airship_crash for manaba; airship_crash for manaba  [creatures] sacred_helix for shocking_sharpshooter; char for shocking_sharpshooter; char for shocking_sharpshooter
+  vs emeraldsnakes: [guide] flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; flametongue_kavu for rage_cobra; wrath_of_god for manaba; wrath_of_god for manaba; wrath_of_god for manaba; wrath_of_god for manaba; char for birds_of_paradise; char for birds_of_paradise; pyroclasm for birds_of_paradise  [creatures] sacred_helix for shocking_sharpshooter 
+  vs minefield: [guide] airship_crash for manaba; airship_crash for manaba
+  vs corona: [creatures] sacred_helix for shocking_sharpshooter; char for shocking_sharpshooter; char for shocking_sharpshooter
+
+muster — its fifteen: 2 disenchant, 1 domain_pouncer, 2 lumen_the_hearth_fire, 1 mox_emerald, 4 sacred_helix, 2 tormods_crypt, 1 wall_of_reverence, 2 wrath_of_god
+  vs rabble: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs tollgate: nothing
+  vs snakes: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace  [sweepers] wrath_of_god for fencing_ace; wrath_of_god for fencing_ace  [blockers] domain_pouncer for fencing_ace; wall_of_reverence for savannah_lions
+  vs warband: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs tokens: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs auras: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs wurms: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace  [sweepers] wrath_of_god for fencing_ace; wrath_of_god for fencing_ace
+  vs lifegain: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs stompy: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs emeraldsnakes: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace  [sweepers] wrath_of_god for fencing_ace; wrath_of_god for fencing_ace  [blockers] wall_of_reverence for fencing_ace
+  vs minefield: nothing
+  vs corona: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+
+warband — its fifteen: 2 disenchant, 1 domain_pouncer, 1 lumen_the_hearth_fire, 1 mox_emerald, 2 powerstone_minefield, 3 sacred_helix, 2 tormods_crypt, 1 wall_of_reverence, 2 wrath_of_god
+  vs rabble: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs tollgate: nothing
+  vs snakes: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker  [sweepers] wrath_of_god for goblin_piker; wrath_of_god for hordeling_outburst  [blockers] domain_pouncer for hordeling_outburst; wall_of_reverence for hordeling_outburst
+  vs muster: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker  [blockers] wall_of_reverence for goblin_piker
+  vs tokens: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs auras: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs wurms: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker  [sweepers] wrath_of_god for goblin_piker; wrath_of_god for hordeling_outburst
+  vs lifegain: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs stompy: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs emeraldsnakes: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker  [sweepers] wrath_of_god for goblin_piker; wrath_of_god for hordeling_outburst  [blockers] wall_of_reverence for hordeling_outburst
+  vs minefield: nothing
+  vs corona: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+
+tokens — its fifteen: 2 disenchant, 1 domain_pouncer, 2 lumen_the_hearth_fire, 1 mox_emerald, 4 sacred_helix, 2 tormods_crypt, 1 wall_of_reverence, 2 wrath_of_god
+  vs rabble: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+  vs tollgate: nothing
+  vs snakes: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for hordeling_outburst  [blockers] domain_pouncer for hordeling_outburst; wall_of_reverence for hordeling_outburst
+  vs muster: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm  [blockers] wall_of_reverence for raise_the_alarm
+  vs warband: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+  vs auras: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+  vs wurms: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for hordeling_outburst
+  vs lifegain: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+  vs stompy: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+  vs emeraldsnakes: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for hordeling_outburst  [blockers] wall_of_reverence for hordeling_outburst
+  vs minefield: nothing
+  vs corona: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+
+auras — its fifteen: 2 airship_crash, 1 disenchant, 1 domain_pouncer, 1 earthrise, 1 mox_ruby, 3 swords_to_plowshares, 1 the_emerald_keeper, 2 tormods_crypt, 1 wall_of_reverence, 2 wrath_of_god
+  vs rabble: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+  vs tollgate: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose
+  vs snakes: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs muster: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose  [creatures] swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] wall_of_reverence for gladecover_scout
+  vs warband: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+  vs tokens: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose  [creatures] swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+  vs wurms: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+  vs lifegain: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+  vs stompy: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose  [creatures] swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+  vs emeraldsnakes: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] wall_of_reverence for blurred_mongoose
+  vs minefield: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose
+  vs corona: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+
+wurms — its fifteen: 4 airship_crash, 1 domain_pouncer, 1 earthrise, 1 mox_pearl, 1 mox_ruby, 2 the_emerald_keeper, 2 titania_protector_of_argoth, 2 tormods_crypt, 1 wall_of_blossoms
+  vs rabble: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner
+  vs tollgate: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner
+  vs snakes: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] domain_pouncer for wood_elves; treetop_snarespinner for wood_elves
+  vs muster: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner  [blockers] wall_of_blossoms for wood_elves
+  vs warband: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner
+  vs tokens: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner
+  vs auras: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner
+  vs lifegain: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner
+  vs stompy: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner
+  vs emeraldsnakes: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] wall_of_blossoms for treetop_snarespinner
+  vs minefield: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner
+  vs corona: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner
+
+lifegain — its fifteen: 2 airship_crash, 1 disenchant, 1 domain_pouncer, 1 earthrise, 1 foxglove_dose, 2 sacred_helix, 4 savage_twister, 2 tormods_crypt, 1 wall_of_reverence
+  vs rabble: [creatures] sacred_helix for spirit_link; sacred_helix for spirit_link; foxglove_dose for grazing_gladehart
+  vs tollgate: [relics] airship_crash for spirit_link; airship_crash for spirit_link
+  vs snakes: [creatures] sacred_helix for spirit_link; sacred_helix for spirit_link; foxglove_dose for grazing_gladehart  [blockers] domain_pouncer for grazing_gladehart; wall_of_reverence for grazing_gladehart
+  vs muster: [relics] airship_crash for spirit_link; airship_crash for spirit_link  [creatures] sacred_helix for grazing_gladehart; sacred_helix for grazing_gladehart; foxglove_dose for grazing_gladehart  [blockers] wall_of_reverence for grazing_gladehart
+  vs warband: [creatures] sacred_helix for spirit_link; sacred_helix for spirit_link; foxglove_dose for grazing_gladehart
+  vs tokens: [relics] airship_crash for spirit_link; airship_crash for spirit_link  [creatures] sacred_helix for grazing_gladehart; sacred_helix for grazing_gladehart; foxglove_dose for grazing_gladehart
+  vs auras: [relics] airship_crash for spirit_link; airship_crash for spirit_link  [creatures] sacred_helix for grazing_gladehart; sacred_helix for grazing_gladehart; foxglove_dose for grazing_gladehart
+  vs wurms: [creatures] sacred_helix for spirit_link; sacred_helix for spirit_link; foxglove_dose for grazing_gladehart  [sweepers] savage_twister for grazing_gladehart; savage_twister for grazing_gladehart
+  vs stompy: [relics] airship_crash for spirit_link; airship_crash for spirit_link  [creatures] sacred_helix for grazing_gladehart; sacred_helix for grazing_gladehart; foxglove_dose for grazing_gladehart
+  vs emeraldsnakes: [creatures] sacred_helix for spirit_link; sacred_helix for spirit_link; foxglove_dose for grazing_gladehart  [sweepers] savage_twister for grazing_gladehart; savage_twister for grazing_gladehart  [blockers] wall_of_reverence for grazing_gladehart
+  vs minefield: [relics] airship_crash for spirit_link; airship_crash for spirit_link
+  vs corona: [creatures] sacred_helix for spirit_link; sacred_helix for spirit_link; foxglove_dose for grazing_gladehart
+
+stompy — its fifteen: 2 airship_crash, 1 domain_pouncer, 1 earthrise, 3 foxglove_dose, 1 mox_pearl, 4 savage_twister, 2 tormods_crypt, 1 wall_of_razors
+  vs rabble: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs tollgate: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser
+  vs snakes: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] domain_pouncer for centaur_courser
+  vs muster: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser  [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for rumbling_baloth  [blockers] wall_of_razors for rumbling_baloth
+  vs warband: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs tokens: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser  [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for rumbling_baloth
+  vs auras: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser  [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for rumbling_baloth
+  vs wurms: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs lifegain: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs emeraldsnakes: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] wall_of_razors for centaur_courser
+  vs minefield: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser
+  vs corona: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+
+emeraldsnakes — its fifteen (registered): 2 airship_crash, 2 foxglove_dose, 2 savage_twister, 2 tormods_crypt, 2 pelakka_wurm, 2 penumbra_wurm, 1 baru_wurmspeaker, 2 wall_of_razors
+  vs rabble: [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary; airship_crash for elvish_visionary
+  vs tollgate: [relics] airship_crash for elvish_visionary; airship_crash for elvish_visionary
+  vs snakes: [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary; airship_crash for elvish_visionary
+  vs muster: [relics] airship_crash for elvish_visionary; airship_crash for elvish_visionary  [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary  [blockers] wall_of_razors for gaean_wurm; wall_of_razors for gaean_wurm
+  vs warband: [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary; airship_crash for elvish_visionary
+  vs tokens: [relics] airship_crash for elvish_visionary; airship_crash for elvish_visionary  [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary
+  vs auras: [relics] airship_crash for elvish_visionary; airship_crash for elvish_visionary  [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary
+  vs wurms: [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary; airship_crash for elvish_visionary
+  vs lifegain: [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary; airship_crash for elvish_visionary
+  vs stompy: [relics] airship_crash for elvish_visionary; airship_crash for elvish_visionary  [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary
+  vs minefield: [relics] airship_crash for elvish_visionary; airship_crash for elvish_visionary
+  vs corona: [creatures] foxglove_dose for elvish_visionary; foxglove_dose for elvish_visionary; airship_crash for elvish_visionary
+
+minefield — its fifteen (registered): 4 foxglove_dose, 4 pyroclasm, 1 flametongue_kavu, 2 drakuseth_maw_of_flames, 2 lightning_bolt, 2 char
+  vs rabble: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves
+  vs tollgate: nothing
+  vs snakes: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for wall_of_blossoms
+  vs muster: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves
+  vs warband: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for wall_of_blossoms
+  vs tokens: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves
+  vs auras: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for wall_of_blossoms
+  vs wurms: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for wall_of_blossoms
+  vs lifegain: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for wall_of_blossoms
+  vs stompy: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for wall_of_blossoms
+  vs emeraldsnakes: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves  [sweepers] pyroclasm for wood_elves; pyroclasm for wall_of_blossoms  [blockers] wall_of_blossoms for highland_ritual
+  vs corona: [creatures] foxglove_dose for wood_elves; foxglove_dose for wood_elves; foxglove_dose for wood_elves
+
+corona — its fifteen (registered): 1 pyroclasm, 3 wrath_of_god, 3 powerstone_minefield, 4 terrain_collapse, 4 flametongue_kavu
+  vs rabble: nothing
+  vs tollgate: nothing
+  vs snakes: [sweepers] wrath_of_god for highland_ritual; wrath_of_god for highland_ritual
+  vs muster: nothing
+  vs warband: nothing
+  vs tokens: nothing
+  vs auras: nothing
+  vs wurms: [sweepers] wrath_of_god for highland_ritual; wrath_of_god for highland_ritual
+  vs lifegain: nothing
+  vs stompy: nothing
+  vs emeraldsnakes: [sweepers] wrath_of_god for highland_ritual; wrath_of_god for highland_ritual
+  vs minefield: nothing

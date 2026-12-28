@@ -1,0 +1,1 @@
+{"rows": [{"in": "tormods_crypt", "n": 2, "out": ["sacred_helix"], "when": ["creatureDeck", "fewLarge", "control", "plan", "counters", "graveyard", "relics", "small", "someGraveyard", "large", "hexproof", "killers", "sweepers", "shrinks", "wide", "landdeck"]}], "only": true}

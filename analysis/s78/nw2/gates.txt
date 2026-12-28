@@ -1,0 +1,8 @@
+bodies         12 lists | top emeraldsnakes 73, reaperclio 70, marducontrol 65, mbclio 58, bantsnake 52, stampede 52, muster 49 | beat the leader [] | best mix {'emeraldsnakes': 100} | 40+: 8
+nothing-dear   13 lists | top emeraldsnakes 70, minefield 64, hexaura 55, muster 54, marducontrol 53, rabble 53, mbclio 52 | beat the leader [('br', 52)] | best mix {'emeraldsnakes': 74, 'br': 19, 'thicket': 7} | 40+: 11
+nothing-sudden 15 lists | top emeraldsnakes 69, reaperclio 67, flashsnakes 66, elder 65, drakonyx 60, marducontrol 60, wurmspeaker 49 | beat the leader [] | best mix {'emeraldsnakes': 100} | 40+: 11
+nothing-weak   16 lists | top collapse 83, marducontrol 80, lumenclio 73, reeve 64, levy 60, hydrorock 59, funpolice 58 | beat the leader [('levy', 58)] | best mix {'levy': 39, 'collapse': 36, 'marducontrol': 26} | 40+: 11
+hearthspire    12 lists | top rabble 73, reeve 69, drakonyx 63, hydrorock 62, muster 62, corona 61, abyssalume 56 | beat the leader [('drakonyx', 54)] | best mix {'drakonyx': 47, 'rabble': 43, 'reeve': 11} | 40+: 7
+burnfallow     12 lists | top rabble 76, drakonyx 65, reeve 59, marducontrol 58, muster 58, pall 56, hydrorock 55 | beat the leader [] | best mix {'rabble': 100} | 40+: 8
+nightbower     12 lists | top corona 69, muster 61, marducontrol 57, hydrorock 56, drakonyx 56, rabble 55, reeve 55 | beat the leader [] | best mix {'corona': 100} | 40+: 9
+volmaw         14 lists | top rabble 69, reeve 66, stompy 64, mill 62, drakonyx 56, undertow 55, undertowg 54 | beat the leader [('stompy', 51), ('drakonyx', 52), ('corona', 58)] | best mix {'stompy': 55, 'rabble': 42} | 40+: 11

@@ -1,0 +1,17 @@
+10 decks, 0 bad 
+165 jobs, failed 0 177 s
+base_marducontrol 43.1 (+0.0±0.0) corona 44 drakon 36 hydror 46 silt 54 abyssa 42 rabble 32 muster 34 reeve 26 pall 58 counte 62 mill 40
+M1             67.2 (+24.1±4.9) corona 80 drakon 48 hydror 69 silt 86 abyssa 68 rabble 44 muster 64 reeve 42 pall 74 counte 84 mill 80
+M2             59.0 (+15.9±4.9) corona 69 drakon 50 hydror 52 silt 72 abyssa 56 rabble 48 muster 58 reeve 24 pall 76 counte 76 mill 68
+base_silt      31.3 (+0.0±0.0) corona 44 drakon 14 hydror 26 abyssa 24 rabble 14 muster 20 reeve 30 marduc 46 pall 38 counte 52 mill 36
+S1             38.7 (+7.5±5.1) corona 36 drakon 34 hydror 32 abyssa 48 rabble 16 muster 24 reeve 28 marduc 48 pall 50 counte 62 mill 48
+S2             35.3 (+4.0±5.0) corona 48 drakon 20 hydror 16 abyssa 44 rabble 14 muster 32 reeve 30 marduc 40 pall 62 counte 52 mill 30
+base_mill      41.8 (+0.0±0.0) corona 44 drakon 30 hydror 34 silt 64 abyssa 34 rabble 20 muster 26 reeve 38 marduc 60 pall 46 counte 64
+Mi1            44.2 (+2.4±5.3) corona 46 drakon 44 hydror 40 silt 62 abyssa 44 rabble 16 muster 28 reeve 26 marduc 52 pall 60 counte 68
+Mi2            50.4 (+8.5±5.3) corona 42 drakon 32 hydror 44 silt 58 abyssa 60 rabble 32 muster 42 reeve 48 marduc 70 pall 58 counte 68
+base_pall      37.5 (+0.0±0.0) corona 20 drakon 34 hydror 40 silt 62 abyssa 46 rabble 24 muster 18 reeve 20 marduc 42 counte 52 mill 54
+P1             61.1 (+23.6±4.9) corona 64 drakon 40 hydror 58 silt 82 abyssa 60 rabble 44 muster 50 reeve 54 marduc 64 counte 80 mill 76
+P2             45.8 (+8.4±4.8) corona 44 drakon 44 hydror 28 silt 48 abyssa 60 rabble 30 muster 42 reeve 22 marduc 50 counte 72 mill 64
+base_countersnake 33.7 (+0.0±0.0) corona 38 drakon 34 hydror 25 silt 48 abyssa 26 rabble 20 muster 22 reeve 36 marduc 38 pall 48 mill 36
+C1             58.2 (+24.5±5.3) corona 72 drakon 56 hydror 46 silt 54 abyssa 62 rabble 54 muster 48 reeve 56 marduc 60 pall 66 mill 66
+C2             49.7 (+16.0±5.4) corona 56 drakon 34 hydror 44 silt 36 abyssa 42 rabble 42 muster 48 reeve 56 marduc 54 pall 70 mill 65

@@ -1,0 +1,18 @@
+136 jobs, failed 0 345 s
+as given                                             Mardu 55.4 (+0.0±0.0) | other six 60.9 (+0.0±0.0) | lumenclio 71 reeve 47 hydrorock 69 rabble 54 levy 58 corona 66
+Valakut 4>2, +2 Mountain                             Mardu 57.9 (+2.5±4.5) | other six 62.3 (+1.3±3.5) | lumenclio 72 reeve 46 hydrorock 67 rabble 58 levy 56 corona 74
+Valakut 4>0, +4 Mountain                             Mardu 56.1 (+0.8±5.0) | other six 65.1 (+4.2±3.9) | lumenclio 70 reeve 46 hydrorock 75 rabble 64 levy 66 corona 69
+Badlands 4>0, +4 Mountain                            Mardu 55.5 (+0.1±3.3) | other six 63.0 (+2.1±2.6) | lumenclio 76 reeve 48 hydrorock 72 rabble 56 levy 59 corona 68
+one Plains for a Mountain                            Mardu 55.6 (+0.2±2.6) | other six 63.9 (+3.0±2.2) | lumenclio 78 reeve 49 hydrorock 73 rabble 56 levy 58 corona 70
+25th land (Mountain) for a Ritual                    Mardu 52.2 (-3.1±4.9) | other six 63.2 (+2.2±3.9) | lumenclio 69 reeve 56 hydrorock 69 rabble 55 levy 61 corona 69
+Rituals 4>2, +2 Tyrant                               Mardu 57.2 (+1.9±5.3) | other six 66.0 (+5.1±4.1) | lumenclio 70 reeve 55 hydrorock 73 rabble 57 levy 69 corona 72
+Rituals 4>2, +4th Lumen +4th Corontzasol             Mardu 60.9 (+5.5±5.1) | other six 69.2 (+8.2±4.0) | lumenclio 72 reeve 55 hydrorock 78 rabble 62 levy 72 corona 76
+Lumen 4 for a Ritual                                 Mardu 59.2 (+3.9±4.2) | other six 66.2 (+5.2±3.2) | lumenclio 78 reeve 53 hydrorock 70 rabble 61 levy 60 corona 75
+Lumen 4 for an Angel                                 Mardu 56.1 (+0.8±2.5) | other six 63.7 (+2.8±2.2) | lumenclio 73 reeve 45 hydrorock 67 rabble 64 levy 63 corona 70
+Angels 4>2, +2 Tyrant                                Mardu 56.0 (+0.6±4.3) | other six 62.0 (+1.1±3.4) | lumenclio 68 reeve 46 hydrorock 71 rabble 58 levy 60 corona 68
+Angels 4>2, +2 Correspondence                        Mardu 51.7 (-3.6±4.4) | other six 60.4 (-0.5±3.6) | lumenclio 72 reeve 44 hydrorock 71 rabble 56 levy 55 corona 65
+Angels 4>0, +4 Correspondence                        Mardu 39.2 (-16.1±5.1) | other six 56.2 (-4.8±4.3) | lumenclio 67 reeve 36 hydrorock 73 rabble 44 levy 53 corona 64
+Angels 4>2, +2 Foxglove                              Mardu 57.4 (+2.0±4.5) | other six 67.8 (+6.8±3.7) | lumenclio 76 reeve 53 hydrorock 72 rabble 64 levy 60 corona 82
+Terrain Collapse 4>0, +4 Correspondence              Mardu 37.9 (-17.5±6.0) | other six 52.5 (-8.4±4.6) | lumenclio 55 reeve 35 hydrorock 62 rabble 53 levy 57 corona 53
+Molten Rain 4>0, +4 Correspondence                   Mardu 37.0 (-18.4±5.8) | other six 55.9 (-5.0±4.5) | lumenclio 65 reeve 36 hydrorock 68 rabble 56 levy 52 corona 59
+both 8>0, +4 Correspondence +2 Cloudshift +2 Tyrant  Mardu 32.1 (-23.2±6.3) | other six 50.0 (-10.9±4.7) | lumenclio 55 reeve 28 hydrorock 52 rabble 54 levy 59 corona 52

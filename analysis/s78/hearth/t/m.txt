@@ -1,0 +1,42 @@
+# The Open in matches (ADR-171) — 3960 best-of-three matches, 9826 games; game one on the registered sixties, games two and three sideboarded
+
+| list | matches | game one | games two and three | delta (later − game one) |
+|---|---|---|---|---|
+| **marducontrol** | 64.2 ± 3.7 | 56.1 ± 3.8 | 61.7 ± 3.1 | +5.7 |
+| **rabble** | 63.5 ± 3.7 | 60.5 ± 3.7 | 59.9 ± 3.1 | -0.5 |
+| **pall** | 60.2 ± 3.7 | 57.8 ± 3.8 | 55.4 ± 3.1 | -2.4 |
+| **reeve** | 57.3 ± 3.8 | 55.2 ± 3.8 | 54.5 ± 3.1 | -0.8 |
+| **countersnake** | 51.8 ± 3.8 | 49.1 ± 3.8 | 52.7 ± 3.1 | +3.6 |
+| **drakonyx** | 48.9 ± 3.8 | 48.6 ± 3.8 | 48.3 ± 3.1 | -0.3 |
+| **hydrorock** | 46.4 ± 3.8 | 49.5 ± 3.8 | 47.6 ± 3.1 | -2.0 |
+| **muster** | 45.8 ± 3.8 | 48.6 ± 3.8 | 46.0 ± 3.1 | -2.7 |
+| **corona** | 44.4 ± 3.8 | 41.1 ± 3.8 | 49.5 ± 3.1 | +8.5 |
+| **mill** | 44.2 ± 3.8 | 50.5 ± 3.8 | 43.3 ± 3.1 | -7.2 |
+| **abyssalume** | 43.1 ± 3.8 | 44.8 ± 3.8 | 45.6 ± 3.1 | +0.7 |
+| **silt** | 30.4 ± 3.5 | 38.2 ± 3.7 | 35.4 ± 3.0 | -2.8 |
+
+## The pairings that move most after sideboarding (the row list's side; each is its opponent's loss)
+
+| pairing | matches | game one | games two and three | delta |
+|---|---|---|---|---|
+| marducontrol over mill | 77 (60) | 45 | 77 (94) | +32 |
+| corona over silt | 52 (60) | 30 | 62 (91) | +32 |
+| countersnake over pall | 47 (60) | 30 | 56 (87) | +26 |
+| reeve over drakonyx | 67 (60) | 50 | 70 (86) | +20 |
+| corona over mill | 43 (60) | 33 | 53 (91) | +19 |
+| mill over hydrorock | 53 (60) | 38 | 57 (87) | +19 |
+| drakonyx over mill | 45 (60) | 37 | 54 (84) | +17 |
+| hydrorock over abyssalume | 62 (60) | 48 | 64 (90) | +16 |
+| drakonyx over countersnake | 45 (60) | 35 | 51 (89) | +16 |
+| marducontrol over abyssalume | 78 (60) | 61 | 76 (83) | +15 |
+| countersnake over mill | 55 (60) | 47 | 61 (91) | +14 |
+| marducontrol over reeve | 53 (60) | 43 | 57 (88) | +14 |
+| rabble over pall | 41 (60) | 37 | 49 (88) | +13 |
+| abyssalume over drakonyx | 50 (60) | 43 | 56 (93) | +13 |
+| pall over reeve | 48 (60) | 40 | 52 (96) | +12 |
+| corona over rabble | 48 (60) | 40 | 52 (85) | +12 |
+| abyssalume over mill | 53 (60) | 43 | 55 (91) | +12 |
+| abyssalume over silt | 67 (60) | 53 | 64 (90) | +11 |
+| corona over drakonyx | 48 (60) | 42 | 53 (91) | +11 |
+| muster over hydrorock | 53 (60) | 45 | 55 (86) | +10 |
+

@@ -1,0 +1,72 @@
+## peasant:wskies king (restoration_angel:4:king_of_the_plains) seed 173
+matches 64.7 -> 71.5  +6.8 +/- 1.7   | game one 65.6 -> 70.1  +4.5 +/- 1.4   | later 57.8 -> 63.0  +5.2 +/- 2.4 (unpaired)   | n 2240
+by opponent: urcontrol 61->82 (+21), brdjinn 58->74 (+16), stompy 58->72 (+14), muster 78->89 (+11), br 64->76 (+11), rabble 63->72 (+9), naya 46->53 (+8), tokens 84->90 (+6), mbc 63->67 (+4), bw 48->51 (+3), skies 50->51 (+1), wbbasilisk 98->98 (-1), elder 62->62 (-1), skieswall 72->65 (-7)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +6.8, lower bound +5.2)
+
+## abzan:wskies king (restoration_angel:4:king_of_the_plains) seed 173
+matches 50.8 -> 53.7  +2.9 +/- 1.9   | game one 53.9 -> 55.9  +2.0 +/- 1.7   | later 48.9 -> 50.3  +1.4 +/- 2.9 (unpaired)   | n 1600
+by opponent: levy 56->64 (+8), abzantokens 58->66 (+8), bw 47->53 (+6), bfh 66->69 (+2), bwmassacrats 56->58 (+2), auras 71->72 (+2), roll 44->46 (+1), warden 21->21 (+0), thicket 69->69 (+0), chancel 20->19 (-1)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +2.9, lower bound +1.0); second seed owed
+
+## peasant:mbc lord (nekrataal:4:lord_of_the_swamps) seed 173
+matches 57.2 -> 63.2  +6.0 +/- 1.9   | game one 53.6 -> 58.4  +4.8 +/- 1.7   | later 55.5 -> 59.8  +4.4 +/- 2.4 (unpaired)   | n 2240
+by opponent: br 36->65 (+29), brdjinn 35->63 (+28), bw 48->71 (+22), wbbasilisk 72->82 (+10), elder 26->34 (+9), rabble 57->65 (+8), tokens 46->51 (+6), urcontrol 96->98 (+2), skies 46->46 (+1), muster 77->75 (-2), stompy 91->89 (-2), skieswall 61->58 (-3), wskies 37->32 (-5), naya 76->58 (-18)
+pairings lost clear of error: naya -18+/-7
+ADR-168: CLEARS (estimate +6.0, lower bound +4.1)
+
+## grixis:mbc lord (nekrataal:4:lord_of_the_swamps) seed 173
+matches 27.1 -> 40.9  +13.7 +/- 1.8   | game one 36.0 -> 44.9  +8.9 +/- 1.6   | later 33.0 -> 43.6  +10.6 +/- 2.3 (unpaired)   | n 2240
+by opponent: kindling 37->69 (+32), ashen 29->60 (+31), massacrats 14->32 (+18), mbclio 12->29 (+17), br 29->46 (+17), kiln 28->42 (+14), abyssalume 16->30 (+14), clio 10->21 (+11), rabble 8->18 (+11), writ 29->39 (+10), undertow 48->56 (+8), tally 35->43 (+8), tempo 28->32 (+4), monoblue 58->54 (-3)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +13.7, lower bound +11.9)
+
+## esper:mbc lord (nekrataal:4:lord_of_the_swamps) seed 173
+matches 36.1 -> 44.2  +8.1 +/- 2.7   | game one 40.3 -> 47.7  +7.3 +/- 2.2   | later 41.0 -> 45.6  +4.5 +/- 3.2 (unpaired)   | n 1280
+by opponent: levy 26->41 (+14), locks 31->45 (+14), bwtokens 28->41 (+12), wbcontrol 48->60 (+12), writ 32->42 (+10), tempo 29->34 (+6), undertow 62->62 (+0), skies 32->29 (-3)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +8.1, lower bound +5.4)
+
+## sultai:mbc lord (nekrataal:4:lord_of_the_swamps) seed 173
+matches 37.3 -> 47.6  +10.3 +/- 2.1   | game one 40.7 -> 44.7  +4.0 +/- 1.9   | later 41.6 -> 50.0  +8.5 +/- 2.7 (unpaired)   | n 1760
+by opponent: writ 26->45 (+19), bfh 69->88 (+18), hydrorock 24->41 (+17), massocrafts 20->34 (+14), auras 32->44 (+11), reeve 8->19 (+11), depths 21->29 (+8), undertow 57->64 (+8), tempo 35->42 (+8), mill 57->62 (+5), wurmspeaker 59->56 (-4)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +10.3, lower bound +8.3)
+
+## grixis:kindling primal (furnace_whelp:2:primal_of_the_mountains;arc_mage:2:primal_of_the_mountains) seed 173
+matches 45.9 -> 67.7  +21.8 +/- 2.0   | game one 47.7 -> 63.1  +15.4 +/- 1.7   | later 47.1 -> 62.2  +15.1 +/- 2.4 (unpaired)   | n 2240
+by opponent: massacrats 36->70 (+34), abyssalume 19->52 (+32), mbclio 28->59 (+31), kiln 51->79 (+28), rabble 16->43 (+27), clio 43->68 (+24), ashen 54->76 (+22), writ 41->62 (+21), br 31->50 (+19), tempo 48->64 (+17), undertow 72->87 (+15), mbc 63->78 (+14), monoblue 60->72 (+12), tally 79->88 (+9)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +21.8, lower bound +19.8)
+
+## jund:kindling primal (furnace_whelp:2:primal_of_the_mountains;arc_mage:2:primal_of_the_mountains) seed 173
+matches 38.0 -> 50.6  +12.6 +/- 2.4   | game one 38.9 -> 51.5  +12.6 +/- 1.9   | later 42.9 -> 49.7  +6.8 +/- 2.8 (unpaired)   | n 1600
+by opponent: dragons 48->74 (+25), rabble 16->38 (+23), ashen 54->74 (+19), stompy 35->48 (+13), auras 21->32 (+11), sweep 48->59 (+11), reaper 20->29 (+10), wurmspeaker 52->60 (+8), emeraldsnakes 32->39 (+8), bfh 55->53 (-2)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +12.6, lower bound +10.2)
+
+## temur:kindling primal (furnace_whelp:2:primal_of_the_mountains;arc_mage:2:primal_of_the_mountains) seed 173
+matches 36.9 -> 55.3  +18.4 +/- 2.4   | game one 40.5 -> 53.9  +13.4 +/- 1.8   | later 41.2 -> 53.6  +12.5 +/- 2.7 (unpaired)   | n 1760
+by opponent: ramp 21->53 (+32), kiln 46->77 (+30), unwinder 42->71 (+29), stompy 37->55 (+18), tally 72->90 (+18), reaper 13->30 (+17), rabble 19->36 (+17), temurcontrol 52->66 (+14), drakonyx 28->41 (+13), wurmspeaker 51->59 (+8), emeraldsnakes 24->32 (+7)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +18.4, lower bound +16.1)
+
+## naya:rabble primal (flametongue_kavu:4:primal_of_the_mountains) seed 173
+matches 53.3 -> 60.7  +7.4 +/- 2.0   | game one 49.6 -> 55.3  +5.8 +/- 1.7   | later 53.2 -> 58.1  +4.9 +/- 2.6 (unpaired)   | n 1920
+by opponent: tollgate 15->48 (+33), minefield 37->65 (+28), auras 65->81 (+17), lifegain 52->58 (+6), corona 48->53 (+6), warband 67->69 (+2), emeraldsnakes 60->62 (+2), tokens 44->45 (+2), wurms 61->62 (+1), stompy 59->57 (-2), muster 69->67 (-2), snakes 63->60 (-3)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +7.4, lower bound +5.4)
+
+## temur:rabble primal (flametongue_kavu:4:primal_of_the_mountains) seed 173
+matches 61.1 -> 65.3  +4.2 +/- 1.9   | game one 59.1 -> 60.6  +1.5 +/- 1.4   | later 57.0 -> 60.7  +3.7 +/- 2.7 (unpaired)   | n 1760
+by opponent: temurcontrol 65->80 (+14), ramp 32->45 (+13), reaper 29->40 (+11), kindling 81->85 (+5), drakonyx 43->48 (+4), stompy 62->66 (+4), kiln 82->84 (+2), emeraldsnakes 37->38 (+2), tally 88->89 (+1), unwinder 82->82 (-1), wurmspeaker 72->62 (-9)
+pairings lost clear of error: wurmspeaker -9+/-5
+ADR-168: CLEARS (estimate +4.2, lower bound +2.4); second seed owed
+
+## jeskai:rabble primal (flametongue_kavu:4:primal_of_the_mountains) seed 173
+matches 64.9 -> 71.7  +6.9 +/- 1.8   | game one 61.8 -> 65.6  +3.8 +/- 1.6   | later 60.3 -> 65.7  +5.5 +/- 2.7 (unpaired)   | n 1760
+by opponent: minefield 41->74 (+34), watch 29->43 (+14), sweepers 59->69 (+10), theft 67->75 (+8), warband 55->60 (+6), muster 51->56 (+5), skies 71->73 (+2), tally 87->89 (+2), urcontrol 95->96 (+1), kiln 83->81 (-2), locks 77->73 (-3)
+pairings lost clear of error: none
+ADR-168: CLEARS (estimate +6.9, lower bound +5.0)
+

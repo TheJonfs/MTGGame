@@ -1,0 +1,156 @@
+
+kiln — its fifteen (registered): 4 tormods_crypt, 3 pyroclasm, 4 essence_scatter, 2 blaze, 1 flametongue_kavu, 1 the_ruby_tyrant
+  vs tally: nothing
+  vs stompy: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell  [sweepers] pyroclasm for young_pyromancer; pyroclasm for young_pyromancer  [creatureCounters] essence_scatter for counterspell
+  vs emeraldsnakes: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell  [sweepers] pyroclasm for young_pyromancer; pyroclasm for young_pyromancer  [creatureCounters] essence_scatter for counterspell
+  vs wurmspeaker: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell  [sweepers] pyroclasm for young_pyromancer; pyroclasm for young_pyromancer  [creatureCounters] essence_scatter for counterspell
+  vs rabble: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell
+  vs reaper: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell  [sweepers] pyroclasm for young_pyromancer; pyroclasm for young_pyromancer  [creatureCounters] essence_scatter for counterspell
+  vs kindling: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell
+  vs unwinder: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell
+  vs ramp: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs temurcontrol: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell
+  vs drakonyx: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell  [sweepers] pyroclasm for young_pyromancer; pyroclasm for young_pyromancer  [creatureCounters] essence_scatter for counterspell
+
+tally — its fifteen: 3 aetherbolt, 2 control_magic, 2 essence_scatter, 1 mox_emerald, 2 pyroclasm, 1 tidewall, 1 time_walk, 2 tormods_crypt, 1 traumatizer
+  vs kiln: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_emerald for counterspell
+  vs stompy: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_emerald for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for brainstorm
+  vs emeraldsnakes: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_emerald for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for brainstorm  [steal] control_magic for brainstorm; control_magic for brainstorm  [blockers] tidewall for young_pyromancer
+  vs wurmspeaker: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_emerald for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for brainstorm
+  vs rabble: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_emerald for counterspell
+  vs reaper: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_emerald for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for brainstorm  [steal] control_magic for brainstorm; control_magic for brainstorm  [blockers] tidewall for young_pyromancer
+  vs kindling: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_emerald for counterspell
+  vs unwinder: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_emerald for counterspell
+  vs ramp: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_emerald for counterspell  [blockers] tidewall for brainstorm
+  vs temurcontrol: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_emerald for counterspell  [steal] control_magic for brainstorm; control_magic for brainstorm
+  vs drakonyx: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_emerald for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for brainstorm  [steal] control_magic for brainstorm; control_magic for brainstorm  [blockers] tidewall for young_pyromancer
+
+stompy — its fifteen: 2 airship_crash, 1 earthrise, 3 foxglove_dose, 1 mox_sapphire, 4 savage_twister, 2 tormods_crypt, 1 wall_of_blossoms, 1 wall_of_razors
+  vs kiln: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser  [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for rumbling_baloth
+  vs tally: nothing
+  vs emeraldsnakes: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] wall_of_razors for centaur_courser; wall_of_blossoms for rumbling_baloth
+  vs wurmspeaker: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs rabble: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs reaper: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] wall_of_razors for centaur_courser; wall_of_blossoms for rumbling_baloth
+  vs kindling: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs unwinder: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser
+  vs ramp: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] wall_of_razors for centaur_courser; wall_of_blossoms for rumbling_baloth
+  vs temurcontrol: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser  [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for rumbling_baloth
+  vs drakonyx: [creatures] foxglove_dose for centaur_courser; foxglove_dose for centaur_courser; foxglove_dose for centaur_courser  [blockers] wall_of_razors for centaur_courser; wall_of_blossoms for rumbling_baloth
+
+emeraldsnakes — its fifteen (registered): 2 airship_crash, 2 foxglove_dose, 2 savage_twister, 2 tormods_crypt, 2 pelakka_wurm, 2 penumbra_wurm, 1 baru_wurmspeaker, 2 wall_of_razors
+  vs kiln: [creatures] foxglove_dose for gaean_wurm; foxglove_dose for gaean_wurm
+  vs tally: nothing
+  vs stompy: [creatures] foxglove_dose for gaean_wurm; foxglove_dose for gaean_wurm
+  vs wurmspeaker: [creatures] foxglove_dose for gaean_wurm; foxglove_dose for gaean_wurm
+  vs rabble: [creatures] foxglove_dose for gaean_wurm; foxglove_dose for gaean_wurm
+  vs reaper: [creatures] foxglove_dose for gaean_wurm; foxglove_dose for gaean_wurm  [blockers] wall_of_razors for gaean_wurm; wall_of_razors for gaean_wurm
+  vs kindling: [creatures] foxglove_dose for gaean_wurm; foxglove_dose for gaean_wurm
+  vs unwinder: [creatures] foxglove_dose for gaean_wurm; foxglove_dose for gaean_wurm
+  vs ramp: [creatures] foxglove_dose for gaean_wurm; foxglove_dose for gaean_wurm  [blockers] wall_of_razors for gaean_wurm; wall_of_razors for gaean_wurm
+  vs temurcontrol: [creatures] foxglove_dose for gaean_wurm; foxglove_dose for gaean_wurm
+  vs drakonyx: [creatures] foxglove_dose for gaean_wurm; foxglove_dose for gaean_wurm  [blockers] wall_of_razors for gaean_wurm; wall_of_razors for gaean_wurm
+
+wurmspeaker — its fifteen: 4 airship_crash, 2 clutch_guard, 1 earthrise, 1 mox_ruby, 1 mox_sapphire, 2 the_emerald_keeper, 2 tormods_crypt, 1 treetop_snarespinner, 1 wall_of_blossoms
+  vs kiln: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner
+  vs tally: nothing
+  vs stompy: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner
+  vs emeraldsnakes: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] wall_of_blossoms for treetop_snarespinner
+  vs rabble: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner
+  vs reaper: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] wall_of_blossoms for treetop_snarespinner
+  vs kindling: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner
+  vs unwinder: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner
+  vs ramp: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] wall_of_blossoms for treetop_snarespinner
+  vs temurcontrol: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner
+  vs drakonyx: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] wall_of_blossoms for treetop_snarespinner
+
+rabble — its fifteen: 1 correspondence, 2 drakuseth_maw_of_flames, 3 foxglove_dose, 1 mox_emerald, 1 mox_sapphire, 2 pyroclasm, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors, 1 wheel_of_fortune
+  vs kiln: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs tally: nothing
+  vs stompy: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs emeraldsnakes: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+  vs wurmspeaker: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for hordeling_outburst
+  vs reaper: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+  vs kindling: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs unwinder: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs ramp: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin  [blockers] wall_of_razors for raging_goblin
+  vs temurcontrol: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs drakonyx: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin  [sweepers] pyroclasm for raging_goblin; pyroclasm for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+
+reaper — its fifteen (registered): 3 tormods_crypt, 1 moss_viper, 1 deadly_recluse, 3 pyroclasm, 1 savage_twister, 2 char, 4 abrade
+  vs kiln: [creatures] char for moss_viper; char for moss_viper
+  vs tally: nothing
+  vs stompy: [creatures] char for moss_viper; char for moss_viper
+  vs emeraldsnakes: [creatures] char for moss_viper; char for moss_viper
+  vs wurmspeaker: [creatures] char for moss_viper; char for moss_viper
+  vs rabble: [creatures] char for moss_viper; char for moss_viper
+  vs kindling: [creatures] char for moss_viper; char for moss_viper
+  vs unwinder: [creatures] char for moss_viper; char for moss_viper
+  vs ramp: [creatures] char for moss_viper; char for moss_viper
+  vs temurcontrol: [creatures] char for moss_viper; char for moss_viper
+  vs drakonyx: [creatures] char for moss_viper; char for moss_viper
+
+kindling — its fifteen: 1 correspondence, 2 drakuseth_maw_of_flames, 3 foxglove_dose, 1 mox_emerald, 1 mox_sapphire, 2 pyroclasm, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors, 1 wheel_of_fortune
+  vs kiln: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs tally: nothing
+  vs stompy: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs emeraldsnakes: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+  vs wurmspeaker: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs rabble: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs reaper: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+  vs unwinder: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs ramp: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+  vs temurcontrol: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs drakonyx: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+
+unwinder — its fifteen (registered): 3 pyroclasm, 3 tormods_crypt, 3 essence_scatter, 3 savage_twister, 3 abrade
+  vs kiln: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs tally: nothing
+  vs stompy: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs emeraldsnakes: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell  [sweepers] pyroclasm for boomerang; pyroclasm for boomerang  [creatureCounters] essence_scatter for counterspell
+  vs wurmspeaker: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell  [sweepers] pyroclasm for boomerang; pyroclasm for boomerang  [creatureCounters] essence_scatter for counterspell
+  vs rabble: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell
+  vs reaper: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell  [sweepers] pyroclasm for boomerang; pyroclasm for boomerang  [creatureCounters] essence_scatter for counterspell
+  vs kindling: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell
+  vs ramp: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs temurcontrol: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell
+  vs drakonyx: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell  [creatureCounters] essence_scatter for counterspell
+
+ramp — its fifteen (registered): 3 savage_twister, 3 essence_scatter, 3 tormods_crypt, 3 abrade, 3 mystic_snake
+  vs kiln: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell
+  vs tally: nothing
+  vs stompy: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell
+  vs emeraldsnakes: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell
+  vs wurmspeaker: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell
+  vs rabble: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell
+  vs reaper: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell
+  vs kindling: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell
+  vs unwinder: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell
+  vs temurcontrol: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell
+  vs drakonyx: [counters] savage_twister for counterspell; savage_twister for counterspell; savage_twister for counterspell
+
+temurcontrol — its fifteen (registered): 4 pyroclasm, 4 tidewall, 4 the_ruby_tyrant, 3 flametongue_kavu
+  vs kiln: [guide] tidewall for wall_of_razors; tidewall for wall_of_razors; tidewall for wall_of_razors; tidewall for wall_of_razors
+  vs tally: nothing
+  vs stompy: [guide] flametongue_kavu for char; flametongue_kavu for foxglove_dose; flametongue_kavu for foxglove_dose
+  vs emeraldsnakes: [guide] flametongue_kavu for char; flametongue_kavu for foxglove_dose; flametongue_kavu for foxglove_dose
+  vs wurmspeaker: [guide] flametongue_kavu for char; flametongue_kavu for foxglove_dose; flametongue_kavu for foxglove_dose
+  vs rabble: [guide] pyroclasm for counterspell; pyroclasm for counterspell; pyroclasm for counterspell; pyroclasm for counterspell; tidewall for mystic_snake; tidewall for mystic_snake; tidewall for mystic_snake; tidewall for mystic_snake; flametongue_kavu for char; flametongue_kavu for foxglove_dose; flametongue_kavu for foxglove_dose
+  vs reaper: [guide] flametongue_kavu for char; flametongue_kavu for foxglove_dose; flametongue_kavu for foxglove_dose
+  vs kindling: [guide] pyroclasm for counterspell; pyroclasm for counterspell; pyroclasm for counterspell; pyroclasm for counterspell; tidewall for mystic_snake; tidewall for mystic_snake; tidewall for mystic_snake; tidewall for mystic_snake
+  vs unwinder: [guide] tidewall for wall_of_razors; tidewall for wall_of_razors; tidewall for wall_of_razors; tidewall for wall_of_razors
+  vs ramp: [guide] tidewall for wall_of_razors; tidewall for wall_of_razors; tidewall for wall_of_razors; tidewall for wall_of_razors
+  vs drakonyx: [guide] flametongue_kavu for char; flametongue_kavu for foxglove_dose; flametongue_kavu for foxglove_dose
+
+drakonyx — its fifteen (registered): 4 voracious_cobra, 4 pyroclasm, 4 seasoned_pyromancer, 3 the_ruby_tyrant
+  vs kiln: nothing
+  vs tally: nothing
+  vs stompy: nothing
+  vs emeraldsnakes: nothing
+  vs wurmspeaker: nothing
+  vs rabble: [guide] pyroclasm for birds_of_paradise; pyroclasm for birds_of_paradise; pyroclasm for birds_of_paradise; pyroclasm for birds_of_paradise; voracious_cobra for manaba; voracious_cobra for manaba; voracious_cobra for manaba; voracious_cobra for manaba; the_ruby_tyrant for the_emerald_keeper; the_ruby_tyrant for the_emerald_keeper; the_ruby_tyrant for the_emerald_keeper
+  vs reaper: nothing
+  vs kindling: [guide] pyroclasm for birds_of_paradise; pyroclasm for birds_of_paradise; pyroclasm for birds_of_paradise; pyroclasm for birds_of_paradise; voracious_cobra for manaba; voracious_cobra for manaba; voracious_cobra for manaba; voracious_cobra for manaba; the_ruby_tyrant for the_emerald_keeper; the_ruby_tyrant for the_emerald_keeper; the_ruby_tyrant for the_emerald_keeper
+  vs unwinder: nothing
+  vs ramp: nothing
+  vs temurcontrol: nothing

@@ -1,0 +1,57 @@
+# The Open's round-robin (S46) — 6600 games, master both, 20 life, no entrances; the ROW's win rate
+
+| | corona | drakonyx | hydrorock | silt | abyssalume | rabble | muster | reeve | marducontrol | pall | countersnake | mill | **mean** |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **corona** | — | 63 | 49 | 66 | 68 | 64 | 52 | 51 | 58 | 68 | 72 | 65 | **61** |
+| **drakonyx** | 37 | — | 46 | 73 | 56 | 52 | 46 | 52 | 50 | 59 | 65 | 63 | **54** |
+| **hydrorock** | 51 | 54 | — | 76 | 58 | 49 | 45 | 50 | 44 | 59 | 73 | 55 | **56** |
+| **silt** | 34 | 27 | 24 | — | 34 | 46 | 37 | 25 | 28 | 35 | 51 | 50 | **36** |
+| **abyssalume** | 32 | 44 | 42 | 66 | — | 46 | 31 | 39 | 33 | 44 | 63 | 63 | **46** |
+| **rabble** | 36 | 48 | 51 | 54 | 54 | — | 40 | 52 | 50 | 60 | 73 | 67 | **53** |
+| **muster** | 48 | 54 | 55 | 63 | 69 | 60 | — | 49 | 58 | 68 | 75 | 65 | **60** |
+| **reeve** | 49 | 48 | 50 | 75 | 61 | 48 | 51 | — | 53 | 42 | 66 | 62 | **55** |
+| **marducontrol** | 42 | 50 | 56 | 72 | 67 | 50 | 42 | 47 | — | 49 | 58 | 64 | **54** |
+| **pall** | 32 | 41 | 41 | 65 | 56 | 40 | 32 | 58 | 51 | — | 62 | 62 | **49** |
+| **countersnake** | 28 | 35 | 27 | 49 | 37 | 27 | 25 | 34 | 42 | 38 | — | 40 | **35** |
+| **mill** | 35 | 37 | 44 | 50 | 37 | 33 | 35 | 38 | 36 | 38 | 60 | — | **40** |
+
+Solvable (a list over 65% against the field): none. Under 35%: none.
+Muster vs Warband: the Muster 0% (0 games).
+
+## Staples (ADR-170)
+
+In more than half of the 12 lists: Flametongue Kavu (7 lists, 7 copies); The Jet Witch (7 lists, 7 copies). The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6 · Control Magic 6 · Rampaging Baloths 6 · Reaper's Forerunner 6 · The Meathook Massacre 6 · Abyssalume 5.
+
+## Restricted cards — % of the list's games in which it was cast (or, a land, played)
+
+- **corona**: burnfallow 27% · hearthspire 27% · shevelport 27%
+- **drakonyx**: burnfallow 25%
+- **hydrorock**: nightbower 25% · volmaw 28% · wrackroot 28%
+- **silt**: ranksmere 31% · shevelport 30% · wrackroot 29%
+- **abyssalume**: cairnbrand 27% · tallyflame_court 27% · volmaw 31%
+- **rabble**: cairnbrand 28% · tallyflame_court 28%
+- **muster**: hearthspire 29%
+- **reeve**: nightbower 31% · volmaw 29% · wrackroot 33%
+- **marducontrol**: cairnbrand 27% · obsidian_observatory 28%
+- **pall**: cairnbrand 28%
+- **countersnake**: obsidian_observatory 31% · shevelport 28% · wrackroot 30%
+- **mill**: nightbower 32% · volmaw 30% · wrackroot 31%
+
+## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)
+
+- **corona**: 
+- **drakonyx**: 
+- **hydrorock**: 
+- **silt**: 
+- **abyssalume**: 
+- **rabble**: 
+- **muster**: glorious_anthem 26% · vitalist 0% · emeria_angel 27%
+- **reeve**: 
+- **marducontrol**: 
+- **pall**: 
+- **countersnake**: 
+- **mill**: 
+
+## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play
+
+Assembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00.

@@ -1,0 +1,19 @@
+17 lists
+              marduc lumenc  reeve altcor corona hydror funpol   mean    ±
+marducontrol      --     66     71     68     65     87     71   71.1 2.8   vs the other 10: 88.8 {160}
+lumenclio         34     --     72     41     67     79     61   59.1 2.9   vs the other 10: 84.2 {160}
+reeve             29     28     --     68     77     71     46   53.1 2.9   vs the other 10: 77.3 {160}
+altcorona         32     59     32     --     57     61     60   50.3 3.1   vs the other 10: 75.0 {160}
+corona            35     33     23     43     --     39     57   38.5 3.0   vs the other 10: 78.5 {160}
+hydrorock         13     21     29     39     61     --     35   33.0 2.8   vs the other 10: 77.5 {160}
+funpolice         29     39     54     40     43     65     --   44.9 3.1   vs the other 10: 71.0 {160}
+equilibrium, seven: marducontrol 100%
+equilibrium, all: marducontrol 100%
+resampled: Mardu alone (>=95%) 1.0 ; median Mardu share 0.998004655803126 {'marducontrol': 1.0, 'lumenclio': 0.0, 'reeve': 0.0, 'altcorona': 0.0, 'corona': 0.0, 'hydrorock': 0.0, 'funpolice': 0.0}
+any list beats Mardu: [('corona', 35, 160), ('lumenclio', 34, 160), ('altcorona', 32, 160), ('reeve', 29, 160), ('rabble', 29, 60), ('funpolice', 29, 160), ('abyssalume', 25, 60), ('abzantokens', 23, 60), ('levy', 18, 60), ('hydrorock', 13, 160), ('tollgate', 10, 60), ('undertow', 3, 60), ('mill', 2, 60), ('silt', 2, 60), ('drakonyx', 0, 60), ('sacredminefield', 0, 60)]
+Mardu 0% of the seven: marducont 71 lumenclio 62 reeve 57 altcorona 53 funpolice 48 corona 41 hydrorock 39
+Mardu 10% of the seven: marducont 69 lumenclio 59 reeve 54 altcorona 51 funpolice 46 corona 40 hydrorock 37
+Mardu 25% of the seven: marducont 66 lumenclio 55 reeve 50 altcorona 48 funpolice 44 corona 40 hydrorock 33
+Mardu 50% of the seven: marducont 61 lumenclio 48 reeve 43 altcorona 43 funpolice 39 corona 38 hydrorock 26
+Mardu 75% of the seven: marducont 55 lumenclio 41 altcorona 38 corona 37 reeve 36 funpolice 34 hydrorock 20
+equilibrium without Mardu: altcorona 46% lumenclio 36% reeve 18%

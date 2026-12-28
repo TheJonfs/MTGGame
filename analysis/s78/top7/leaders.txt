@@ -1,0 +1,15 @@
+abzan           11 lists  chancel 61.0 (next auras 58.3)  under 50: 1  worst: thicket 38, auras 50, bfh 50
+burnfallow      12 lists  rabble 75.5 (next drakonyx 64.7)  under 50: 0  worst: muster 62, pall 62, corona 67
+esper           9 lists  tempo 55.2 (next bwtokens 55.0)  under 50: 1  worst: levy 42, mbc 50, bwtokens 53
+grixis          15 lists  rabble 74.5 (next abyssalume 63.6)  under 50: 0  worst: massacrats 53, abyssalume 55, kindling 60
+hearthspire     12 lists  rabble 73.3 (next reeve 68.6)  under 50: 1  worst: drakonyx 46, corona 52, muster 58
+jeskai          12 lists  rabble 70.4 (next theft 69.2)  under 50: 1  worst: watch 48, sweepers 57, muster 62
+jund            11 lists  reaper 66.6 (next rabble 62.5)  under 50: 0  worst: rabble 50, auras 52, stompy 53
+naya            13 lists  emeraldsnakes 62.5 (next rabble 61.0)  under 50: 2  worst: rabble 43, corona 48, stompy 50
+nightbower      12 lists  corona 69.2 (next muster 61.4)  under 50: 0  worst: drakonyx 51, muster 53, marducontrol 62
+nothing-sudden  15 lists  emeraldsnakes 68.9 (next reaperclio 67.3)  under 50: 0  worst: elder 52, reaperclio 55, drakonyx 57
+nothing-weak    16 lists  marducontrol 82.8 (next lumenclio 77.4)  under 50: 0  worst: lumenclio 55, corona 62, rabble 71
+peasant         15 lists  wskies 75.5 (next mbc 64.6)  under 50: 0  worst: naya 53, bw 58, skies 62
+sultai          12 lists  reeve 73.6 (next hydrorock 66.8)  under 50: 1  worst: hydrorock 37, mill 63, tempo 63
+temur           12 lists  reaper 74.8 (next rabble 64.4)  under 50: 1  worst: ramp 35, drakonyx 53, emeraldsnakes 66
+volmaw          14 lists  rabble 69.4 (next reeve 65.6)  under 50: 3  worst: corona 42, drakonyx 48, stompy 49

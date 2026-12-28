@@ -1,0 +1,69 @@
+# The Open's round-robin (S46) — 12000 games, master both, 20 life, no entrances; the ROW's win rate
+
+| | silt | mill | undertow | reeve | hydrorock | drakonyx | abyssalume | rabble | marducontrol | levy | funpolice | lumenclio | tollgate | sacredminefield | abzantokens | collapse | **mean** |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **silt** | — | 31 | 39 | 12 | 26 | 49 | 19 | 23 | 4 | 13 | 29 | 11 | 44 | 97 | 21 | 8 | **28** |
+| **mill** | 69 | — | 58 | 35 | 35 | 60 | 65 | 32 | 15 | 46 | 32 | 16 | 76 | 85 | 53 | 20 | **46** |
+| **undertow** | 61 | 42 | — | 22 | 29 | 60 | 40 | 20 | 10 | 33 | 21 | 21 | 57 | 73 | 39 | 14 | **36** |
+| **reeve** | 88 | 65 | 78 | — | 62 | 88 | 65 | 61 | 38 | 44 | 40 | 42 | 79 | 87 | 71 | 30 | **63** |
+| **hydrorock** | 74 | 65 | 71 | 38 | — | 71 | 66 | 53 | 30 | 48 | 42 | 31 | 69 | 97 | 67 | 19 | **56** |
+| **drakonyx** | 51 | 39 | 40 | 12 | 29 | — | 22 | 26 | 12 | 18 | 29 | 16 | 32 | 87 | 27 | 11 | **30** |
+| **abyssalume** | 81 | 35 | 60 | 35 | 34 | 78 | — | 61 | 16 | 64 | 34 | 22 | 50 | 77 | 60 | 15 | **48** |
+| **rabble** | 77 | 68 | 79 | 39 | 47 | 73 | 39 | — | 45 | 54 | 48 | 42 | 34 | 80 | 49 | 28 | **53** |
+| **marducontrol** | 96 | 85 | 90 | 62 | 70 | 88 | 84 | 55 | — | 65 | 59 | 60 | 84 | 95 | 67 | 41 | **73** |
+| **levy** | 87 | 54 | 67 | 56 | 52 | 82 | 36 | 45 | 35 | — | 69 | 52 | 66 | 77 | 64 | 52 | **60** |
+| **funpolice** | 71 | 68 | 79 | 60 | 58 | 71 | 66 | 52 | 41 | 31 | — | 48 | 85 | 96 | 64 | 17 | **60** |
+| **lumenclio** | 89 | 84 | 79 | 58 | 69 | 84 | 78 | 58 | 40 | 48 | 52 | — | 82 | 100 | 67 | 22 | **67** |
+| **tollgate** | 56 | 24 | 43 | 21 | 31 | 68 | 50 | 65 | 15 | 34 | 15 | 18 | — | 84 | 53 | 5 | **39** |
+| **sacredminefield** | 3 | 15 | 27 | 13 | 3 | 12 | 23 | 19 | 5 | 23 | 4 | 0 | 16 | — | 28 | 6 | **13** |
+| **abzantokens** | 79 | 47 | 61 | 29 | 33 | 73 | 39 | 51 | 32 | 36 | 36 | 33 | 47 | 72 | — | 27 | **46** |
+| **collapse** | 92 | 80 | 86 | 70 | 81 | 89 | 85 | 72 | 59 | 48 | 83 | 78 | 95 | 94 | 73 | — | **79** |
+
+Solvable (a list over 65% against the field): marducontrol, lumenclio, collapse. Under 35%: silt, drakonyx, sacredminefield.
+Muster vs Warband: the Muster 0% (0 games).
+The Undertow's wins by library: 274 of 542 (51%).
+
+## Staples (ADR-170)
+
+In more than half of the 16 lists: none. The most played: Clio, Lady of the Depths 7 · Drana, Kalastria Bloodchief 7 · Tidewall 5 · Daunting Terror 5 · Swords to Plowshares 5 · Sacred Helix 5 · Lumen, the Hearth Fire 4 · Vindicate 4.
+
+## Restricted cards — % of the list's games in which it was cast (or, a land, played)
+
+- **silt**: ranksmere 27% · shevelport 28% · wrackroot 26%
+- **mill**: nightbower 30% · volmaw 27% · wrackroot 27%
+- **undertow**: volmaw 25%
+- **reeve**: nightbower 33% · volmaw 33% · wrackroot 32%
+- **hydrorock**: nightbower 31% · volmaw 29% · wrackroot 27%
+- **drakonyx**: burnfallow 21%
+- **abyssalume**: cairnbrand 29% · tallyflame_court 28% · volmaw 29%
+- **rabble**: cairnbrand 25% · tallyflame_court 24%
+- **marducontrol**: cairnbrand 25% · obsidian_observatory 26%
+- **funpolice**: cairnbrand 30% · hearthspire 27% · nightbower 29% · obsidian_observatory 31% · ranksmere 29% · shevelport 29% · tallyflame_court 29% · volmaw 30% · wrackroot 28%
+- **lumenclio**: cairnbrand 28% · hearthspire 30% · obsidian_observatory 27% · ranksmere 27% · tallyflame_court 29% · volmaw 29%
+- **tollgate**: hearthspire 33% · shevelport 35%
+- **sacredminefield**: tallyflame_court 36%
+- **abzantokens**: nightbower 26% · obsidian_observatory 26%
+- **collapse**: cairnbrand 28% · hearthspire 29% · obsidian_observatory 29%
+
+## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)
+
+- **silt**: 
+- **mill**: 
+- **undertow**: hedron_crab 0% · zinnia_the_undertow 0% · traumatizer 63%
+- **reeve**: 
+- **hydrorock**: 
+- **drakonyx**: 
+- **abyssalume**: 
+- **rabble**: 
+- **marducontrol**: 
+- **levy**: emeria_angel 59% · dread_presence 0% · isaura_the_levy 59%
+- **funpolice**: 
+- **lumenclio**: 
+- **tollgate**: 
+- **sacredminefield**: 
+- **abzantokens**: 
+- **collapse**: 
+
+## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play
+
+Assembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00.

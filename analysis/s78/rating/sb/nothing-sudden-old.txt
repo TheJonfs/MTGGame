@@ -1,0 +1,240 @@
+
+emeraldsnakes — its fifteen (registered): 2 savage_twister, 2 tormods_crypt, 2 pelakka_wurm, 2 penumbra_wurm, 1 baru_wurmspeaker, 2 wall_of_razors, 2 daunting_terror, 1 domain_pouncer, 1 drakuseth_maw_of_flames
+  vs reaperclio: [blockers] wall_of_razors for rancor; wall_of_razors for rancor
+  vs marducontrol: nothing
+  vs massocrafts: [blockers] domain_pouncer for rancor
+  vs thicket: nothing
+  vs wurmspeaker: nothing
+  vs stampede: nothing
+  vs minefield: nothing
+  vs dragons: [blockers] domain_pouncer for rancor
+  vs rabble: nothing
+  vs countersnake: nothing
+  vs drakonyx: [blockers] wall_of_razors for rancor; wall_of_razors for rancor
+  vs elder: [blockers] wall_of_razors for rancor; wall_of_razors for rancor
+  vs mbmid: [blockers] domain_pouncer for rancor
+  vs flashsnakes: [blockers] domain_pouncer for rancor
+
+reaperclio — its fifteen (registered): 3 tormods_crypt, 3 savage_twister, 2 drana_kalastria_bloodchief, 1 faerie_formation, 1 seraphina_the_initiative, 2 pyroclasm, 2 control_magic, 1 domain_pouncer
+  vs emeraldsnakes: [steal] control_magic for wall_of_blossoms; control_magic for wall_of_blossoms  [blockers] wall_of_blossoms for manaba; wall_of_blossoms for manaba
+  vs marducontrol: [steal] control_magic for wall_of_blossoms; control_magic for wall_of_blossoms
+  vs massocrafts: [steal] control_magic for wall_of_blossoms; control_magic for wall_of_blossoms  [blockers] domain_pouncer for wall_of_blossoms
+  vs thicket: nothing
+  vs wurmspeaker: nothing
+  vs stampede: [steal] control_magic for wall_of_blossoms; control_magic for wall_of_blossoms
+  vs minefield: nothing
+  vs dragons: [steal] control_magic for wall_of_blossoms; control_magic for wall_of_blossoms  [blockers] domain_pouncer for wall_of_blossoms
+  vs rabble: nothing
+  vs countersnake: [steal] control_magic for wall_of_blossoms; control_magic for wall_of_blossoms
+  vs drakonyx: [steal] control_magic for wall_of_blossoms; control_magic for wall_of_blossoms  [blockers] wall_of_blossoms for manaba; wall_of_blossoms for manaba
+  vs elder: nothing
+  vs mbmid: [steal] control_magic for wall_of_blossoms; control_magic for wall_of_blossoms  [blockers] domain_pouncer for wall_of_blossoms
+  vs flashsnakes: [steal] control_magic for wall_of_blossoms; control_magic for wall_of_blossoms  [blockers] domain_pouncer for wall_of_blossoms
+
+marducontrol — its fifteen (registered): 3 tormods_crypt, 3 faerie_macabre, 3 pyroclasm, 2 flametongue_kavu, 1 phyrexian_purge, 2 wrath_of_god, 1 domain_pouncer
+  vs emeraldsnakes: [creatures] phyrexian_purge for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for soul_warden
+  vs reaperclio: [creatures] phyrexian_purge for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for soul_warden
+  vs massocrafts: [creatures] phyrexian_purge for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for soul_warden  [blockers] domain_pouncer for soul_warden
+  vs thicket: [creatures] phyrexian_purge for soul_warden
+  vs wurmspeaker: [creatures] phyrexian_purge for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for soul_warden
+  vs stampede: [creatures] phyrexian_purge for soul_warden
+  vs minefield: nothing
+  vs dragons: [creatures] phyrexian_purge for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for soul_warden  [blockers] domain_pouncer for soul_warden
+  vs rabble: [creatures] phyrexian_purge for soul_warden
+  vs countersnake: [creatures] phyrexian_purge for soul_warden
+  vs drakonyx: [creatures] phyrexian_purge for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for soul_warden
+  vs elder: [creatures] phyrexian_purge for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for soul_warden
+  vs mbmid: [creatures] phyrexian_purge for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for soul_warden  [blockers] domain_pouncer for soul_warden
+  vs flashsnakes: [creatures] phyrexian_purge for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for soul_warden  [blockers] domain_pouncer for soul_warden
+
+massocrafts — its fifteen (registered): 2 the_meathook_massacre, 4 protocol, 4 mystic_snake, 2 seraphina_the_initiative, 2 the_jet_witch, 1 tormods_crypt
+  vs emeraldsnakes: nothing
+  vs reaperclio: [guide] protocol for birds_of_paradise; protocol for birds_of_paradise; protocol for birds_of_paradise; protocol for birds_of_paradise; the_meathook_massacre for the_jet_witch; the_meathook_massacre for the_jet_witch
+  vs marducontrol: nothing
+  vs thicket: nothing
+  vs wurmspeaker: nothing
+  vs stampede: nothing
+  vs minefield: nothing
+  vs dragons: nothing
+  vs rabble: nothing
+  vs countersnake: nothing
+  vs drakonyx: nothing
+  vs elder: nothing
+  vs mbmid: nothing
+  vs flashsnakes: nothing
+
+thicket — its fifteen: 2 clutch_guard, 1 domain_pouncer, 1 emeria_angel, 2 faerie_macabre, 2 the_emerald_keeper, 2 titania_protector_of_argoth, 2 tormods_crypt, 1 wall_of_reverence, 2 wrath_of_god
+  vs emeraldsnakes: [blockers] wall_of_reverence for spirit_link
+  vs reaperclio: [blockers] wall_of_reverence for spirit_link
+  vs marducontrol: nothing
+  vs massocrafts: [blockers] domain_pouncer for spirit_link; wall_of_reverence for spirit_link
+  vs wurmspeaker: nothing
+  vs stampede: nothing
+  vs minefield: nothing
+  vs dragons: [blockers] domain_pouncer for spirit_link; wall_of_reverence for spirit_link
+  vs rabble: nothing
+  vs countersnake: nothing
+  vs drakonyx: [blockers] wall_of_reverence for spirit_link
+  vs elder: [blockers] wall_of_reverence for spirit_link
+  vs mbmid: [blockers] domain_pouncer for spirit_link; wall_of_reverence for spirit_link
+  vs flashsnakes: [blockers] domain_pouncer for spirit_link; wall_of_reverence for spirit_link
+
+wurmspeaker — its fifteen: 2 clutch_guard, 2 domain_pouncer, 2 faerie_macabre, 2 rampaging_baloths, 2 the_emerald_keeper, 2 titania_protector_of_argoth, 2 tormods_crypt, 1 wall_of_blossoms
+  vs emeraldsnakes: [blockers] wall_of_blossoms for prey_upon
+  vs reaperclio: [blockers] wall_of_blossoms for prey_upon
+  vs marducontrol: nothing
+  vs massocrafts: [blockers] domain_pouncer for prey_upon; domain_pouncer for prey_upon
+  vs thicket: nothing
+  vs stampede: nothing
+  vs minefield: nothing
+  vs dragons: [blockers] domain_pouncer for prey_upon; domain_pouncer for prey_upon
+  vs rabble: nothing
+  vs countersnake: nothing
+  vs drakonyx: [blockers] wall_of_blossoms for prey_upon
+  vs elder: [blockers] wall_of_blossoms for prey_upon
+  vs mbmid: [blockers] domain_pouncer for prey_upon; domain_pouncer for prey_upon
+  vs flashsnakes: [blockers] domain_pouncer for prey_upon; domain_pouncer for prey_upon
+
+stampede — its fifteen: 2 clutch_guard, 1 domain_pouncer, 2 drakuseth_maw_of_flames, 2 faerie_macabre, 3 goblin_grenade, 2 pyroclasm, 2 tormods_crypt, 1 wall_of_razors
+  vs emeraldsnakes: [creatures] goblin_grenade for little_bear; goblin_grenade for little_bear; goblin_grenade for rumbling_baloth  [blockers] wall_of_razors for rumbling_baloth
+  vs reaperclio: [creatures] goblin_grenade for little_bear; goblin_grenade for little_bear; goblin_grenade for rumbling_baloth  [blockers] wall_of_razors for rumbling_baloth
+  vs marducontrol: [creatures] goblin_grenade for little_bear; goblin_grenade for little_bear; goblin_grenade for rumbling_baloth
+  vs massocrafts: [creatures] goblin_grenade for little_bear; goblin_grenade for little_bear; goblin_grenade for rumbling_baloth  [sweepers] pyroclasm for rumbling_baloth; pyroclasm for rumbling_baloth  [blockers] domain_pouncer for rumbling_baloth
+  vs thicket: [creatures] goblin_grenade for little_bear; goblin_grenade for little_bear; goblin_grenade for rumbling_baloth
+  vs wurmspeaker: [creatures] goblin_grenade for little_bear; goblin_grenade for little_bear; goblin_grenade for rumbling_baloth
+  vs minefield: nothing
+  vs dragons: [creatures] goblin_grenade for little_bear; goblin_grenade for little_bear; goblin_grenade for rumbling_baloth  [blockers] domain_pouncer for rumbling_baloth
+  vs rabble: [creatures] goblin_grenade for little_bear; goblin_grenade for little_bear; goblin_grenade for rumbling_baloth
+  vs countersnake: [creatures] goblin_grenade for little_bear; goblin_grenade for little_bear; goblin_grenade for rumbling_baloth
+  vs drakonyx: [creatures] goblin_grenade for little_bear; goblin_grenade for little_bear; goblin_grenade for rumbling_baloth  [blockers] wall_of_razors for rumbling_baloth
+  vs elder: [creatures] goblin_grenade for little_bear; goblin_grenade for little_bear; goblin_grenade for rumbling_baloth  [blockers] wall_of_razors for rumbling_baloth
+  vs mbmid: [creatures] goblin_grenade for little_bear; goblin_grenade for little_bear; goblin_grenade for rumbling_baloth  [blockers] domain_pouncer for rumbling_baloth
+  vs flashsnakes: [creatures] goblin_grenade for little_bear; goblin_grenade for little_bear; goblin_grenade for rumbling_baloth  [blockers] domain_pouncer for rumbling_baloth
+
+minefield — its fifteen (registered): 3 pyroclasm, 4 tormods_crypt, 4 faerie_macabre, 1 flametongue_kavu, 2 clutch_guard, 1 domain_pouncer
+  vs emeraldsnakes: [sweepers] pyroclasm for wood_elves; pyroclasm for wood_elves
+  vs reaperclio: [sweepers] pyroclasm for wood_elves; pyroclasm for wood_elves
+  vs marducontrol: nothing
+  vs massocrafts: [sweepers] pyroclasm for wood_elves; pyroclasm for wood_elves  [blockers] domain_pouncer for wood_elves
+  vs thicket: [sweepers] pyroclasm for wood_elves; pyroclasm for wood_elves
+  vs wurmspeaker: [sweepers] pyroclasm for wood_elves; pyroclasm for wood_elves
+  vs stampede: [sweepers] pyroclasm for wood_elves; pyroclasm for wood_elves
+  vs dragons: [sweepers] pyroclasm for wood_elves; pyroclasm for wood_elves  [blockers] domain_pouncer for wood_elves
+  vs rabble: nothing
+  vs countersnake: [sweepers] pyroclasm for wood_elves; pyroclasm for wood_elves
+  vs drakonyx: [sweepers] pyroclasm for wood_elves; pyroclasm for wood_elves
+  vs elder: [sweepers] pyroclasm for wood_elves; pyroclasm for wood_elves
+  vs mbmid: [sweepers] pyroclasm for wood_elves; pyroclasm for wood_elves  [blockers] domain_pouncer for wood_elves
+  vs flashsnakes: [sweepers] pyroclasm for wood_elves; pyroclasm for wood_elves  [blockers] domain_pouncer for wood_elves
+
+dragons — its fifteen (registered): 4 savage_twister, 2 voracious_cobra, 4 pyroclasm, 3 seraphina_the_initiative, 2 clutch_guard
+  vs emeraldsnakes: nothing
+  vs reaperclio: nothing
+  vs marducontrol: nothing
+  vs massocrafts: nothing
+  vs thicket: nothing
+  vs wurmspeaker: nothing
+  vs stampede: nothing
+  vs minefield: nothing
+  vs rabble: nothing
+  vs countersnake: nothing
+  vs drakonyx: nothing
+  vs elder: nothing
+  vs mbmid: nothing
+  vs flashsnakes: nothing
+
+rabble — its fifteen (registered): 4 tormods_crypt, 4 faerie_macabre, 3 pyroclasm, 3 blaze, 1 daunting_terror
+  vs emeraldsnakes: [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin
+  vs reaperclio: [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin
+  vs marducontrol: nothing
+  vs massocrafts: [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin
+  vs thicket: nothing
+  vs wurmspeaker: [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin
+  vs stampede: nothing
+  vs minefield: nothing
+  vs dragons: [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin
+  vs countersnake: nothing
+  vs drakonyx: nothing
+  vs elder: nothing
+  vs mbmid: nothing
+  vs flashsnakes: [sweepers] pyroclasm for raging_goblin; pyroclasm for raging_goblin
+
+countersnake — its fifteen (registered): 4 dazzling_angel, 4 tidewall, 3 wrath_of_god, 4 wall_of_reverence
+  vs emeraldsnakes: [sweepers] wrath_of_god for plumecreed_escort; wrath_of_god for plumecreed_escort  [blockers] tidewall for arcane_collector; tidewall for arcane_collector
+  vs reaperclio: [blockers] tidewall for plumecreed_escort; tidewall for plumecreed_escort
+  vs marducontrol: nothing
+  vs massocrafts: [sweepers] wrath_of_god for plumecreed_escort; wrath_of_god for plumecreed_escort  [blockers] tidewall for arcane_collector; tidewall for arcane_collector
+  vs thicket: nothing
+  vs wurmspeaker: nothing
+  vs stampede: nothing
+  vs minefield: nothing
+  vs dragons: [blockers] tidewall for plumecreed_escort; tidewall for plumecreed_escort
+  vs rabble: nothing
+  vs drakonyx: [blockers] tidewall for plumecreed_escort; tidewall for plumecreed_escort
+  vs elder: [blockers] tidewall for plumecreed_escort; tidewall for plumecreed_escort
+  vs mbmid: [blockers] tidewall for plumecreed_escort; tidewall for plumecreed_escort
+  vs flashsnakes: [blockers] tidewall for plumecreed_escort; tidewall for plumecreed_escort
+
+drakonyx — its fifteen (registered): 4 voracious_cobra, 4 pyroclasm, 4 seasoned_pyromancer, 3 the_ruby_tyrant
+  vs emeraldsnakes: nothing
+  vs reaperclio: nothing
+  vs marducontrol: nothing
+  vs massocrafts: nothing
+  vs thicket: nothing
+  vs wurmspeaker: nothing
+  vs stampede: nothing
+  vs minefield: nothing
+  vs dragons: nothing
+  vs rabble: [guide] pyroclasm for birds_of_paradise; pyroclasm for birds_of_paradise; pyroclasm for birds_of_paradise; pyroclasm for birds_of_paradise; voracious_cobra for manaba; voracious_cobra for manaba; voracious_cobra for manaba; voracious_cobra for manaba; the_ruby_tyrant for the_emerald_keeper; the_ruby_tyrant for the_emerald_keeper; the_ruby_tyrant for the_emerald_keeper
+  vs countersnake: nothing
+  vs elder: nothing
+  vs mbmid: nothing
+  vs flashsnakes: nothing
+
+elder — its fifteen: 2 clutch_guard, 2 domain_pouncer, 2 faerie_macabre, 2 rampaging_baloths, 2 the_emerald_keeper, 2 titania_protector_of_argoth, 2 tormods_crypt, 1 treetop_snarespinner
+  vs emeraldsnakes: nothing
+  vs reaperclio: nothing
+  vs marducontrol: nothing
+  vs massocrafts: [blockers] domain_pouncer for gladecover_scout; domain_pouncer for gladecover_scout
+  vs thicket: nothing
+  vs wurmspeaker: nothing
+  vs stampede: nothing
+  vs minefield: nothing
+  vs dragons: [blockers] domain_pouncer for gladecover_scout; domain_pouncer for gladecover_scout
+  vs rabble: nothing
+  vs countersnake: nothing
+  vs drakonyx: nothing
+  vs mbmid: [blockers] domain_pouncer for gladecover_scout; domain_pouncer for gladecover_scout
+  vs flashsnakes: [blockers] domain_pouncer for gladecover_scout; domain_pouncer for gladecover_scout
+
+mbmid — its fifteen (registered): 3 the_meathook_massacre, 3 faerie_macabre, 3 den_of_vipers, 4 bitterblossom, 2 drana_kalastria_bloodchief
+  vs emeraldsnakes: nothing
+  vs reaperclio: nothing
+  vs marducontrol: nothing
+  vs massocrafts: nothing
+  vs thicket: nothing
+  vs wurmspeaker: nothing
+  vs stampede: nothing
+  vs minefield: nothing
+  vs dragons: nothing
+  vs rabble: nothing
+  vs countersnake: nothing
+  vs drakonyx: nothing
+  vs elder: nothing
+  vs flashsnakes: nothing
+
+flashsnakes — its fifteen (registered): 3 dungrove_elder, 2 tormods_crypt, 4 terrain_collapse, 3 control_magic, 2 gaean_wurm, 1 pelakka_wurm
+  vs emeraldsnakes: [steal] control_magic for order_druid; control_magic for order_druid
+  vs reaperclio: [steal] control_magic for order_druid; control_magic for order_druid
+  vs marducontrol: [steal] control_magic for order_druid; control_magic for order_druid
+  vs massocrafts: [steal] control_magic for order_druid; control_magic for order_druid
+  vs thicket: nothing
+  vs wurmspeaker: nothing
+  vs stampede: [steal] control_magic for order_druid; control_magic for order_druid
+  vs minefield: nothing
+  vs dragons: [steal] control_magic for order_druid; control_magic for order_druid
+  vs rabble: nothing
+  vs countersnake: [steal] control_magic for order_druid; control_magic for order_druid
+  vs drakonyx: [steal] control_magic for order_druid; control_magic for order_druid
+  vs elder: nothing
+  vs mbmid: [steal] control_magic for order_druid; control_magic for order_druid

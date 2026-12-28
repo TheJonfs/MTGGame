@@ -1,0 +1,56 @@
+# The Open's round-robin (S46) — 6600 games, master both, 20 life, no entrances; the ROW's win rate
+
+| | writ | tempo | undertow | depths | auras | wurmspeaker | bfh | mbc | reeve | mill | massocrafts | hydrorock | **mean** |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **writ** | — | 48 | 50 | 44 | 64 | 67 | 61 | 62 | 33 | 38 | 60 | 34 | **51** |
+| **tempo** | 52 | — | 67 | 55 | 47 | 69 | 51 | 53 | 45 | 58 | 58 | 37 | **54** |
+| **undertow** | 50 | 33 | — | 54 | 35 | 63 | 51 | 35 | 29 | 37 | 50 | 15 | **41** |
+| **depths** | 56 | 45 | 46 | — | 57 | 67 | 66 | 65 | 21 | 34 | 60 | 23 | **49** |
+| **auras** | 36 | 53 | 65 | 43 | — | 39 | 62 | 58 | 38 | 65 | 35 | 53 | **50** |
+| **wurmspeaker** | 33 | 31 | 37 | 33 | 61 | — | 63 | 54 | 12 | 35 | 29 | 29 | **38** |
+| **bfh** | 39 | 49 | 49 | 34 | 38 | 37 | — | 40 | 21 | 41 | 24 | 32 | **37** |
+| **mbc** | 38 | 47 | 65 | 35 | 42 | 46 | 60 | — | 13 | 70 | 35 | 42 | **45** |
+| **reeve** | 67 | 55 | 71 | 78 | 62 | 88 | 79 | 87 | — | 51 | 63 | 45 | **68** |
+| **mill** | 62 | 42 | 63 | 66 | 35 | 65 | 59 | 30 | 49 | — | 69 | 20 | **51** |
+| **massocrafts** | 40 | 42 | 50 | 40 | 65 | 71 | 76 | 65 | 37 | 31 | — | 49 | **51** |
+| **hydrorock** | 66 | 63 | 85 | 76 | 47 | 71 | 68 | 58 | 55 | 80 | 51 | — | **65** |
+
+Solvable (a list over 65% against the field): reeve. Under 35%: none.
+Muster vs Warband: the Muster 0% (0 games).
+The Undertow's wins by library: 396 of 452 (88%).
+
+## Staples (ADR-170)
+
+In more than half of the 12 lists: Clio, Lady of the Depths (7 lists, 27 copies). The most played: Clio, Lady of the Depths 7 · Counterspell 6 · Reaper's Forerunner 6 · Vampire Nighthawk 6 · Tidewall 5 · Control Magic 5 · Traumatizer 4 · The Jet Witch 4.
+
+## Restricted cards — % of the list's games in which it was cast (or, a land, played)
+
+- **writ**: library_of_alexandria 36% · black_lotus 34% · mox_jet 32% · mox_sapphire 31% · demonic_tutor 31% · time_walk 37%
+- **tempo**: volmaw 33% · black_lotus 31% · mox_sapphire 30%
+- **undertow**: volmaw 27% · mox_sapphire 31% · mox_jet 28% · black_lotus 26%
+- **depths**: demonic_tutor 25% · time_walk 30% · black_lotus 29% · mox_emerald 30% · mox_sapphire 31% · mox_jet 30% · library_of_alexandria 34% · wrackroot 36%
+- **wurmspeaker**: black_lotus 27% · mox_emerald 29%
+- **mbc**: black_lotus 32% · mox_jet 36% · demonic_tutor 24%
+- **reeve**: black_lotus 34% · mox_jet 34% · mox_sapphire 34% · mox_emerald 34% · time_walk 36% · demonic_tutor 30% · wrackroot 39% · library_of_alexandria 36% · volmaw 37% · nightbower 38%
+- **mill**: volmaw 26% · wrackroot 28% · nightbower 26% · mox_sapphire 27% · mox_jet 25% · black_lotus 26%
+- **massocrafts**: black_lotus 30% · mox_emerald 32% · mox_jet 31% · mox_sapphire 32% · demonic_tutor 28% · time_walk 30% · library_of_alexandria 30% · wrackroot 30%
+- **hydrorock**: demonic_tutor 28% · time_walk 33% · earthrise 28% · black_lotus 30% · mox_emerald 32% · mox_jet 29% · mox_sapphire 30% · nightbower 32% · wrackroot 30% · volmaw 29% · library_of_alexandria 29%
+
+## Key pieces — % of the list's games in which each was cast (a weak pilot reads apart from a weak list)
+
+- **writ**: 
+- **tempo**: 
+- **undertow**: hedron_crab 71% · zinnia_the_undertow 0% · traumatizer 62%
+- **depths**: 
+- **auras**: 
+- **wurmspeaker**: seedborn_muse 62% · rampaging_baloths 34% · gaean_wurm 54%
+- **bfh**: 
+- **mbc**: 
+- **reeve**: 
+- **mill**: 
+- **massocrafts**: 
+- **hydrorock**: 
+
+## The Loop — the Usher + an Altar on the battlefield with a Restoration Angel in hand or play
+
+Assembled by turn ten in 0 of 0 games (0%); ever: 0. Altar activations per game: 0.00.

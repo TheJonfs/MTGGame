@@ -1,0 +1,23 @@
+common opponents 15
+match alt 66.3±1.9 (2400) corona 64.8±1.9 (2400)
+game one alt 62.0±1.9 (2400) corona 64.5±1.9 (2400)
+later alt 60.4±1.6 (3543) corona 58.4±1.7 (3390)
+lumenclio        alt 59±8  corona 33±7  +26  (160,160)
+hydrorock        alt 61±8  corona 39±8  +22  (160,160)
+mill             alt 72±7  corona 54±8  +18  (160,160)
+abyssalume       alt 72±7  corona 56±8  +16  (160,160)
+reeve            alt 32±7  corona 23±7  +9  (160,160)
+funpolice        alt 60±8  corona 57±8  +3  (160,160)
+undertow         alt 70±7  corona 72±7  -2  (160,160)
+marducontrol     alt 32±7  corona 35±7  -2  (160,160)
+sacredminefield  alt 96±3  corona 99±1  -4  (160,160)
+tollgate         alt 89±5  corona 92±4  -4  (160,160)
+drakonyx         alt 89±5  corona 95±3  -6  (160,160)
+silt             alt 76±7  corona 86±5  -9  (160,160)
+abzantokens      alt 66±7  corona 77±7  -11  (160,160)
+levy             alt 60±8  corona 72±7  -12  (160,160)
+rabble           alt 59±8  corona 81±6  -22  (160,160)
+head to head 53.3±12.6 (60)
+crypt guide vs marducontrol his 34.5±4.7 change -9.4±4.9 400
+crypt guide vs lumenclio his 59.2±4.8 change -9.8±5.4 400
+crypt guide vs funpolice his 63.2±4.7 change -4.0±5.0 400

@@ -1,0 +1,3 @@
+# the gates' Rabble against the built fields: the Primal for the Kavu (its base arm is also the Rabble's two numbers)
+burnfallow rabble primal flametongue_kavu:4:primal_of_the_mountains
+hearthspire rabble primal flametongue_kavu:3:primal_of_the_mountains
