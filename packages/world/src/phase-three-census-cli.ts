@@ -14,7 +14,7 @@ import { fileURLToPath } from "node:url";
 import { loadCardPool } from "@shandalar/cards/loader";
 import { cardColors, manaValue, parseManaCost, type CardDef } from "@shandalar/cards";
 import { FORMAT_DECKS } from "@shandalar/sim/open-decks";
-import { FIELD_FORMAT_IDS, HIGH_GROUNDS, NOTHING_SMALL_FORMAT, NOTHING_WEAK_STAR_STUDY, NOTHING_WEAK_STUDY, OPEN_FORMAT, PHASE_THREE_DRAFTS, POWER_IDS, phaseThreeJourneyRule } from "./formats.js";
+import { FIELD_FORMAT_IDS, HIGH_GROUNDS, NOTHING_SMALL_FORMAT, NOTHING_WEAK_STAR_STUDY, NOTHING_WEAK_FORMAT, OPEN_FORMAT, PHASE_THREE_DRAFTS, POWER_IDS, phaseThreeJourneyRule } from "./formats.js";
 import { cardLegal, copyCap } from "./constructed-builder.js";
 import { describeDeckRule, isBasic, offShape, starToughness, tierKey, type DeckRule } from "./legality.js";
 
@@ -180,7 +180,7 @@ for (const f of PHASE_THREE_DRAFTS) {
 
 // ---- S77 Part 3: the survey for Ranksmere's second rule ("Nothing Weak") — `--weak file.md` ----
 if (arg("weak", "")) {
-  const W: string[] = [], A = NOTHING_WEAK_STUDY.rule, B = NOTHING_WEAK_STAR_STUDY.rule, small = NOTHING_SMALL_FORMAT.rule;
+  const W: string[] = [], A = NOTHING_WEAK_FORMAT.rule, B = NOTHING_WEAK_STAR_STUDY.rule, small = NOTHING_SMALL_FORMAT.rule;
   const cr = noPower.filter(isCreature), pt = (d: CardDef) => `${starToughness(d) ? "*/*" : `${d.power}/${d.toughness}`}`;
   const legalA = noPower.filter((d) => cardLegal(d, A)), legalB = noPower.filter((d) => cardLegal(d, B));
   const crA = legalA.filter(isCreature), crB = legalB.filter(isCreature), stars = cr.filter(starToughness);

@@ -305,3 +305,14 @@ export function offColourMana(d: CardDef, allowed: readonly DeckColor[]): DeckCo
   }
   return [...out];
 }
+
+/** S78: a registered fifteen beside its sixty — fifteen cards at most, and the copy caps and per-card rules over the two
+ * halves ADDED TOGETHER. (`checkDeck` reads one entry at a time; the two generators used to lay the halves end to end, so
+ * four copies in the sixty and two in the fifteen passed as an entry of four and an entry of two.) Null when it passes. */
+export function sideboardProblem(deck: Decklist, side: Decklist, rule: DeckRule, pool: Map<string, CardDef>): string | null {
+  const n = deckSize(side); if (n > 15) return `${n} cards`;
+  const both = new Map<string, number>();
+  for (const e of [...deck, ...side.filter((x) => !isBasic(x.cardId))]) both.set(e.cardId, (both.get(e.cardId) ?? 0) + e.count);
+  const c = checkDeck([...both].map(([cardId, count]) => ({ cardId, count })), null, unsized(rule), pool);
+  return c.ok ? null : c.problems.join("; ");
+}

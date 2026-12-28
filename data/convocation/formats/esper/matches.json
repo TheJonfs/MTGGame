@@ -1,59 +1,59 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-25",
+ "when": "2026-12-28",
  "matchesAPairing": 60,
  "byList": {
   "bwtokens": {
-   "matches": 54.8,
-   "gameOne": 54.8,
-   "later": 52.8,
+   "matches": 55,
+   "gameOne": 53.1,
+   "later": 54,
    "n": 480
   },
   "levy": {
-   "matches": 49.2,
-   "gameOne": 46.9,
-   "later": 50.6,
+   "matches": 44.4,
+   "gameOne": 45.6,
+   "later": 47.2,
    "n": 480
   },
   "locks": {
-   "matches": 51.5,
-   "gameOne": 49.2,
-   "later": 51.3,
+   "matches": 48.8,
+   "gameOne": 48.5,
+   "later": 48.2,
    "n": 480
   },
   "mbc": {
-   "matches": 36,
-   "gameOne": 41.3,
-   "later": 41,
+   "matches": 47.3,
+   "gameOne": 50.4,
+   "later": 46.8,
    "n": 480
   },
   "skies": {
-   "matches": 49.8,
-   "gameOne": 49.2,
-   "later": 51.5,
+   "matches": 51.5,
+   "gameOne": 48.1,
+   "later": 52.7,
    "n": 480
   },
   "tempo": {
-   "matches": 60,
-   "gameOne": 56.9,
-   "later": 56.7,
+   "matches": 55.2,
+   "gameOne": 56.3,
+   "later": 51.7,
    "n": 480
   },
   "undertow": {
-   "matches": 45.6,
-   "gameOne": 50,
-   "later": 44.1,
+   "matches": 49.8,
+   "gameOne": 48.8,
+   "later": 49.7,
    "n": 480
   },
   "wbcontrol": {
-   "matches": 48.5,
-   "gameOne": 49.6,
-   "later": 48.7,
+   "matches": 44.8,
+   "gameOne": 47.1,
+   "later": 46.5,
    "n": 480
   },
   "writ": {
-   "matches": 54.6,
-   "gameOne": 52.3,
+   "matches": 53.3,
+   "gameOne": 52.1,
    "later": 53.4,
    "n": 480
   }
@@ -64,23 +64,23 @@
    "n": 60
   },
   "bwtokens|locks": {
-   "w": 39,
+   "w": 40,
    "n": 60
   },
   "bwtokens|mbc": {
-   "w": 45,
+   "w": 43,
    "n": 60
   },
   "bwtokens|skies": {
-   "w": 32,
+   "w": 26,
    "n": 60
   },
   "bwtokens|tempo": {
-   "w": 30,
+   "w": 28,
    "n": 60
   },
   "bwtokens|undertow": {
-   "w": 34,
+   "w": 38,
    "n": 60
   },
   "bwtokens|wbcontrol": {
@@ -88,7 +88,7 @@
    "n": 60
   },
   "bwtokens|writ": {
-   "w": 27,
+   "w": 33,
    "n": 60
   },
   "levy|bwtokens": {
@@ -96,23 +96,23 @@
    "n": 60
   },
   "levy|locks": {
-   "w": 24,
+   "w": 21,
    "n": 60
   },
   "levy|mbc": {
-   "w": 47,
+   "w": 29,
    "n": 60
   },
   "levy|skies": {
-   "w": 27,
+   "w": 24,
    "n": 60
   },
   "levy|tempo": {
-   "w": 30,
+   "w": 35,
    "n": 60
   },
   "levy|undertow": {
-   "w": 31,
+   "w": 22,
    "n": 60
   },
   "levy|wbcontrol": {
@@ -120,27 +120,27 @@
    "n": 60
   },
   "levy|writ": {
-   "w": 25,
+   "w": 30,
    "n": 60
   },
   "locks|bwtokens": {
-   "w": 21,
+   "w": 20,
    "n": 60
   },
   "locks|levy": {
-   "w": 36,
+   "w": 39,
    "n": 60
   },
   "locks|mbc": {
-   "w": 45,
+   "w": 34,
    "n": 60
   },
   "locks|skies": {
-   "w": 28,
+   "w": 22,
    "n": 60
   },
   "locks|tempo": {
-   "w": 15,
+   "w": 20,
    "n": 60
   },
   "locks|undertow": {
@@ -148,115 +148,115 @@
    "n": 60
   },
   "locks|wbcontrol": {
-   "w": 35,
+   "w": 38,
    "n": 60
   },
   "locks|writ": {
-   "w": 44,
+   "w": 38,
    "n": 60
   },
   "mbc|bwtokens": {
-   "w": 15,
+   "w": 17,
    "n": 60
   },
   "mbc|levy": {
-   "w": 13,
+   "w": 31,
    "n": 60
   },
   "mbc|locks": {
-   "w": 15,
-   "n": 60
-  },
-  "mbc|skies": {
-   "w": 29,
-   "n": 60
-  },
-  "mbc|tempo": {
-   "w": 23,
-   "n": 60
-  },
-  "mbc|undertow": {
-   "w": 32,
-   "n": 60
-  },
-  "mbc|wbcontrol": {
-   "w": 30,
-   "n": 60
-  },
-  "mbc|writ": {
-   "w": 16,
-   "n": 60
-  },
-  "skies|bwtokens": {
-   "w": 28,
-   "n": 60
-  },
-  "skies|levy": {
-   "w": 33,
-   "n": 60
-  },
-  "skies|locks": {
-   "w": 32,
-   "n": 60
-  },
-  "skies|mbc": {
-   "w": 31,
-   "n": 60
-  },
-  "skies|tempo": {
-   "w": 29,
-   "n": 60
-  },
-  "skies|undertow": {
-   "w": 29,
-   "n": 60
-  },
-  "skies|wbcontrol": {
-   "w": 37,
-   "n": 60
-  },
-  "skies|writ": {
-   "w": 20,
-   "n": 60
-  },
-  "tempo|bwtokens": {
-   "w": 30,
-   "n": 60
-  },
-  "tempo|levy": {
-   "w": 30,
-   "n": 60
-  },
-  "tempo|locks": {
-   "w": 45,
-   "n": 60
-  },
-  "tempo|mbc": {
-   "w": 37,
-   "n": 60
-  },
-  "tempo|skies": {
-   "w": 31,
-   "n": 60
-  },
-  "tempo|undertow": {
-   "w": 42,
-   "n": 60
-  },
-  "tempo|wbcontrol": {
-   "w": 31,
-   "n": 60
-  },
-  "tempo|writ": {
-   "w": 42,
-   "n": 60
-  },
-  "undertow|bwtokens": {
    "w": 26,
    "n": 60
   },
+  "mbc|skies": {
+   "w": 26,
+   "n": 60
+  },
+  "mbc|tempo": {
+   "w": 30,
+   "n": 60
+  },
+  "mbc|undertow": {
+   "w": 33,
+   "n": 60
+  },
+  "mbc|wbcontrol": {
+   "w": 41,
+   "n": 60
+  },
+  "mbc|writ": {
+   "w": 23,
+   "n": 60
+  },
+  "skies|bwtokens": {
+   "w": 34,
+   "n": 60
+  },
+  "skies|levy": {
+   "w": 36,
+   "n": 60
+  },
+  "skies|locks": {
+   "w": 38,
+   "n": 60
+  },
+  "skies|mbc": {
+   "w": 34,
+   "n": 60
+  },
+  "skies|tempo": {
+   "w": 27,
+   "n": 60
+  },
+  "skies|undertow": {
+   "w": 19,
+   "n": 60
+  },
+  "skies|wbcontrol": {
+   "w": 40,
+   "n": 60
+  },
+  "skies|writ": {
+   "w": 19,
+   "n": 60
+  },
+  "tempo|bwtokens": {
+   "w": 32,
+   "n": 60
+  },
+  "tempo|levy": {
+   "w": 25,
+   "n": 60
+  },
+  "tempo|locks": {
+   "w": 40,
+   "n": 60
+  },
+  "tempo|mbc": {
+   "w": 30,
+   "n": 60
+  },
+  "tempo|skies": {
+   "w": 33,
+   "n": 60
+  },
+  "tempo|undertow": {
+   "w": 36,
+   "n": 60
+  },
+  "tempo|wbcontrol": {
+   "w": 34,
+   "n": 60
+  },
+  "tempo|writ": {
+   "w": 35,
+   "n": 60
+  },
+  "undertow|bwtokens": {
+   "w": 22,
+   "n": 60
+  },
   "undertow|levy": {
-   "w": 29,
+   "w": 38,
    "n": 60
   },
   "undertow|locks": {
@@ -264,23 +264,23 @@
    "n": 60
   },
   "undertow|mbc": {
-   "w": 28,
+   "w": 27,
    "n": 60
   },
   "undertow|skies": {
-   "w": 31,
+   "w": 41,
    "n": 60
   },
   "undertow|tempo": {
-   "w": 18,
+   "w": 24,
    "n": 60
   },
   "undertow|wbcontrol": {
-   "w": 23,
+   "w": 24,
    "n": 60
   },
   "undertow|writ": {
-   "w": 27,
+   "w": 26,
    "n": 60
   },
   "wbcontrol|bwtokens": {
@@ -292,59 +292,59 @@
    "n": 60
   },
   "wbcontrol|locks": {
-   "w": 25,
+   "w": 22,
    "n": 60
   },
   "wbcontrol|mbc": {
-   "w": 30,
+   "w": 19,
    "n": 60
   },
   "wbcontrol|skies": {
-   "w": 23,
+   "w": 20,
    "n": 60
   },
   "wbcontrol|tempo": {
-   "w": 29,
+   "w": 26,
    "n": 60
   },
   "wbcontrol|undertow": {
-   "w": 37,
+   "w": 36,
    "n": 60
   },
   "wbcontrol|writ": {
-   "w": 17,
+   "w": 20,
    "n": 60
   },
   "writ|bwtokens": {
-   "w": 33,
+   "w": 27,
    "n": 60
   },
   "writ|levy": {
-   "w": 35,
+   "w": 30,
    "n": 60
   },
   "writ|locks": {
-   "w": 16,
+   "w": 22,
    "n": 60
   },
   "writ|mbc": {
-   "w": 44,
+   "w": 37,
    "n": 60
   },
   "writ|skies": {
-   "w": 40,
+   "w": 41,
    "n": 60
   },
   "writ|tempo": {
-   "w": 18,
+   "w": 25,
    "n": 60
   },
   "writ|undertow": {
-   "w": 33,
+   "w": 34,
    "n": 60
   },
   "writ|wbcontrol": {
-   "w": 43,
+   "w": 40,
    "n": 60
   }
  }

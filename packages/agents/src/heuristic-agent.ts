@@ -611,6 +611,7 @@ export class HeuristicAgent implements Agent {
       const touches = effects.some((e) => (e as { target?: number }).target !== undefined || (e as { targetSpec?: number }).targetSpec !== undefined || (e as { targets?: number[] }).targets !== undefined || ["target", "controllerOfTarget"].includes((e as { who?: string }).who ?? "") || (e as { to?: string }).to === "controllerOfTarget");
       if (d && !(d.subtypes ?? []).includes("Aura") && !touches) return 0;
     }
+    if (this.plans.ownYardAnswer(view, action)) return 0; // on trial ("ownyard")
     const cls = classifyEffects(effects);
     if (cls === "neutral") return 0;
     const me = view.you;

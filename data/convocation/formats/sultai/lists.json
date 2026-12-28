@@ -762,10 +762,6 @@
      "count": 4
     },
     {
-     "cardId": "nekrataal",
-     "count": 4
-    },
-    {
      "cardId": "gravedigger",
      "count": 2
     },
@@ -792,9 +788,13 @@
     {
      "cardId": "sign_in_blood",
      "count": 2
+    },
+    {
+     "cardId": "lord_of_the_swamps",
+     "count": 4
     }
    ],
-   "source": "S69 seed (the planner's): Esper's Barrow whole (the pure-black shape).",
+   "source": "S69 seed (the planner's): Esper's Barrow whole (the pure-black shape). S78 (the basic-land cycle, two seeds): 4 Lord of the Swamps for Nekrataal.",
    "poolAt": 287,
    "portOf": "esper:mbc"
   },

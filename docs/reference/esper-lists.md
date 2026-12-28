@@ -4,19 +4,19 @@
 
 ## The table of record
 
-9 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/esper/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-25; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+9 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/esper/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-28; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| the Eddy | Blue Tempo, splash Clio (U b) | midrange | 60.0 | 55 | −0.2 | built |
-| the Roll | Orzhov Tokens (W B) | aggro | 54.8 | 53 | −2.0 | built |
-| the Writ | Dimir Control (U B) | control | 54.6 | 51 | +1.1 | registered |
-| the Locks | Esper Control (W U B) | control | 51.5 | 50 | +2.1 | registered, guided |
-| the Aerie | Azorius Skies (W U) | midrange | 49.8 | 51 | +2.3 | registered, guided |
-| the Levy | Orzhov Landfall (W B) | midrange | 49.2 | 47 | +3.7 | registered |
-| the Chancel | Orzhov Control (W B) | midrange | 48.5 | 53 | −0.9 | registered, guided |
-| the Undertow | Dimir Mill (U B) | control | 45.6 | 48 | −5.9 | built |
-| the Barrow | Mono-Black Control (B) | control | 36.0 | 42 | −0.3 | built |
+| the Eddy | Blue Tempo, splash Clio (U b) | midrange | 55.2 | 56 | −4.6 | built |
+| the Roll | Orzhov Tokens (W B) | aggro | 55.0 | 52 | +0.9 | built |
+| the Writ | Dimir Control (U B) | control | 53.3 | 49 | +1.3 | registered |
+| the Aerie | Azorius Skies (W U) | midrange | 51.5 | 53 | +4.6 | registered, guided |
+| the Undertow | Dimir Mill (U B) | control | 49.8 | 48 | +0.9 | built |
+| the Locks | Esper Control (W U B) | control | 48.8 | 50 | −0.3 | registered, guided |
+| the Barrow | Mono-Black Control (B) | control | 47.3 | 44 | −3.6 | built |
+| the Chancel | Orzhov Control (W B) | midrange | 44.8 | 51 | −0.6 | registered, guided |
+| the Levy | Orzhov Landfall (W B) | midrange | 44.4 | 47 | +1.6 | registered |
 
 Archived (kept in the data, out of the field): the Ossuary.
 
@@ -26,19 +26,19 @@ The 4 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | the Eddy | 65.0 ± 7.0 | 60.0 | +5.0 |
-| 2 | the Roll | 53.3 ± 7.3 | 54.8 | −1.5 |
-| 3 | the Locks | 44.4 ± 7.3 | 51.5 | −7.1 |
-| 4 | the Writ | 37.2 ± 7.1 | 54.6 | −17.4 |
+| 1 | the Eddy | 55.6 ± 7.3 | 55.2 | +0.4 |
+| 2 | the Writ | 51.7 ± 7.3 | 53.3 | −1.6 |
+| 3 | the Roll | 48.3 ± 7.3 | 55.0 | −6.7 |
+| 4 | the Aerie | 44.4 ± 7.3 | 51.5 | −7.1 |
 
 Head to head (the row list's matches won, %):
 
-| | tempo | bwtokens | locks | writ |
+| | tempo | writ | bwtokens | skies |
 |---|---|---|---|---|
-| **tempo** | — | 50 | 75 | 70 |
-| **bwtokens** | 50 | — | 65 | 45 |
-| **locks** | 25 | 35 | — | 73 |
-| **writ** | 30 | 55 | 27 | — |
+| **tempo** | — | 58 | 53 | 55 |
+| **writ** | 42 | — | 45 | 68 |
+| **bwtokens** | 47 | 55 | — | 43 |
+| **skies** | 45 | 32 | 57 | — |
 
 ## Staples (ADR-170)
 
@@ -48,7 +48,7 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 
 ## the Eddy — Blue Tempo, splash Clio (U b)
 
-`tempo` · midrange · game one 55 · matches 60.0
+`tempo` · midrange · game one 56 · matches 55.2
 
 - **Lands (24):** 4 Underground Sea · 4 Watery Grave · 1 Volmaw · 15 Island
 - **Creatures (22):** 4 Man-o'-War · 4 Aether Channeler · 4 Plumecreed Escort · 3 Tidewall · 3 Clio, Lady of the Depths · 4 Traumatizer
@@ -59,7 +59,7 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 
 ## the Roll — Orzhov Tokens (W B)
 
-`bwtokens` · aggro · game one 53 · matches 54.8
+`bwtokens` · aggro · game one 52 · matches 55.0
 
 - **Lands (21):** 4 Scrubland · 4 Godless Shrine · 1 Obsidian Observatory · 6 Plains · 6 Swamp
 - **Creatures (14):** 3 Captain of the Watch · 2 Isaura, the Levy · 3 Emeria Angel · 4 Soul Warden · 2 Karmic Mentor
@@ -70,7 +70,7 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 
 ## the Writ — Dimir Control (U B)
 
-`writ` · control · game one 51 · matches 54.6
+`writ` · control · game one 49 · matches 53.3
 
 - **Lands (20):** 1 Library of Alexandria · 4 Underground Sea · 4 Watery Grave · 6 Island · 5 Swamp
 - **Creatures (19):** 3 Arcane Collector · 3 Tidewall · 3 The Jet Witch · 4 Vampire Nighthawk · 4 Clio, Lady of the Depths · 1 Faerie Formation · 1 Drana, Kalastria Bloodchief
@@ -80,9 +80,33 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 - **History:**
   - contributed — S65 seed (the planner's): the Open's Writ whole but for its mana — Badlands, Bayou, the Tallyflame Court, Wrackroot, the Volcanic and Tropical Islands and Cairnbrand (eleven lands making red or green) out under ADR-181, six Islands and five Swamps in.
 
+## the Aerie — Azorius Skies (W U)
+
+`skies` · midrange · game one 53 · matches 51.5
+
+- **Lands (21):** 4 Hallowed Fountain · 4 Tundra · 1 Obsidian Observatory · 4 Plains · 8 Island
+- **Creatures (25):** 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Plumecreed Escort · 4 Restoration Angel · 2 Traumatizer · 2 Karmic Mentor · 2 Serra Angel · 2 Emeria Angel · 1 Faerie Formation
+- **Other (14):** 1 Black Lotus · 1 Mox Pearl · 1 Mox Sapphire · 3 Swords to Plowshares · 4 Counterspell · 2 Wave of Reckoning · 2 Control Magic
+- **Its fifteen (registered):** 2 Control Magic · 2 Disenchant · 2 Essence Scatter · 1 Faerie Macabre · 1 Swords to Plowshares · 2 Tormod's Crypt · 2 Wrath of God · 2 Wave of Reckoning · 1 Retribution of the Meek
+- **Its sideboard guide** (then the general rules run on what is left):
+  - against wide: 2 Wrath of God in for Swords to Plowshares, then Plumecreed Escort
+- **History:**
+  - contributed — S65 seed (the planner's, built by the implementer): Peasant's UW Skies promoted — two Serra Angels, two Emeria Angels, a Faerie Formation and two Control Magics for the four Marshals, two Traumatizers and a Swords; Tundras, the Obsidian Observatory and the power for basics. S66 (Part 2, the sweeper round): a fifteen registered (the builder's, two Waves and a Retribution for Tidewall, Traumatizer and a Faerie Macabre); its guide Wrath in for Swords and Plumecreed Escort against `wide` — +3.4 ± 3.5 there. Faldor (two for two Valkyries) measured −6.3 ± 2.1 against the field and not adopted.
+
+## the Undertow — Dimir Mill (U B)
+
+`undertow` · control · game one 48 · matches 49.8
+
+- **Lands (22):** 3 Underground Sea · 1 Volmaw · 4 Watery Grave · 6 Island · 3 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers
+- **Creatures (19):** 4 Hedron Crab · 4 Traumatizer · 4 Tidewall · 4 Clio, Lady of the Depths · 3 Vampire Nighthawk
+- **Other (19):** 1 Mox Sapphire · 1 Mox Jet · 1 Black Lotus · 4 Tome Scour · 3 Counterspell · 2 Essence Scatter · 4 Glimpse the Unthinkable · 3 Control Magic
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S65 seed (the planner's): the archived Undertow revived — its Tropical Islands, Bayous, Wrackroot and Mox Emerald (green) out for Watery Graves and Islands; four Tome Scours for the two Man-o'-Wars and the two Faerie Macabres; Tidewall, Glimpse and Clio kept. Post-S71 (Part 3, the triad read; ADR-168): Volmaw for an Underground Sea — +3.8 ± 1.3 in matches (160 a pairing, paired).
+
 ## the Locks — Esper Control (W U B)
 
-`locks` · control · game one 50 · matches 51.5
+`locks` · control · game one 50 · matches 48.8
 
 - **Lands (24):** 4 Tundra · 4 Underground Sea · 4 Scrubland · 4 Hallowed Fountain · 1 Volmaw · 1 Island · 2 Plains · 2 Swamp · 1 Obsidian Observatory · 1 Library of Alexandria
 - **Creatures (8):** 4 The Dredger · 2 Serra Angel · 2 Karmic Mentor
@@ -98,34 +122,20 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 - **History:**
   - contributed — S65 seed (the planner's): the archived Locks revived with its S57/S58 revisions (the four Control Magics), plus two Protocols, two Karmic Mentors and a Wave of Reckoning beside its Wraths — for two Undermines, two Swords and a Vindicate. S66 (Part 2, the sweeper round): its fifteen with a fourth Wrath, a second Wave and a Retribution for the two Faerie Macabres and a Disenchant; its guide the Open's rows plus Wrath and the Wave in for Vindicate and Swords against `wide` (the Roll, the Levy) — +9.7 ± 5.1 there, 160 matches a pairing (Retribution measured −1.6 and left out). S73a (ADR-201, the High Grounds): 1 volmaw for 1 island.
 
-## the Aerie — Azorius Skies (W U)
+## the Barrow — Mono-Black Control (B)
 
-`skies` · midrange · game one 51 · matches 49.8
+`mbc` · control · game one 44 · matches 47.3
 
-- **Lands (21):** 4 Hallowed Fountain · 4 Tundra · 1 Obsidian Observatory · 4 Plains · 8 Island
-- **Creatures (25):** 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Plumecreed Escort · 4 Restoration Angel · 2 Traumatizer · 2 Karmic Mentor · 2 Serra Angel · 2 Emeria Angel · 1 Faerie Formation
-- **Other (14):** 1 Black Lotus · 1 Mox Pearl · 1 Mox Sapphire · 3 Swords to Plowshares · 4 Counterspell · 2 Wave of Reckoning · 2 Control Magic
-- **Its fifteen (registered):** 2 Control Magic · 2 Disenchant · 2 Essence Scatter · 1 Faerie Macabre · 1 Swords to Plowshares · 2 Tormod's Crypt · 2 Wrath of God · 2 Wave of Reckoning · 1 Retribution of the Meek
-- **Its sideboard guide** (then the general rules run on what is left):
-  - against wide: 2 Wrath of God in for Swords to Plowshares, then Plumecreed Escort
+- **Lands (24):** 22 Swamp · 2 Barren Moor
+- **Creatures (20):** 4 The Jet Witch · 2 Drana, Kalastria Bloodchief · 4 Vampire Nighthawk · 4 Hypnotic Specter · 2 Nyxathid · 4 Lord of the Swamps
+- **Other (16):** 1 Black Lotus · 1 Mox Jet · 4 Doom Blade · 3 Diabolic Edict · 2 Tendrils of Corruption · 1 Demonic Tutor · 2 Duress · 2 Sign in Blood
+- **Its fifteen:** built by the field's builder for each seat (none registered).
 - **History:**
-  - contributed — S65 seed (the planner's, built by the implementer): Peasant's UW Skies promoted — two Serra Angels, two Emeria Angels, a Faerie Formation and two Control Magics for the four Marshals, two Traumatizers and a Swords; Tundras, the Obsidian Observatory and the power for basics. S66 (Part 2, the sweeper round): a fifteen registered (the builder's, two Waves and a Retribution for Tidewall, Traumatizer and a Faerie Macabre); its guide Wrath in for Swords and Plumecreed Escort against `wide` — +3.4 ± 3.5 there. Faldor (two for two Valkyries) measured −6.3 ± 2.1 against the field and not adopted.
-
-## the Levy — Orzhov Landfall (W B)
-
-`levy` · midrange · game one 47 · matches 49.2
-
-- **Lands (24):** 4 Scrubland · 4 Godless Shrine · 5 Plains · 5 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers · 1 Obsidian Observatory
-- **Creatures (15):** 4 Emeria Angel · 4 Dread Presence · 4 Soul Warden · 1 Vampire Nighthawk · 2 Isaura, the Levy
-- **Other (21):** 1 Black Lotus · 1 Mox Pearl · 1 Mox Jet · 4 Raise the Alarm · 2 Shadow Summoning · 3 Bitterblossom · 4 Vindicate · 3 Swords to Plowshares · 2 Glorious Anthem
-- **Its fifteen (registered):** 1 Swords to Plowshares · 2 Doom Blade · 2 Drana, Kalastria Bloodchief · 2 Faerie Macabre · 2 Disenchant · 2 Tormod's Crypt · 2 Wrath of God · 1 Youthful Valkyrie · 1 Shadow Summoning
-- **Its sideboard guide:** none — the general rules sideboard it.
-- **History:**
-  - contributed — S65 seed (the planner's): the Open's Levy whole (Esper-legal as it stands).
+  - contributed — S65 seed (the planner's, built by the implementer): the Pall's shell without its engine — the Usher is Mardu's and legal only there, so no loop in Esper. The Jet Witch's draw, Drana, Nighthawk, Hypnotic Specter, Nekrataal; Doom Blade, Edict, the Tutor. S77 (ADR-168 in its one wording, the brief's Part 0): −2 Gravedigger, +2 Nyxathid — +3.0 ± 1.8 pooled over seeds 91 and 173 (S73). S78 (the basic-land cycle, two seeds): 4 Lord of the Swamps for Nekrataal.
 
 ## the Chancel — Orzhov Control (W B)
 
-`wbcontrol` · midrange · game one 53 · matches 48.5
+`wbcontrol` · midrange · game one 51 · matches 44.8
 
 - **Lands (19):** 4 Scrubland · 4 Godless Shrine · 1 Obsidian Observatory · 5 Plains · 5 Swamp
 - **Creatures (27):** 4 Karmic Mentor · 3 Restoration Angel · 3 The Jet Witch · 2 Isaura, the Levy · 3 Emeria Angel · 4 Blood Artist · 4 Soul Warden · 4 Vampire Nighthawk
@@ -136,27 +146,17 @@ The most played: Counterspell 5 · Vampire Nighthawk 5 · Swords to Plowshares 5
 - **History:**
   - contributed — S65 seed (the planner's, built by the implementer; Chris expects a WB control list here): Mardu Control's shape without the Ushers (Mardu's) and without red — Karmic Mentor, Restoration Angel, Vindicate, the Jet Witch, Wrath, Isaura, Swords, Emeria Angel at the top; Blood Artist and Soul Warden as the lifegain floor. S66 (Part 2, the sweeper round): a fifteen registered (the builder's, with a fourth Wrath, two Waves and a Retribution); its guide Wrath in for Vindicate and Swords against `wide` (the Roll, the Levy) — +5.0 ± 5.6 there (the Wave −1.2, Retribution −1.2, left as fifteen cards only).
 
-## the Undertow — Dimir Mill (U B)
+## the Levy — Orzhov Landfall (W B)
 
-`undertow` · control · game one 48 · matches 45.6
+`levy` · midrange · game one 47 · matches 44.4
 
-- **Lands (22):** 3 Underground Sea · 1 Volmaw · 4 Watery Grave · 6 Island · 3 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers
-- **Creatures (19):** 4 Hedron Crab · 4 Traumatizer · 4 Tidewall · 4 Clio, Lady of the Depths · 3 Vampire Nighthawk
-- **Other (19):** 1 Mox Sapphire · 1 Mox Jet · 1 Black Lotus · 4 Tome Scour · 3 Counterspell · 2 Essence Scatter · 4 Glimpse the Unthinkable · 3 Control Magic
-- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **Lands (24):** 4 Scrubland · 4 Godless Shrine · 5 Plains · 5 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers · 1 Obsidian Observatory
+- **Creatures (15):** 4 Emeria Angel · 4 Dread Presence · 4 Soul Warden · 1 Vampire Nighthawk · 2 Isaura, the Levy
+- **Other (21):** 1 Black Lotus · 1 Mox Pearl · 1 Mox Jet · 4 Raise the Alarm · 2 Shadow Summoning · 3 Bitterblossom · 4 Vindicate · 3 Swords to Plowshares · 2 Glorious Anthem
+- **Its fifteen (registered):** 1 Swords to Plowshares · 2 Doom Blade · 2 Drana, Kalastria Bloodchief · 2 Faerie Macabre · 2 Disenchant · 2 Tormod's Crypt · 2 Wrath of God · 1 Youthful Valkyrie · 1 Shadow Summoning
+- **Its sideboard guide:** none — the general rules sideboard it.
 - **History:**
-  - contributed — S65 seed (the planner's): the archived Undertow revived — its Tropical Islands, Bayous, Wrackroot and Mox Emerald (green) out for Watery Graves and Islands; four Tome Scours for the two Man-o'-Wars and the two Faerie Macabres; Tidewall, Glimpse and Clio kept. Post-S71 (Part 3, the triad read; ADR-168): Volmaw for an Underground Sea — +3.8 ± 1.3 in matches (160 a pairing, paired).
-
-## the Barrow — Mono-Black Control (B)
-
-`mbc` · control · game one 42 · matches 36.0
-
-- **Lands (24):** 22 Swamp · 2 Barren Moor
-- **Creatures (20):** 4 The Jet Witch · 2 Drana, Kalastria Bloodchief · 4 Vampire Nighthawk · 4 Hypnotic Specter · 4 Nekrataal · 2 Nyxathid
-- **Other (16):** 1 Black Lotus · 1 Mox Jet · 4 Doom Blade · 3 Diabolic Edict · 2 Tendrils of Corruption · 1 Demonic Tutor · 2 Duress · 2 Sign in Blood
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S65 seed (the planner's, built by the implementer): the Pall's shell without its engine — the Usher is Mardu's and legal only there, so no loop in Esper. The Jet Witch's draw, Drana, Nighthawk, Hypnotic Specter, Nekrataal; Doom Blade, Edict, the Tutor. S77 (ADR-168 in its one wording, the brief's Part 0): −2 Gravedigger, +2 Nyxathid — +3.0 ± 1.8 pooled over seeds 91 and 173 (S73).
+  - contributed — S65 seed (the planner's): the Open's Levy whole (Esper-legal as it stands).
 
 # Archived lists
 

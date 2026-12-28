@@ -30,6 +30,8 @@ export const PLAY_CATEGORIES: { group: string; title: string }[] = [
   { group: "bodies", title: "Bodies' lists" }, // post-S71a (the first gate with a field)
   { group: "nothing-dear", title: "Nothing Dear's lists" }, // S72 (the second gate with a field)
   { group: "nothing-sudden", title: "Nothing Sudden's lists" }, // post-S76 (the third)
+  { group: "nothing-weak", title: "Nothing Weak's lists" }, // post-S78 (the fourth)
+  { group: "hearthspire", title: "Hearthspire's lists" }, // post-S78 (the fifth)
   { group: "saved", title: "Your journey's decks" },
   { group: "mages", title: "The mages" },
   { group: "beasts", title: "The beasts" },

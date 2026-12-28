@@ -42,6 +42,15 @@ export function variantDef(spec: string, cards: Map<string, CardDef>): CardDef {
     // S70 (the High Grounds' corners, ADR-182): the STUDY ability — the last activated ability with an effect beyond
     // mana — at another cost (`acost={3}{R}{W}`), or another size (`n=3`: its damage and life gained, its mill, its
     // copies; a search's count is not touched, nor a damage that rides a search — Burnfallow's ping is `ping=2`).
+    // S78 (Primal of the Mountains, concern 165): the mana cost of the activated ability a static ability GIVES its own card — `gcost={1}{R}`
+    else if (k === "gcost") {
+      let met = 0;
+      out.abilities = (out.abilities ?? d.abilities ?? []).map((a) => (a.kind !== "static" ? a : { ...a, effects: a.effects.map((e) => {
+        if (e.type !== "grantAbility" || e.scope !== "self") return e;
+        met++; return { ...e, ability: { ...e.ability, cost: { ...e.ability.cost, mana: v } } };
+      }) })) as NonNullable<typeof out.abilities>;
+      if (!met) throw new Error(`card-test: ${id} gives itself no ability for gcost`);
+    }
     else if (k === "acost" || k === "n" || k === "ping") {
       const abil = [...(out.abilities ?? d.abilities ?? [])];
       const at = abil.map((a, i) => (a.kind === "activated" && a.effects.some((e) => e.type !== "addMana") ? i : -1)).filter((i) => i >= 0).pop();

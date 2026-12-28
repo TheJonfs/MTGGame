@@ -9,18 +9,6 @@
  "guides": {
   "hydrorock": [
    {
-    "in": "putrefy",
-    "n": 2,
-    "out": [
-     "seedborn_muse",
-     "mystic_snake"
-    ],
-    "when": [
-     "creatureDeck",
-     "relics"
-    ]
-   },
-   {
     "in": "tendrils_of_corruption",
     "n": 1,
     "out": [
@@ -100,7 +88,7 @@
    "name": "Bant Silt",
    "title": "Bant Mill Walls (U w g)",
    "archetype": "control",
-   "source": "S76 seed: bant's Bant Silt, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Time Walk; +1 Island, 2 Control Magic, 4 Absorb. The fifteen: carried whole.",
+   "source": "S76 seed: bant's Bant Silt, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Time Walk; +1 Island, 2 Control Magic, 4 Absorb. The fifteen: carried whole. S78: the fifteen broke the copy cap over the seventy-five; −2 Control Magic; +2 Wrath of God.",
    "poolAt": 326,
    "portOf": "bant:silt",
    "decklist": [
@@ -196,7 +184,7 @@
     },
     {
      "cardId": "control_magic",
-     "count": 4
+     "count": 2
     },
     {
      "cardId": "banishing_cleric",
@@ -205,6 +193,10 @@
     {
      "cardId": "wall_of_blossoms",
      "count": 3
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 2
     }
    ]
   },
@@ -213,7 +205,7 @@
    "name": "Hydro Rock",
    "title": "Hydro Rock (B G u)",
    "archetype": "midrange",
-   "source": "S76 seed: sultai's Hydro Rock, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Swamp, 3 Putrefy, 4 Undermine. The fifteen: −1 Nekrataal; +1 Airship Crash. Its plan is not carried (a piece, the setup or the start left).",
+   "source": "S76 seed: sultai's Hydro Rock, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Swamp, 3 Putrefy, 4 Undermine. The fifteen: −1 Nekrataal; +1 Airship Crash. Its plan is not carried (a piece, the setup or the start left). S78: the fifteen broke the copy cap over the seventy-five; −2 Putrefy; +2 Control Magic.",
    "poolAt": 326,
    "portOf": "sultai:hydrorock",
    "decklist": [
@@ -320,10 +312,6 @@
      "count": 4
     },
     {
-     "cardId": "putrefy",
-     "count": 2
-    },
-    {
      "cardId": "the_meathook_massacre",
      "count": 2
     },
@@ -354,6 +342,10 @@
     {
      "cardId": "airship_crash",
      "count": 1
+    },
+    {
+     "cardId": "control_magic",
+     "count": 2
     }
    ]
   },
@@ -362,7 +354,7 @@
    "name": "Corona Midrange",
    "title": "Corona Midrange (R W g)",
    "archetype": "midrange",
-   "source": "S76 seed: naya's Corona Midrange, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby; +1 Mountain, 1 Sacred Helix, 3 Powerstone Minefield. The fifteen: −4 Flametongue Kavu; +1 Daunting Terror, 1 Domain Pouncer, 2 Disenchant.",
+   "source": "S76 seed: naya's Corona Midrange, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby; +1 Mountain, 1 Sacred Helix, 3 Powerstone Minefield. The fifteen: −4 Flametongue Kavu; +1 Daunting Terror, 1 Domain Pouncer, 2 Disenchant. S78: the fifteen broke the copy cap over the seventy-five; −2 Powerstone Minefield; +2 Corontzasol.",
    "poolAt": 326,
    "portOf": "naya:corona",
    "decklist": [
@@ -462,7 +454,7 @@
     },
     {
      "cardId": "powerstone_minefield",
-     "count": 3
+     "count": 1
     },
     {
      "cardId": "terrain_collapse",
@@ -479,6 +471,10 @@
     {
      "cardId": "domain_pouncer",
      "count": 1
+    },
+    {
+     "cardId": "corontzasol",
+     "count": 2
     }
    ]
   },
@@ -608,7 +604,7 @@
    "name": "Mardu Control",
    "title": "Usher Control (W B R)",
    "archetype": "midrange",
-   "source": "S76 seed: open's Mardu Control, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby; +2 Phyrexian Purge, 3 Sacred Helix. The fifteen: −2 Flametongue Kavu; +2 Disenchant.",
+   "source": "S76 seed: open's Mardu Control, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby; +2 Phyrexian Purge, 3 Sacred Helix. The fifteen: −2 Flametongue Kavu; +2 Disenchant. S78: the fifteen broke the copy cap over the seventy-five; −1 Phyrexian Purge, 1 Sacred Helix; +1 The Usher, 1 Command of the Depths.",
    "poolAt": 326,
    "portOf": "open:marducontrol",
    "decklist": [
@@ -707,20 +703,20 @@
      "count": 3
     },
     {
-     "cardId": "phyrexian_purge",
-     "count": 1
-    },
-    {
-     "cardId": "sacred_helix",
-     "count": 1
-    },
-    {
      "cardId": "wrath_of_god",
      "count": 2
     },
     {
      "cardId": "disenchant",
      "count": 2
+    },
+    {
+     "cardId": "the_usher",
+     "count": 1
+    },
+    {
+     "cardId": "command_of_the_depths",
+     "count": 1
     }
    ]
   },

@@ -282,6 +282,15 @@ export class PlanPlay {
     if (aimed && view.graveyardObjects[opp].some((g) => g.objectId === aimed.targetId)) return LOOP_WORTH;
     return op && view.graveyards[opp].some((c) => planPieces(op).includes(c)) ? 6 : 0;
   }
+  /** On trial ("ownyard"; S78, Chris's Crypts against the Usher): an opposing stack item is aimed at a card in OUR
+   * graveyard, and our list has no plan that wants it there — exiling our own graveyard answers it. */
+  private ownYardAimed(view: GameView): boolean {
+    if (!this.h.profile.trial?.includes("ownyard") || this.h.profile.plan) return false;
+    const aimed = this.graveyardAimed(view);
+    return !!aimed && view.graveyardObjects[view.you].some((g) => g.objectId === aimed.targetId);
+  }
+  /** Whether this action is that answer (it points a harmful effect at ourselves on purpose). */
+  ownYardAnswer(view: GameView, action: Action): boolean { return !!this.isGraveyardExile(view, action)?.whole && this.ownYardAimed(view); }
   private isGraveyardExile(view: GameView, action: Action): { whole: boolean } | null {
     if (action.type !== "activateAbility") return null;
     const ab = viewAbilityAt(view, this.h.defs, action.objectId, action.abilityIndex);
@@ -311,6 +320,7 @@ export class PlanPlay {
     const targets = (action as { targets?: ResolvedTarget[] }).targets ?? [];
     const aimed = this.graveyardAimed(view);
     if (kind.whole) {
+      if (this.ownYardAimed(view)) return !targets.some((t) => t.kind === "player" && t.player === me);
       if (!targets.some((t) => t.kind === "player" && t.player === opp)) return true;
       if (aimed && view.graveyardObjects[opp].some((g) => g.objectId === aimed.targetId)) return false;
       return !(op && view.graveyards[opp].some((c) => planPieces(op).includes(c)));

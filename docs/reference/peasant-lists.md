@@ -4,25 +4,25 @@
 
 ## The table of record
 
-15 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/peasant/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-25; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+15 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/peasant/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-28; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| Dungrove Auras | Mono-Green Auras (G) | midrange | 67.5 | 64 | −0.4 | built |
-| White Skies | Mono-White Lifegain Skies (W) | midrange | 67.4 | 64 | −6.4 | registered, guided |
-| BR Removal | Rakdos Removal (B R) | midrange | 60.4 | 58 | +0.7 | built |
-| BR Djinn | Rakdos Removal, Djinn and Char (B R) | midrange | 56.8 | 58 | −0.7 | built |
-| Mono-Black Removal | Mono-Black Removal (B) | midrange | 56.3 | 52 | +3.4 | built |
-| RW Tokens | Boros Tokens (W R) | aggro | 56.2 | 51 | +4.6 | built |
-| UW Skies | Azorius Skies (W U) | midrange | 54.0 | 52 | +4.4 | registered, guided |
-| BW Aristocrats | Orzhov Aristocrats (W B) | midrange | 52.4 | 55 | −5.2 | registered, guided |
-| the Rabble (Peasant) | Mono-Red Goblins (R) | aggro | 52.1 | 49 | +0.1 | built |
-| Naya Flash Snakes | Naya Flash (R G W) | midrange | 45.6 | 46 | −2.2 | built |
-| RG Stompy | Gruul Stompy (R G) | aggro | 45.6 | 45 | +2.0 | built |
-| UW Skies, walls | Azorius Skies with walls (W U) | midrange | 43.8 | 44 | +0.8 | registered, guided |
-| the Muster (Peasant) | Boros Weenie (W R) | aggro | 43.7 | 48 | −1.9 | registered, guided |
-| UR Pyroclasm Control | Izzet Control (U R) | control | 27.7 | 32 | +4.4 | built |
-| WB Basilisk | Orzhov Basilisk (W B) | midrange | 20.5 | 31 | −4.9 | registered |
+| White Skies | Mono-White Lifegain Skies (W) | midrange | 75.5 | 71 | −5.6 | registered, guided |
+| Mono-Black Removal | Mono-Black Removal (B) | midrange | 64.6 | 56 | +2.6 | built |
+| Dungrove Auras | Mono-Green Auras (G) | midrange | 64.5 | 64 | −2.2 | built |
+| BR Djinn | Rakdos Removal, Djinn and Char (B R) | midrange | 54.0 | 56 | −2.6 | built |
+| RW Tokens | Boros Tokens (W R) | aggro | 53.9 | 50 | +4.0 | built |
+| BW Aristocrats | Orzhov Aristocrats (W B) | midrange | 53.6 | 55 | −2.6 | registered, guided |
+| BR Removal | Rakdos Removal (B R) | midrange | 53.3 | 56 | −1.3 | built |
+| UW Skies | Azorius Skies (W U) | midrange | 52.9 | 51 | +4.0 | registered, guided |
+| the Rabble (Peasant) | Mono-Red Goblins (R) | aggro | 52.1 | 48 | +2.0 | built |
+| Naya Flash Snakes | Naya Flash (R G W) | midrange | 46.3 | 47 | −2.3 | built |
+| UW Skies, walls | Azorius Skies with walls (W U) | midrange | 45.7 | 44 | +3.5 | registered, guided |
+| RG Stompy | Gruul Stompy (R G) | aggro | 44.0 | 45 | +2.6 | built |
+| the Muster (Peasant) | Boros Weenie (W R) | aggro | 43.4 | 48 | −1.5 | registered, guided |
+| UR Pyroclasm Control | Izzet Control (U R) | control | 24.5 | 31 | +2.4 | built |
+| WB Basilisk | Orzhov Basilisk (W B) | midrange | 21.5 | 31 | −4.7 | registered |
 
 Archived (kept in the data, out of the field): UB Mill, WB Wave Control.
 
@@ -32,39 +32,63 @@ The 9 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | White Skies | 65.5 ± 4.3 | 67.4 | −1.9 |
-| 2 | Dungrove Auras | 62.3 ± 4.3 | 67.5 | −5.2 |
-| 3 | RW Tokens | 51.3 ± 4.5 | 56.2 | −5.0 |
-| 4 | BR Removal | 49.5 ± 4.5 | 60.4 | −10.9 |
-| 5 | BR Djinn | 47.5 ± 4.5 | 56.8 | −9.3 |
-| 6 | UW Skies | 45.4 ± 4.5 | 54.0 | −8.6 |
-| 7 | BW Aristocrats | 45.0 ± 4.5 | 52.4 | −7.4 |
-| 8 | the Rabble (Peasant) | 42.8 ± 4.4 | 52.1 | −9.3 |
-| 9 | Mono-Black Removal | 40.7 ± 4.4 | 56.3 | −15.6 |
+| 1 | White Skies | 73.1 ± 4.0 | 75.5 | −2.4 |
+| 2 | Dungrove Auras | 59.0 ± 4.4 | 64.5 | −5.5 |
+| 3 | Mono-Black Removal | 55.0 ± 4.5 | 64.6 | −9.6 |
+| 4 | RW Tokens | 48.8 ± 4.5 | 53.9 | −5.1 |
+| 5 | UW Skies | 45.4 ± 4.5 | 52.9 | −7.5 |
+| 6 | BW Aristocrats | 44.6 ± 4.4 | 53.6 | −9.0 |
+| 7 | BR Djinn | 43.0 ± 4.4 | 54.0 | −11.0 |
+| 8 | the Rabble (Peasant) | 40.7 ± 4.4 | 52.1 | −11.4 |
+| 9 | BR Removal | 40.4 ± 4.4 | 53.3 | −12.9 |
 
 Head to head (the row list's matches won, %):
 
-| | wskies | elder | tokens | br | brdjinn | skies | bw | rabble | mbc |
+| | wskies | elder | mbc | tokens | skies | bw | brdjinn | rabble | br |
 |---|---|---|---|---|---|---|---|---|---|
-| **wskies** | — | 63 | 78 | 63 | 78 | 60 | 53 | 78 | 50 |
-| **elder** | 37 | — | 52 | 82 | 87 | 60 | 43 | 62 | 77 |
-| **tokens** | 22 | 48 | — | 63 | 62 | 45 | 47 | 68 | 55 |
-| **br** | 37 | 18 | 37 | — | 45 | 55 | 68 | 54 | 82 |
-| **brdjinn** | 22 | 13 | 38 | 55 | — | 53 | 80 | 57 | 62 |
-| **skies** | 40 | 40 | 55 | 45 | 47 | — | 45 | 45 | 47 |
-| **bw** | 47 | 57 | 53 | 32 | 20 | 55 | — | 45 | 52 |
-| **rabble** | 23 | 38 | 32 | 46 | 43 | 55 | 55 | — | 51 |
-| **mbc** | 50 | 23 | 45 | 18 | 38 | 53 | 48 | 49 | — |
+| **wskies** | — | 65 | 70 | 85 | 62 | 58 | 82 | 85 | 78 |
+| **elder** | 35 | — | 67 | 50 | 65 | 32 | 80 | 67 | 77 |
+| **mbc** | 30 | 33 | — | 55 | 48 | 73 | 72 | 60 | 68 |
+| **tokens** | 15 | 50 | 45 | — | 48 | 47 | 62 | 60 | 63 |
+| **skies** | 38 | 35 | 52 | 52 | — | 45 | 53 | 45 | 43 |
+| **bw** | 42 | 68 | 27 | 53 | 55 | — | 25 | 52 | 35 |
+| **brdjinn** | 18 | 20 | 28 | 38 | 47 | 75 | — | 56 | 62 |
+| **rabble** | 15 | 33 | 40 | 40 | 55 | 48 | 44 | — | 50 |
+| **br** | 22 | 23 | 32 | 37 | 57 | 65 | 38 | 50 | — |
 
 ## Staples (ADR-170)
 
 Nonland cards outside the restricted list that more than half of the 15 active lists play: Lightning Bolt (8 lists, 32 copies); Flametongue Kavu (8 lists, 31 copies).
 
-The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 · Swords to Plowshares 6 · Soul Warden 5 · Vampire Nighthawk 5 · Blood Artist 5 · Child of Night 4.
+The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Swords to Plowshares 6 · Soul Warden 5 · Vampire Nighthawk 5 · Restoration Angel 5 · Blood Artist 5 · Child of Night 4.
+
+## White Skies — Mono-White Lifegain Skies (W)
+
+`wskies` · midrange · game one 71 · matches 75.5
+
+- **Lands (23):** 23 Plains
+- **Creatures (30):** 4 Dazzling Angel · 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Wall of Reverence · 4 Soul Warden · 4 Vitalist · 2 Karmic Mentor · 4 King of the Plains
+- **Other (7):** 3 Wave of Reckoning · 4 Swords to Plowshares
+- **Its fifteen (registered):** 2 Captain of the Watch · 2 Disenchant · 2 Glorious Anthem · 1 Longbow Archer · 2 Pacifism · 1 Savannah Lions · 1 Tormod's Crypt · 1 Wave of Reckoning · 3 Retribution of the Meek
+- **Its sideboard guide** (then the general rules run on what is left):
+  - against four or more hexproof or shroud threats: 3 Retribution of the Meek in for Swords to Plowshares
+- **History:**
+  - contributed — Post-S62 (Chris, 2026-10-13): built for the round against Dungrove Auras from his two additions, Dazzling Angel and Wall of Reverence — lifegain, fliers, and Wave of Reckoning as the reset (its Walls and most of its fliers survive it). His revision of the first draft: four Vitalists for the two Pacifisms and two of the Dawnwing Marshals (+4.6 ± 2.4 in matches, paired; Vitalists for the Restoration Angels had been −3.7 ± 2.1). 58.7 in matches against the twelve others and 61 against Dungrove Auras before it joined. A working name. S64 (Chris): 2 Karmic Mentor for the 2 Dawnwing Marshals (his card; in its table White Skies 58.3 -> 62.0, BR Removal 45 -> 50). S78 (the basic-land cycle, two seeds): 4 King of the Plains for Restoration Angel.
+
+## Mono-Black Removal — Mono-Black Removal (B)
+
+`mbc` · midrange · game one 56 · matches 64.6
+
+- **Lands (23):** 23 Swamp
+- **Creatures (24):** 4 Typhoid Rats · 4 Child of Night · 4 Vampire Nighthawk · 3 Nyxathid · 3 Gravedigger · 2 Blood Artist · 4 Lord of the Swamps
+- **Other (13):** 4 Doom Blade · 3 Terror · 2 Tendrils of Corruption · 4 Sign in Blood
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle. +4 Sign in Blood for the Ragers and a Blood Artist. S73a (the vintage audit): 3 nyxathid for gallows_djinn. S78 (the basic-land cycle, two seeds): 4 Lord of the Swamps for Nekrataal.
 
 ## Dungrove Auras — Mono-Green Auras (G)
 
-`elder` · midrange · game one 64 · matches 67.5
+`elder` · midrange · game one 64 · matches 64.5
 
 - **Lands (22):** 22 Forest
 - **Creatures (27):** 4 Dungrove Elder · 2 Penumbra Wurm · 4 Llanowar Elves · 4 Gladecover Scout · 4 Wall of Blossoms · 4 Gaean Wurm · 2 Centaur Courser · 3 Reaper's Forerunner
@@ -73,33 +97,9 @@ The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 �
 - **History:**
   - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle. New: the Enchantress's tier-two cousin. Revised 2026-10-13 (Chris): four Gaean Wurms for the four Rumbling Baloths — as large or larger with twenty-two Forests, and trample. +9.3 ± 1.5 in matches against the other twelve, paired (66.8 to 76.1), better against every one. Committed knowing it is over ADR-171's line: it is the next round's target.
 
-## White Skies — Mono-White Lifegain Skies (W)
-
-`wskies` · midrange · game one 64 · matches 67.4
-
-- **Lands (23):** 23 Plains
-- **Creatures (30):** 4 Dazzling Angel · 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Wall of Reverence · 4 Soul Warden · 4 Restoration Angel · 4 Vitalist · 2 Karmic Mentor
-- **Other (7):** 3 Wave of Reckoning · 4 Swords to Plowshares
-- **Its fifteen (registered):** 2 Captain of the Watch · 2 Disenchant · 2 Glorious Anthem · 1 Longbow Archer · 2 Pacifism · 1 Savannah Lions · 1 Tormod's Crypt · 1 Wave of Reckoning · 3 Retribution of the Meek
-- **Its sideboard guide** (then the general rules run on what is left):
-  - against four or more hexproof or shroud threats: 3 Retribution of the Meek in for Swords to Plowshares
-- **History:**
-  - contributed — Post-S62 (Chris, 2026-10-13): built for the round against Dungrove Auras from his two additions, Dazzling Angel and Wall of Reverence — lifegain, fliers, and Wave of Reckoning as the reset (its Walls and most of its fliers survive it). His revision of the first draft: four Vitalists for the two Pacifisms and two of the Dawnwing Marshals (+4.6 ± 2.4 in matches, paired; Vitalists for the Restoration Angels had been −3.7 ± 2.1). 58.7 in matches against the twelve others and 61 against Dungrove Auras before it joined. A working name. S64 (Chris): 2 Karmic Mentor for the 2 Dawnwing Marshals (his card; in its table White Skies 58.3 -> 62.0, BR Removal 45 -> 50).
-
-## BR Removal — Rakdos Removal (B R)
-
-`br` · midrange · game one 58 · matches 60.4
-
-- **Lands (23):** 4 Blood Crypt · 12 Swamp · 7 Mountain
-- **Creatures (28):** 4 Typhoid Rats · 4 Blood Artist · 4 Child of Night · 4 Vampire Nighthawk · 4 Nekrataal · 4 Flametongue Kavu · 2 Reassembling Skeleton · 2 Gravedigger
-- **Other (9):** 4 Doom Blade · 1 Terror · 4 Lightning Bolt
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle. Unchanged from the experiments: the yardstick.
-
 ## BR Djinn — Rakdos Removal, Djinn and Char (B R)
 
-`brdjinn` · midrange · game one 58 · matches 56.8
+`brdjinn` · midrange · game one 56 · matches 54.0
 
 - **Lands (23):** 4 Blood Crypt · 12 Swamp · 7 Mountain
 - **Creatures (27):** 4 Typhoid Rats · 4 Blood Artist · 4 Child of Night · 4 Vampire Nighthawk · 4 Nekrataal · 4 Flametongue Kavu · 3 Gallows Djinn
@@ -108,20 +108,9 @@ The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 �
 - **History:**
   - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle. Unchanged: the second build.
 
-## Mono-Black Removal — Mono-Black Removal (B)
-
-`mbc` · midrange · game one 52 · matches 56.3
-
-- **Lands (23):** 23 Swamp
-- **Creatures (24):** 4 Typhoid Rats · 4 Child of Night · 4 Vampire Nighthawk · 4 Nekrataal · 3 Nyxathid · 3 Gravedigger · 2 Blood Artist
-- **Other (13):** 4 Doom Blade · 3 Terror · 2 Tendrils of Corruption · 4 Sign in Blood
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle. +4 Sign in Blood for the Ragers and a Blood Artist. S73a (the vintage audit): 3 nyxathid for gallows_djinn.
-
 ## RW Tokens — Boros Tokens (W R)
 
-`tokens` · aggro · game one 51 · matches 56.2
+`tokens` · aggro · game one 50 · matches 53.9
 
 - **Lands (23):** 4 Sacred Foundry · 10 Plains · 9 Mountain
 - **Creatures (17):** 4 Soul Warden · 4 Young Pyromancer · 3 Flametongue Kavu · 4 Dawnwing Marshal · 2 Captain of the Watch
@@ -130,22 +119,9 @@ The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 �
 - **History:**
   - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle. +4 Dawnwing Marshal, +2 Captain of the Watch and a land for the Angels, the Chieftains and the Grenades.
 
-## UW Skies — Azorius Skies (W U)
-
-`skies` · midrange · game one 52 · matches 54.0
-
-- **Lands (24):** 4 Hallowed Fountain · 10 Plains · 10 Island
-- **Creatures (26):** 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Plumecreed Escort · 4 Restoration Angel · 4 Traumatizer · 4 Dawnwing Marshal · 2 Karmic Mentor
-- **Other (10):** 4 Swords to Plowshares · 4 Counterspell · 2 Wave of Reckoning
-- **Its fifteen (registered):** 1 Arcane Collector · 2 Disenchant · 2 Essence Scatter · 2 Protocol · 1 Tormod's Crypt · 1 Wall of Air · 1 Wall of Reverence · 2 Wave of Reckoning · 3 Retribution of the Meek
-- **Its sideboard guide** (then the general rules run on what is left):
-  - against four or more hexproof or shroud threats: 3 Retribution of the Meek in for Swords to Plowshares
-- **History:**
-  - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle. +4 Dawnwing Marshal, +2 Wave of Reckoning for the Seers, the Air Elementals and a Pacifism. S64 (Chris): 2 Karmic Mentor for the 2 Pacifisms (UW Skies 46.9 -> 53.1 in the card's table).
-
 ## BW Aristocrats — Orzhov Aristocrats (W B)
 
-`bw` · midrange · game one 55 · matches 52.4
+`bw` · midrange · game one 55 · matches 53.6
 
 - **Lands (23):** 4 Godless Shrine · 9 Plains · 10 Swamp
 - **Creatures (29):** 4 Soul Warden · 4 Blood Artist · 4 Child of Night · 4 Vampire Nighthawk · 4 Nekrataal · 4 Restoration Angel · 3 Vitalist · 2 Captain of the Watch
@@ -156,9 +132,33 @@ The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 �
 - **History:**
   - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle. +2 Captain of the Watch for the Typhoid Rats.
 
+## BR Removal — Rakdos Removal (B R)
+
+`br` · midrange · game one 56 · matches 53.3
+
+- **Lands (23):** 4 Blood Crypt · 12 Swamp · 7 Mountain
+- **Creatures (28):** 4 Typhoid Rats · 4 Blood Artist · 4 Child of Night · 4 Vampire Nighthawk · 4 Nekrataal · 4 Flametongue Kavu · 2 Reassembling Skeleton · 2 Gravedigger
+- **Other (9):** 4 Doom Blade · 1 Terror · 4 Lightning Bolt
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle. Unchanged from the experiments: the yardstick.
+
+## UW Skies — Azorius Skies (W U)
+
+`skies` · midrange · game one 51 · matches 52.9
+
+- **Lands (24):** 4 Hallowed Fountain · 10 Plains · 10 Island
+- **Creatures (26):** 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Plumecreed Escort · 4 Restoration Angel · 4 Traumatizer · 4 Dawnwing Marshal · 2 Karmic Mentor
+- **Other (10):** 4 Swords to Plowshares · 4 Counterspell · 2 Wave of Reckoning
+- **Its fifteen (registered):** 1 Arcane Collector · 2 Disenchant · 2 Essence Scatter · 2 Protocol · 1 Tormod's Crypt · 1 Wall of Air · 1 Wall of Reverence · 2 Wave of Reckoning · 3 Retribution of the Meek
+- **Its sideboard guide** (then the general rules run on what is left):
+  - against four or more hexproof or shroud threats: 3 Retribution of the Meek in for Swords to Plowshares
+- **History:**
+  - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle. +4 Dawnwing Marshal, +2 Wave of Reckoning for the Seers, the Air Elementals and a Pacifism. S64 (Chris): 2 Karmic Mentor for the 2 Pacifisms (UW Skies 46.9 -> 53.1 in the card's table).
+
 ## the Rabble (Peasant) — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 49 · matches 52.1
+`rabble` · aggro · game one 48 · matches 52.1
 
 - **Lands (20):** 20 Mountain
 - **Creatures (20):** 4 Raging Goblin · 4 Goblin Chieftain · 4 Flametongue Kavu · 4 Goblin Matron · 2 Boggart Brute · 2 Goblin Piker
@@ -169,7 +169,7 @@ The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 �
 
 ## Naya Flash Snakes — Naya Flash (R G W)
 
-`naya` · midrange · game one 46 · matches 45.6
+`naya` · midrange · game one 47 · matches 46.3
 
 - **Lands (20):** 4 Stomping Ground · 4 Temple Garden · 4 Sacred Foundry · 6 Forest · 1 Mountain · 1 Plains
 - **Creatures (33):** 4 Manaba · 4 Birds of Paradise · 2 Llanowar Elves · 4 Rage Cobra · 4 Reaper's Forerunner · 3 Little Bear · 4 Restoration Angel · 4 Flametongue Kavu · 4 Wall of Blossoms
@@ -178,20 +178,9 @@ The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 �
 - **History:**
   - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle. As drafted.
 
-## RG Stompy — Gruul Stompy (R G)
-
-`stompy` · aggro · game one 45 · matches 45.6
-
-- **Lands (21):** 4 Stomping Ground · 13 Forest · 4 Mountain
-- **Creatures (31):** 4 Llanowar Elves · 2 Birds of Paradise · 4 Grizzly Bears · 3 Mother Bear · 4 Centaur Courser · 4 Rumbling Baloth · 3 Gaean Wurm · 4 Flametongue Kavu · 3 Reaper's Forerunner
-- **Other (8):** 4 Rancor · 4 Lightning Bolt
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle.
-
 ## UW Skies, walls — Azorius Skies with walls (W U)
 
-`skieswall` · midrange · game one 44 · matches 43.8
+`skieswall` · midrange · game one 44 · matches 45.7
 
 - **Lands (24):** 4 Hallowed Fountain · 10 Plains · 10 Island
 - **Creatures (28):** 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Plumecreed Escort · 4 Restoration Angel · 4 Traumatizer · 4 Wall of Air · 4 Dawnwing Marshal
@@ -202,9 +191,20 @@ The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 �
 - **History:**
   - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle. The walls build: the Wave leaves its walls standing.
 
+## RG Stompy — Gruul Stompy (R G)
+
+`stompy` · aggro · game one 45 · matches 44.0
+
+- **Lands (21):** 4 Stomping Ground · 13 Forest · 4 Mountain
+- **Creatures (31):** 4 Llanowar Elves · 2 Birds of Paradise · 4 Grizzly Bears · 3 Mother Bear · 4 Centaur Courser · 4 Rumbling Baloth · 3 Gaean Wurm · 4 Flametongue Kavu · 3 Reaper's Forerunner
+- **Other (8):** 4 Rancor · 4 Lightning Bolt
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S62 seed (the planner's revision of a draft from docs/penny-experiments.md). A working name until the seeds settle.
+
 ## the Muster (Peasant) — Boros Weenie (W R)
 
-`muster` · aggro · game one 48 · matches 43.7
+`muster` · aggro · game one 48 · matches 43.4
 
 - **Lands (23):** 4 Sacred Foundry · 11 Plains · 6 Mountain · 2 Secluded Steppe
 - **Creatures (23):** 4 Savannah Lions · 4 Soul Warden · 4 Longbow Archer · 4 Fencing Ace · 3 Restoration Angel · 4 Flametongue Kavu
@@ -217,7 +217,7 @@ The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 �
 
 ## UR Pyroclasm Control — Izzet Control (U R)
 
-`urcontrol` · control · game one 32 · matches 27.7
+`urcontrol` · control · game one 31 · matches 24.5
 
 - **Lands (24):** 4 Steam Vents · 11 Island · 9 Mountain
 - **Creatures (15):** 4 Flametongue Kavu · 4 Wall of Air · 4 Traumatizer · 3 Air Elemental
@@ -228,7 +228,7 @@ The most played: Lightning Bolt 8 · Flametongue Kavu 8 · Restoration Angel 6 �
 
 ## WB Basilisk — Orzhov Basilisk (W B)
 
-`wbbasilisk` · midrange · game one 31 · matches 20.5
+`wbbasilisk` · midrange · game one 31 · matches 21.5
 
 - **Lands (24):** 4 Godless Shrine · 4 Evolving Wilds · 2 Barren Moor · 2 Secluded Steppe · 7 Plains · 5 Swamp
 - **Creatures (28):** 4 Blood Artist · 4 Soul Warden · 4 Fencing Ace · 4 Longbow Archer · 4 Shevelport Quartermaster · 4 Vampire Nighthawk · 4 Karmic Mentor

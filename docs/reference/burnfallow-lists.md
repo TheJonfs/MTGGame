@@ -4,22 +4,22 @@
 
 ## The table of record
 
-12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/burnfallow/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-25; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/burnfallow/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-27; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| the Rabble | Mono-Red Goblins (R) | aggro | 77.9 | 68 | −0.9 | registered |
-| the Muster | Boros Weenie (W R) | aggro | 58.3 | 56 | −0.4 | built |
-| Hydro Rock | Hydro Rock (B G u) | midrange | 56.8 | 52 | +4.9 | registered, guided |
-| Sultai Reeve (working name) | Sultai Control (U B g) | control | 56.4 | 55 | −5.2 | registered |
-| Mardu Control | Usher Control (W B R) | midrange | 55.8 | 49 | +3.3 | registered, guided |
-| Gr Drakonyx | Gr Drakonyx (G R) | midrange | 55.3 | 56 | −4.1 | registered, guided |
-| the Pall | Usher Combo (B w r) | combo | 51.1 | 53 | −8.0 | registered |
-| Grixis Abyss | Grixis Abyss (U B r) | midrange | 46.4 | 48 | +2.6 | registered, guided |
-| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 38.9 | 45 | −0.5 | registered |
-| Sultai Mill (working name) | Sultai Mill (U B g) | control | 36.8 | 46 | −3.4 | built |
-| Corona Midrange | Corona Midrange (R W g) | midrange | 36.5 | 40 | −0.6 | registered |
-| Bant Silt | Bant Mill Walls (U w g) | control | 29.8 | 32 | +12.2 | registered |
+| the Rabble | Mono-Red Goblins (R) | aggro | 75.5 | 67 | +2.8 | registered |
+| Gr Drakonyx | Gr Drakonyx (G R) | midrange | 64.7 | 60 | −2.2 | registered, guided |
+| Sultai Reeve (working name) | Sultai Control (U B g) | control | 58.7 | 59 | −7.6 | registered |
+| the Muster | Boros Weenie (W R) | aggro | 58.3 | 57 | +0.0 | built |
+| Mardu Control | Usher Control (W B R) | midrange | 58.3 | 50 | +8.3 | registered, guided |
+| the Pall | Usher Combo (B w r) | combo | 56.1 | 59 | −6.2 | registered |
+| Hydro Rock | Hydro Rock (B G u) | midrange | 55.0 | 53 | −0.3 | registered, guided |
+| Grixis Abyss | Grixis Abyss (U B r) | midrange | 42.7 | 46 | −1.7 | registered, guided |
+| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 37.1 | 43 | +1.5 | registered |
+| Sultai Mill (working name) | Sultai Mill (U B g) | control | 32.7 | 42 | −6.9 | built |
+| Corona Midrange | Corona Midrange (R W g) | midrange | 32.4 | 37 | −0.6 | registered |
+| Bant Silt | Bant Mill Walls (U w g) | control | 28.3 | 28 | +12.4 | registered |
 
 Archived (kept in the data, out of the field): none.
 
@@ -29,86 +29,87 @@ The 7 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | the Rabble | 75.6 ± 4.4 | 77.9 | −2.3 |
-| 2 | the Muster | 53.6 ± 5.2 | 58.3 | −4.7 |
-| 3 | Sultai Reeve (working name) | 52.8 ± 5.2 | 56.4 | −3.6 |
-| 4 | Gr Drakonyx | 47.2 ± 5.2 | 55.3 | −8.1 |
-| 5 | Mardu Control | 45.6 ± 5.1 | 55.8 | −10.2 |
-| 6 | the Pall | 38.1 ± 5.0 | 51.1 | −13.0 |
-| 7 | Hydro Rock | 37.2 ± 5.0 | 56.8 | −19.6 |
+| 1 | the Rabble | 70.4 ± 4.7 | 75.5 | −5.1 |
+| 2 | Gr Drakonyx | 56.9 ± 5.1 | 64.7 | −7.8 |
+| 3 | the Muster | 51.4 ± 5.2 | 58.3 | −6.9 |
+| 4 | Mardu Control | 48.5 ± 5.2 | 58.3 | −9.8 |
+| 5 | Sultai Reeve (working name) | 43.5 ± 5.1 | 58.7 | −15.2 |
+| 6 | the Pall | 42.9 ± 5.1 | 56.1 | −13.2 |
+| 7 | Hydro Rock | 36.4 ± 5.0 | 55.0 | −18.6 |
 
 Head to head (the row list's matches won, %):
 
-| | rabble | muster | reeve | drakonyx | marducontrol | pall | hydrorock |
+| | rabble | drakonyx | muster | marducontrol | reeve | pall | hydrorock |
 |---|---|---|---|---|---|---|---|
-| **rabble** | — | 70 | 88 | 82 | 68 | 68 | 77 |
-| **muster** | 30 | — | 40 | 60 | 63 | 80 | 48 |
-| **reeve** | 12 | 60 | — | 65 | 48 | 72 | 60 |
-| **drakonyx** | 18 | 40 | 35 | — | 60 | 72 | 58 |
-| **marducontrol** | 32 | 37 | 52 | 40 | — | 50 | 63 |
-| **pall** | 32 | 20 | 28 | 28 | 50 | — | 70 |
-| **hydrorock** | 23 | 52 | 40 | 42 | 37 | 30 | — |
+| **rabble** | — | 70 | 62 | 70 | 86 | 62 | 73 |
+| **drakonyx** | 30 | — | 58 | 60 | 52 | 63 | 78 |
+| **muster** | 38 | 42 | — | 65 | 37 | 82 | 45 |
+| **marducontrol** | 30 | 40 | 35 | — | 62 | 54 | 70 |
+| **reeve** | 14 | 48 | 63 | 38 | — | 53 | 43 |
+| **pall** | 38 | 37 | 18 | 46 | 47 | — | 72 |
+| **hydrorock** | 27 | 22 | 55 | 30 | 57 | 28 | — |
 
 ## Staples (ADR-170)
 
 Nonland cards outside the restricted list that more than half of the 12 active lists play: none.
 
-The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flametongue Kavu 4 · Vampire Nighthawk 4 · The Jet Witch 4 · Tidewall 4 · Swords to Plowshares 4 · Birds of Paradise 3.
+The most played: Vampire Nighthawk 5 · Clio, Lady of the Depths 4 · The Jet Witch 4 · Tidewall 4 · Swords to Plowshares 4 · Birds of Paradise 3 · Silt Spirit 3 · Counterspell 3.
 
 ## the Rabble — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 68 · matches 77.9
+`rabble` · aggro · game one 67 · matches 75.5
 
 - **Lands (22):** 1 Cairnbrand · 20 Mountain · 1 Tallyflame Court
-- **Creatures (18):** 4 Flametongue Kavu · 4 Goblin Chieftain · 4 Raging Goblin · 4 Seasoned Pyromancer · 2 Siege-Gang Commander
+- **Creatures (18):** 4 Primal of the Mountains · 4 Goblin Chieftain · 4 Raging Goblin · 4 Seasoned Pyromancer · 2 Siege-Gang Commander
 - **Other (20):** 4 Char · 4 Dragon Fodder · 4 Goblin Grenade · 4 Hordeling Outburst · 4 Lightning Bolt
 - **Its fifteen (registered):** 4 The Ruby Tyrant · 3 Abrade · 4 Tormod's Crypt · 4 Faerie Macabre
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **History:**
-  - contributed — S77 seed: open's the Rabble, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 4 Badlands, 4 Volcanic Island; +12 Mountain. The fifteen: carried whole.
+  - contributed — S77 seed: open's the Rabble, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 4 Badlands, 4 Volcanic Island; +12 Mountain. The fifteen: carried whole. S78 (the basic-land cycle, two seeds): 4 Primal of the Mountains for Flametongue Kavu.
+
+## Gr Drakonyx — Gr Drakonyx (G R)
+
+`drakonyx` · midrange · game one 60 · matches 64.7
+
+- **Lands (26):** 1 Burnfallow · 17 Forest · 8 Mountain
+- **Creatures (33):** 4 Birds of Paradise · 4 Burnfallow Exuberant · 4 Drakonyx · 4 Flametongue Kavu · 4 Order Druid · 1 Pelakka Wurm · 1 Rampaging Baloths · 4 Reaper's Forerunner · 3 The Emerald Keeper · 4 Dungrove Elder
+- **Other (1):** 1 Savage Twister
+- **Its fifteen (registered):** 4 Voracious Cobra · 4 Pyroclasm · 4 Seasoned Pyromancer · 3 The Ruby Tyrant
+- **Its sideboard guide** (the whole plan: the general rules do not run after it):
+  - against wide: 4 Pyroclasm in for Birds of Paradise
+  - against wide: 4 Voracious Cobra in for the lowest-rated cards
+  - against wide: 3 The Ruby Tyrant in for The Emerald Keeper
+- **History:**
+  - contributed — S77 seed: temur's Gr Drakonyx, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby, 4 Stomping Ground, 4 Taiga, 4 Valakut, the Molten Pinnacle; +1 Savage Twister, 13 Forest, 2 Mountain. The fifteen: carried whole. S78 (built for the gate's rule, two seeds): 4 Dungrove Elder for Manaba.
+
+## Sultai Reeve (working name) — Sultai Control (U B g)
+
+`reeve` · control · game one 59 · matches 58.7
+
+- **Lands (26):** 14 Island · 1 Nightbower · 10 Swamp · 1 Volmaw
+- **Creatures (20):** 4 Clio, Lady of the Depths · 4 Vampire Nighthawk · 2 Drana, Kalastria Bloodchief · 2 Abyssalume · 4 Silt Spirit · 4 Nekrataal
+- **Other (14):** 3 Control Magic · 4 Counterspell · 3 Protocol · 3 Undermine · 1 The Meathook Massacre
+- **Its fifteen (registered):** 3 Tormod's Crypt · 3 Faerie Macabre · 3 Essence Scatter · 3 Duress · 3 Doom Blade
+- **Its sideboard guide:** none — the general rules sideboard it.
+- **History:**
+  - contributed — S77 seed: sultai's Sultai Reeve (working name), the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk, 2 Overgrown Tomb, 2 Watery Grave, 4 Bayou, 4 Tropical Island, 4 Underground Sea; +10 Island, 2 Undermine, 4 Swamp, 7 Forest. The fifteen: carried whole. S78 (built for the gate's rule, two seeds): 4 Swamp for Forest, 3 Island for Forest, 1 Swamp for Wrackroot, 4 Vampire Nighthawk for Reaper's Forerunner, 2 Drana, Kalastria Bloodchief for Seraphina, the Initiative, 2 Abyssalume for The Reeve, 4 Silt Spirit for Wall of Blossoms, 1 The Meathook Massacre for Harmonize, 4 Nekrataal for Putrefy.
 
 ## the Muster — Boros Weenie (W R)
 
-`muster` · aggro · game one 56 · matches 58.3
+`muster` · aggro · game one 57 · matches 58.3
 
-- **Lands (25):** 1 Hearthspire · 4 Mountain · 20 Plains
+- **Lands (25):** 1 Hearthspire · 7 Mountain · 17 Plains
 - **Creatures (21):** 3 Dawnwing Marshal · 3 Emeria Angel · 4 Flametongue Kavu · 4 Savannah Lions · 4 Soul Warden · 3 Vigil Keeper
 - **Other (14):** 4 Glorious Anthem · 4 Lightning Bolt · 4 Raise the Alarm · 2 Swords to Plowshares
 - **Its fifteen:** built by the field's builder for each seat (none registered).
 - **History:**
-  - contributed — S77 seed: open's the Muster, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Mox Pearl, 1 Mox Ruby, 2 Secluded Steppe, 4 Plateau, 4 Sacred Foundry; +13 Plains. The fifteen: none registered (the field builds one).
-
-## Hydro Rock — Hydro Rock (B G u)
-
-`hydrorock` · midrange · game one 52 · matches 56.8
-
-- **Lands (28):** 12 Forest · 1 Nightbower · 13 Swamp · 1 Volmaw · 1 Wrackroot
-- **Creatures (22):** 2 Hydroilaur · 1 Mystic Snake · 4 Order Druid · 2 Rampaging Baloths · 3 Reaper's Forerunner · 1 Seedborn Muse · 2 Seraphina, the Initiative · 3 The Jet Witch · 1 The Reeve · 3 Vampire Nighthawk
-- **Other (10):** 4 Putrefy · 2 The Meathook Massacre · 4 Unearth
-- **Its fifteen (registered):** 4 Dungrove Elder · 2 Putrefy · 2 The Meathook Massacre · 1 The Reeve · 1 Drana, Kalastria Bloodchief · 1 Tendrils of Corruption · 1 Poison-Tip Archer · 1 Nekrataal · 1 Seraphina, the Initiative · 1 Vampire Nighthawk
-- **Its sideboard guide** (the whole plan: the general rules do not run after it):
-  - against a creature deck or artifacts and enchantments: 2 Putrefy in for Seedborn Muse, then Mystic Snake
-  - against a creature deck: 1 Tendrils of Corruption in for Unearth
-- **History:**
-  - contributed — S77 seed: sultai's Hydro Rock, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk, 2 Breeding Pool, 4 Bayou, 4 Overgrown Tomb, 4 Tropical Island, 4 Underground Sea; +10 Forest, 13 Swamp, 3 Putrefy. The fifteen: carried whole. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds).
-
-## Sultai Reeve (working name) — Sultai Control (U B g)
-
-`reeve` · control · game one 55 · matches 56.4
-
-- **Lands (26):** 7 Forest · 11 Island · 1 Nightbower · 5 Swamp · 1 Volmaw · 1 Wrackroot
-- **Creatures (16):** 4 Clio, Lady of the Depths · 4 Reaper's Forerunner · 2 Seraphina, the Initiative · 2 The Reeve · 4 Wall of Blossoms
-- **Other (18):** 3 Control Magic · 4 Counterspell · 1 Harmonize · 3 Protocol · 4 Putrefy · 3 Undermine
-- **Its fifteen (registered):** 3 Tormod's Crypt · 3 Faerie Macabre · 3 Essence Scatter · 3 Duress · 3 Doom Blade
-- **Its sideboard guide:** none — the general rules sideboard it.
-- **History:**
-  - contributed — S77 seed: sultai's Sultai Reeve (working name), the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk, 2 Overgrown Tomb, 2 Watery Grave, 4 Bayou, 4 Tropical Island, 4 Underground Sea; +10 Island, 2 Undermine, 4 Swamp, 7 Forest. The fifteen: carried whole.
+  - contributed — S77 seed: open's the Muster, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Mox Pearl, 1 Mox Ruby, 2 Secluded Steppe, 4 Plateau, 4 Sacred Foundry; +13 Plains. The fifteen: none registered (the field builds one). S78 (built for the gate's rule, two seeds): 3 Mountain for Plains.
 
 ## Mardu Control — Usher Control (W B R)
 
-`marducontrol` · midrange · game one 49 · matches 55.8
+`marducontrol` · midrange · game one 50 · matches 58.3
 
-- **Lands (24):** 1 Cairnbrand · 3 Mountain · 1 Obsidian Observatory · 8 Plains · 11 Swamp
+- **Lands (24):** 1 Cairnbrand · 5 Mountain · 1 Obsidian Observatory · 8 Plains · 9 Swamp
 - **Creatures (24):** 4 Blood Artist · 3 Lumen, the Hearth Fire · 3 Restoration Angel · 4 Soul Warden · 3 The Jet Witch · 3 The Usher · 4 Vampire Nighthawk
 - **Other (12):** 2 Phyrexian Purge · 2 Sacred Helix · 2 Swords to Plowshares · 4 Vindicate · 2 Wrath of God
 - **Its fifteen (registered):** 3 Tormod's Crypt · 3 Faerie Macabre · 3 Pyroclasm · 2 Flametongue Kavu · 1 Phyrexian Purge · 1 Sacred Helix · 2 Wrath of God
@@ -127,39 +128,37 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
   - against many small creatures: 2 Wrath of God in for Soul Warden, then Blood Artist
   - against many small creatures: 1 Sacred Helix in for Soul Warden, then Blood Artist
 - **History:**
-  - contributed — S77 seed: open's Mardu Control, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Blood Crypt, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 1 Sacred Foundry, 4 Badlands, 4 Godless Shrine, 4 Plateau, 4 Scrubland; +1 Sacred Helix, 11 Swamp, 3 Mountain, 8 Plains. The fifteen: carried whole.
-
-## Gr Drakonyx — Gr Drakonyx (G R)
-
-`drakonyx` · midrange · game one 56 · matches 55.3
-
-- **Lands (26):** 1 Burnfallow · 17 Forest · 8 Mountain
-- **Creatures (33):** 4 Birds of Paradise · 4 Burnfallow Exuberant · 4 Drakonyx · 4 Flametongue Kavu · 4 Manaba · 4 Order Druid · 1 Pelakka Wurm · 1 Rampaging Baloths · 4 Reaper's Forerunner · 3 The Emerald Keeper
-- **Other (1):** 1 Savage Twister
-- **Its fifteen (registered):** 4 Voracious Cobra · 4 Pyroclasm · 4 Seasoned Pyromancer · 3 The Ruby Tyrant
-- **Its sideboard guide** (the whole plan: the general rules do not run after it):
-  - against wide: 4 Pyroclasm in for Birds of Paradise
-  - against wide: 4 Voracious Cobra in for Manaba
-  - against wide: 3 The Ruby Tyrant in for The Emerald Keeper
-- **History:**
-  - contributed — S77 seed: temur's Gr Drakonyx, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby, 4 Stomping Ground, 4 Taiga, 4 Valakut, the Molten Pinnacle; +1 Savage Twister, 13 Forest, 2 Mountain. The fifteen: carried whole.
+  - contributed — S77 seed: open's Mardu Control, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Blood Crypt, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 1 Sacred Foundry, 4 Badlands, 4 Godless Shrine, 4 Plateau, 4 Scrubland; +1 Sacred Helix, 11 Swamp, 3 Mountain, 8 Plains. The fifteen: carried whole. S78 (built for the gate's rule, two seeds): 2 Mountain for Swamp.
 
 ## the Pall — Usher Combo (B w r)
 
-`pall` · combo · game one 53 · matches 51.1
+`pall` · combo · game one 59 · matches 56.1
 
 - **Lands (25):** 1 Cairnbrand · 2 Mountain · 1 Plains · 21 Swamp
-- **Creatures (20):** 4 Blood Artist · 4 The Jet Witch · 4 The Usher · 4 Typhoid Rats · 4 Vampire Nighthawk
+- **Creatures (20):** 4 Blood Artist · 4 The Jet Witch · 4 The Usher · 4 Vampire Nighthawk · 4 Lord of the Swamps
 - **Other (15):** 4 Buried Alive · 4 Dark Ritual · 1 Sacred Helix · 2 Tendrils of Corruption · 4 Zombify
 - **Its fifteen (registered):** 2 Tendrils of Corruption · 1 Drana, Kalastria Bloodchief · 1 Nekrataal · 4 Hymn to Tourach · 4 Indulgent Aristocrat · 3 Hypnotic Specter
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **Its plan** (loop): The Usher; set up by Buried Alive; started by Zombify, The Usher, Cairnbrand; dig The Jet Witch, Demonic Tutor; fuel Dark Ritual, Black Lotus, Mox Jet, Mox Pearl, Mox Ruby.
 - **History:**
-  - contributed — S77 seed: open's the Pall, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 4 Badlands, 4 Blood Crypt, 4 Godless Shrine, 4 Scrubland; +1 Plains, 1 Sacred Helix, 17 Swamp, 2 Mountain. The fifteen: carried whole. Its plan is carried, less the cards that left.
+  - contributed — S77 seed: open's the Pall, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 4 Badlands, 4 Blood Crypt, 4 Godless Shrine, 4 Scrubland; +1 Plains, 1 Sacred Helix, 17 Swamp, 2 Mountain. The fifteen: carried whole. Its plan is carried, less the cards that left. S78 (built for the gate's rule, two seeds): 4 Lord of the Swamps for Typhoid Rats.
+
+## Hydro Rock — Hydro Rock (B G u)
+
+`hydrorock` · midrange · game one 53 · matches 55.0
+
+- **Lands (28):** 12 Forest · 1 Nightbower · 13 Swamp · 1 Volmaw · 1 Wrackroot
+- **Creatures (26):** 2 Hydroilaur · 4 Order Druid · 2 Rampaging Baloths · 3 Reaper's Forerunner · 1 Seedborn Muse · 2 Seraphina, the Initiative · 3 The Jet Witch · 3 Vampire Nighthawk · 2 Drana, Kalastria Bloodchief · 4 Nekrataal
+- **Other (6):** 4 Putrefy · 2 The Meathook Massacre
+- **Its fifteen (registered):** 4 Dungrove Elder · 2 The Meathook Massacre · 1 The Reeve · 1 Drana, Kalastria Bloodchief · 1 Tendrils of Corruption · 1 Poison-Tip Archer · 1 Seraphina, the Initiative · 1 Vampire Nighthawk · 2 Control Magic · 1 Mystic Snake
+- **Its sideboard guide** (the whole plan: the general rules do not run after it):
+  - against a creature deck: 1 Tendrils of Corruption in for the lowest-rated cards
+- **History:**
+  - contributed — S77 seed: sultai's Hydro Rock, the builder's repair under Burnfallow's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk, 2 Breeding Pool, 4 Bayou, 4 Overgrown Tomb, 4 Tropical Island, 4 Underground Sea; +10 Forest, 13 Swamp, 3 Putrefy. The fifteen: carried whole. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds). S78: the fifteen broke the copy cap over the seventy-five; −2 Putrefy; +2 Control Magic. S78 (built for the gate's rule, two seeds): 1 Drana, Kalastria Bloodchief for Mystic Snake, 1 Drana, Kalastria Bloodchief for The Reeve, 4 Nekrataal for Unearth.
 
 ## Grixis Abyss — Grixis Abyss (U B r)
 
-`abyssalume` · midrange · game one 48 · matches 46.4
+`abyssalume` · midrange · game one 46 · matches 42.7
 
 - **Lands (28):** 1 Cairnbrand · 9 Island · 2 Mountain · 14 Swamp · 1 Tallyflame Court · 1 Volmaw
 - **Creatures (18):** 2 Abyssalume · 4 Clio, Lady of the Depths · 1 Drana, Kalastria Bloodchief · 2 Flametongue Kavu · 3 The Jet Witch · 3 Tidewall · 3 Vampire Nighthawk
@@ -181,7 +180,7 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 
 ## Countersnake — Four-Colour Countersnake (G U w b)
 
-`countersnake` · midrange · game one 45 · matches 38.9
+`countersnake` · midrange · game one 43 · matches 37.1
 
 - **Lands (23):** 8 Forest · 8 Island · 1 Obsidian Observatory · 3 Plains · 1 Shevelport · 1 Swamp · 1 Wrackroot
 - **Creatures (26):** 4 Birds of Paradise · 3 Clio, Lady of the Depths · 2 Deadly Recluse · 2 Mystic Snake · 4 Reaper's Forerunner · 4 Restoration Angel · 3 The Sower · 2 Tidewall · 2 Wall of Blossoms
@@ -193,7 +192,7 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 
 ## Sultai Mill (working name) — Sultai Mill (U B g)
 
-`mill` · control · game one 46 · matches 36.8
+`mill` · control · game one 42 · matches 32.7
 
 - **Lands (25):** 20 Island · 1 Nightbower · 2 Swamp · 1 Volmaw · 1 Wrackroot
 - **Creatures (23):** 4 Clio, Lady of the Depths · 4 Hedron Crab · 4 Silt Spirit · 4 Tidewall · 4 Traumatizer · 3 Zinnia, the Undertow
@@ -204,7 +203,7 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 
 ## Corona Midrange — Corona Midrange (R W g)
 
-`corona` · midrange · game one 40 · matches 36.5
+`corona` · midrange · game one 37 · matches 32.4
 
 - **Lands (27):** 1 Burnfallow · 1 Hearthspire · 15 Mountain · 9 Plains · 1 Shevelport
 - **Creatures (19):** 3 Banishing Cleric · 4 Burnfallow Exuberant · 2 Corontzasol · 3 Lumen, the Hearth Fire · 4 Storm Shaman · 3 Wall of Reverence
@@ -216,7 +215,7 @@ The most played: Clio, Lady of the Depths 4 · Reaper's Forerunner 4 · Flameton
 
 ## Bant Silt — Bant Mill Walls (U w g)
 
-`silt` · control · game one 32 · matches 29.8
+`silt` · control · game one 28 · matches 28.3
 
 - **Lands (26):** 3 Forest · 16 Island · 4 Plains · 1 Ranksmere · 1 Shevelport · 1 Wrackroot
 - **Creatures (32):** 3 Arcane Collector · 4 Birds of Paradise · 4 Hedron Crab · 3 Manaba · 4 Silt Spirit · 1 The Sower · 4 Tidewall · 4 Traumatizer · 2 Wall of Reverence · 3 Whelkin

@@ -714,10 +714,6 @@
      "count": 4
     },
     {
-     "cardId": "flametongue_kavu",
-     "count": 4
-    },
-    {
      "cardId": "siege_gang_commander",
      "count": 2
     },
@@ -728,9 +724,13 @@
     {
      "cardId": "black_lotus",
      "count": 1
+    },
+    {
+     "cardId": "primal_of_the_mountains",
+     "count": 4
     }
    ],
-   "source": "S67 seed (the planner's): Naya's Rabble whole (Chris's ruling: the Open's and Mardu's hold Badlands).",
+   "source": "S67 seed (the planner's): Naya's Rabble whole (Chris's ruling: the Open's and Mardu's hold Badlands). S78 (the basic-land cycle, two seeds): 4 Primal of the Mountains for Flametongue Kavu.",
    "poolAt": 286,
    "portOf": "naya:rabble"
   },

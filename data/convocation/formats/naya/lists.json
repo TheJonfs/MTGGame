@@ -136,7 +136,7 @@
    "name": "the Rabble (Naya)",
    "title": "Mono-Red Goblins (R)",
    "archetype": "aggro",
-   "source": "S64 seed (the planner's): the Open's Rabble whole but for its mana — its Badlands, Volcanic Islands, Cairnbrand and Tallyflame Court (black and blue lands) and its Mox Jet and Mox Sapphire out under ADR-181 (Chris: mana artifacts follow the land rule), twelve Mountains in.",
+   "source": "S64 seed (the planner's): the Open's Rabble whole but for its mana — its Badlands, Volcanic Islands, Cairnbrand and Tallyflame Court (black and blue lands) and its Mox Jet and Mox Sapphire out under ADR-181 (Chris: mana artifacts follow the land rule), twelve Mountains in. S78 (the basic-land cycle, two seeds): 4 Primal of the Mountains for Flametongue Kavu.",
    "poolAt": 283,
    "portOf": "open:rabble",
    "decklist": [
@@ -177,10 +177,6 @@
      "count": 4
     },
     {
-     "cardId": "flametongue_kavu",
-     "count": 4
-    },
-    {
      "cardId": "siege_gang_commander",
      "count": 2
     },
@@ -191,6 +187,10 @@
     {
      "cardId": "black_lotus",
      "count": 1
+    },
+    {
+     "cardId": "primal_of_the_mountains",
+     "count": 4
     }
    ]
   },

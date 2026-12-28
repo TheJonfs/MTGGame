@@ -1,0 +1,1065 @@
+{
+ "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
+ "when": "2026-12-28",
+ "matchesAPairing": 60,
+ "byList": {
+  "abyssalume": {
+   "matches": 54.6,
+   "gameOne": 52.5,
+   "later": 54.6,
+   "n": 900
+  },
+  "abzantokens": {
+   "matches": 46.2,
+   "gameOne": 48.8,
+   "later": 47.2,
+   "n": 900
+  },
+  "collapse": {
+   "matches": 83.1,
+   "gameOne": 76.9,
+   "later": 74.2,
+   "n": 900
+  },
+  "drakonyx": {
+   "matches": 25.2,
+   "gameOne": 31.9,
+   "later": 31.8,
+   "n": 900
+  },
+  "funpolice": {
+   "matches": 58.4,
+   "gameOne": 58.2,
+   "later": 55.1,
+   "n": 900
+  },
+  "hydrorock": {
+   "matches": 58.8,
+   "gameOne": 57.9,
+   "later": 55.3,
+   "n": 900
+  },
+  "levy": {
+   "matches": 59.5,
+   "gameOne": 56.8,
+   "later": 56.6,
+   "n": 900
+  },
+  "lumenclio": {
+   "matches": 73.1,
+   "gameOne": 65.6,
+   "later": 67.1,
+   "n": 900
+  },
+  "marducontrol": {
+   "matches": 79.9,
+   "gameOne": 74,
+   "later": 71.5,
+   "n": 900
+  },
+  "mill": {
+   "matches": 44.8,
+   "gameOne": 44.1,
+   "later": 47.4,
+   "n": 900
+  },
+  "rabble": {
+   "matches": 51.7,
+   "gameOne": 53.4,
+   "later": 50,
+   "n": 900
+  },
+  "reeve": {
+   "matches": 63.7,
+   "gameOne": 61.2,
+   "later": 59.6,
+   "n": 900
+  },
+  "sacredminefield": {
+   "matches": 6.9,
+   "gameOne": 13.9,
+   "later": 12.8,
+   "n": 900
+  },
+  "silt": {
+   "matches": 26.3,
+   "gameOne": 28.6,
+   "later": 35.5,
+   "n": 900
+  },
+  "tollgate": {
+   "matches": 31.3,
+   "gameOne": 39,
+   "later": 35.1,
+   "n": 900
+  },
+  "undertow": {
+   "matches": 36.7,
+   "gameOne": 37.3,
+   "later": 41.5,
+   "n": 900
+  }
+ },
+ "byPair": {
+  "abyssalume|abzantokens": {
+   "w": 48,
+   "n": 60
+  },
+  "abyssalume|collapse": {
+   "w": 5,
+   "n": 60
+  },
+  "abyssalume|drakonyx": {
+   "w": 55,
+   "n": 60
+  },
+  "abyssalume|funpolice": {
+   "w": 19,
+   "n": 60
+  },
+  "abyssalume|hydrorock": {
+   "w": 15,
+   "n": 60
+  },
+  "abyssalume|levy": {
+   "w": 42,
+   "n": 60
+  },
+  "abyssalume|lumenclio": {
+   "w": 11,
+   "n": 60
+  },
+  "abyssalume|marducontrol": {
+   "w": 15,
+   "n": 60
+  },
+  "abyssalume|mill": {
+   "w": 39,
+   "n": 60
+  },
+  "abyssalume|rabble": {
+   "w": 42.5,
+   "n": 60
+  },
+  "abyssalume|reeve": {
+   "w": 21,
+   "n": 60
+  },
+  "abyssalume|sacredminefield": {
+   "w": 60,
+   "n": 60
+  },
+  "abyssalume|silt": {
+   "w": 52,
+   "n": 60
+  },
+  "abyssalume|tollgate": {
+   "w": 34,
+   "n": 60
+  },
+  "abyssalume|undertow": {
+   "w": 33,
+   "n": 60
+  },
+  "abzantokens|abyssalume": {
+   "w": 12,
+   "n": 60
+  },
+  "abzantokens|collapse": {
+   "w": 11.5,
+   "n": 60
+  },
+  "abzantokens|drakonyx": {
+   "w": 47,
+   "n": 60
+  },
+  "abzantokens|funpolice": {
+   "w": 32,
+   "n": 60
+  },
+  "abzantokens|hydrorock": {
+   "w": 14,
+   "n": 60
+  },
+  "abzantokens|levy": {
+   "w": 20,
+   "n": 60
+  },
+  "abzantokens|lumenclio": {
+   "w": 17,
+   "n": 60
+  },
+  "abzantokens|marducontrol": {
+   "w": 14,
+   "n": 60
+  },
+  "abzantokens|mill": {
+   "w": 29,
+   "n": 60
+  },
+  "abzantokens|rabble": {
+   "w": 26,
+   "n": 60
+  },
+  "abzantokens|reeve": {
+   "w": 22,
+   "n": 60
+  },
+  "abzantokens|sacredminefield": {
+   "w": 43,
+   "n": 60
+  },
+  "abzantokens|silt": {
+   "w": 55,
+   "n": 60
+  },
+  "abzantokens|tollgate": {
+   "w": 36,
+   "n": 60
+  },
+  "abzantokens|undertow": {
+   "w": 37,
+   "n": 60
+  },
+  "collapse|abyssalume": {
+   "w": 55,
+   "n": 60
+  },
+  "collapse|abzantokens": {
+   "w": 48.5,
+   "n": 60
+  },
+  "collapse|drakonyx": {
+   "w": 60,
+   "n": 60
+  },
+  "collapse|funpolice": {
+   "w": 52,
+   "n": 60
+  },
+  "collapse|hydrorock": {
+   "w": 54,
+   "n": 60
+  },
+  "collapse|levy": {
+   "w": 25,
+   "n": 60
+  },
+  "collapse|lumenclio": {
+   "w": 45,
+   "n": 60
+  },
+  "collapse|marducontrol": {
+   "w": 37.5,
+   "n": 60
+  },
+  "collapse|mill": {
+   "w": 50,
+   "n": 60
+  },
+  "collapse|rabble": {
+   "w": 53.5,
+   "n": 60
+  },
+  "collapse|reeve": {
+   "w": 40,
+   "n": 60
+  },
+  "collapse|sacredminefield": {
+   "w": 60,
+   "n": 60
+  },
+  "collapse|silt": {
+   "w": 56,
+   "n": 60
+  },
+  "collapse|tollgate": {
+   "w": 59,
+   "n": 60
+  },
+  "collapse|undertow": {
+   "w": 52,
+   "n": 60
+  },
+  "drakonyx|abyssalume": {
+   "w": 5,
+   "n": 60
+  },
+  "drakonyx|abzantokens": {
+   "w": 13,
+   "n": 60
+  },
+  "drakonyx|collapse": {
+   "w": 0,
+   "n": 60
+  },
+  "drakonyx|funpolice": {
+   "w": 10.5,
+   "n": 60
+  },
+  "drakonyx|hydrorock": {
+   "w": 4,
+   "n": 60
+  },
+  "drakonyx|levy": {
+   "w": 11.5,
+   "n": 60
+  },
+  "drakonyx|lumenclio": {
+   "w": 10,
+   "n": 60
+  },
+  "drakonyx|marducontrol": {
+   "w": 0,
+   "n": 60
+  },
+  "drakonyx|mill": {
+   "w": 13,
+   "n": 60
+  },
+  "drakonyx|rabble": {
+   "w": 11,
+   "n": 60
+  },
+  "drakonyx|reeve": {
+   "w": 2,
+   "n": 60
+  },
+  "drakonyx|sacredminefield": {
+   "w": 59,
+   "n": 60
+  },
+  "drakonyx|silt": {
+   "w": 33.5,
+   "n": 60
+  },
+  "drakonyx|tollgate": {
+   "w": 29,
+   "n": 60
+  },
+  "drakonyx|undertow": {
+   "w": 25,
+   "n": 60
+  },
+  "funpolice|abyssalume": {
+   "w": 41,
+   "n": 60
+  },
+  "funpolice|abzantokens": {
+   "w": 28,
+   "n": 60
+  },
+  "funpolice|collapse": {
+   "w": 8,
+   "n": 60
+  },
+  "funpolice|drakonyx": {
+   "w": 49.5,
+   "n": 60
+  },
+  "funpolice|hydrorock": {
+   "w": 36,
+   "n": 60
+  },
+  "funpolice|levy": {
+   "w": 10,
+   "n": 60
+  },
+  "funpolice|lumenclio": {
+   "w": 23,
+   "n": 60
+  },
+  "funpolice|marducontrol": {
+   "w": 14,
+   "n": 60
+  },
+  "funpolice|mill": {
+   "w": 43,
+   "n": 60
+  },
+  "funpolice|rabble": {
+   "w": 34.5,
+   "n": 60
+  },
+  "funpolice|reeve": {
+   "w": 31,
+   "n": 60
+  },
+  "funpolice|sacredminefield": {
+   "w": 60,
+   "n": 60
+  },
+  "funpolice|silt": {
+   "w": 46,
+   "n": 60
+  },
+  "funpolice|tollgate": {
+   "w": 54,
+   "n": 60
+  },
+  "funpolice|undertow": {
+   "w": 48,
+   "n": 60
+  },
+  "hydrorock|abyssalume": {
+   "w": 45,
+   "n": 60
+  },
+  "hydrorock|abzantokens": {
+   "w": 46,
+   "n": 60
+  },
+  "hydrorock|collapse": {
+   "w": 6,
+   "n": 60
+  },
+  "hydrorock|drakonyx": {
+   "w": 56,
+   "n": 60
+  },
+  "hydrorock|funpolice": {
+   "w": 24,
+   "n": 60
+  },
+  "hydrorock|levy": {
+   "w": 37,
+   "n": 60
+  },
+  "hydrorock|lumenclio": {
+   "w": 16,
+   "n": 60
+  },
+  "hydrorock|marducontrol": {
+   "w": 6,
+   "n": 60
+  },
+  "hydrorock|mill": {
+   "w": 36,
+   "n": 60
+  },
+  "hydrorock|rabble": {
+   "w": 30,
+   "n": 60
+  },
+  "hydrorock|reeve": {
+   "w": 18,
+   "n": 60
+  },
+  "hydrorock|sacredminefield": {
+   "w": 60,
+   "n": 60
+  },
+  "hydrorock|silt": {
+   "w": 49,
+   "n": 60
+  },
+  "hydrorock|tollgate": {
+   "w": 50,
+   "n": 60
+  },
+  "hydrorock|undertow": {
+   "w": 50,
+   "n": 60
+  },
+  "levy|abyssalume": {
+   "w": 18,
+   "n": 60
+  },
+  "levy|abzantokens": {
+   "w": 40,
+   "n": 60
+  },
+  "levy|collapse": {
+   "w": 35,
+   "n": 60
+  },
+  "levy|drakonyx": {
+   "w": 48.5,
+   "n": 60
+  },
+  "levy|funpolice": {
+   "w": 50,
+   "n": 60
+  },
+  "levy|hydrorock": {
+   "w": 23,
+   "n": 60
+  },
+  "levy|lumenclio": {
+   "w": 24,
+   "n": 60
+  },
+  "levy|marducontrol": {
+   "w": 23,
+   "n": 60
+  },
+  "levy|mill": {
+   "w": 39,
+   "n": 60
+  },
+  "levy|rabble": {
+   "w": 23,
+   "n": 60
+  },
+  "levy|reeve": {
+   "w": 32,
+   "n": 60
+  },
+  "levy|sacredminefield": {
+   "w": 46,
+   "n": 60
+  },
+  "levy|silt": {
+   "w": 59,
+   "n": 60
+  },
+  "levy|tollgate": {
+   "w": 37,
+   "n": 60
+  },
+  "levy|undertow": {
+   "w": 38,
+   "n": 60
+  },
+  "lumenclio|abyssalume": {
+   "w": 49,
+   "n": 60
+  },
+  "lumenclio|abzantokens": {
+   "w": 43,
+   "n": 60
+  },
+  "lumenclio|collapse": {
+   "w": 15,
+   "n": 60
+  },
+  "lumenclio|drakonyx": {
+   "w": 50,
+   "n": 60
+  },
+  "lumenclio|funpolice": {
+   "w": 37,
+   "n": 60
+  },
+  "lumenclio|hydrorock": {
+   "w": 44,
+   "n": 60
+  },
+  "lumenclio|levy": {
+   "w": 36,
+   "n": 60
+  },
+  "lumenclio|marducontrol": {
+   "w": 27,
+   "n": 60
+  },
+  "lumenclio|mill": {
+   "w": 53,
+   "n": 60
+  },
+  "lumenclio|rabble": {
+   "w": 38,
+   "n": 60
+  },
+  "lumenclio|reeve": {
+   "w": 41,
+   "n": 60
+  },
+  "lumenclio|sacredminefield": {
+   "w": 60,
+   "n": 60
+  },
+  "lumenclio|silt": {
+   "w": 54,
+   "n": 60
+  },
+  "lumenclio|tollgate": {
+   "w": 54,
+   "n": 60
+  },
+  "lumenclio|undertow": {
+   "w": 57,
+   "n": 60
+  },
+  "marducontrol|abyssalume": {
+   "w": 45,
+   "n": 60
+  },
+  "marducontrol|abzantokens": {
+   "w": 46,
+   "n": 60
+  },
+  "marducontrol|collapse": {
+   "w": 22.5,
+   "n": 60
+  },
+  "marducontrol|drakonyx": {
+   "w": 60,
+   "n": 60
+  },
+  "marducontrol|funpolice": {
+   "w": 46,
+   "n": 60
+  },
+  "marducontrol|hydrorock": {
+   "w": 54,
+   "n": 60
+  },
+  "marducontrol|levy": {
+   "w": 37,
+   "n": 60
+  },
+  "marducontrol|lumenclio": {
+   "w": 33,
+   "n": 60
+  },
+  "marducontrol|mill": {
+   "w": 59,
+   "n": 60
+  },
+  "marducontrol|rabble": {
+   "w": 42.5,
+   "n": 60
+  },
+  "marducontrol|reeve": {
+   "w": 43,
+   "n": 60
+  },
+  "marducontrol|sacredminefield": {
+   "w": 60,
+   "n": 60
+  },
+  "marducontrol|silt": {
+   "w": 59,
+   "n": 60
+  },
+  "marducontrol|tollgate": {
+   "w": 54,
+   "n": 60
+  },
+  "marducontrol|undertow": {
+   "w": 58,
+   "n": 60
+  },
+  "mill|abyssalume": {
+   "w": 21,
+   "n": 60
+  },
+  "mill|abzantokens": {
+   "w": 31,
+   "n": 60
+  },
+  "mill|collapse": {
+   "w": 10,
+   "n": 60
+  },
+  "mill|drakonyx": {
+   "w": 47,
+   "n": 60
+  },
+  "mill|funpolice": {
+   "w": 17,
+   "n": 60
+  },
+  "mill|hydrorock": {
+   "w": 24,
+   "n": 60
+  },
+  "mill|levy": {
+   "w": 21,
+   "n": 60
+  },
+  "mill|lumenclio": {
+   "w": 7,
+   "n": 60
+  },
+  "mill|marducontrol": {
+   "w": 1,
+   "n": 60
+  },
+  "mill|rabble": {
+   "w": 17,
+   "n": 60
+  },
+  "mill|reeve": {
+   "w": 23,
+   "n": 60
+  },
+  "mill|sacredminefield": {
+   "w": 57,
+   "n": 60
+  },
+  "mill|silt": {
+   "w": 38,
+   "n": 60
+  },
+  "mill|tollgate": {
+   "w": 48,
+   "n": 60
+  },
+  "mill|undertow": {
+   "w": 41,
+   "n": 60
+  },
+  "rabble|abyssalume": {
+   "w": 17.5,
+   "n": 60
+  },
+  "rabble|abzantokens": {
+   "w": 34,
+   "n": 60
+  },
+  "rabble|collapse": {
+   "w": 6.5,
+   "n": 60
+  },
+  "rabble|drakonyx": {
+   "w": 49,
+   "n": 60
+  },
+  "rabble|funpolice": {
+   "w": 25.5,
+   "n": 60
+  },
+  "rabble|hydrorock": {
+   "w": 30,
+   "n": 60
+  },
+  "rabble|levy": {
+   "w": 37,
+   "n": 60
+  },
+  "rabble|lumenclio": {
+   "w": 22,
+   "n": 60
+  },
+  "rabble|marducontrol": {
+   "w": 17.5,
+   "n": 60
+  },
+  "rabble|mill": {
+   "w": 43,
+   "n": 60
+  },
+  "rabble|reeve": {
+   "w": 27,
+   "n": 60
+  },
+  "rabble|sacredminefield": {
+   "w": 47,
+   "n": 60
+  },
+  "rabble|silt": {
+   "w": 49,
+   "n": 60
+  },
+  "rabble|tollgate": {
+   "w": 18,
+   "n": 60
+  },
+  "rabble|undertow": {
+   "w": 42,
+   "n": 60
+  },
+  "reeve|abyssalume": {
+   "w": 39,
+   "n": 60
+  },
+  "reeve|abzantokens": {
+   "w": 38,
+   "n": 60
+  },
+  "reeve|collapse": {
+   "w": 20,
+   "n": 60
+  },
+  "reeve|drakonyx": {
+   "w": 58,
+   "n": 60
+  },
+  "reeve|funpolice": {
+   "w": 29,
+   "n": 60
+  },
+  "reeve|hydrorock": {
+   "w": 42,
+   "n": 60
+  },
+  "reeve|levy": {
+   "w": 28,
+   "n": 60
+  },
+  "reeve|lumenclio": {
+   "w": 19,
+   "n": 60
+  },
+  "reeve|marducontrol": {
+   "w": 17,
+   "n": 60
+  },
+  "reeve|mill": {
+   "w": 37,
+   "n": 60
+  },
+  "reeve|rabble": {
+   "w": 33,
+   "n": 60
+  },
+  "reeve|sacredminefield": {
+   "w": 60,
+   "n": 60
+  },
+  "reeve|silt": {
+   "w": 53,
+   "n": 60
+  },
+  "reeve|tollgate": {
+   "w": 57,
+   "n": 60
+  },
+  "reeve|undertow": {
+   "w": 43,
+   "n": 60
+  },
+  "sacredminefield|abyssalume": {
+   "w": 0,
+   "n": 60
+  },
+  "sacredminefield|abzantokens": {
+   "w": 17,
+   "n": 60
+  },
+  "sacredminefield|collapse": {
+   "w": 0,
+   "n": 60
+  },
+  "sacredminefield|drakonyx": {
+   "w": 1,
+   "n": 60
+  },
+  "sacredminefield|funpolice": {
+   "w": 0,
+   "n": 60
+  },
+  "sacredminefield|hydrorock": {
+   "w": 0,
+   "n": 60
+  },
+  "sacredminefield|levy": {
+   "w": 14,
+   "n": 60
+  },
+  "sacredminefield|lumenclio": {
+   "w": 0,
+   "n": 60
+  },
+  "sacredminefield|marducontrol": {
+   "w": 0,
+   "n": 60
+  },
+  "sacredminefield|mill": {
+   "w": 3,
+   "n": 60
+  },
+  "sacredminefield|rabble": {
+   "w": 13,
+   "n": 60
+  },
+  "sacredminefield|reeve": {
+   "w": 0,
+   "n": 60
+  },
+  "sacredminefield|silt": {
+   "w": 1,
+   "n": 60
+  },
+  "sacredminefield|tollgate": {
+   "w": 3,
+   "n": 60
+  },
+  "sacredminefield|undertow": {
+   "w": 10,
+   "n": 60
+  },
+  "silt|abyssalume": {
+   "w": 8,
+   "n": 60
+  },
+  "silt|abzantokens": {
+   "w": 5,
+   "n": 60
+  },
+  "silt|collapse": {
+   "w": 4,
+   "n": 60
+  },
+  "silt|drakonyx": {
+   "w": 26.5,
+   "n": 60
+  },
+  "silt|funpolice": {
+   "w": 14,
+   "n": 60
+  },
+  "silt|hydrorock": {
+   "w": 11,
+   "n": 60
+  },
+  "silt|levy": {
+   "w": 1,
+   "n": 60
+  },
+  "silt|lumenclio": {
+   "w": 6,
+   "n": 60
+  },
+  "silt|marducontrol": {
+   "w": 1,
+   "n": 60
+  },
+  "silt|mill": {
+   "w": 22,
+   "n": 60
+  },
+  "silt|rabble": {
+   "w": 11,
+   "n": 60
+  },
+  "silt|reeve": {
+   "w": 7,
+   "n": 60
+  },
+  "silt|sacredminefield": {
+   "w": 59,
+   "n": 60
+  },
+  "silt|tollgate": {
+   "w": 39,
+   "n": 60
+  },
+  "silt|undertow": {
+   "w": 22,
+   "n": 60
+  },
+  "tollgate|abyssalume": {
+   "w": 26,
+   "n": 60
+  },
+  "tollgate|abzantokens": {
+   "w": 24,
+   "n": 60
+  },
+  "tollgate|collapse": {
+   "w": 1,
+   "n": 60
+  },
+  "tollgate|drakonyx": {
+   "w": 31,
+   "n": 60
+  },
+  "tollgate|funpolice": {
+   "w": 6,
+   "n": 60
+  },
+  "tollgate|hydrorock": {
+   "w": 10,
+   "n": 60
+  },
+  "tollgate|levy": {
+   "w": 23,
+   "n": 60
+  },
+  "tollgate|lumenclio": {
+   "w": 6,
+   "n": 60
+  },
+  "tollgate|marducontrol": {
+   "w": 6,
+   "n": 60
+  },
+  "tollgate|mill": {
+   "w": 12,
+   "n": 60
+  },
+  "tollgate|rabble": {
+   "w": 42,
+   "n": 60
+  },
+  "tollgate|reeve": {
+   "w": 3,
+   "n": 60
+  },
+  "tollgate|sacredminefield": {
+   "w": 57,
+   "n": 60
+  },
+  "tollgate|silt": {
+   "w": 21,
+   "n": 60
+  },
+  "tollgate|undertow": {
+   "w": 14,
+   "n": 60
+  },
+  "undertow|abyssalume": {
+   "w": 27,
+   "n": 60
+  },
+  "undertow|abzantokens": {
+   "w": 23,
+   "n": 60
+  },
+  "undertow|collapse": {
+   "w": 8,
+   "n": 60
+  },
+  "undertow|drakonyx": {
+   "w": 35,
+   "n": 60
+  },
+  "undertow|funpolice": {
+   "w": 12,
+   "n": 60
+  },
+  "undertow|hydrorock": {
+   "w": 10,
+   "n": 60
+  },
+  "undertow|levy": {
+   "w": 22,
+   "n": 60
+  },
+  "undertow|lumenclio": {
+   "w": 3,
+   "n": 60
+  },
+  "undertow|marducontrol": {
+   "w": 2,
+   "n": 60
+  },
+  "undertow|mill": {
+   "w": 19,
+   "n": 60
+  },
+  "undertow|rabble": {
+   "w": 18,
+   "n": 60
+  },
+  "undertow|reeve": {
+   "w": 17,
+   "n": 60
+  },
+  "undertow|sacredminefield": {
+   "w": 50,
+   "n": 60
+  },
+  "undertow|silt": {
+   "w": 38,
+   "n": 60
+  },
+  "undertow|tollgate": {
+   "w": 46,
+   "n": 60
+  }
+ }
+}

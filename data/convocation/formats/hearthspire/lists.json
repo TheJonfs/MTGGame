@@ -17,41 +17,9 @@
     "when": [
      "wide"
     ]
-   },
-   {
-    "in": "voracious_cobra",
-    "n": 4,
-    "out": [
-     "manaba"
-    ],
-    "when": [
-     "wide"
-    ]
-   },
-   {
-    "in": "the_ruby_tyrant",
-    "n": 3,
-    "out": [
-     "the_emerald_keeper"
-    ],
-    "when": [
-     "wide"
-    ]
    }
   ],
   "hydrorock": [
-   {
-    "in": "putrefy",
-    "n": 2,
-    "out": [
-     "seedborn_muse",
-     "mystic_snake"
-    ],
-    "when": [
-     "creatureDeck",
-     "relics"
-    ]
-   },
    {
     "in": "tendrils_of_corruption",
     "n": 1,
@@ -102,8 +70,7 @@
     "in": "foxglove_dose",
     "n": 2,
     "out": [
-     "the_jet_witch",
-     "correspondence"
+     "the_jet_witch"
     ],
     "when": [
      "small",
@@ -137,16 +104,6 @@
     "unless": [
      "small",
      "wide"
-    ]
-   },
-   {
-    "in": "control_magic",
-    "n": 2,
-    "out": [
-     "the_meathook_massacre"
-    ],
-    "when": [
-     "shrinks"
     ]
    },
    {
@@ -188,170 +145,6 @@
      "wide"
     ]
    }
-  ],
-  "marducontrol": [
-   {
-    "in": "tormods_crypt",
-    "n": 3,
-    "out": [
-     "swords_to_plowshares",
-     "vindicate"
-    ],
-    "when": [
-     "graveyard"
-    ]
-   },
-   {
-    "in": "faerie_macabre",
-    "n": 2,
-    "out": [
-     "the_usher"
-    ],
-    "when": [
-     "graveyard"
-    ]
-   },
-   {
-    "in": "faerie_macabre",
-    "n": 1,
-    "out": [
-     "vindicate"
-    ],
-    "when": [
-     "graveyard"
-    ]
-   },
-   {
-    "in": "pyroclasm",
-    "n": 3,
-    "out": [
-     "swords_to_plowshares",
-     "vindicate",
-     "phyrexian_purge"
-    ],
-    "when": [
-     "small"
-    ],
-    "unless": [
-     "large"
-    ]
-   },
-   {
-    "in": "flametongue_kavu",
-    "n": 2,
-    "out": [
-     "swords_to_plowshares",
-     "vindicate",
-     "phyrexian_purge"
-    ],
-    "when": [
-     "small"
-    ],
-    "unless": [
-     "large"
-    ]
-   },
-   {
-    "in": "wrath_of_god",
-    "n": 2,
-    "out": [
-     "swords_to_plowshares",
-     "vindicate",
-     "phyrexian_purge"
-    ],
-    "when": [
-     "small"
-    ],
-    "unless": [
-     "large"
-    ]
-   },
-   {
-    "in": "sacred_helix",
-    "n": 1,
-    "out": [
-     "swords_to_plowshares",
-     "vindicate",
-     "phyrexian_purge"
-    ],
-    "when": [
-     "small"
-    ],
-    "unless": [
-     "large"
-    ]
-   },
-   {
-    "in": "wrath_of_god",
-    "n": 2,
-    "out": [
-     "swords_to_plowshares",
-     "vindicate"
-    ],
-    "when": [
-     "large"
-    ],
-    "unless": [
-     "small"
-    ]
-   },
-   {
-    "in": "sacred_helix",
-    "n": 1,
-    "out": [
-     "vindicate"
-    ],
-    "when": [
-     "large"
-    ],
-    "unless": [
-     "small"
-    ]
-   },
-   {
-    "in": "pyroclasm",
-    "n": 3,
-    "out": [
-     "soul_warden",
-     "blood_artist"
-    ],
-    "when": [
-     "small"
-    ]
-   },
-   {
-    "in": "flametongue_kavu",
-    "n": 2,
-    "out": [
-     "soul_warden",
-     "blood_artist"
-    ],
-    "when": [
-     "small"
-    ]
-   },
-   {
-    "in": "wrath_of_god",
-    "n": 2,
-    "out": [
-     "soul_warden",
-     "blood_artist"
-    ],
-    "when": [
-     "small"
-    ]
-   },
-   {
-    "in": "sacred_helix",
-    "n": 1,
-    "out": [
-     "soul_warden",
-     "blood_artist"
-    ],
-    "when": [
-     "small"
-    ]
-   }
   ]
  },
  "guidesOnly": [
@@ -366,7 +159,7 @@
    "name": "Corona Midrange",
    "title": "Corona Midrange (R W g)",
    "archetype": "midrange",
-   "source": "S77 seed: naya's Corona Midrange, the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Burnfallow Exuberant, 1 Corontzasol, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby, 1 Sacred Foundry, 1 Storm Shaman, 1 Taiga, 1 Valakut, the Molten Pinnacle, 2 Lumen, the Hearth Fire, 2 Sacred Helix, 3 Plateau; +1 Correspondence, 1 Daunting Terror, 1 Domain Pouncer, 1 Drakuseth, Maw of Flames, 1 Powerstone Minefield, 2 Emeria Angel, 4 Plains, 7 Mountain. The fifteen: −1 Flametongue Kavu, 1 Wrath of God, 2 Powerstone Minefield, 3 Terrain Collapse; +1 Discontinuous Flash, 1 Foxglove Dose, 1 Intuitive Mastery, 2 Disenchant, 2 Faerie Macabre.",
+   "source": "S77 seed: naya's Corona Midrange, the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Burnfallow Exuberant, 1 Corontzasol, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby, 1 Sacred Foundry, 1 Storm Shaman, 1 Taiga, 1 Valakut, the Molten Pinnacle, 2 Lumen, the Hearth Fire, 2 Sacred Helix, 3 Plateau; +1 Correspondence, 1 Daunting Terror, 1 Domain Pouncer, 1 Drakuseth, Maw of Flames, 1 Powerstone Minefield, 2 Emeria Angel, 4 Plains, 7 Mountain. The fifteen: −1 Flametongue Kavu, 1 Wrath of God, 2 Powerstone Minefield, 3 Terrain Collapse; +1 Discontinuous Flash, 1 Foxglove Dose, 1 Intuitive Mastery, 2 Disenchant, 2 Faerie Macabre. S78: the fifteen broke the copy cap over the seventy-five; −1 Pyroclasm, 1 Powerstone Minefield; +1 Swords to Plowshares, 1 Lightning Bolt. S78 (built for the gate's rule, two seeds): 1 Flametongue Kavu for Domain Pouncer, 1 Flametongue Kavu for Daunting Terror, 1 Flametongue Kavu for Correspondence, 3 Restoration Angel for Wall of Reverence.",
    "poolAt": 326,
    "portOf": "naya:corona",
    "decklist": [
@@ -419,14 +212,6 @@
      "count": 1
     },
     {
-     "cardId": "daunting_terror",
-     "count": 1
-    },
-    {
-     "cardId": "domain_pouncer",
-     "count": 1
-    },
-    {
      "cardId": "drakuseth_maw_of_flames",
      "count": 1
     },
@@ -441,14 +226,6 @@
     {
      "cardId": "storm_shaman",
      "count": 3
-    },
-    {
-     "cardId": "wall_of_reverence",
-     "count": 3
-    },
-    {
-     "cardId": "correspondence",
-     "count": 1
     },
     {
      "cardId": "foxglove_dose",
@@ -473,28 +250,24 @@
     {
      "cardId": "swords_to_plowshares",
      "count": 2
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 3
+    },
+    {
+     "cardId": "restoration_angel",
+     "count": 3
     }
    ],
    "sideboard": [
-    {
-     "cardId": "pyroclasm",
-     "count": 1
-    },
     {
      "cardId": "wrath_of_god",
      "count": 2
     },
     {
-     "cardId": "powerstone_minefield",
-     "count": 1
-    },
-    {
      "cardId": "terrain_collapse",
      "count": 1
-    },
-    {
-     "cardId": "flametongue_kavu",
-     "count": 3
     },
     {
      "cardId": "discontinuous_flash",
@@ -515,6 +288,26 @@
     {
      "cardId": "intuitive_mastery",
      "count": 1
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 1
+    },
+    {
+     "cardId": "lightning_bolt",
+     "count": 1
+    },
+    {
+     "cardId": "domain_pouncer",
+     "count": 1
+    },
+    {
+     "cardId": "daunting_terror",
+     "count": 1
+    },
+    {
+     "cardId": "correspondence",
+     "count": 1
     }
    ]
   },
@@ -523,7 +316,7 @@
    "name": "Gr Drakonyx",
    "title": "Gr Drakonyx (G R)",
    "archetype": "midrange",
-   "source": "S77 seed: temur's Gr Drakonyx, the builder's repair under Hearthspire's rule. The sixty: −1 Birds of Paradise, 1 Black Lotus, 1 Burnfallow Exuberant, 1 Earthrise, 1 Flametongue Kavu, 1 Manaba, 1 Mox Emerald, 1 Mox Ruby, 1 Order Druid, 1 Reaper's Forerunner, 1 Stomping Ground, 1 Valakut, the Molten Pinnacle, 2 The Emerald Keeper, 3 Drakonyx, 3 Taiga; +1 Clutch Guard, 1 Daunting Terror, 1 Domain Pouncer, 1 Drakuseth, Maw of Flames, 1 Glory Hound, 1 Pelakka Wurm, 1 Rampaging Baloths, 1 Savage Twister, 1 The Ruby Tyrant, 1 Titania, Protector of Argoth, 1 Voracious Cobra, 1 Yuloke, the Animus, 8 Forest. The fifteen: −1 Pyroclasm, 2 Seasoned Pyromancer, 2 The Ruby Tyrant, 3 Voracious Cobra; +1 Correspondence, 2 Airship Crash, 2 Faerie Macabre, 3 Foxglove Dose.",
+   "source": "S77 seed: temur's Gr Drakonyx, the builder's repair under Hearthspire's rule. The sixty: −1 Birds of Paradise, 1 Black Lotus, 1 Burnfallow Exuberant, 1 Earthrise, 1 Flametongue Kavu, 1 Manaba, 1 Mox Emerald, 1 Mox Ruby, 1 Order Druid, 1 Reaper's Forerunner, 1 Stomping Ground, 1 Valakut, the Molten Pinnacle, 2 The Emerald Keeper, 3 Drakonyx, 3 Taiga; +1 Clutch Guard, 1 Daunting Terror, 1 Domain Pouncer, 1 Drakuseth, Maw of Flames, 1 Glory Hound, 1 Pelakka Wurm, 1 Rampaging Baloths, 1 Savage Twister, 1 The Ruby Tyrant, 1 Titania, Protector of Argoth, 1 Voracious Cobra, 1 Yuloke, the Animus, 8 Forest. The fifteen: −1 Pyroclasm, 2 Seasoned Pyromancer, 2 The Ruby Tyrant, 3 Voracious Cobra; +1 Correspondence, 2 Airship Crash, 2 Faerie Macabre, 3 Foxglove Dose. S78: the fifteen broke the copy cap over the seventy-five; −1 Voracious Cobra, 1 The Ruby Tyrant; +1 Terrain Collapse, 1 Tormod's Crypt. S78 (built for the gate's rule, two seeds): 1 Rage Cobra for The Ruby Tyrant, 1 Rage Cobra for Drakuseth, Maw of Flames, 1 Rage Cobra for Titania, Protector of Argoth, 1 Gaean Wurm for Domain Pouncer, 1 Gaean Wurm for Glory Hound, 1 Gaean Wurm for Daunting Terror, 1 Baru, Wurmspeaker for Clutch Guard.",
    "poolAt": 326,
    "portOf": "temur:drakonyx",
    "decklist": [
@@ -560,32 +353,12 @@
      "count": 3
     },
     {
-     "cardId": "clutch_guard",
-     "count": 1
-    },
-    {
-     "cardId": "daunting_terror",
-     "count": 1
-    },
-    {
-     "cardId": "domain_pouncer",
-     "count": 1
-    },
-    {
      "cardId": "drakonyx",
-     "count": 1
-    },
-    {
-     "cardId": "drakuseth_maw_of_flames",
      "count": 1
     },
     {
      "cardId": "flametongue_kavu",
      "count": 3
-    },
-    {
-     "cardId": "glory_hound",
-     "count": 1
     },
     {
      "cardId": "manaba",
@@ -612,14 +385,6 @@
      "count": 1
     },
     {
-     "cardId": "the_ruby_tyrant",
-     "count": 1
-    },
-    {
-     "cardId": "titania_protector_of_argoth",
-     "count": 1
-    },
-    {
      "cardId": "voracious_cobra",
      "count": 1
     },
@@ -630,13 +395,21 @@
     {
      "cardId": "savage_twister",
      "count": 1
+    },
+    {
+     "cardId": "rage_cobra",
+     "count": 3
+    },
+    {
+     "cardId": "gaean_wurm",
+     "count": 3
+    },
+    {
+     "cardId": "baru_wurmspeaker",
+     "count": 1
     }
    ],
    "sideboard": [
-    {
-     "cardId": "voracious_cobra",
-     "count": 1
-    },
     {
      "cardId": "pyroclasm",
      "count": 3
@@ -644,10 +417,6 @@
     {
      "cardId": "seasoned_pyromancer",
      "count": 2
-    },
-    {
-     "cardId": "the_ruby_tyrant",
-     "count": 1
     },
     {
      "cardId": "airship_crash",
@@ -664,6 +433,14 @@
     {
      "cardId": "foxglove_dose",
      "count": 3
+    },
+    {
+     "cardId": "terrain_collapse",
+     "count": 1
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 1
     }
    ]
   },
@@ -672,7 +449,7 @@
    "name": "Hydro Rock",
    "title": "Hydro Rock (B G u)",
    "archetype": "midrange",
-   "source": "S77 seed: sultai's Hydro Rock, the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Hydroilaur, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Order Druid, 1 Overgrown Tomb, 1 Seraphina, the Initiative, 1 Time Walk, 1 Unearth, 2 The Jet Witch, 3 Bayou, 3 Tropical Island, 3 Underground Sea; +1 Clio, Lady of the Depths, 1 Clutch Guard, 1 Daunting Terror, 1 Drana, Kalastria Bloodchief, 1 Glimpse the Unthinkable, 1 The Emerald Keeper, 1 Undermine, 2 Control Magic, 6 Forest, 9 Swamp. The fifteen: −1 Dungrove Elder, 1 Putrefy; +2 Airship Crash. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds).",
+   "source": "S77 seed: sultai's Hydro Rock, the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Hydroilaur, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Order Druid, 1 Overgrown Tomb, 1 Seraphina, the Initiative, 1 Time Walk, 1 Unearth, 2 The Jet Witch, 3 Bayou, 3 Tropical Island, 3 Underground Sea; +1 Clio, Lady of the Depths, 1 Clutch Guard, 1 Daunting Terror, 1 Drana, Kalastria Bloodchief, 1 Glimpse the Unthinkable, 1 The Emerald Keeper, 1 Undermine, 2 Control Magic, 6 Forest, 9 Swamp. The fifteen: −1 Dungrove Elder, 1 Putrefy; +2 Airship Crash. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds). S78: the fifteen broke the copy cap over the seventy-five; −1 Putrefy, 2 The Meathook Massacre, 1 The Reeve, 1 Drana, Kalastria Bloodchief, 1 Seraphina, the Initiative, 1 Vampire Nighthawk; +1 Domain Pouncer, 2 Protocol, 2 Tendrils of Corruption, 2 Tormod's Crypt. S78 (built for the gate's rule, two seeds): 1 Nekrataal for Glimpse the Unthinkable, 1 Nekrataal for Daunting Terror, 1 Nekrataal for The Emerald Keeper, 1 Breeding Pool for Forest, 2 Watery Grave for Swamp.",
    "poolAt": 326,
    "portOf": "sultai:hydrorock",
    "decklist": [
@@ -682,11 +459,11 @@
     },
     {
      "cardId": "breeding_pool",
-     "count": 2
+     "count": 3
     },
     {
      "cardId": "forest",
-     "count": 8
+     "count": 7
     },
     {
      "cardId": "nightbower",
@@ -698,7 +475,7 @@
     },
     {
      "cardId": "swamp",
-     "count": 9
+     "count": 7
     },
     {
      "cardId": "tropical_island",
@@ -722,10 +499,6 @@
     },
     {
      "cardId": "clutch_guard",
-     "count": 1
-    },
-    {
-     "cardId": "daunting_terror",
      "count": 1
     },
     {
@@ -761,10 +534,6 @@
      "count": 1
     },
     {
-     "cardId": "the_emerald_keeper",
-     "count": 1
-    },
-    {
      "cardId": "the_jet_witch",
      "count": 1
     },
@@ -781,10 +550,6 @@
      "count": 2
     },
     {
-     "cardId": "glimpse_the_unthinkable",
-     "count": 1
-    },
-    {
      "cardId": "putrefy",
      "count": 1
     },
@@ -799,6 +564,14 @@
     {
      "cardId": "unearth",
      "count": 3
+    },
+    {
+     "cardId": "nekrataal",
+     "count": 3
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 2
     }
    ],
    "sideboard": [
@@ -807,44 +580,32 @@
      "count": 3
     },
     {
-     "cardId": "putrefy",
-     "count": 1
-    },
-    {
-     "cardId": "the_meathook_massacre",
-     "count": 2
-    },
-    {
-     "cardId": "the_reeve",
-     "count": 1
-    },
-    {
-     "cardId": "drana_kalastria_bloodchief",
-     "count": 1
-    },
-    {
      "cardId": "tendrils_of_corruption",
-     "count": 1
+     "count": 3
     },
     {
      "cardId": "poison_tip_archer",
      "count": 1
     },
     {
-     "cardId": "nekrataal",
-     "count": 1
-    },
-    {
-     "cardId": "seraphina_the_initiative",
-     "count": 1
-    },
-    {
-     "cardId": "vampire_nighthawk",
-     "count": 1
-    },
-    {
      "cardId": "airship_crash",
      "count": 2
+    },
+    {
+     "cardId": "domain_pouncer",
+     "count": 1
+    },
+    {
+     "cardId": "protocol",
+     "count": 2
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 2
+    },
+    {
+     "cardId": "glimpse_the_unthinkable",
+     "count": 1
     }
    ]
   },
@@ -853,24 +614,16 @@
    "name": "Bant Silt",
    "title": "Bant Mill Walls (U w g)",
    "archetype": "control",
-   "source": "S77 seed: bant's Bant Silt, the builder's repair under Hearthspire's rule. The sixty: −1 Birds of Paradise, 1 Black Lotus, 1 Breeding Pool, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Silt Spirit, 1 Temple Garden, 1 Time Walk, 1 Traumatizer, 1 Tundra, 2 Tidewall, 2 Whelkin, 3 Savannah, 3 Tropical Island; +1 Absorb, 1 Clutch Guard, 1 Control Magic, 1 Mystic Snake, 1 Plains, 1 The Emerald Keeper, 1 Titania, Protector of Argoth, 1 Zinnia, the Undertow, 10 Island, 2 Emeria Angel, 3 Forest. The fifteen: −1 Banishing Cleric, 1 Wave of Reckoning, 2 Control Magic; +1 Disenchant, 1 Essence Scatter, 2 Airship Crash.",
-   "poolAt": 326,
+   "source": "S78 (rebuilt for the gate, 2026-12-28): the Crabs and the one-of legends out: Walls of Blossoms and Reverence, three Restoration Angel, three Protocol, three Swords and three Counterspell on six shock lands. 29.5 to 45.7 in matches against the registered field (seed 173, 40 a pairing; seed 91 chose it); the fifteen is hand-made. Before it: S77 seed: bant's Bant Silt, the builder's repair under Hearthspire's rule. The sixty: −1 Birds of Paradise, 1 Black Lotus, 1 Breeding Pool, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Silt Spirit, 1 Temple Garden, 1 Time Walk, 1 Traumatizer, 1 Tundra, 2 Tidewall, 2 Whelkin, 3 Savannah, 3 Tropical Island; +1 Absorb, 1 Clutch Guard, 1 Control Magic, 1 Mystic Snake, 1 Plains, 1 The Emerald Keeper, 1 Titania, Protector of Argoth, 1 Zinnia, the Undertow, 10 Island, 2 Emeria Angel, 3 Forest. The fifteen: −1 Banishing Cleric, 1 Wave of Reckoning, 2 Control Magic; +1 Disenchant, 1 Essence Scatter, 2 Airship Crash. S78: the fifteen broke the copy cap over the seventy-five; −1 Control Magic; +1 Wrath of God.",
+   "poolAt": 340,
    "portOf": "bant:silt",
    "decklist": [
     {
-     "cardId": "breeding_pool",
+     "cardId": "hallowed_fountain",
      "count": 3
     },
     {
-     "cardId": "forest",
-     "count": 3
-    },
-    {
-     "cardId": "island",
-     "count": 10
-    },
-    {
-     "cardId": "plains",
+     "cardId": "tundra",
      "count": 1
     },
     {
@@ -878,15 +631,7 @@
      "count": 1
     },
     {
-     "cardId": "savannah",
-     "count": 1
-    },
-    {
-     "cardId": "shevelport",
-     "count": 1
-    },
-    {
-     "cardId": "temple_garden",
+     "cardId": "breeding_pool",
      "count": 3
     },
     {
@@ -894,67 +639,63 @@
      "count": 1
     },
     {
-     "cardId": "tundra",
-     "count": 1
-    },
-    {
      "cardId": "wrackroot",
      "count": 1
     },
     {
-     "cardId": "arcane_collector",
+     "cardId": "island",
+     "count": 11
+    },
+    {
+     "cardId": "plains",
      "count": 3
     },
     {
-     "cardId": "birds_of_paradise",
-     "count": 3
-    },
-    {
-     "cardId": "clutch_guard",
-     "count": 1
-    },
-    {
-     "cardId": "emeria_angel",
+     "cardId": "forest",
      "count": 2
-    },
-    {
-     "cardId": "hedron_crab",
-     "count": 4
-    },
-    {
-     "cardId": "manaba",
-     "count": 3
-    },
-    {
-     "cardId": "mystic_snake",
-     "count": 1
     },
     {
      "cardId": "silt_spirit",
      "count": 3
     },
     {
-     "cardId": "the_emerald_keeper",
-     "count": 1
-    },
-    {
-     "cardId": "the_sower",
-     "count": 1
-    },
-    {
      "cardId": "tidewall",
      "count": 2
-    },
-    {
-     "cardId": "titania_protector_of_argoth",
-     "count": 1
     },
     {
      "cardId": "traumatizer",
      "count": 3
     },
     {
+     "cardId": "wall_of_blossoms",
+     "count": 4
+    },
+    {
      "cardId": "wall_of_reverence",
+     "count": 3
+    },
+    {
+     "cardId": "counterspell",
+     "count": 3
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 3
+    },
+    {
+     "cardId": "control_magic",
+     "count": 2
+    },
+    {
+     "cardId": "protocol",
+     "count": 3
+    },
+    {
+     "cardId": "absorb",
+     "count": 1
+    },
+    {
+     "cardId": "wrath_of_god",
      "count": 2
     },
     {
@@ -962,46 +703,38 @@
      "count": 1
     },
     {
-     "cardId": "zinnia_the_undertow",
-     "count": 1
+     "cardId": "restoration_angel",
+     "count": 3
     },
     {
-     "cardId": "absorb",
-     "count": 1
-    },
-    {
-     "cardId": "control_magic",
+     "cardId": "clutch_guard",
      "count": 1
     }
    ],
    "sideboard": [
     {
-     "cardId": "wave_of_reckoning",
-     "count": 3
-    },
-    {
-     "cardId": "control_magic",
-     "count": 2
-    },
-    {
      "cardId": "banishing_cleric",
      "count": 3
     },
     {
-     "cardId": "wall_of_blossoms",
+     "cardId": "wave_of_reckoning",
      "count": 3
     },
     {
-     "cardId": "airship_crash",
+     "cardId": "disenchant",
      "count": 2
     },
     {
-     "cardId": "disenchant",
-     "count": 1
+     "cardId": "essence_scatter",
+     "count": 2
     },
     {
-     "cardId": "essence_scatter",
-     "count": 1
+     "cardId": "tormods_crypt",
+     "count": 3
+    },
+    {
+     "cardId": "wall_of_air",
+     "count": 2
     }
    ]
   },
@@ -1010,7 +743,7 @@
    "name": "Grixis Abyss",
    "title": "Grixis Abyss (U B r)",
    "archetype": "midrange",
-   "source": "S77 seed: grixis's Grixis Abyss, the builder's repair under Hearthspire's rule. The sixty: −1 Abyssalume, 1 Black Lotus, 1 Correspondence, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 The Meathook Massacre, 1 Tidewall, 1 Time Walk, 1 Watery Grave, 2 The Jet Witch, 3 Badlands, 3 Clio, Lady of the Depths, 3 Command of the Depths, 3 Underground Sea, 3 Volcanic Island; +1 Clutch Guard, 1 Daunting Terror, 1 Discontinuous Flash, 1 Drakuseth, Maw of Flames, 1 Experimental Overload, 1 Glimpse the Unthinkable, 1 Meliyan, the Torment, 1 Phyrexian Purge, 1 The Stoker, 1 Undermine, 2 Control Magic, 2 Dread Presence, 2 Mountain, 5 Island, 8 Swamp. The fifteen: carried whole.",
+   "source": "S77 seed: grixis's Grixis Abyss, the builder's repair under Hearthspire's rule. The sixty: −1 Abyssalume, 1 Black Lotus, 1 Correspondence, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 The Meathook Massacre, 1 Tidewall, 1 Time Walk, 1 Watery Grave, 2 The Jet Witch, 3 Badlands, 3 Clio, Lady of the Depths, 3 Command of the Depths, 3 Underground Sea, 3 Volcanic Island; +1 Clutch Guard, 1 Daunting Terror, 1 Discontinuous Flash, 1 Drakuseth, Maw of Flames, 1 Experimental Overload, 1 Glimpse the Unthinkable, 1 Meliyan, the Torment, 1 Phyrexian Purge, 1 The Stoker, 1 Undermine, 2 Control Magic, 2 Dread Presence, 2 Mountain, 5 Island, 8 Swamp. The fifteen: carried whole. S78: the fifteen broke the copy cap over the seventy-five; −2 Control Magic, 1 Flametongue Kavu; +1 Tainted Phoenix, 1 Glory Hound, 1 Aetherbolt. S78 (built for the gate's rule, two seeds): 2 Blood Crypt for Barren Moor, 2 Steam Vents for Lonely Sandbar, 1 Counterspell for Glimpse the Unthinkable, 1 Counterspell for Correspondence, 1 Counterspell for Experimental Overload.",
    "poolAt": 326,
    "portOf": "grixis:abyssalume",
    "decklist": [
@@ -1019,20 +752,12 @@
      "count": 1
     },
     {
-     "cardId": "barren_moor",
-     "count": 2
-    },
-    {
      "cardId": "cairnbrand",
      "count": 1
     },
     {
      "cardId": "island",
      "count": 5
-    },
-    {
-     "cardId": "lonely_sandbar",
-     "count": 2
     },
     {
      "cardId": "mountain",
@@ -1123,19 +848,7 @@
      "count": 2
     },
     {
-     "cardId": "correspondence",
-     "count": 1
-    },
-    {
      "cardId": "discontinuous_flash",
-     "count": 1
-    },
-    {
-     "cardId": "experimental_overload",
-     "count": 1
-    },
-    {
-     "cardId": "glimpse_the_unthinkable",
      "count": 1
     },
     {
@@ -1153,6 +866,18 @@
     {
      "cardId": "undermine",
      "count": 1
+    },
+    {
+     "cardId": "blood_crypt",
+     "count": 2
+    },
+    {
+     "cardId": "steam_vents",
+     "count": 2
+    },
+    {
+     "cardId": "counterspell",
+     "count": 3
     }
    ],
    "sideboard": [
@@ -1169,20 +894,28 @@
      "count": 2
     },
     {
-     "cardId": "control_magic",
-     "count": 2
-    },
-    {
      "cardId": "nekrataal",
      "count": 2
     },
     {
      "cardId": "flametongue_kavu",
-     "count": 2
+     "count": 1
     },
     {
      "cardId": "lightning_bolt",
      "count": 3
+    },
+    {
+     "cardId": "tainted_phoenix",
+     "count": 1
+    },
+    {
+     "cardId": "glory_hound",
+     "count": 1
+    },
+    {
+     "cardId": "aetherbolt",
+     "count": 1
     }
    ]
   },
@@ -1191,7 +924,7 @@
    "name": "the Rabble",
    "title": "Mono-Red Goblins (R)",
    "archetype": "aggro",
-   "source": "S77 seed: open's the Rabble, the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Char, 1 Flametongue Kavu, 1 Goblin Chieftain, 1 Goblin Grenade, 1 Lightning Bolt, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 2 Seasoned Pyromancer, 3 Badlands, 3 Volcanic Island; +1 Correspondence, 1 Drakuseth, Maw of Flames, 1 Intuitive Mastery, 1 Terrain Collapse, 1 The Ruby Tyrant, 10 Mountain, 2 Burnfallow Exuberant. The fifteen: −1 Faerie Macabre, 1 Tormod's Crypt, 3 The Ruby Tyrant; +1 Burnfallow Exuberant, 1 Daunting Terror, 3 Foxglove Dose.",
+   "source": "S77 seed: open's the Rabble, the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Char, 1 Flametongue Kavu, 1 Goblin Chieftain, 1 Goblin Grenade, 1 Lightning Bolt, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 2 Seasoned Pyromancer, 3 Badlands, 3 Volcanic Island; +1 Correspondence, 1 Drakuseth, Maw of Flames, 1 Intuitive Mastery, 1 Terrain Collapse, 1 The Ruby Tyrant, 10 Mountain, 2 Burnfallow Exuberant. The fifteen: −1 Faerie Macabre, 1 Tormod's Crypt, 3 The Ruby Tyrant; +1 Burnfallow Exuberant, 1 Daunting Terror, 3 Foxglove Dose. S78: the fifteen broke the copy cap over the seventy-five; −1 The Ruby Tyrant; +1 Rage Cobra.",
    "poolAt": 326,
    "portOf": "open:rabble",
    "decklist": [
@@ -1282,10 +1015,6 @@
    ],
    "sideboard": [
     {
-     "cardId": "the_ruby_tyrant",
-     "count": 1
-    },
-    {
      "cardId": "abrade",
      "count": 3
     },
@@ -1308,6 +1037,10 @@
     {
      "cardId": "foxglove_dose",
      "count": 3
+    },
+    {
+     "cardId": "rage_cobra",
+     "count": 1
     }
    ]
   },
@@ -1316,7 +1049,7 @@
    "name": "the Muster",
    "title": "Boros Weenie (W R)",
    "archetype": "aggro",
-   "source": "S77 seed: open's the Muster, the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Emeria Angel, 1 Flametongue Kavu, 1 Glorious Anthem, 1 Lightning Bolt, 1 Mox Pearl, 1 Mox Ruby, 1 Sacred Foundry, 3 Plateau; +1 Corontzasol, 1 Lumen, the Hearth Fire, 1 Powerstone Minefield, 1 Sacred Helix, 7 Plains. The fifteen: none registered (the field builds one).",
+   "source": "S77 seed: open's the Muster, the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Emeria Angel, 1 Flametongue Kavu, 1 Glorious Anthem, 1 Lightning Bolt, 1 Mox Pearl, 1 Mox Ruby, 1 Sacred Foundry, 3 Plateau; +1 Corontzasol, 1 Lumen, the Hearth Fire, 1 Powerstone Minefield, 1 Sacred Helix, 7 Plains. The fifteen: none registered (the field builds one). S78 (built for the gate's rule, two seeds): 1 Banishing Cleric for Corontzasol, 1 Banishing Cleric for Powerstone Minefield, 2 Mountain for Secluded Steppe.",
    "poolAt": 326,
    "portOf": "open:muster",
    "decklist": [
@@ -1326,7 +1059,7 @@
     },
     {
      "cardId": "mountain",
-     "count": 4
+     "count": 6
     },
     {
      "cardId": "plains",
@@ -1339,14 +1072,6 @@
     {
      "cardId": "sacred_foundry",
      "count": 3
-    },
-    {
-     "cardId": "secluded_steppe",
-     "count": 2
-    },
-    {
-     "cardId": "corontzasol",
-     "count": 1
     },
     {
      "cardId": "dawnwing_marshal",
@@ -1385,10 +1110,6 @@
      "count": 3
     },
     {
-     "cardId": "powerstone_minefield",
-     "count": 1
-    },
-    {
      "cardId": "raise_the_alarm",
      "count": 4
     },
@@ -1399,6 +1120,10 @@
     {
      "cardId": "swords_to_plowshares",
      "count": 2
+    },
+    {
+     "cardId": "banishing_cleric",
+     "count": 2
     }
    ]
   },
@@ -1407,7 +1132,7 @@
    "name": "Sultai Reeve (working name)",
    "title": "Sultai Control (U B g)",
    "archetype": "control",
-   "source": "S77 seed: sultai's Sultai Reeve (working name), the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Control Magic, 1 Counterspell, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Reaper's Forerunner, 1 Seraphina, the Initiative, 1 The Reeve, 1 Time Walk, 3 Bayou, 3 Clio, Lady of the Depths, 3 Putrefy, 3 Tropical Island, 3 Underground Sea; +1 Command of the Depths, 1 Correspondence, 1 Discontinuous Flash, 1 Drana, Kalastria Bloodchief, 1 Dread Presence, 1 Glimpse the Unthinkable, 1 Mystic Snake, 1 Temporal Spring, 1 The Emerald Keeper, 1 The Jet Witch, 1 Titania, Protector of Argoth, 2 The Meathook Massacre, 3 Swamp, 5 Forest, 6 Island. The fifteen: carried whole.",
+   "source": "S77 seed: sultai's Sultai Reeve (working name), the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Control Magic, 1 Counterspell, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Reaper's Forerunner, 1 Seraphina, the Initiative, 1 The Reeve, 1 Time Walk, 3 Bayou, 3 Clio, Lady of the Depths, 3 Putrefy, 3 Tropical Island, 3 Underground Sea; +1 Command of the Depths, 1 Correspondence, 1 Discontinuous Flash, 1 Drana, Kalastria Bloodchief, 1 Dread Presence, 1 Glimpse the Unthinkable, 1 Mystic Snake, 1 Temporal Spring, 1 The Emerald Keeper, 1 The Jet Witch, 1 Titania, Protector of Argoth, 2 The Meathook Massacre, 3 Swamp, 5 Forest, 6 Island. The fifteen: carried whole. S78 (built for the gate's rule, two seeds): 2 Breeding Pool for Forest, 1 Breeding Pool for Island, 1 Overgrown Tomb for Swamp, 1 Watery Grave for Island, 1 Vampire Nighthawk for Titania, Protector of Argoth, 1 Vampire Nighthawk for Glimpse the Unthinkable, 1 Vampire Nighthawk for Correspondence, 1 Clutch Guard for Discontinuous Flash, 1 Hydroilaur for The Emerald Keeper.",
    "poolAt": 326,
    "portOf": "sultai:reeve",
    "decklist": [
@@ -1417,11 +1142,11 @@
     },
     {
      "cardId": "forest",
-     "count": 5
+     "count": 3
     },
     {
      "cardId": "island",
-     "count": 7
+     "count": 5
     },
     {
      "cardId": "nightbower",
@@ -1429,11 +1154,11 @@
     },
     {
      "cardId": "overgrown_tomb",
-     "count": 2
+     "count": 3
     },
     {
      "cardId": "swamp",
-     "count": 4
+     "count": 3
     },
     {
      "cardId": "tropical_island",
@@ -1449,7 +1174,7 @@
     },
     {
      "cardId": "watery_grave",
-     "count": 2
+     "count": 3
     },
     {
      "cardId": "wrackroot",
@@ -1480,19 +1205,11 @@
      "count": 1
     },
     {
-     "cardId": "the_emerald_keeper",
-     "count": 1
-    },
-    {
      "cardId": "the_jet_witch",
      "count": 1
     },
     {
      "cardId": "the_reeve",
-     "count": 1
-    },
-    {
-     "cardId": "titania_protector_of_argoth",
      "count": 1
     },
     {
@@ -1508,20 +1225,8 @@
      "count": 2
     },
     {
-     "cardId": "correspondence",
-     "count": 1
-    },
-    {
      "cardId": "counterspell",
      "count": 3
-    },
-    {
-     "cardId": "discontinuous_flash",
-     "count": 1
-    },
-    {
-     "cardId": "glimpse_the_unthinkable",
-     "count": 1
     },
     {
      "cardId": "harmonize",
@@ -1545,6 +1250,22 @@
     },
     {
      "cardId": "undermine",
+     "count": 1
+    },
+    {
+     "cardId": "breeding_pool",
+     "count": 3
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
+    },
+    {
+     "cardId": "clutch_guard",
+     "count": 1
+    },
+    {
+     "cardId": "hydroilaur",
      "count": 1
     }
    ],
@@ -1576,40 +1297,28 @@
    "name": "Mardu Control",
    "title": "Usher Control (W B R)",
    "archetype": "midrange",
-   "source": "S77 seed: open's Mardu Control, the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Blood Artist, 1 Demonic Tutor, 1 Godless Shrine, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 1 Phyrexian Purge, 1 Vampire Nighthawk, 2 Lumen, the Hearth Fire, 2 The Jet Witch, 2 The Usher, 3 Badlands, 3 Plateau, 3 Scrubland, 3 Vindicate; +1 Command of the Depths, 1 Corontzasol, 1 Drana, Kalastria Bloodchief, 1 Isaura, the Levy, 1 Meliyan, the Torment, 1 Powerstone Minefield, 1 Shadow Summoning, 2 Dread Presence, 2 Emeria Angel, 2 The Meathook Massacre, 7 Plains, 7 Swamp. The fifteen: carried whole.",
-   "poolAt": 326,
+   "source": "S78 (rebuilt for the gate, 2026-12-28): red added in earnest: three each of Flametongue Kavu, Nekrataal and Lightning Bolt, two Seasoned Pyromancer and two Siege-Gang Commander for Soul Wardens, Blood Artists and one-of filler; nine shock lands and three duals. 40.2 to 72.4 in matches against the registered field (seed 173, 40 a pairing; seed 91 chose it); the fifteen is hand-made. Before it: S77 seed: open's Mardu Control, the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Blood Artist, 1 Demonic Tutor, 1 Godless Shrine, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 1 Phyrexian Purge, 1 Vampire Nighthawk, 2 Lumen, the Hearth Fire, 2 The Jet Witch, 2 The Usher, 3 Badlands, 3 Plateau, 3 Scrubland, 3 Vindicate; +1 Command of the Depths, 1 Corontzasol, 1 Drana, Kalastria Bloodchief, 1 Isaura, the Levy, 1 Meliyan, the Torment, 1 Powerstone Minefield, 1 Shadow Summoning, 2 Dread Presence, 2 Emeria Angel, 2 The Meathook Massacre, 7 Plains, 7 Swamp. The fifteen: carried whole. S78: the fifteen broke the copy cap over the seventy-five; −1 Phyrexian Purge, 1 Sacred Helix, 2 Wrath of God; +1 Daunting Terror, 1 Discontinuous Flash, 1 Domain Pouncer, 1 Foxglove Dose.",
+   "poolAt": 340,
    "portOf": "open:marducontrol",
    "decklist": [
     {
-     "cardId": "badlands",
-     "count": 1
-    },
-    {
      "cardId": "blood_crypt",
-     "count": 1
+     "count": 3
     },
     {
-     "cardId": "cairnbrand",
-     "count": 1
+     "cardId": "sacred_foundry",
+     "count": 3
     },
     {
      "cardId": "godless_shrine",
      "count": 3
     },
     {
-     "cardId": "obsidian_observatory",
+     "cardId": "badlands",
      "count": 1
-    },
-    {
-     "cardId": "plains",
-     "count": 7
     },
     {
      "cardId": "plateau",
-     "count": 1
-    },
-    {
-     "cardId": "sacred_foundry",
      "count": 1
     },
     {
@@ -1617,31 +1326,47 @@
      "count": 1
     },
     {
-     "cardId": "swamp",
-     "count": 7
+     "cardId": "cairnbrand",
+     "count": 1
     },
     {
-     "cardId": "blood_artist",
+     "cardId": "obsidian_observatory",
+     "count": 1
+    },
+    {
+     "cardId": "hearthspire",
+     "count": 1
+    },
+    {
+     "cardId": "swamp",
+     "count": 4
+    },
+    {
+     "cardId": "plains",
      "count": 3
     },
     {
-     "cardId": "corontzasol",
-     "count": 1
+     "cardId": "mountain",
+     "count": 3
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
+    },
+    {
+     "cardId": "restoration_angel",
+     "count": 3
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 3
+    },
+    {
+     "cardId": "nekrataal",
+     "count": 3
     },
     {
      "cardId": "drana_kalastria_bloodchief",
-     "count": 1
-    },
-    {
-     "cardId": "dread_presence",
-     "count": 2
-    },
-    {
-     "cardId": "emeria_angel",
-     "count": 2
-    },
-    {
-     "cardId": "isaura_the_levy",
      "count": 1
     },
     {
@@ -1649,84 +1374,30 @@
      "count": 1
     },
     {
-     "cardId": "meliyan_the_torment",
-     "count": 1
-    },
-    {
-     "cardId": "restoration_angel",
-     "count": 3
-    },
-    {
-     "cardId": "soul_warden",
-     "count": 4
-    },
-    {
-     "cardId": "the_jet_witch",
-     "count": 1
-    },
-    {
      "cardId": "the_usher",
      "count": 1
     },
     {
-     "cardId": "vampire_nighthawk",
-     "count": 3
-    },
-    {
-     "cardId": "command_of_the_depths",
+     "cardId": "corontzasol",
      "count": 1
     },
     {
-     "cardId": "phyrexian_purge",
-     "count": 1
-    },
-    {
-     "cardId": "powerstone_minefield",
-     "count": 1
-    },
-    {
-     "cardId": "sacred_helix",
-     "count": 1
-    },
-    {
-     "cardId": "shadow_summoning",
+     "cardId": "daunting_terror",
      "count": 1
     },
     {
      "cardId": "swords_to_plowshares",
-     "count": 2
+     "count": 3
     },
     {
-     "cardId": "the_meathook_massacre",
-     "count": 2
+     "cardId": "lightning_bolt",
+     "count": 3
     },
     {
      "cardId": "vindicate",
      "count": 1
     },
     {
-     "cardId": "wrath_of_god",
-     "count": 2
-    }
-   ],
-   "sideboard": [
-    {
-     "cardId": "tormods_crypt",
-     "count": 3
-    },
-    {
-     "cardId": "faerie_macabre",
-     "count": 3
-    },
-    {
-     "cardId": "pyroclasm",
-     "count": 3
-    },
-    {
-     "cardId": "flametongue_kavu",
-     "count": 2
-    },
-    {
      "cardId": "phyrexian_purge",
      "count": 1
     },
@@ -1735,8 +1406,50 @@
      "count": 1
     },
     {
+     "cardId": "command_of_the_depths",
+     "count": 1
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "emeria_angel",
+     "count": 2
+    },
+    {
+     "cardId": "seasoned_pyromancer",
+     "count": 2
+    },
+    {
+     "cardId": "siege_gang_commander",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "pyroclasm",
+     "count": 3
+    },
+    {
      "cardId": "wrath_of_god",
      "count": 2
+    },
+    {
+     "cardId": "banishing_cleric",
+     "count": 3
+    },
+    {
+     "cardId": "disenchant",
+     "count": 2
+    },
+    {
+     "cardId": "doom_blade",
+     "count": 2
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 3
     }
    ]
   },
@@ -1745,76 +1458,28 @@
    "name": "the Pall",
    "title": "Usher Combo (B w r)",
    "archetype": "midrange",
-   "source": "S77 seed: open's the Pall, the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Blood Artist, 1 Blood Crypt, 1 Buried Alive, 1 Dark Ritual, 1 Demonic Tutor, 1 Godless Shrine, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 1 Vampire Nighthawk, 1 Zombify, 3 Badlands, 3 Scrubland, 3 The Jet Witch, 3 The Usher; +1 Drana, Kalastria Bloodchief, 1 Isaura, the Levy, 1 Lumen, the Hearth Fire, 1 Meliyan, the Torment, 1 Phyrexian Purge, 1 Powerstone Minefield, 1 Sacred Helix, 1 Vindicate, 10 Swamp, 2 Dread Presence, 2 Emeria Angel, 2 Plains. The fifteen: −1 Hypnotic Specter, 2 Hymn to Tourach; +1 Daunting Terror, 2 Disenchant. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds).",
-   "poolAt": 326,
+   "source": "S78 (rebuilt for the gate, 2026-12-28): white and the reanimation out: a black-red midrange deck on twenty basics, with three each of Nekrataal, Lord of the Swamps, Flametongue Kavu and Lightning Bolt. 30.9 to 64.9 in matches against the registered field (seed 173, 40 a pairing; seed 91 chose it); the fifteen is hand-made. Before it: S77 seed: open's the Pall, the builder's repair under Hearthspire's rule. The sixty: −1 Black Lotus, 1 Blood Artist, 1 Blood Crypt, 1 Buried Alive, 1 Dark Ritual, 1 Demonic Tutor, 1 Godless Shrine, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 1 Vampire Nighthawk, 1 Zombify, 3 Badlands, 3 Scrubland, 3 The Jet Witch, 3 The Usher; +1 Drana, Kalastria Bloodchief, 1 Isaura, the Levy, 1 Lumen, the Hearth Fire, 1 Meliyan, the Torment, 1 Phyrexian Purge, 1 Powerstone Minefield, 1 Sacred Helix, 1 Vindicate, 10 Swamp, 2 Dread Presence, 2 Emeria Angel, 2 Plains. The fifteen: −1 Hypnotic Specter, 2 Hymn to Tourach; +1 Daunting Terror, 2 Disenchant. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds). S78: the fifteen broke the copy cap over the seventy-five; −1 Tendrils of Corruption, 1 Drana, Kalastria Bloodchief; +1 Command of the Depths, 1 Corontzasol.",
+   "poolAt": 340,
    "portOf": "open:pall",
    "decklist": [
     {
-     "cardId": "badlands",
-     "count": 1
-    },
-    {
      "cardId": "blood_crypt",
      "count": 3
+    },
+    {
+     "cardId": "badlands",
+     "count": 1
     },
     {
      "cardId": "cairnbrand",
      "count": 1
     },
     {
-     "cardId": "godless_shrine",
-     "count": 3
-    },
-    {
-     "cardId": "plains",
-     "count": 2
-    },
-    {
-     "cardId": "scrubland",
-     "count": 1
-    },
-    {
      "cardId": "swamp",
-     "count": 14
+     "count": 16
     },
     {
-     "cardId": "blood_artist",
-     "count": 3
-    },
-    {
-     "cardId": "drana_kalastria_bloodchief",
-     "count": 1
-    },
-    {
-     "cardId": "dread_presence",
-     "count": 2
-    },
-    {
-     "cardId": "emeria_angel",
-     "count": 2
-    },
-    {
-     "cardId": "isaura_the_levy",
-     "count": 1
-    },
-    {
-     "cardId": "lumen_the_hearth_fire",
-     "count": 1
-    },
-    {
-     "cardId": "meliyan_the_torment",
-     "count": 1
-    },
-    {
-     "cardId": "the_jet_witch",
-     "count": 1
-    },
-    {
-     "cardId": "the_usher",
-     "count": 1
-    },
-    {
-     "cardId": "typhoid_rats",
+     "cardId": "mountain",
      "count": 4
     },
     {
@@ -1822,70 +1487,98 @@
      "count": 3
     },
     {
-     "cardId": "buried_alive",
-     "count": 3
-    },
-    {
-     "cardId": "dark_ritual",
-     "count": 3
-    },
-    {
-     "cardId": "phyrexian_purge",
-     "count": 1
-    },
-    {
-     "cardId": "powerstone_minefield",
-     "count": 1
-    },
-    {
-     "cardId": "sacred_helix",
-     "count": 1
-    },
-    {
-     "cardId": "tendrils_of_corruption",
-     "count": 2
-    },
-    {
-     "cardId": "vindicate",
-     "count": 1
-    },
-    {
-     "cardId": "zombify",
-     "count": 3
-    }
-   ],
-   "sideboard": [
-    {
-     "cardId": "tendrils_of_corruption",
-     "count": 2
-    },
-    {
-     "cardId": "drana_kalastria_bloodchief",
-     "count": 1
-    },
-    {
      "cardId": "nekrataal",
-     "count": 1
+     "count": 3
     },
     {
-     "cardId": "hymn_to_tourach",
-     "count": 2
-    },
-    {
-     "cardId": "indulgent_aristocrat",
-     "count": 4
+     "cardId": "lord_of_the_swamps",
+     "count": 3
     },
     {
      "cardId": "hypnotic_specter",
      "count": 2
     },
     {
+     "cardId": "flametongue_kavu",
+     "count": 3
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 1
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 1
+    },
+    {
      "cardId": "daunting_terror",
      "count": 1
     },
     {
-     "cardId": "disenchant",
+     "cardId": "meliyan_the_torment",
+     "count": 1
+    },
+    {
+     "cardId": "dread_presence",
      "count": 2
+    },
+    {
+     "cardId": "phyrexian_purge",
+     "count": 1
+    },
+    {
+     "cardId": "command_of_the_depths",
+     "count": 1
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "lightning_bolt",
+     "count": 3
+    },
+    {
+     "cardId": "tendrils_of_corruption",
+     "count": 2
+    },
+    {
+     "cardId": "hymn_to_tourach",
+     "count": 2
+    },
+    {
+     "cardId": "bitterblossom",
+     "count": 2
+    },
+    {
+     "cardId": "undead_gargantuan",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "pyroclasm",
+     "count": 3
+    },
+    {
+     "cardId": "doom_blade",
+     "count": 3
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 3
+    },
+    {
+     "cardId": "abrade",
+     "count": 2
+    },
+    {
+     "cardId": "typhoid_rats",
+     "count": 3
+    },
+    {
+     "cardId": "terror",
+     "count": 1
     }
    ]
   },
@@ -1894,41 +1587,21 @@
    "name": "Countersnake",
    "title": "Four-Colour Countersnake (G U w b)",
    "archetype": "midrange",
-   "source": "S77 seed: open's Countersnake, the builder's repair under Hearthspire's rule. The sixty: −1 Birds of Paradise, 1 Black Lotus, 1 Counterspell, 1 Demonic Tutor, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Mystic Snake, 1 Reaper's Forerunner, 1 Restoration Angel, 1 Swords to Plowshares, 1 Time Walk, 2 Clio, Lady of the Depths, 2 The Sower, 3 Bayou, 3 Savannah, 3 Tropical Island, 3 Underground Sea; +1 Glimpse the Unthinkable, 1 Isaura, the Levy, 1 Putrefy, 1 Seraphina, the Initiative, 1 The Dredger, 1 The Emerald Keeper, 1 The Jet Witch, 1 The Reeve, 1 The Warden, 1 Titania, Protector of Argoth, 1 Undermine, 1 Vindicate, 2 Plains, 2 Swamp, 6 Forest, 6 Island. The fifteen: −1 Temporal Spring; +1 Airship Crash.",
-   "poolAt": 326,
+   "source": "S78 (rebuilt for the gate, 2026-12-28): white out: black, green and blue on nine shock lands, with Manaba, Reaper’s Forerunner, Walls of Blossoms and two Rampaging Baloths. 25.1 to 65.3 in matches against the registered field (seed 173, 40 a pairing; seed 91 chose it); the fifteen is hand-made. Before it: S77 seed: open's Countersnake, the builder's repair under Hearthspire's rule. The sixty: −1 Birds of Paradise, 1 Black Lotus, 1 Counterspell, 1 Demonic Tutor, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Mystic Snake, 1 Reaper's Forerunner, 1 Restoration Angel, 1 Swords to Plowshares, 1 Time Walk, 2 Clio, Lady of the Depths, 2 The Sower, 3 Bayou, 3 Savannah, 3 Tropical Island, 3 Underground Sea; +1 Glimpse the Unthinkable, 1 Isaura, the Levy, 1 Putrefy, 1 Seraphina, the Initiative, 1 The Dredger, 1 The Emerald Keeper, 1 The Jet Witch, 1 The Reeve, 1 The Warden, 1 Titania, Protector of Argoth, 1 Undermine, 1 Vindicate, 2 Plains, 2 Swamp, 6 Forest, 6 Island. The fifteen: −1 Temporal Spring; +1 Airship Crash. S78: the fifteen broke the copy cap over the seventy-five; −1 Tidewall; +1 Control Magic.",
+   "poolAt": 340,
    "portOf": "open:countersnake",
    "decklist": [
     {
-     "cardId": "bayou",
-     "count": 1
+     "cardId": "watery_grave",
+     "count": 3
     },
     {
-     "cardId": "forest",
-     "count": 6
+     "cardId": "breeding_pool",
+     "count": 3
     },
     {
-     "cardId": "island",
-     "count": 6
-    },
-    {
-     "cardId": "obsidian_observatory",
-     "count": 1
-    },
-    {
-     "cardId": "plains",
-     "count": 2
-    },
-    {
-     "cardId": "savannah",
-     "count": 1
-    },
-    {
-     "cardId": "shevelport",
-     "count": 1
-    },
-    {
-     "cardId": "swamp",
-     "count": 2
+     "cardId": "overgrown_tomb",
+     "count": 3
     },
     {
      "cardId": "tropical_island",
@@ -1939,51 +1612,47 @@
      "count": 1
     },
     {
+     "cardId": "bayou",
+     "count": 1
+    },
+    {
      "cardId": "wrackroot",
      "count": 1
     },
     {
-     "cardId": "birds_of_paradise",
-     "count": 3
-    },
-    {
-     "cardId": "clio_lady_of_the_depths",
+     "cardId": "volmaw",
      "count": 1
     },
     {
-     "cardId": "deadly_recluse",
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "forest",
+     "count": 5
+    },
+    {
+     "cardId": "island",
+     "count": 4
+    },
+    {
+     "cardId": "swamp",
      "count": 2
     },
     {
-     "cardId": "isaura_the_levy",
-     "count": 1
-    },
-    {
-     "cardId": "mystic_snake",
-     "count": 1
+     "cardId": "manaba",
+     "count": 3
     },
     {
      "cardId": "reapers_forerunner",
      "count": 3
     },
     {
-     "cardId": "restoration_angel",
-     "count": 3
+     "cardId": "wall_of_blossoms",
+     "count": 4
     },
     {
-     "cardId": "seraphina_the_initiative",
-     "count": 1
-    },
-    {
-     "cardId": "the_dredger",
-     "count": 1
-    },
-    {
-     "cardId": "the_emerald_keeper",
-     "count": 1
-    },
-    {
-     "cardId": "the_jet_witch",
+     "cardId": "clio_lady_of_the_depths",
      "count": 1
     },
     {
@@ -1991,43 +1660,27 @@
      "count": 1
     },
     {
-     "cardId": "the_sower",
+     "cardId": "seraphina_the_initiative",
      "count": 1
     },
     {
-     "cardId": "the_warden",
+     "cardId": "clutch_guard",
      "count": 1
     },
     {
-     "cardId": "tidewall",
+     "cardId": "mystic_snake",
+     "count": 1
+    },
+    {
+     "cardId": "zinnia_the_undertow",
+     "count": 1
+    },
+    {
+     "cardId": "rampaging_baloths",
      "count": 2
-    },
-    {
-     "cardId": "titania_protector_of_argoth",
-     "count": 1
-    },
-    {
-     "cardId": "wall_of_blossoms",
-     "count": 2
-    },
-    {
-     "cardId": "absorb",
-     "count": 1
     },
     {
      "cardId": "counterspell",
-     "count": 3
-    },
-    {
-     "cardId": "glimpse_the_unthinkable",
-     "count": 1
-    },
-    {
-     "cardId": "putrefy",
-     "count": 1
-    },
-    {
-     "cardId": "swords_to_plowshares",
      "count": 3
     },
     {
@@ -2035,54 +1688,58 @@
      "count": 1
     },
     {
-     "cardId": "vindicate",
-     "count": 1
-    }
-   ],
-   "sideboard": [
-    {
-     "cardId": "tormods_crypt",
-     "count": 2
-    },
-    {
-     "cardId": "faerie_macabre",
-     "count": 2
-    },
-    {
-     "cardId": "tidewall",
-     "count": 1
-    },
-    {
-     "cardId": "wall_of_blossoms",
-     "count": 1
-    },
-    {
-     "cardId": "deadly_recluse",
-     "count": 1
-    },
-    {
-     "cardId": "treetop_snarespinner",
-     "count": 1
-    },
-    {
-     "cardId": "drana_kalastria_bloodchief",
-     "count": 1
-    },
-    {
      "cardId": "temporal_spring",
      "count": 1
     },
     {
-     "cardId": "protocol",
+     "cardId": "putrefy",
+     "count": 1
+    },
+    {
+     "cardId": "control_magic",
      "count": 2
+    },
+    {
+     "cardId": "command_of_the_depths",
+     "count": 1
+    },
+    {
+     "cardId": "harmonize",
+     "count": 2
+    },
+    {
+     "cardId": "birds_of_paradise",
+     "count": 3
+    },
+    {
+     "cardId": "deadly_recluse",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
     },
     {
      "cardId": "essence_scatter",
      "count": 2
     },
     {
+     "cardId": "protocol",
+     "count": 3
+    },
+    {
      "cardId": "airship_crash",
-     "count": 1
+     "count": 2
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 3
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
     }
    ]
   },
@@ -2091,32 +1748,24 @@
    "name": "Sultai Mill (working name)",
    "title": "Sultai Mill (U B g)",
    "archetype": "control",
-   "source": "S77 seed: sultai's Sultai Mill (working name), the builder's repair under Hearthspire's rule. The sixty: −1 Bayou, 1 Black Lotus, 1 Control Magic, 1 Mox Jet, 1 Mox Sapphire, 1 Silt Spirit, 1 Traumatizer, 1 Tropical Island, 1 Watery Grave, 2 Tidewall, 2 Underground Sea, 2 Zinnia, the Undertow, 3 Clio, Lady of the Depths, 3 Glimpse the Unthinkable; +1 Abyssalume, 1 Command of the Depths, 1 Forest, 1 Hydroilaur, 1 Mystic Snake, 1 Poison-Tip Archer, 1 Putrefy, 1 Seraphina, the Initiative, 1 The Jet Witch, 1 The Meathook Massacre, 1 The Reeve, 1 Undermine, 2 Rampaging Baloths, 7 Island. The fifteen: none registered (the field builds one).",
-   "poolAt": 326,
+   "source": "S78 (rebuilt for the gate, 2026-12-28): the Crabs out for Reaper’s Forerunner: Walls of Blossoms, three Silt Spirit, three Traumatizer, three Protocol, nine shock lands. 30.9 to 55.0 in matches against the registered field (seed 173, 40 a pairing; seed 91 chose it); the fifteen is hand-made. Before it: S77 seed: sultai's Sultai Mill (working name), the builder's repair under Hearthspire's rule. The sixty: −1 Bayou, 1 Black Lotus, 1 Control Magic, 1 Mox Jet, 1 Mox Sapphire, 1 Silt Spirit, 1 Traumatizer, 1 Tropical Island, 1 Watery Grave, 2 Tidewall, 2 Underground Sea, 2 Zinnia, the Undertow, 3 Clio, Lady of the Depths, 3 Glimpse the Unthinkable; +1 Abyssalume, 1 Command of the Depths, 1 Forest, 1 Hydroilaur, 1 Mystic Snake, 1 Poison-Tip Archer, 1 Putrefy, 1 Seraphina, the Initiative, 1 The Jet Witch, 1 The Meathook Massacre, 1 The Reeve, 1 Undermine, 2 Rampaging Baloths, 7 Island. The fifteen: none registered (the field builds one).",
+   "poolAt": 340,
    "portOf": "sultai:mill",
    "decklist": [
     {
-     "cardId": "bayou",
-     "count": 1
+     "cardId": "watery_grave",
+     "count": 3
     },
     {
-     "cardId": "forest",
-     "count": 1
+     "cardId": "breeding_pool",
+     "count": 3
     },
     {
-     "cardId": "island",
-     "count": 12
+     "cardId": "overgrown_tomb",
+     "count": 3
     },
     {
-     "cardId": "nightbower",
-     "count": 1
-    },
-    {
-     "cardId": "swamp",
-     "count": 2
-    },
-    {
-     "cardId": "thawing_glaciers",
+     "cardId": "underground_sea",
      "count": 1
     },
     {
@@ -2124,7 +1773,7 @@
      "count": 1
     },
     {
-     "cardId": "underground_sea",
+     "cardId": "bayou",
      "count": 1
     },
     {
@@ -2132,56 +1781,28 @@
      "count": 1
     },
     {
-     "cardId": "watery_grave",
-     "count": 3
-    },
-    {
      "cardId": "wrackroot",
      "count": 1
     },
     {
-     "cardId": "abyssalume",
+     "cardId": "nightbower",
      "count": 1
     },
     {
-     "cardId": "clio_lady_of_the_depths",
-     "count": 1
+     "cardId": "island",
+     "count": 7
     },
     {
-     "cardId": "hedron_crab",
-     "count": 4
-    },
-    {
-     "cardId": "hydroilaur",
-     "count": 1
-    },
-    {
-     "cardId": "mystic_snake",
-     "count": 1
-    },
-    {
-     "cardId": "poison_tip_archer",
-     "count": 1
-    },
-    {
-     "cardId": "rampaging_baloths",
+     "cardId": "swamp",
      "count": 2
     },
     {
-     "cardId": "seraphina_the_initiative",
-     "count": 1
+     "cardId": "forest",
+     "count": 2
     },
     {
      "cardId": "silt_spirit",
      "count": 3
-    },
-    {
-     "cardId": "the_jet_witch",
-     "count": 1
-    },
-    {
-     "cardId": "the_reeve",
-     "count": 1
     },
     {
      "cardId": "tidewall",
@@ -2192,24 +1813,44 @@
      "count": 3
     },
     {
-     "cardId": "zinnia_the_undertow",
+     "cardId": "wall_of_blossoms",
+     "count": 4
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
      "count": 1
     },
     {
-     "cardId": "command_of_the_depths",
+     "cardId": "the_reeve",
      "count": 1
     },
     {
-     "cardId": "control_magic",
-     "count": 2
+     "cardId": "seraphina_the_initiative",
+     "count": 1
+    },
+    {
+     "cardId": "clutch_guard",
+     "count": 1
     },
     {
      "cardId": "counterspell",
      "count": 3
     },
     {
-     "cardId": "essence_scatter",
+     "cardId": "control_magic",
      "count": 2
+    },
+    {
+     "cardId": "protocol",
+     "count": 3
+    },
+    {
+     "cardId": "undermine",
+     "count": 1
+    },
+    {
+     "cardId": "command_of_the_depths",
+     "count": 1
     },
     {
      "cardId": "glimpse_the_unthinkable",
@@ -2220,12 +1861,42 @@
      "count": 1
     },
     {
-     "cardId": "the_meathook_massacre",
+     "cardId": "mystic_snake",
      "count": 1
     },
     {
-     "cardId": "undermine",
-     "count": 1
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 3
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "doom_blade",
+     "count": 3
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 2
+    },
+    {
+     "cardId": "airship_crash",
+     "count": 2
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 3
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 3
+    },
+    {
+     "cardId": "wall_of_air",
+     "count": 2
     }
    ]
   }

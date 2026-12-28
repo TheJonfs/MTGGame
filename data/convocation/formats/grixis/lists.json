@@ -237,11 +237,101 @@
      "wide"
     ]
    }
+  ],
+  "monoblue": [
+   {
+    "in": "gravitational_shift",
+    "n": 3,
+    "out": [
+     "clique_caller"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "traumatizer",
+    "n": 3,
+    "out": [
+     "protocol",
+     "correspondence"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "wall_of_air",
+    "n": 4,
+    "out": [
+     "control_magic",
+     "correspondence",
+     "silt_spirit"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "faerie_formation",
+    "n": 1,
+    "out": [
+     "silt_spirit"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "protocol",
+    "n": 2,
+    "out": [
+     "tidewall",
+     "snap"
+    ],
+    "when": [
+     "creatureDeck",
+     "large",
+     "small",
+     "counters",
+     "killers",
+     "shrinks"
+    ],
+    "unless": [
+     "wide"
+    ]
+   },
+   {
+    "in": "wall_of_air",
+    "n": 4,
+    "out": [
+     "the_sapphire_sage",
+     "snap",
+     "clique_caller"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "wide"
+    ]
+   },
+   {
+    "in": "tidewall",
+    "n": 2,
+    "out": [
+     "silt_spirit"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
   ]
  },
  "guidesOnly": [
   "mbclio",
-  "massacrats"
+  "massacrats",
+  "monoblue"
  ],
  "outRules": {},
  "lists": [
@@ -789,10 +879,6 @@
      "count": 4
     },
     {
-     "cardId": "nekrataal",
-     "count": 4
-    },
-    {
      "cardId": "gravedigger",
      "count": 2
     },
@@ -819,9 +905,13 @@
     {
      "cardId": "sign_in_blood",
      "count": 2
+    },
+    {
+     "cardId": "lord_of_the_swamps",
+     "count": 4
     }
    ],
-   "source": "S67 seed (the planner's): Esper's Barrow whole.",
+   "source": "S67 seed (the planner's): Esper's Barrow whole. S78 (the basic-land cycle, two seeds): 4 Lord of the Swamps for Nekrataal.",
    "poolAt": 286,
    "portOf": "esper:mbc"
   },
@@ -1038,16 +1128,8 @@
      "count": 3
     },
     {
-     "cardId": "arc_mage",
-     "count": 2
-    },
-    {
      "cardId": "the_ruby_tyrant",
      "count": 1
-    },
-    {
-     "cardId": "furnace_whelp",
-     "count": 2
     },
     {
      "cardId": "lightning_bolt",
@@ -1076,9 +1158,13 @@
     {
      "cardId": "hordeling_outburst",
      "count": 2
+    },
+    {
+     "cardId": "primal_of_the_mountains",
+     "count": 4
     }
    ],
-   "source": "S67 seed (the planner's): Mardu's Kindling whole.",
+   "source": "S67 seed (the planner's): Mardu's Kindling whole. S78 (the basic-land cycle, two seeds): 2 Primal of the Mountains for Furnace Whelp, 2 Primal of the Mountains for Arc Mage.",
    "poolAt": 286,
    "portOf": "mardu:burn"
   },
@@ -1674,6 +1760,150 @@
     {
      "cardId": "lightning_bolt",
      "count": 3
+    }
+   ]
+  },
+  {
+   "key": "monoblue",
+   "name": "Alpha Blue",
+   "title": "Mono-Blue Control (U)",
+   "archetype": "control",
+   "poolAt": 340,
+   "source": "S78 (Chris's, 2026-12-27): 16–0 in the Swiss of a Grixis Grand Convocation and out 1–2 to a Rabble in the semi-final (event 116413; 35–7 in games; the first ten rounds — the Tally, BR Removal, Grixis Abyss three times, Mono-Black Clio twice, Grixis Clio, the Writ and the Rabble). Blue's first one-colour list and the Master of the Islands' first home: four Masters over twelve basic Islands, Silt Spirits and Clique Callers, a spread of counterspells, thefts and bounce rather than nine four-ofs (it sees enough cards to want the rare ones). **Tuned on his word, 2026-12-28** (160 matches a pairing, two seeds: +3.7 ± 0.8): the Looter, Notion Flayer and Brainsurge out for two Commands of the Depths and a Tidewall; in the fifteen two Tidewalls for the two Arcane Collectors. As he played it: `analysis/s78/alpha/decks/main-base.json`, and git before this change. The guide is read from his swaps.",
+   "decklist": [
+    {
+     "cardId": "master_of_the_islands",
+     "count": 4
+    },
+    {
+     "cardId": "silt_spirit",
+     "count": 4
+    },
+    {
+     "cardId": "clique_caller",
+     "count": 3
+    },
+    {
+     "cardId": "the_sapphire_sage",
+     "count": 1
+    },
+    {
+     "cardId": "faerie_formation",
+     "count": 1
+    },
+    {
+     "cardId": "wash_out",
+     "count": 3
+    },
+    {
+     "cardId": "control_magic",
+     "count": 2
+    },
+    {
+     "cardId": "protocol",
+     "count": 2
+    },
+    {
+     "cardId": "counterspell",
+     "count": 2
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 2
+    },
+    {
+     "cardId": "correspondence",
+     "count": 2
+    },
+    {
+     "cardId": "command_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "snap",
+     "count": 2
+    },
+    {
+     "cardId": "brainstorm",
+     "count": 2
+    },
+    {
+     "cardId": "ponder",
+     "count": 1
+    },
+    {
+     "cardId": "time_walk",
+     "count": 1
+    },
+    {
+     "cardId": "black_lotus",
+     "count": 1
+    },
+    {
+     "cardId": "mox_sapphire",
+     "count": 1
+    },
+    {
+     "cardId": "mox_jet",
+     "count": 1
+    },
+    {
+     "cardId": "mox_ruby",
+     "count": 1
+    },
+    {
+     "cardId": "library_of_alexandria",
+     "count": 1
+    },
+    {
+     "cardId": "tallyflame_court",
+     "count": 1
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "underground_sea",
+     "count": 2
+    },
+    {
+     "cardId": "volcanic_island",
+     "count": 2
+    },
+    {
+     "cardId": "island",
+     "count": 12
+    },
+    {
+     "cardId": "tidewall",
+     "count": 1
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "wall_of_air",
+     "count": 4
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 3
+    },
+    {
+     "cardId": "gravitational_shift",
+     "count": 3
+    },
+    {
+     "cardId": "protocol",
+     "count": 2
+    },
+    {
+     "cardId": "tidewall",
+     "count": 2
+    },
+    {
+     "cardId": "faerie_formation",
+     "count": 1
     }
    ]
   }

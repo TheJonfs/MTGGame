@@ -333,6 +333,31 @@ const deckColors = (deck: Decklist, cards: Map<string, CardDef>): string => {
   return Object.entries(pips).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([k]) => k).join("");
 };
 
+/** S78 (Chris): the colours a deck is made of, for the marks beside a seat's name. `main` holds each colour with at least a
+ * sixth of the deck's coloured mana symbols, heaviest first; `light` the rest: a splash, or a colour only hybrid cards have.
+ * A hybrid symbol counts toward whichever of its colours the plain symbols already ask for (in proportion if both, half
+ * each if neither), so four {B/R} cards do not make a red-white deck black. Lands are not read. This is for DISPLAY:
+ * `EventSeat.colors` stays every colour of the cards (faces and legality read that). */
+export const MAIN_COLOUR_SHARE = 1 / 6;
+export function deckColourWeights(deck: Decklist, cards: ReadonlyMap<string, CardDef>): { main: string[]; light: string[] } {
+  const plain: Record<string, number> = {}, total: Record<string, number> = {}, hybrid: { pair: readonly string[]; n: number }[] = [];
+  for (const e of deck) {
+    const d = cards.get(e.cardId); if (!d || d.types.includes("Land")) continue;
+    const cost = parseManaCost(d.manaCost);
+    for (const k of cardColors(d)) { total[k] ??= 0; plain[k] = (plain[k] ?? 0) + cost.colored[k] * e.count; }
+    for (const pair of cost.hybrid) hybrid.push({ pair, n: e.count });
+  }
+  for (const k of Object.keys(total)) total[k] = plain[k]!;
+  for (const { pair, n } of hybrid) {
+    const asked = pair.reduce((t, k) => t + (plain[k] ?? 0), 0);
+    for (const k of pair) total[k] = (total[k] ?? 0) + n * (asked ? (plain[k] ?? 0) / asked : 1 / pair.length);
+  }
+  const sum = Object.values(total).reduce((t, n) => t + n, 0);
+  const order = Object.entries(total).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const isMain = (n: number) => sum > 0 && n / sum >= MAIN_COLOUR_SHARE;
+  return { main: order.filter(([, n]) => isMain(n)).map(([k]) => k), light: order.filter(([, n]) => !isMain(n)).map(([k]) => k) };
+}
+
 /** Set a seat's deck (legal only); the rest of its pool is its sideboard. Registering the human's deck while
  * building opens round one. Between games of a series this is the sideboarding. */
 export function registerDeck(event: ConvocationEvent, seat: number, deck: Decklist, cards: Map<string, CardDef>, sideboard: Decklist = []): { ok: true; event: ConvocationEvent } | { ok: false; problems: string[] } {

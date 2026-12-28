@@ -74,10 +74,10 @@ The most played: Vampire Nighthawk 6 · Birds of Paradise 5 · Clio, Lady of the
 - **Lands (20):** 4 Badlands · 1 Blood Crypt · 1 Cairnbrand · 4 Godless Shrine · 1 Obsidian Observatory · 4 Plateau · 1 Sacred Foundry · 4 Scrubland
 - **Creatures (24):** 4 Blood Artist · 3 Lumen, the Hearth Fire · 3 Restoration Angel · 4 Soul Warden · 3 The Jet Witch · 3 The Usher · 4 Vampire Nighthawk
 - **Other (16):** 4 Phyrexian Purge · 4 Sacred Helix · 2 Swords to Plowshares · 4 Vindicate · 2 Wrath of God
-- **Its fifteen (registered):** 3 Tormod's Crypt · 3 Faerie Macabre · 3 Pyroclasm · 1 Phyrexian Purge · 1 Sacred Helix · 2 Wrath of God · 2 Disenchant
+- **Its fifteen (registered):** 3 Tormod's Crypt · 3 Faerie Macabre · 3 Pyroclasm · 2 Wrath of God · 2 Disenchant · 1 The Usher · 1 Command of the Depths
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **History:**
-  - contributed — S76 seed: open's Mardu Control, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby; +2 Phyrexian Purge, 3 Sacred Helix. The fifteen: −2 Flametongue Kavu; +2 Disenchant.
+  - contributed — S76 seed: open's Mardu Control, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby; +2 Phyrexian Purge, 3 Sacred Helix. The fifteen: −2 Flametongue Kavu; +2 Disenchant. S78: the fifteen broke the copy cap over the seventy-five; −1 Phyrexian Purge, 1 Sacred Helix; +1 The Usher, 1 Command of the Depths.
 
 ## the Pall — Usher Combo (B w r)
 
@@ -140,12 +140,11 @@ The most played: Vampire Nighthawk 6 · Birds of Paradise 5 · Clio, Lady of the
 - **Lands (24):** 4 Bayou · 2 Breeding Pool · 2 Forest · 1 Nightbower · 4 Overgrown Tomb · 1 Swamp · 4 Tropical Island · 4 Underground Sea · 1 Volmaw · 1 Wrackroot
 - **Creatures (22):** 2 Hydroilaur · 1 Mystic Snake · 4 Order Druid · 2 Rampaging Baloths · 3 Reaper's Forerunner · 1 Seedborn Muse · 2 Seraphina, the Initiative · 3 The Jet Witch · 1 The Reeve · 3 Vampire Nighthawk
 - **Other (14):** 4 Putrefy · 2 The Meathook Massacre · 4 Undermine · 4 Unearth
-- **Its fifteen (registered):** 4 Dungrove Elder · 2 Putrefy · 2 The Meathook Massacre · 1 The Reeve · 1 Drana, Kalastria Bloodchief · 1 Tendrils of Corruption · 1 Poison-Tip Archer · 1 Seraphina, the Initiative · 1 Vampire Nighthawk · 1 Airship Crash
+- **Its fifteen (registered):** 4 Dungrove Elder · 2 The Meathook Massacre · 1 The Reeve · 1 Drana, Kalastria Bloodchief · 1 Tendrils of Corruption · 1 Poison-Tip Archer · 1 Seraphina, the Initiative · 1 Vampire Nighthawk · 1 Airship Crash · 2 Control Magic
 - **Its sideboard guide** (the whole plan: the general rules do not run after it):
-  - against a creature deck or artifacts and enchantments: 2 Putrefy in for Seedborn Muse, then Mystic Snake
   - against a creature deck: 1 Tendrils of Corruption in for Unearth
 - **History:**
-  - contributed — S76 seed: sultai's Hydro Rock, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Swamp, 3 Putrefy, 4 Undermine. The fifteen: −1 Nekrataal; +1 Airship Crash. Its plan is not carried (a piece, the setup or the start left).
+  - contributed — S76 seed: sultai's Hydro Rock, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Swamp, 3 Putrefy, 4 Undermine. The fifteen: −1 Nekrataal; +1 Airship Crash. Its plan is not carried (a piece, the setup or the start left). S78: the fifteen broke the copy cap over the seventy-five; −2 Putrefy; +2 Control Magic.
 
 ## Abzan Tokens (working name) — Abzan Tokens (W b g)
 
@@ -189,10 +188,10 @@ The most played: Vampire Nighthawk 6 · Birds of Paradise 5 · Clio, Lady of the
 - **Lands (23):** 1 Burnfallow · 1 Hearthspire · 5 Mountain · 1 Plains · 4 Plateau · 4 Sacred Foundry · 1 Shevelport · 2 Taiga · 4 Valakut, the Molten Pinnacle
 - **Creatures (19):** 3 Banishing Cleric · 4 Burnfallow Exuberant · 2 Corontzasol · 3 Lumen, the Hearth Fire · 4 Storm Shaman · 3 Wall of Reverence
 - **Other (18):** 2 Foxglove Dose · 4 Highland Ritual · 3 Powerstone Minefield · 3 Pyroclasm · 4 Sacred Helix · 2 Swords to Plowshares
-- **Its fifteen (registered):** 1 Pyroclasm · 3 Wrath of God · 3 Powerstone Minefield · 4 Terrain Collapse · 1 Daunting Terror · 2 Disenchant · 1 Domain Pouncer
+- **Its fifteen (registered):** 1 Pyroclasm · 3 Wrath of God · 1 Powerstone Minefield · 4 Terrain Collapse · 1 Daunting Terror · 2 Disenchant · 1 Domain Pouncer · 2 Corontzasol
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **History:**
-  - contributed — S76 seed: naya's Corona Midrange, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby; +1 Mountain, 1 Sacred Helix, 3 Powerstone Minefield. The fifteen: −4 Flametongue Kavu; +1 Daunting Terror, 1 Domain Pouncer, 2 Disenchant.
+  - contributed — S76 seed: naya's Corona Midrange, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby; +1 Mountain, 1 Sacred Helix, 3 Powerstone Minefield. The fifteen: −4 Flametongue Kavu; +1 Daunting Terror, 1 Domain Pouncer, 2 Disenchant. S78: the fifteen broke the copy cap over the seventy-five; −2 Powerstone Minefield; +2 Corontzasol.
 
 ## Bant Silt — Bant Mill Walls (U w g)
 
@@ -201,10 +200,10 @@ The most played: Vampire Nighthawk 6 · Birds of Paradise 5 · Clio, Lady of the
 - **Lands (22):** 4 Breeding Pool · 1 Island · 1 Ranksmere · 4 Savannah · 1 Shevelport · 4 Temple Garden · 4 Tropical Island · 2 Tundra · 1 Wrackroot
 - **Creatures (32):** 3 Arcane Collector · 4 Birds of Paradise · 4 Hedron Crab · 3 Manaba · 4 Silt Spirit · 1 The Sower · 4 Tidewall · 4 Traumatizer · 2 Wall of Reverence · 3 Whelkin
 - **Other (6):** 4 Absorb · 2 Control Magic
-- **Its fifteen (registered):** 4 Wave of Reckoning · 4 Control Magic · 4 Banishing Cleric · 3 Wall of Blossoms
+- **Its fifteen (registered):** 4 Wave of Reckoning · 2 Control Magic · 4 Banishing Cleric · 3 Wall of Blossoms · 2 Wrath of God
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **History:**
-  - contributed — S76 seed: bant's Bant Silt, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Time Walk; +1 Island, 2 Control Magic, 4 Absorb. The fifteen: carried whole.
+  - contributed — S76 seed: bant's Bant Silt, the builder's repair under Ranksmere's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Time Walk; +1 Island, 2 Control Magic, 4 Absorb. The fifteen: carried whole. S78: the fifteen broke the copy cap over the seventy-five; −2 Control Magic; +2 Wrath of God.
 
 ## the Undertow — Dimir Mill (U B)
 

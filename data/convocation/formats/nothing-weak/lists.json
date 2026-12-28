@@ -5,7 +5,10 @@
   "small": 2,
   "large": 15
  },
- "archived": {},
+ "archived": {
+  "corona": "S78 (Chris, 2026-12-28): retired for Corona Collapse, the better red-white Corontzasol build. Fifteen common opponents, seeds 91 and 173: Collapse 85.4 ± 1.3, Corona 64.8 ± 1.7; 90 to 10 head to head.",
+  "altcorona": "S78 (Chris, 2026-12-28): retired for Corona Collapse, the better red-white Corontzasol build. Fifteen common opponents, seeds 91 and 173: Collapse 85.4 ± 1.3, AltCorona 66.3 ± 1.8; 73 to 27 head to head. The list Chris won his Nothing Weak event with (8–0)."
+ },
  "guides": {
   "sacredminefield": [
    {
@@ -51,6 +54,129 @@
      "small",
      "wide",
      "creatureDeck"
+    ]
+   }
+  ],
+  "altcorona": [
+   {
+    "in": "powerstone_minefield",
+    "n": 4,
+    "out": [
+     "correspondence"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "wave_of_reckoning",
+    "n": 2,
+    "out": [
+     "vigil_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "corontzasol",
+    "n": 1,
+    "out": [
+     "vigil_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 1,
+    "out": [
+     "vigil_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "corontzasol",
+    "n": 1,
+    "out": [
+     "correspondence"
+    ],
+    "when": [
+     "creatureDeck",
+     "large",
+     "small",
+     "counters",
+     "killers",
+     "shrinks",
+     "landdeck",
+     "fewLarge"
+    ],
+    "unless": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 1,
+    "out": [
+     "correspondence"
+    ],
+    "when": [
+     "creatureDeck",
+     "large",
+     "small",
+     "counters",
+     "killers",
+     "shrinks",
+     "landdeck",
+     "fewLarge"
+    ],
+    "unless": [
+     "wide"
+    ]
+   },
+   {
+    "in": "drakuseth_maw_of_flames",
+    "n": 1,
+    "out": [
+     "correspondence"
+    ],
+    "when": [
+     "creatureDeck",
+     "large",
+     "small",
+     "counters",
+     "killers",
+     "shrinks",
+     "landdeck",
+     "fewLarge"
+    ],
+    "unless": [
+     "wide"
+    ]
+   },
+   {
+    "in": "foxglove_dose",
+    "n": 2,
+    "out": [
+     "wave_of_reckoning",
+     "vigil_keeper"
+    ],
+    "when": [
+     "creatureDeck",
+     "large",
+     "small",
+     "counters",
+     "killers",
+     "shrinks",
+     "landdeck",
+     "fewLarge"
+    ],
+    "unless": [
+     "wide"
     ]
    }
   ]
@@ -469,7 +595,7 @@
    "name": "Hydro Rock",
    "title": "Hydro Rock (B G u)",
    "archetype": "midrange",
-   "source": "S77 seed: sultai's Hydro Rock, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Mystic Snake, 1 Time Walk, 3 Reaper's Forerunner, 3 The Jet Witch, 4 Order Druid; +1 The Reeve, 2 Seraphina, the Initiative, 3 Putrefy, 4 Clio, Lady of the Depths, 4 Drana, Kalastria Bloodchief, 5 Swamp. The fifteen: −1 Nekrataal, 4 Dungrove Elder; +1 Essence Scatter, 2 Airship Crash, 2 Control Magic. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds).",
+   "source": "S77 seed: sultai's Hydro Rock, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Mystic Snake, 1 Time Walk, 3 Reaper's Forerunner, 3 The Jet Witch, 4 Order Druid; +1 The Reeve, 2 Seraphina, the Initiative, 3 Putrefy, 4 Clio, Lady of the Depths, 4 Drana, Kalastria Bloodchief, 5 Swamp. The fifteen: −1 Nekrataal, 4 Dungrove Elder; +1 Essence Scatter, 2 Airship Crash, 2 Control Magic. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds). S78: the fifteen broke the copy cap over the seventy-five; −2 Putrefy, 1 Drana, Kalastria Bloodchief, 1 Seraphina, the Initiative; +2 Abyssalume, 2 Control Magic.",
    "poolAt": 326,
    "portOf": "sultai:hydrorock",
    "decklist": [
@@ -560,10 +686,6 @@
    ],
    "sideboard": [
     {
-     "cardId": "putrefy",
-     "count": 2
-    },
-    {
      "cardId": "the_meathook_massacre",
      "count": 2
     },
@@ -572,19 +694,11 @@
      "count": 1
     },
     {
-     "cardId": "drana_kalastria_bloodchief",
-     "count": 1
-    },
-    {
      "cardId": "tendrils_of_corruption",
      "count": 1
     },
     {
      "cardId": "poison_tip_archer",
-     "count": 1
-    },
-    {
-     "cardId": "seraphina_the_initiative",
      "count": 1
     },
     {
@@ -597,11 +711,15 @@
     },
     {
      "cardId": "control_magic",
-     "count": 2
+     "count": 4
     },
     {
      "cardId": "essence_scatter",
      "count": 1
+    },
+    {
+     "cardId": "abyssalume",
+     "count": 2
     }
    ]
   },
@@ -723,7 +841,7 @@
    "name": "Gr Drakonyx",
    "title": "Gr Drakonyx (G R)",
    "archetype": "midrange",
-   "source": "S77 seed: temur's Gr Drakonyx, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby, 3 The Emerald Keeper, 4 Birds of Paradise, 4 Burnfallow Exuberant, 4 Flametongue Kavu, 4 Manaba, 4 Order Druid, 4 Reaper's Forerunner; +1 Baru, Wurmspeaker, 1 Savage Twister, 3 Forest, 3 Pelakka Wurm, 3 Rampaging Baloths, 4 Daunting Terror, 4 Drakuseth, Maw of Flames, 4 The Ruby Tyrant, 4 Titania, Protector of Argoth, 4 Yuloke, the Animus. The fifteen: −4 Seasoned Pyromancer, 4 Voracious Cobra; +1 Intuitive Mastery, 2 Airship Crash, 2 Correspondence, 3 Foxglove Dose.",
+   "source": "S77 seed: temur's Gr Drakonyx, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby, 3 The Emerald Keeper, 4 Birds of Paradise, 4 Burnfallow Exuberant, 4 Flametongue Kavu, 4 Manaba, 4 Order Druid, 4 Reaper's Forerunner; +1 Baru, Wurmspeaker, 1 Savage Twister, 3 Forest, 3 Pelakka Wurm, 3 Rampaging Baloths, 4 Daunting Terror, 4 Drakuseth, Maw of Flames, 4 The Ruby Tyrant, 4 Titania, Protector of Argoth, 4 Yuloke, the Animus. The fifteen: −4 Seasoned Pyromancer, 4 Voracious Cobra; +1 Intuitive Mastery, 2 Airship Crash, 2 Correspondence, 3 Foxglove Dose. S78: the fifteen broke the copy cap over the seventy-five; −3 The Ruby Tyrant; +3 Savage Twister.",
    "poolAt": 326,
    "portOf": "temur:drakonyx",
    "decklist": [
@@ -798,10 +916,6 @@
      "count": 4
     },
     {
-     "cardId": "the_ruby_tyrant",
-     "count": 3
-    },
-    {
      "cardId": "airship_crash",
      "count": 2
     },
@@ -816,6 +930,10 @@
     {
      "cardId": "intuitive_mastery",
      "count": 1
+    },
+    {
+     "cardId": "savage_twister",
+     "count": 3
     }
    ]
   },
@@ -945,7 +1063,7 @@
    "name": "the Rabble",
    "title": "Mono-Red Goblins (R)",
    "archetype": "aggro",
-   "source": "S77 seed: open's the Rabble, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 2 Siege-Gang Commander, 4 Flametongue Kavu, 4 Goblin Chieftain, 4 Raging Goblin, 4 Seasoned Pyromancer; +2 Dragon Mage, 4 Artisan of Kozilek, 4 Daunting Terror, 4 Drakuseth, Maw of Flames, 4 Mountain, 4 The Ruby Tyrant. The fifteen: −4 Faerie Macabre; +2 Correspondence, 2 Foxglove Dose.",
+   "source": "S77 seed: open's the Rabble, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 2 Siege-Gang Commander, 4 Flametongue Kavu, 4 Goblin Chieftain, 4 Raging Goblin, 4 Seasoned Pyromancer; +2 Dragon Mage, 4 Artisan of Kozilek, 4 Daunting Terror, 4 Drakuseth, Maw of Flames, 4 Mountain, 4 The Ruby Tyrant. The fifteen: −4 Faerie Macabre; +2 Correspondence, 2 Foxglove Dose. S78: the fifteen broke the copy cap over the seventy-five; −4 The Ruby Tyrant; +2 Correspondence, 2 Terrain Collapse.",
    "poolAt": 326,
    "portOf": "open:rabble",
    "decklist": [
@@ -1012,10 +1130,6 @@
    ],
    "sideboard": [
     {
-     "cardId": "the_ruby_tyrant",
-     "count": 4
-    },
-    {
      "cardId": "abrade",
      "count": 3
     },
@@ -1025,10 +1139,14 @@
     },
     {
      "cardId": "correspondence",
-     "count": 2
+     "count": 4
     },
     {
      "cardId": "foxglove_dose",
+     "count": 2
+    },
+    {
+     "cardId": "terrain_collapse",
      "count": 2
     }
    ]
@@ -1038,7 +1156,7 @@
    "name": "Mardu Control",
    "title": "Usher Control (W B R)",
    "archetype": "midrange",
-   "source": "S77 seed: open's Mardu Control, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 3 The Jet Witch, 4 Blood Artist, 4 Soul Warden; +1 Drakuseth, Maw of Flames, 1 Lumen, the Hearth Fire, 1 Sacred Helix, 1 The Usher, 4 Daunting Terror, 4 Drana, Kalastria Bloodchief, 4 Swamp. The fifteen: −2 Flametongue Kavu, 3 Faerie Macabre; +1 Drakuseth, Maw of Flames, 2 Disenchant, 2 Phyrexian Purge.",
+   "source": "S77 seed: open's Mardu Control, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 3 The Jet Witch, 4 Blood Artist, 4 Soul Warden; +1 Drakuseth, Maw of Flames, 1 Lumen, the Hearth Fire, 1 Sacred Helix, 1 The Usher, 4 Daunting Terror, 4 Drana, Kalastria Bloodchief, 4 Swamp. The fifteen: −2 Flametongue Kavu, 3 Faerie Macabre; +1 Drakuseth, Maw of Flames, 2 Disenchant, 2 Phyrexian Purge. S78: the fifteen broke the copy cap over the seventy-five; −1 Phyrexian Purge; +1 Command of the Depths.",
    "poolAt": 326,
    "portOf": "open:marducontrol",
    "decklist": [
@@ -1138,7 +1256,7 @@
     },
     {
      "cardId": "phyrexian_purge",
-     "count": 3
+     "count": 2
     },
     {
      "cardId": "sacred_helix",
@@ -1155,6 +1273,10 @@
     {
      "cardId": "drakuseth_maw_of_flames",
      "count": 1
+    },
+    {
+     "cardId": "command_of_the_depths",
+     "count": 1
     }
    ]
   },
@@ -1163,40 +1285,12 @@
    "name": "the Levy",
    "title": "Orzhov Landfall (W B)",
    "archetype": "midrange",
-   "source": "S77 seed: open's the Levy, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Pearl, 4 Soul Warden; +2 Isaura, the Levy, 2 Vampire Nighthawk, 3 Plains. The fifteen: −2 Faerie Macabre; +2 Daunting Terror.",
-   "poolAt": 326,
+   "source": "S78 (Chris's word, 2026-12-28): the Levy rebuilt for this format, wide — four each of Isaura, Emeria Angel, Captain of the Watch, Bitterblossom, Raise the Alarm, Shadow Summoning, Glorious Anthem, Swords and Vindicate over twenty basics and four Scrubland. It replaces the S77 seed (the Open's Levy repaired), 24.8 against Corona Collapse where this makes 46.4 ± 4.0 (seeds 307 and 411). The fifteen is the seed's, less a fifth Swords and a fifth Shadow Summoning, with two Diabolic Edict.",
+   "poolAt": 340,
    "portOf": "open:levy",
    "decklist": [
     {
-     "cardId": "evolving_wilds",
-     "count": 4
-    },
-    {
-     "cardId": "godless_shrine",
-     "count": 4
-    },
-    {
-     "cardId": "obsidian_observatory",
-     "count": 1
-    },
-    {
-     "cardId": "plains",
-     "count": 8
-    },
-    {
-     "cardId": "scrubland",
-     "count": 4
-    },
-    {
-     "cardId": "swamp",
-     "count": 5
-    },
-    {
-     "cardId": "thawing_glaciers",
-     "count": 1
-    },
-    {
-     "cardId": "dread_presence",
+     "cardId": "isaura_the_levy",
      "count": 4
     },
     {
@@ -1204,20 +1298,8 @@
      "count": 4
     },
     {
-     "cardId": "isaura_the_levy",
-     "count": 4
-    },
-    {
-     "cardId": "vampire_nighthawk",
-     "count": 3
-    },
-    {
      "cardId": "bitterblossom",
-     "count": 3
-    },
-    {
-     "cardId": "glorious_anthem",
-     "count": 2
+     "count": 4
     },
     {
      "cardId": "raise_the_alarm",
@@ -1225,22 +1307,38 @@
     },
     {
      "cardId": "shadow_summoning",
-     "count": 2
+     "count": 4
+    },
+    {
+     "cardId": "glorious_anthem",
+     "count": 4
     },
     {
      "cardId": "swords_to_plowshares",
-     "count": 3
+     "count": 4
     },
     {
      "cardId": "vindicate",
      "count": 4
+    },
+    {
+     "cardId": "plains",
+     "count": 13
+    },
+    {
+     "cardId": "swamp",
+     "count": 7
+    },
+    {
+     "cardId": "scrubland",
+     "count": 4
+    },
+    {
+     "cardId": "captain_of_the_watch",
+     "count": 4
     }
    ],
    "sideboard": [
-    {
-     "cardId": "swords_to_plowshares",
-     "count": 1
-    },
     {
      "cardId": "doom_blade",
      "count": 2
@@ -1266,11 +1364,11 @@
      "count": 1
     },
     {
-     "cardId": "shadow_summoning",
-     "count": 1
+     "cardId": "daunting_terror",
+     "count": 2
     },
     {
-     "cardId": "daunting_terror",
+     "cardId": "diabolic_edict",
      "count": 2
     }
    ]
@@ -1895,6 +1993,238 @@
     {
      "cardId": "swords_to_plowshares",
      "count": 3
+    }
+   ]
+  },
+  {
+   "key": "altcorona",
+   "name": "AltCorona",
+   "title": "Red-White Angels (R W)",
+   "archetype": "midrange",
+   "poolAt": 340,
+   "source": "S78 (Chris's, 2026-12-28; the name is a working one): 5–0 in the Swiss of a Nothing Weak event and through the bracket, 16–3 in games (event 779161: Abzan Tokens twice, Bant Silt, Corona, the Reeve; then Lumen Clio, the Fun Police and Lumen Clio). Built against the Usher: Vigil Keeper and Swords exile it, Lumen and Correspondence take it. Lumen with Restoration Angel and Cloudshift, two Corontzasol, one of each legendary Dragon, thirteen Mountains for Valakut as the second plan. As he played it; the guide is read from his swaps.",
+   "decklist": [
+    {
+     "cardId": "vigil_keeper",
+     "count": 4
+    },
+    {
+     "cardId": "lumen_the_hearth_fire",
+     "count": 4
+    },
+    {
+     "cardId": "restoration_angel",
+     "count": 4
+    },
+    {
+     "cardId": "corontzasol",
+     "count": 2
+    },
+    {
+     "cardId": "the_ruby_tyrant",
+     "count": 1
+    },
+    {
+     "cardId": "drakuseth_maw_of_flames",
+     "count": 1
+    },
+    {
+     "cardId": "daunting_terror",
+     "count": 4
+    },
+    {
+     "cardId": "correspondence",
+     "count": 4
+    },
+    {
+     "cardId": "cloudshift",
+     "count": 2
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 4
+    },
+    {
+     "cardId": "wave_of_reckoning",
+     "count": 1
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 2
+    },
+    {
+     "cardId": "highland_ritual",
+     "count": 3
+    },
+    {
+     "cardId": "hearthspire",
+     "count": 1
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "obsidian_observatory",
+     "count": 1
+    },
+    {
+     "cardId": "plateau",
+     "count": 4
+    },
+    {
+     "cardId": "sacred_foundry",
+     "count": 4
+    },
+    {
+     "cardId": "valakut_the_molten_pinnacle",
+     "count": 4
+    },
+    {
+     "cardId": "badlands",
+     "count": 4
+    },
+    {
+     "cardId": "plains",
+     "count": 4
+    },
+    {
+     "cardId": "mountain",
+     "count": 1
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tormods_crypt",
+     "count": 4
+    },
+    {
+     "cardId": "powerstone_minefield",
+     "count": 4
+    },
+    {
+     "cardId": "wave_of_reckoning",
+     "count": 2
+    },
+    {
+     "cardId": "foxglove_dose",
+     "count": 2
+    },
+    {
+     "cardId": "corontzasol",
+     "count": 1
+    },
+    {
+     "cardId": "drakuseth_maw_of_flames",
+     "count": 1
+    },
+    {
+     "cardId": "the_ruby_tyrant",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "collapse",
+   "name": "Corona Collapse (working name)",
+   "title": "Red-White Land Destruction (R W)",
+   "archetype": "midrange",
+   "poolAt": 340,
+   "source": "S78 (Chris's build, 2026-12-28, tuned with him; the name is a working one): AltCorona turned on the opponent's mana — four Terrain Collapse and four Molten Rain. From his list: out four Highland Ritual, four Valakut, two Restoration Angel; in the fourth Lumen, the fourth Corontzasol, four Foxglove Dose, four Mountain (seeds 91 and 173 chose it, 307 and 411 confirmed it). The two Waves and two Cloudshifts in the fifteen are placeholders (his word). No guide: the general rules' boarding and standing pat measure the same.",
+   "decklist": [
+    {
+     "cardId": "badlands",
+     "count": 4
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "hearthspire",
+     "count": 1
+    },
+    {
+     "cardId": "mountain",
+     "count": 5
+    },
+    {
+     "cardId": "obsidian_observatory",
+     "count": 1
+    },
+    {
+     "cardId": "plains",
+     "count": 4
+    },
+    {
+     "cardId": "plateau",
+     "count": 4
+    },
+    {
+     "cardId": "sacred_foundry",
+     "count": 4
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 4
+    },
+    {
+     "cardId": "daunting_terror",
+     "count": 4
+    },
+    {
+     "cardId": "terrain_collapse",
+     "count": 4
+    },
+    {
+     "cardId": "molten_rain",
+     "count": 4
+    },
+    {
+     "cardId": "vigil_keeper",
+     "count": 4
+    },
+    {
+     "cardId": "lumen_the_hearth_fire",
+     "count": 4
+    },
+    {
+     "cardId": "restoration_angel",
+     "count": 2
+    },
+    {
+     "cardId": "sacred_helix",
+     "count": 2
+    },
+    {
+     "cardId": "corontzasol",
+     "count": 4
+    },
+    {
+     "cardId": "foxglove_dose",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "tormods_crypt",
+     "count": 4
+    },
+    {
+     "cardId": "powerstone_minefield",
+     "count": 4
+    },
+    {
+     "cardId": "the_ruby_tyrant",
+     "count": 3
+    },
+    {
+     "cardId": "wave_of_reckoning",
+     "count": 2
+    },
+    {
+     "cardId": "cloudshift",
+     "count": 2
     }
    ]
   }

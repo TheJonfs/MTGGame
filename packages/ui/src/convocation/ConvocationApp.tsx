@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import type { CardDef } from "@shandalar/cards";
-import { shapeName, BRACKET_ROUND_NAMES, CONSTRUCTED_FORMATS, DRAFT_PLANE, FIELD_FORMAT_IDS, LIMITED_FORMATS, keepAllowance, lastLimitedPool, type ConvocationDifficulty, type Standing } from "@shandalar/world";
+import { deckColourWeights, shapeName, BRACKET_ROUND_NAMES, CONSTRUCTED_FORMATS, DRAFT_PLANE, FIELD_FORMAT_IDS, LIMITED_FORMATS, keepAllowance, lastLimitedPool, type ConvocationDifficulty, type Standing } from "@shandalar/world";
 import { loadConvocationData, loadOracle, loadPool, loadWorldCatalog, type OracleEntry } from "../engine-bridge";
 import { DeckEditor } from "../components/DeckEditor";
 import { CardFrame } from "../components/CardFrame";
@@ -27,8 +27,14 @@ function Face({ slug, size = 56, name }: { slug?: string | undefined; size?: num
   const src = slug ? `/portraits/${slug}.png` : name ? "/portrait-opponent.png" : null;
   return src ? <img src={src} alt="" style={{ width: size, height: size, objectFit: "cover", borderRadius: 6, border: "1.5px solid var(--ink)" }} /> : <div style={{ width: size, height: size, borderRadius: 6, border: "1.5px solid var(--ink)", display: "grid", placeItems: "center", fontFamily: "var(--serif)", fontSize: name ? size / 2.6 : undefined }}>{initials}</div>;
 }
-function Pips({ colors }: { colors: string }) {
-  return <span style={{ display: "inline-flex", gap: 2, verticalAlign: -2 }}>{[...colors].map((c) => <img key={c} src={`/icons/mana-${PIP[c] ?? "colorless"}.svg`} alt={c} style={{ width: 13, height: 13 }} />)}</span>;
+const colourWords = (cs: string[]) => cs.map((k) => PIP[k] ?? k).join(", ").replace(/, ([^,]*)$/, " and $1");
+/** A seat's colours (S78, Chris): the main ones full size, heaviest first; a splash or a hybrid's other colour small and faint after them. */
+function Pips({ c, seat }: { c: ConvocationController; seat: number }) {
+  const s = c.event!.field[seat]!;
+  const { main, light } = useMemo(() => (s.deck.length ? deckColourWeights(s.deck, c.pool) : { main: [...s.colors], light: [] }), [s.deck, s.colors, c.pool]);
+  const mark = (k: string, small: boolean) => <img key={k} src={`/icons/mana-${PIP[k] ?? "colorless"}.svg`} alt={small ? `a little ${PIP[k] ?? k}` : PIP[k] ?? k} style={small ? { width: 10, height: 10, opacity: 0.6 } : { width: 13, height: 13 }} />;
+  if (!main.length && !light.length) return null;
+  return <span title={`${colourWords(main)}${light.length ? `; a little ${colourWords(light)}` : ""}`} style={{ display: "inline-flex", alignItems: "center", gap: 2, verticalAlign: -2 }}>{main.map((k) => mark(k, false))}{light.length > 0 && <span style={{ display: "inline-flex", gap: 1, marginLeft: 2 }}>{light.map((k) => mark(k, true))}</span>}</span>;
 }
 
 function Table({ c, rows: all, swiss = false }: { c: ConvocationController; rows: Standing[]; /** S50: the finish's table is ordered by final place; its record columns are the Swiss rounds'. */ swiss?: boolean }) {
@@ -45,7 +51,7 @@ function Table({ c, rows: all, swiss = false }: { c: ConvocationController; rows
           <tr key={r.seat} className={big && i > 0 && rows[i - 1]!.place + 1 !== r.place ? "gap-above" : ""} style={{ borderBottom: "1px solid var(--ink-soft)", fontWeight: r.seat === 0 ? 700 : 400 }}>
             <td style={{ padding: "4px 6px" }}>{r.place}</td>
             <td>{r.name}</td>
-            <td><Pips colors={e.field[r.seat]!.colors} /></td>
+            <td><Pips c={c} seat={r.seat} /></td>
             <td style={{ textAlign: "right" }}>{r.wins}–{r.losses}{r.draws ? `–${r.draws}` : ""}</td>
             <td style={{ textAlign: "right" }}>{r.points}</td>
             <td style={{ textAlign: "right" }}>{r.wins + r.losses + r.draws ? `${Math.round(r.omw * 100)}%` : "—"}</td>
@@ -229,7 +235,7 @@ function Pairings({ c }: { c: ConvocationController }) {
       {them && rec && (
         <div style={{ display: "flex", gap: 12, alignItems: "center", marginBottom: 14 }}>
           <Face slug={them.face} size={72} name={them.name} />
-          <div><b>{them.name}</b><div style={{ fontSize: 13 }}><Pips colors={them.colors} /> · {rec.wins}–{rec.losses}{rec.draws ? `–${rec.draws}` : ""}</div></div>
+          <div><b>{them.name}</b><div style={{ fontSize: 13 }}><Pips c={c} seat={opp!} /> · {rec.wins}–{rec.losses}{rec.draws ? `–${rec.draws}` : ""}</div></div>
           <span style={{ flex: 1 }} />
           <button className="primary" onClick={() => c.playMatch()}>Play the match</button>
         </div>
@@ -354,7 +360,7 @@ function Bracket({ c }: { c: ConvocationController }) {
       {!over && opp !== null && (() => { const them = e.field[opp]!, rec = c.standings().find((r) => r.seat === opp); return (
         <div style={{ display: "flex", gap: 12, alignItems: "center", marginBottom: 12 }}>
           <Face slug={them.face} size={72} name={them.name} />
-          <div><b>{them.name}</b><div style={{ fontSize: 13 }}><Pips colors={them.colors} />{rec ? ` · ${rec.wins}–${rec.losses}${rec.draws ? `–${rec.draws}` : ""} in the rounds` : ""}</div></div>
+          <div><b>{them.name}</b><div style={{ fontSize: 13 }}><Pips c={c} seat={opp!} />{rec ? ` · ${rec.wins}–${rec.losses}${rec.draws ? `–${rec.draws}` : ""} in the rounds` : ""}</div></div>
         </div>
       ); })()}
       <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 14, clear: "both" }}>
@@ -365,7 +371,7 @@ function Bracket({ c }: { c: ConvocationController }) {
               <div key={i} style={{ border: "1.5px solid var(--ink)", borderRadius: 6, padding: "6px 8px", margin: "6px 0", fontSize: 12.5, background: m.a === 0 || m.b === 0 ? "rgba(160,120,40,0.12)" : "transparent" }}>
                 {[m.a, m.b].map((s, k) => (
                   <div key={s} style={{ display: "flex", justifyContent: "space-between", fontWeight: m.winner === s ? 700 : 400, opacity: m.winner !== undefined && m.winner !== s ? 0.55 : 1 }}>
-                    <span>{name(s)} <Pips colors={e.field[s]!.colors} /></span><span>{m.series ? m.series.wins[k] : ""}</span>
+                    <span>{name(s)} <Pips c={c} seat={s} /></span><span>{m.series ? m.series.wins[k] : ""}</span>
                   </div>
                 ))}
               </div>

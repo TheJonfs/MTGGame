@@ -1,88 +1,88 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-25",
+ "when": "2026-12-28",
  "matchesAPairing": 60,
  "byList": {
   "kiln": {
-   "matches": 44.9,
-   "gameOne": 46,
-   "later": 46.1,
+   "matches": 44.4,
+   "gameOne": 46.2,
+   "later": 45.3,
    "n": 660
   },
   "locks": {
-   "matches": 42,
-   "gameOne": 46.9,
-   "later": 42.2,
+   "matches": 42.4,
+   "gameOne": 46.6,
+   "later": 43.4,
    "n": 660
   },
   "minefield": {
-   "matches": 39.7,
-   "gameOne": 41.4,
-   "later": 44.6,
+   "matches": 38.4,
+   "gameOne": 39.7,
+   "later": 44.1,
    "n": 660
   },
   "muster": {
-   "matches": 55.9,
-   "gameOne": 54.7,
-   "later": 54.1,
+   "matches": 55.2,
+   "gameOne": 54.5,
+   "later": 53.6,
    "n": 660
   },
   "rabble": {
-   "matches": 64.3,
-   "gameOne": 62.7,
-   "later": 60,
+   "matches": 70.4,
+   "gameOne": 67.3,
+   "later": 63.4,
    "n": 660
   },
   "skies": {
-   "matches": 50.5,
-   "gameOne": 50.5,
-   "later": 50.7,
+   "matches": 51.7,
+   "gameOne": 50.8,
+   "later": 51.6,
    "n": 660
   },
   "sweepers": {
-   "matches": 59.5,
-   "gameOne": 56.1,
-   "later": 56.7,
+   "matches": 58.9,
+   "gameOne": 55.2,
+   "later": 56.8,
    "n": 660
   },
   "tally": {
-   "matches": 37.4,
-   "gameOne": 43.4,
-   "later": 40.2,
+   "matches": 35.5,
+   "gameOne": 42.8,
+   "later": 38.7,
    "n": 660
   },
   "theft": {
    "matches": 69.2,
-   "gameOne": 62.4,
-   "later": 65.2,
+   "gameOne": 61.8,
+   "later": 65.3,
    "n": 660
   },
   "urcontrol": {
-   "matches": 13.3,
-   "gameOne": 21.8,
-   "later": 22.1,
+   "matches": 13,
+   "gameOne": 21.2,
+   "later": 22.4,
    "n": 660
   },
   "warband": {
-   "matches": 56.4,
-   "gameOne": 55.5,
-   "later": 53.7,
+   "matches": 56.8,
+   "gameOne": 56.3,
+   "later": 53.5,
    "n": 660
   },
   "watch": {
-   "matches": 66.7,
-   "gameOne": 58.6,
-   "later": 62.3,
+   "matches": 64.1,
+   "gameOne": 57.7,
+   "later": 59.9,
    "n": 660
   }
  },
  "byPair": {
   "kiln|locks": {
-   "w": 37,
+   "w": 35,
    "n": 60
   },
   "kiln|minefield": {
-   "w": 41,
+   "w": 39,
    "n": 60
   },
   "kiln|muster": {
@@ -90,7 +90,7 @@
    "n": 60
   },
   "kiln|rabble": {
-   "w": 11.5,
+   "w": 12,
    "n": 60
   },
   "kiln|skies": {
@@ -122,23 +122,23 @@
    "n": 60
   },
   "locks|kiln": {
-   "w": 23,
+   "w": 25,
    "n": 60
   },
   "locks|minefield": {
-   "w": 31,
+   "w": 28,
    "n": 60
   },
   "locks|muster": {
-   "w": 27,
+   "w": 32,
    "n": 60
   },
   "locks|rabble": {
-   "w": 12,
+   "w": 15,
    "n": 60
   },
   "locks|skies": {
-   "w": 36,
+   "w": 30,
    "n": 60
   },
   "locks|sweepers": {
@@ -150,11 +150,11 @@
    "n": 60
   },
   "locks|theft": {
-   "w": 10,
+   "w": 7,
    "n": 60
   },
   "locks|urcontrol": {
-   "w": 55,
+   "w": 56,
    "n": 60
   },
   "locks|warband": {
@@ -162,15 +162,15 @@
    "n": 60
   },
   "locks|watch": {
-   "w": 23,
+   "w": 27,
    "n": 60
   },
   "minefield|kiln": {
-   "w": 19,
+   "w": 21,
    "n": 60
   },
   "minefield|locks": {
-   "w": 29,
+   "w": 32,
    "n": 60
   },
   "minefield|muster": {
@@ -178,7 +178,7 @@
    "n": 60
   },
   "minefield|rabble": {
-   "w": 29,
+   "w": 15.5,
    "n": 60
   },
   "minefield|skies": {
@@ -186,7 +186,7 @@
    "n": 60
   },
   "minefield|sweepers": {
-   "w": 40,
+   "w": 41,
    "n": 60
   },
   "minefield|tally": {
@@ -194,7 +194,7 @@
    "n": 60
   },
   "minefield|theft": {
-   "w": 11,
+   "w": 10,
    "n": 60
   },
   "minefield|urcontrol": {
@@ -214,7 +214,7 @@
    "n": 60
   },
   "muster|locks": {
-   "w": 33,
+   "w": 28,
    "n": 60
   },
   "muster|minefield": {
@@ -222,19 +222,19 @@
    "n": 60
   },
   "muster|rabble": {
-   "w": 29,
+   "w": 23,
    "n": 60
   },
   "muster|skies": {
-   "w": 40,
+   "w": 36,
    "n": 60
   },
   "muster|sweepers": {
-   "w": 25,
+   "w": 26,
    "n": 60
   },
   "muster|tally": {
-   "w": 35,
+   "w": 41,
    "n": 60
   },
   "muster|theft": {
@@ -242,7 +242,7 @@
    "n": 60
   },
   "muster|urcontrol": {
-   "w": 52,
+   "w": 55,
    "n": 60
   },
   "muster|warband": {
@@ -254,47 +254,47 @@
    "n": 60
   },
   "rabble|kiln": {
-   "w": 48.5,
-   "n": 60
-  },
-  "rabble|locks": {
    "w": 48,
    "n": 60
   },
+  "rabble|locks": {
+   "w": 45,
+   "n": 60
+  },
   "rabble|minefield": {
-   "w": 31,
+   "w": 44.5,
    "n": 60
   },
   "rabble|muster": {
-   "w": 31,
-   "n": 60
-  },
-  "rabble|skies": {
-   "w": 36,
-   "n": 60
-  },
-  "rabble|sweepers": {
-   "w": 30,
-   "n": 60
-  },
-  "rabble|tally": {
-   "w": 52,
-   "n": 60
-  },
-  "rabble|theft": {
    "w": 37,
    "n": 60
   },
+  "rabble|skies": {
+   "w": 38,
+   "n": 60
+  },
+  "rabble|sweepers": {
+   "w": 34,
+   "n": 60
+  },
+  "rabble|tally": {
+   "w": 56,
+   "n": 60
+  },
+  "rabble|theft": {
+   "w": 41,
+   "n": 60
+  },
   "rabble|urcontrol": {
-   "w": 54,
+   "w": 55,
    "n": 60
   },
   "rabble|warband": {
-   "w": 40,
+   "w": 37,
    "n": 60
   },
   "rabble|watch": {
-   "w": 17,
+   "w": 29,
    "n": 60
   },
   "skies|kiln": {
@@ -302,7 +302,7 @@
    "n": 60
   },
   "skies|locks": {
-   "w": 24,
+   "w": 30,
    "n": 60
   },
   "skies|minefield": {
@@ -310,11 +310,11 @@
    "n": 60
   },
   "skies|muster": {
-   "w": 20,
+   "w": 24,
    "n": 60
   },
   "skies|rabble": {
-   "w": 24,
+   "w": 22,
    "n": 60
   },
   "skies|sweepers": {
@@ -350,15 +350,15 @@
    "n": 60
   },
   "sweepers|minefield": {
-   "w": 20,
+   "w": 19,
    "n": 60
   },
   "sweepers|muster": {
-   "w": 35,
+   "w": 34,
    "n": 60
   },
   "sweepers|rabble": {
-   "w": 30,
+   "w": 26,
    "n": 60
   },
   "sweepers|skies": {
@@ -366,7 +366,7 @@
    "n": 60
   },
   "sweepers|tally": {
-   "w": 38,
+   "w": 40,
    "n": 60
   },
   "sweepers|theft": {
@@ -378,11 +378,11 @@
    "n": 60
   },
   "sweepers|warband": {
-   "w": 32,
+   "w": 31,
    "n": 60
   },
   "sweepers|watch": {
-   "w": 30,
+   "w": 31,
    "n": 60
   },
   "tally|kiln": {
@@ -398,11 +398,11 @@
    "n": 60
   },
   "tally|muster": {
-   "w": 25,
+   "w": 19,
    "n": 60
   },
   "tally|rabble": {
-   "w": 8,
+   "w": 4,
    "n": 60
   },
   "tally|skies": {
@@ -410,7 +410,7 @@
    "n": 60
   },
   "tally|sweepers": {
-   "w": 22,
+   "w": 20,
    "n": 60
   },
   "tally|theft": {
@@ -418,7 +418,7 @@
    "n": 60
   },
   "tally|urcontrol": {
-   "w": 42,
+   "w": 41,
    "n": 60
   },
   "tally|warband": {
@@ -434,11 +434,11 @@
    "n": 60
   },
   "theft|locks": {
-   "w": 50,
+   "w": 53,
    "n": 60
   },
   "theft|minefield": {
-   "w": 49,
+   "w": 50,
    "n": 60
   },
   "theft|muster": {
@@ -446,7 +446,7 @@
    "n": 60
   },
   "theft|rabble": {
-   "w": 23,
+   "w": 19,
    "n": 60
   },
   "theft|skies": {
@@ -478,7 +478,7 @@
    "n": 60
   },
   "urcontrol|locks": {
-   "w": 5,
+   "w": 4,
    "n": 60
   },
   "urcontrol|minefield": {
@@ -486,11 +486,11 @@
    "n": 60
   },
   "urcontrol|muster": {
-   "w": 8,
+   "w": 5,
    "n": 60
   },
   "urcontrol|rabble": {
-   "w": 6,
+   "w": 5,
    "n": 60
   },
   "urcontrol|skies": {
@@ -502,7 +502,7 @@
    "n": 60
   },
   "urcontrol|tally": {
-   "w": 18,
+   "w": 19,
    "n": 60
   },
   "urcontrol|theft": {
@@ -510,7 +510,7 @@
    "n": 60
   },
   "urcontrol|warband": {
-   "w": 10,
+   "w": 11.5,
    "n": 60
   },
   "urcontrol|watch": {
@@ -534,7 +534,7 @@
    "n": 60
   },
   "warband|rabble": {
-   "w": 20,
+   "w": 23,
    "n": 60
   },
   "warband|skies": {
@@ -542,7 +542,7 @@
    "n": 60
   },
   "warband|sweepers": {
-   "w": 28,
+   "w": 29,
    "n": 60
   },
   "warband|tally": {
@@ -554,7 +554,7 @@
    "n": 60
   },
   "warband|urcontrol": {
-   "w": 50,
+   "w": 48.5,
    "n": 60
   },
   "warband|watch": {
@@ -566,7 +566,7 @@
    "n": 60
   },
   "watch|locks": {
-   "w": 37,
+   "w": 33,
    "n": 60
   },
   "watch|minefield": {
@@ -578,7 +578,7 @@
    "n": 60
   },
   "watch|rabble": {
-   "w": 43,
+   "w": 31,
    "n": 60
   },
   "watch|skies": {
@@ -586,7 +586,7 @@
    "n": 60
   },
   "watch|sweepers": {
-   "w": 30,
+   "w": 29,
    "n": 60
   },
   "watch|tally": {

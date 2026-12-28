@@ -1051,7 +1051,7 @@
    "name": "Hydro Rock",
    "title": "Hydro Rock (B G u)",
    "archetype": "midrange",
-   "source": "S77 seed: sultai's Hydro Rock, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Forest, 3 Putrefy, 4 Swamp. The fifteen: carried whole. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds).",
+   "source": "S77 seed: sultai's Hydro Rock, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Forest, 3 Putrefy, 4 Swamp. The fifteen: carried whole. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds). S78: the fifteen broke the copy cap over the seventy-five; −1 Putrefy; +1 Control Magic.",
    "poolAt": 326,
    "portOf": "sultai:hydrorock",
    "decklist": [
@@ -1147,7 +1147,7 @@
     },
     {
      "cardId": "putrefy",
-     "count": 2
+     "count": 1
     },
     {
      "cardId": "the_meathook_massacre",
@@ -1179,6 +1179,10 @@
     },
     {
      "cardId": "vampire_nighthawk",
+     "count": 1
+    },
+    {
+     "cardId": "control_magic",
      "count": 1
     }
    ]

@@ -617,10 +617,6 @@
      "count": 4
     },
     {
-     "cardId": "flametongue_kavu",
-     "count": 4
-    },
-    {
      "cardId": "siege_gang_commander",
      "count": 2
     },
@@ -631,9 +627,13 @@
     {
      "cardId": "black_lotus",
      "count": 1
+    },
+    {
+     "cardId": "primal_of_the_mountains",
+     "count": 4
     }
    ],
-   "source": "S69 seed (the planner's): Naya's Rabble whole.",
+   "source": "S69 seed (the planner's): Naya's Rabble whole. S78 (the basic-land cycle, two seeds): 4 Primal of the Mountains for Flametongue Kavu.",
    "poolAt": 287,
    "portOf": "naya:rabble"
   },
@@ -793,16 +793,8 @@
      "count": 3
     },
     {
-     "cardId": "arc_mage",
-     "count": 2
-    },
-    {
      "cardId": "the_ruby_tyrant",
      "count": 1
-    },
-    {
-     "cardId": "furnace_whelp",
-     "count": 2
     },
     {
      "cardId": "lightning_bolt",
@@ -831,9 +823,13 @@
     {
      "cardId": "hordeling_outburst",
      "count": 2
+    },
+    {
+     "cardId": "primal_of_the_mountains",
+     "count": 4
     }
    ],
-   "source": "S69 seed (the planner's): the Kindling whole.",
+   "source": "S69 seed (the planner's): the Kindling whole. S78 (the basic-land cycle, two seeds): 2 Primal of the Mountains for Furnace Whelp, 2 Primal of the Mountains for Arc Mage.",
    "poolAt": 287,
    "portOf": "mardu:burn"
   },

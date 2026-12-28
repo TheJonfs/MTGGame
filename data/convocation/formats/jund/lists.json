@@ -729,16 +729,8 @@
      "count": 3
     },
     {
-     "cardId": "arc_mage",
-     "count": 2
-    },
-    {
      "cardId": "the_ruby_tyrant",
      "count": 1
-    },
-    {
-     "cardId": "furnace_whelp",
-     "count": 2
     },
     {
      "cardId": "lightning_bolt",
@@ -767,9 +759,13 @@
     {
      "cardId": "hordeling_outburst",
      "count": 2
+    },
+    {
+     "cardId": "primal_of_the_mountains",
+     "count": 4
     }
    ],
-   "source": "S67 seed (the planner's): Mardu's Kindling whole.",
+   "source": "S67 seed (the planner's): Mardu's Kindling whole. S78 (the basic-land cycle, two seeds): 2 Primal of the Mountains for Furnace Whelp, 2 Primal of the Mountains for Arc Mage.",
    "poolAt": 286,
    "portOf": "mardu:burn"
   },

@@ -10,7 +10,7 @@ import { loadCardPool } from "@shandalar/cards/loader";
 import { buildLoop, seedLists, OPEN_AMENDMENTS, OPEN_REVISIONS, type OpenSeed } from "@shandalar/sim/open-lists";
 import { renderOpenListsReference } from "./open-reference.js";
 import { formatReferenceText, openReferenceExtras } from "./open-reference-build.js";
-import { checkDeck, unsized } from "./legality.js";
+import { checkDeck, sideboardProblem } from "./legality.js";
 import { GUIDE_SHAPES, guideFor, type SideboardGuide } from "./sideboard-ai.js";
 import { FIELD_FORMAT_IDS, GATE_FIELD_IDS, OPEN_FORMAT, fieldFormat } from "./formats.js";
 import type { ComboPlan } from "@shandalar/agents";
@@ -31,13 +31,6 @@ const contributedFile = JSON.parse(readFileSync(join(ROOT, "data/convocation/for
 // S56 (ADR-164): the archive — a list by key (a seed list or a contributed one) with the reason; it stays in the data
 const archived = contributedFile.archived ?? {};
 const contributed = (JSON.parse(readFileSync(join(ROOT, "data/convocation/formats/open/contributed.json"), "utf8")) as { lists: { key: string; name: string; title: string; archetype: "aggro" | "midrange" | "control" | "combo"; decklist: { cardId: string; count: number }[]; sideboard?: { cardId: string; count: number }[]; plan?: Omit<ComboPlan, "key"> }[] }).lists;
-/** A registered fifteen: fifteen cards at most, and within the copy cap over the seventy-five. Null when it passes. */
-function checkSideboardList(deck: { cardId: string; count: number }[], side: { cardId: string; count: number }[], rule: typeof OPEN_FORMAT.rule, cards: typeof pool): string | null {
-  const n = side.reduce((a, e) => a + e.count, 0); if (n > 15) return `${n} cards`;
-  const both = [...deck, ...side.filter((e) => !["plains", "island", "swamp", "mountain", "forest"].includes(e.cardId))];
-  const c = checkDeck(both, null, unsized(rule), cards);
-  return c.ok ? null : c.problems.join("; ");
-}
 const plans: ComboPlan[] = [];
 /** Every card a plan names is a card of the pool and of its list; a `once` plan names its pieces. */
 function checkPlan(key: string, plan: Omit<ComboPlan, "key">, decklist: { cardId: string; count: number }[]): void {
@@ -74,7 +67,7 @@ for (const k of Object.keys(archived)) if (!lists.some((l) => l.key === k)) thro
 for (const l of lists) {
   const n = l.decklist.reduce((s, e) => s + e.count, 0);
   if (n !== 60) throw new Error(`open:gen — ${l.key} has ${n} cards`);
-  if (l.sideboard) { const sc = checkSideboardList(l.decklist, l.sideboard, OPEN_FORMAT.rule, pool); if (sc) throw new Error(`open:gen — ${l.key}'s fifteen: ${sc}`); }
+  if (l.sideboard) { const sc = sideboardProblem(l.decklist, l.sideboard, OPEN_FORMAT.rule, pool); if (sc) throw new Error(`open:gen — ${l.key}'s fifteen: ${sc}`); }
   const c = checkDeck(l.decklist, null, OPEN_FORMAT.rule, pool);
   if (!c.ok) throw new Error(`open:gen — ${l.key} fails the Open: ${c.problems.join("; ")}`);
 }
@@ -101,7 +94,7 @@ for (const id of ALL_FIELD_IDS) {
     // S76: a format with a ceiling (Volmaw: exactly forty) sets its own size; every other list is a sixty
     const n = l.decklist.reduce((a, e) => a + e.count, 0); if (format.rule.maxCards === undefined && n !== 60) throw new Error(`open:gen — ${id}:${l.key} has ${n} cards`);
     const c = checkDeck(l.decklist, null, format.rule, pool); if (!c.ok) throw new Error(`open:gen — ${id}:${l.key} fails ${format.name}: ${c.problems.join("; ")}`);
-    if (l.sideboard) { const sc = checkSideboardList(l.decklist, l.sideboard, format.rule as typeof OPEN_FORMAT.rule, pool); if (sc) throw new Error(`open:gen — ${id}:${l.key}'s fifteen: ${sc}`); }
+    if (l.sideboard) { const sc = sideboardProblem(l.decklist, l.sideboard, format.rule as typeof OPEN_FORMAT.rule, pool); if (sc) throw new Error(`open:gen — ${id}:${l.key}'s fifteen: ${sc}`); }
     if (file.archived?.[l.key]) l.archived = true;
   }
   for (const k of Object.keys(file.archived ?? {})) if (!seen.has(k)) throw new Error(`open:gen — ${id}: the archive names ${k}, which is not a list`);

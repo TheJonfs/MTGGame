@@ -4,25 +4,25 @@
 
 ## The table of record
 
-15 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/nothing-sudden/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-25; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+15 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/nothing-sudden/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-27; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| Emerald Snakes | Snake Keeper (G R) | midrange | 68.5 | 64 | −3.3 | registered |
-| Reaper Clio | Snakes and Clio (G B u r) | midrange | 67.8 | 61 | +0.3 | registered |
-| Bant Flash Snakes | Flash and Fetch (G W U b r) | midrange | 65.7 | 56 | +2.0 | registered |
-| Dungrove Auras | Mono-Green Auras (G) | midrange | 63.9 | 61 | +2.3 | built |
-| Gr Drakonyx | Gr Drakonyx (G R) | midrange | 61.1 | 60 | −3.3 | registered, guided |
-| Mardu Control | Usher Midrange (W B R) | midrange | 57.9 | 55 | −2.4 | registered |
-| the Wurmspeaker | Wurm Ramp (G) | midrange | 49.2 | 48 | +0.2 | built |
-| Massocrafts | Sultai Massacre Snakes (G B u) | midrange | 48.2 | 50 | +1.1 | registered, guided |
-| Mono-Black Midrange | Mono-Black Midrange (B) | midrange | 42.5 | 42 | +3.3 | registered |
-| the Stampede | Gruul Stompy (G R) | aggro | 42.1 | 50 | −3.1 | built |
-| the Thicket | Selesnya Auras (G W) | aggro | 41.8 | 42 | −0.3 | built |
-| Jund Dragons | Dragons (B R G) | midrange | 38.8 | 38 | +2.1 | registered |
-| Bant Countersnake | Flash and Counters (G W U) | midrange | 38.0 | 47 | −2.1 | registered |
-| the Rabble | Mono-Red Goblins (R) | aggro | 36.8 | 42 | +1.1 | registered |
-| the Minefield | Naya Valakut (R W G) | control | 27.9 | 34 | +1.2 | registered |
+| Emerald Snakes | Snake Keeper (G R) | midrange | 68.9 | 64 | −3.2 | registered |
+| Reaper Clio | Snakes and Clio (G B u r) | midrange | 67.3 | 61 | +0.0 | registered |
+| Bant Flash Snakes | Flash and Fetch (G W U b r) | midrange | 66.1 | 56 | +2.1 | registered |
+| Dungrove Auras | Mono-Green Auras (G) | midrange | 64.6 | 61 | +2.4 | built |
+| Gr Drakonyx | Gr Drakonyx (G R) | midrange | 60.5 | 60 | −3.8 | registered, guided |
+| Mardu Control | Usher Midrange (W B R) | midrange | 59.8 | 55 | −0.4 | registered |
+| the Wurmspeaker | Wurm Ramp (G) | midrange | 48.9 | 48 | +0.0 | built |
+| Massocrafts | Sultai Massacre Snakes (G B u) | midrange | 47.3 | 50 | +0.5 | registered, guided |
+| the Thicket | Selesnya Auras (G W) | aggro | 42.1 | 42 | −0.3 | built |
+| Mono-Black Midrange | Mono-Black Midrange (B) | midrange | 41.9 | 42 | +3.1 | registered |
+| the Stampede | Gruul Stompy (G R) | aggro | 41.0 | 50 | −3.8 | built |
+| Jund Dragons | Dragons (B R G) | midrange | 39.3 | 38 | +2.7 | registered |
+| Bant Countersnake | Flash and Counters (G W U) | midrange | 37.4 | 47 | −2.4 | registered |
+| the Rabble | Mono-Red Goblins (R) | aggro | 36.9 | 41 | +1.2 | registered |
+| the Minefield | Naya Valakut (R W G) | control | 27.9 | 34 | +1.3 | registered |
 
 Archived (kept in the data, out of the field): none.
 
@@ -32,23 +32,23 @@ The 6 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | Bant Flash Snakes | 54.7 ± 5.6 | 65.7 | −11.0 |
-| 2 | Emerald Snakes | 53.0 ± 5.6 | 68.5 | −15.5 |
-| 3 | Reaper Clio | 51.3 ± 5.7 | 67.8 | −16.5 |
-| 4 | Dungrove Auras | 49.3 ± 5.7 | 63.9 | −14.6 |
-| 5 | Mardu Control | 47.0 ± 5.6 | 57.9 | −10.9 |
-| 6 | Gr Drakonyx | 44.7 ± 5.6 | 61.1 | −16.4 |
+| 1 | Emerald Snakes | 55.3 ± 5.6 | 68.9 | −13.6 |
+| 2 | Bant Flash Snakes | 54.7 ± 5.6 | 66.1 | −11.4 |
+| 3 | Dungrove Auras | 52.3 ± 5.7 | 64.6 | −12.3 |
+| 4 | Reaper Clio | 49.7 ± 5.7 | 67.3 | −17.6 |
+| 5 | Mardu Control | 45.0 ± 5.6 | 59.8 | −14.8 |
+| 6 | Gr Drakonyx | 43.0 ± 5.6 | 60.5 | −17.5 |
 
 Head to head (the row list's matches won, %):
 
-| | flashsnakes | emeraldsnakes | reaperclio | elder | marducontrol | drakonyx |
+| | emeraldsnakes | flashsnakes | elder | reaperclio | marducontrol | drakonyx |
 |---|---|---|---|---|---|---|
-| **flashsnakes** | — | 43 | 55 | 62 | 55 | 58 |
-| **emeraldsnakes** | 57 | — | 57 | 52 | 43 | 57 |
-| **reaperclio** | 45 | 43 | — | 73 | 52 | 43 |
-| **elder** | 38 | 48 | 27 | — | 60 | 73 |
-| **marducontrol** | 45 | 57 | 48 | 40 | — | 45 |
-| **drakonyx** | 42 | 43 | 57 | 27 | 55 | — |
+| **emeraldsnakes** | — | 57 | 52 | 55 | 57 | 57 |
+| **flashsnakes** | 43 | — | 55 | 55 | 62 | 58 |
+| **elder** | 48 | 45 | — | 27 | 68 | 73 |
+| **reaperclio** | 45 | 45 | 73 | — | 42 | 43 |
+| **marducontrol** | 43 | 38 | 32 | 58 | — | 53 |
+| **drakonyx** | 43 | 42 | 27 | 57 | 47 | — |
 
 ## Staples (ADR-170)
 
@@ -58,7 +58,7 @@ The most played: Reaper's Forerunner 9 · Birds of Paradise 8 · Flametongue Kav
 
 ## Emerald Snakes — Snake Keeper (G R)
 
-`emeraldsnakes` · midrange · game one 64 · matches 68.5
+`emeraldsnakes` · midrange · game one 64 · matches 68.9
 
 - **Lands (21):** 2 Bayou · 1 Cairnbrand · 2 Forest · 1 Shevelport · 4 Stomping Ground · 4 Taiga · 1 Tallyflame Court · 4 Tropical Island · 1 Volcanic Island · 1 Wrackroot
 - **Creatures (32):** 4 Birds of Paradise · 4 Clutch Guard · 4 Flametongue Kavu · 4 Gaean Wurm · 4 Manaba · 4 Rage Cobra · 4 Reaper's Forerunner · 4 The Emerald Keeper
@@ -70,19 +70,19 @@ The most played: Reaper's Forerunner 9 · Birds of Paradise 8 · Flametongue Kav
 
 ## Reaper Clio — Snakes and Clio (G B u r)
 
-`reaperclio` · midrange · game one 61 · matches 67.8
+`reaperclio` · midrange · game one 61 · matches 67.3
 
 - **Lands (21):** 2 Badlands · 4 Bayou · 1 Cairnbrand · 4 Taiga · 1 Tallyflame Court · 4 Tropical Island · 2 Underground Sea · 2 Volcanic Island · 1 Wrackroot
 - **Creatures (36):** 4 Birds of Paradise · 4 Clio, Lady of the Depths · 1 Drana, Kalastria Bloodchief · 4 Flametongue Kavu · 4 Manaba · 3 Mystic Snake · 4 Rage Cobra · 4 Reaper's Forerunner · 3 The Reaper · 1 The Reeve · 4 Wall of Blossoms
 - **Other (3):** 3 Savage Twister
-- **Its fifteen (registered):** 3 Tormod's Crypt · 3 Savage Twister · 2 Drana, Kalastria Bloodchief · 1 Faerie Formation · 1 Seraphina, the Initiative · 2 Pyroclasm · 2 Control Magic · 1 Domain Pouncer
+- **Its fifteen (registered):** 3 Tormod's Crypt · 1 Savage Twister · 2 Drana, Kalastria Bloodchief · 1 Faerie Formation · 1 Seraphina, the Initiative · 2 Pyroclasm · 2 Control Magic · 1 Domain Pouncer · 2 Abyssalume
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **History:**
-  - contributed — S76 seed: bodies's Reaper Clio, the builder's repair under Nothing Sudden's rule. The sixty: −3 Putrefy; +3 Savage Twister. The fifteen: −1 Putrefy, 3 Essence Scatter; +1 Domain Pouncer, 1 Drana, Kalastria Bloodchief, 2 Control Magic.
+  - contributed — S76 seed: bodies's Reaper Clio, the builder's repair under Nothing Sudden's rule. The sixty: −3 Putrefy; +3 Savage Twister. The fifteen: −1 Putrefy, 3 Essence Scatter; +1 Domain Pouncer, 1 Drana, Kalastria Bloodchief, 2 Control Magic. S78: the fifteen broke the copy cap over the seventy-five; −2 Savage Twister; +2 Abyssalume.
 
 ## Bant Flash Snakes — Flash and Fetch (G W U b r)
 
-`flashsnakes` · midrange · game one 56 · matches 65.7
+`flashsnakes` · midrange · game one 56 · matches 66.1
 
 - **Lands (24):** 4 Savannah · 4 Tropical Island · 1 Wrackroot · 1 Shevelport · 1 Nightbower · 4 Bayou · 4 Taiga · 4 Breeding Pool · 1 Tallyflame Court
 - **Creatures (36):** 1 Hydroilaur · 1 Rampaging Baloths · 1 Drakonyx · 1 The Sower · 1 The Reeve · 4 Restoration Angel · 4 Mystic Snake · 4 Reaper's Forerunner · 4 Order Druid · 3 The Emerald Keeper · 4 Manaba · 4 Birds of Paradise · 4 Clutch Guard
@@ -94,7 +94,7 @@ The most played: Reaper's Forerunner 9 · Birds of Paradise 8 · Flametongue Kav
 
 ## Dungrove Auras — Mono-Green Auras (G)
 
-`elder` · midrange · game one 61 · matches 63.9
+`elder` · midrange · game one 61 · matches 64.6
 
 - **Lands (22):** 22 Forest
 - **Creatures (27):** 2 Centaur Courser · 4 Dungrove Elder · 4 Gaean Wurm · 4 Gladecover Scout · 4 Llanowar Elves · 2 Penumbra Wurm · 3 Reaper's Forerunner · 4 Wall of Blossoms
@@ -105,7 +105,7 @@ The most played: Reaper's Forerunner 9 · Birds of Paradise 8 · Flametongue Kav
 
 ## Gr Drakonyx — Gr Drakonyx (G R)
 
-`drakonyx` · midrange · game one 60 · matches 61.1
+`drakonyx` · midrange · game one 60 · matches 60.5
 
 - **Lands (23):** 1 Burnfallow · 4 Forest · 6 Mountain · 4 Stomping Ground · 4 Taiga · 4 Valakut, the Molten Pinnacle
 - **Creatures (33):** 4 Birds of Paradise · 4 Burnfallow Exuberant · 4 Drakonyx · 4 Flametongue Kavu · 4 Manaba · 4 Order Druid · 1 Pelakka Wurm · 1 Rampaging Baloths · 4 Reaper's Forerunner · 3 The Emerald Keeper
@@ -120,19 +120,19 @@ The most played: Reaper's Forerunner 9 · Birds of Paradise 8 · Flametongue Kav
 
 ## Mardu Control — Usher Midrange (W B R)
 
-`marducontrol` · midrange · game one 55 · matches 57.9
+`marducontrol` · midrange · game one 55 · matches 59.8
 
 - **Lands (21):** 4 Badlands · 2 Blood Crypt · 1 Cairnbrand · 4 Godless Shrine · 1 Obsidian Observatory · 4 Plateau · 1 Sacred Foundry · 4 Scrubland
 - **Creatures (26):** 4 Blood Artist · 2 Flametongue Kavu · 3 Lumen, the Hearth Fire · 3 Restoration Angel · 4 Soul Warden · 3 The Jet Witch · 3 The Usher · 4 Vampire Nighthawk
 - **Other (13):** 4 Phyrexian Purge · 3 Powerstone Minefield · 4 Vindicate · 2 Wrath of God
-- **Its fifteen (registered):** 3 Tormod's Crypt · 3 Faerie Macabre · 3 Pyroclasm · 2 Flametongue Kavu · 1 Phyrexian Purge · 2 Wrath of God · 1 Domain Pouncer
+- **Its fifteen (registered):** 3 Tormod's Crypt · 3 Faerie Macabre · 3 Pyroclasm · 2 Flametongue Kavu · 2 Wrath of God · 1 Domain Pouncer · 1 The Usher
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **History:**
-  - contributed — S76 seed: bodies's Mardu Control, the builder's repair under Nothing Sudden's rule. The sixty: −2 Sacred Helix, 2 Swords to Plowshares; +1 Phyrexian Purge, 3 Powerstone Minefield. The fifteen: −1 Sacred Helix; +1 Domain Pouncer.
+  - contributed — S76 seed: bodies's Mardu Control, the builder's repair under Nothing Sudden's rule. The sixty: −2 Sacred Helix, 2 Swords to Plowshares; +1 Phyrexian Purge, 3 Powerstone Minefield. The fifteen: −1 Sacred Helix; +1 Domain Pouncer. S78: the fifteen broke the copy cap over the seventy-five; −1 Phyrexian Purge; +1 The Usher.
 
 ## the Wurmspeaker — Wurm Ramp (G)
 
-`wurmspeaker` · midrange · game one 48 · matches 49.2
+`wurmspeaker` · midrange · game one 48 · matches 48.9
 
 - **Lands (22):** 20 Forest · 2 Tranquil Thicket
 - **Creatures (35):** 3 Baru, Wurmspeaker · 4 Birds of Paradise · 3 Gaean Wurm · 4 Llanowar Elves · 4 Order Druid · 3 Pelakka Wurm · 2 Rampaging Baloths · 4 Seedborn Muse · 2 The Emerald Keeper · 2 Treetop Snarespinner · 4 Wood Elves
@@ -143,7 +143,7 @@ The most played: Reaper's Forerunner 9 · Birds of Paradise 8 · Flametongue Kav
 
 ## Massocrafts — Sultai Massacre Snakes (G B u)
 
-`massocrafts` · midrange · game one 50 · matches 48.2
+`massocrafts` · midrange · game one 50 · matches 47.3
 
 - **Lands (24):** 4 Bayou · 4 Breeding Pool · 4 Overgrown Tomb · 4 Tropical Island · 4 Underground Sea · 3 Watery Grave · 1 Wrackroot
 - **Creatures (32):** 4 Birds of Paradise · 4 Blood Artist · 4 Clio, Lady of the Depths · 4 Manaba · 4 Reaper's Forerunner · 4 The Emerald Keeper · 2 The Jet Witch · 4 Vampire Nighthawk · 2 Wall of Blossoms
@@ -155,32 +155,9 @@ The most played: Reaper's Forerunner 9 · Birds of Paradise 8 · Flametongue Kav
 - **History:**
   - contributed — S76 seed: nothing-dear's Massocrafts, the builder's repair under Nothing Sudden's rule. The sixty: −2 Doom Blade; +2 Glimpse the Unthinkable. The fifteen: carried whole.
 
-## Mono-Black Midrange — Mono-Black Midrange (B)
-
-`mbmid` · midrange · game one 42 · matches 42.5
-
-- **Lands (24):** 4 Badlands · 4 Barren Moor · 4 Bayou · 1 Cairnbrand · 1 Nightbower · 1 Obsidian Observatory · 4 Scrubland · 4 Underground Sea · 1 Volmaw
-- **Creatures (31):** 4 Daunting Terror · 2 Drana, Kalastria Bloodchief · 3 Glory Hound · 4 Hypnotic Specter · 3 Nekrataal · 4 Nyxathid · 4 Revivalist · 3 The Jet Witch · 4 Vampire Nighthawk
-- **Other (5):** 1 Bitterblossom · 4 The Meathook Massacre
-- **Its fifteen (registered):** 3 The Meathook Massacre · 3 Faerie Macabre · 3 Den of Vipers · 4 Bitterblossom · 2 Drana, Kalastria Bloodchief
-- **Its sideboard guide:** none — the general rules sideboard it.
-- **History:**
-  - contributed — S76 seed: bodies's Mono-Black Midrange, the builder's repair under Nothing Sudden's rule. The sixty: −4 Dark Ritual; +1 Bitterblossom, 3 The Meathook Massacre. The fifteen: −3 Tendrils of Corruption; +1 Bitterblossom, 2 Drana, Kalastria Bloodchief.
-
-## the Stampede — Gruul Stompy (G R)
-
-`stampede` · aggro · game one 50 · matches 42.1
-
-- **Lands (20):** 10 Forest · 2 Mountain · 4 Stomping Ground · 4 Taiga
-- **Creatures (32):** 2 Baru, Wurmspeaker · 2 Birds of Paradise · 4 Daunting Terror · 4 Dungrove Elder · 4 Flametongue Kavu · 3 Gaean Wurm · 2 Little Bear · 4 Llanowar Elves · 3 Reaper's Forerunner · 4 Rumbling Baloth
-- **Other (8):** 4 Rancor · 4 Savage Twister
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S76 seed: bodies's the Stampede, the builder's repair under Nothing Sudden's rule. The sixty: −4 Lightning Bolt; +4 Savage Twister. The fifteen: none registered (the field builds one).
-
 ## the Thicket — Selesnya Auras (G W)
 
-`thicket` · aggro · game one 42 · matches 41.8
+`thicket` · aggro · game one 42 · matches 42.1
 
 - **Lands (23):** 9 Forest · 5 Plains · 4 Savannah · 1 Shevelport · 4 Temple Garden
 - **Creatures (18):** 4 Blurred Mongoose · 4 Dungrove Elder · 4 Gladecover Scout · 4 Ovna, the Enchantress · 2 The Emerald Keeper
@@ -189,33 +166,56 @@ The most played: Reaper's Forerunner 9 · Birds of Paradise 8 · Flametongue Kav
 - **History:**
   - contributed — S76 seed: nothing-dear's the Thicket, the builder's repair under Nothing Sudden's rule. The sixty: nothing. The fifteen: none registered (the field builds one).
 
+## Mono-Black Midrange — Mono-Black Midrange (B)
+
+`mbmid` · midrange · game one 42 · matches 41.9
+
+- **Lands (24):** 4 Badlands · 4 Barren Moor · 4 Bayou · 1 Cairnbrand · 1 Nightbower · 1 Obsidian Observatory · 4 Scrubland · 4 Underground Sea · 1 Volmaw
+- **Creatures (31):** 4 Daunting Terror · 2 Drana, Kalastria Bloodchief · 3 Glory Hound · 4 Hypnotic Specter · 3 Nekrataal · 4 Nyxathid · 4 Revivalist · 3 The Jet Witch · 4 Vampire Nighthawk
+- **Other (5):** 1 Bitterblossom · 4 The Meathook Massacre
+- **Its fifteen (registered):** 3 Faerie Macabre · 3 Den of Vipers · 3 Bitterblossom · 2 Drana, Kalastria Bloodchief · 1 The Jet Witch · 1 Glory Hound · 2 Undead Gargantuan
+- **Its sideboard guide:** none — the general rules sideboard it.
+- **History:**
+  - contributed — S76 seed: bodies's Mono-Black Midrange, the builder's repair under Nothing Sudden's rule. The sixty: −4 Dark Ritual; +1 Bitterblossom, 3 The Meathook Massacre. The fifteen: −3 Tendrils of Corruption; +1 Bitterblossom, 2 Drana, Kalastria Bloodchief. S78: the fifteen broke the copy cap over the seventy-five; −3 The Meathook Massacre, 1 Bitterblossom; +1 The Jet Witch, 1 Glory Hound, 2 Undead Gargantuan.
+
+## the Stampede — Gruul Stompy (G R)
+
+`stampede` · aggro · game one 50 · matches 41.0
+
+- **Lands (20):** 10 Forest · 2 Mountain · 4 Stomping Ground · 4 Taiga
+- **Creatures (32):** 2 Baru, Wurmspeaker · 2 Birds of Paradise · 4 Daunting Terror · 4 Dungrove Elder · 4 Flametongue Kavu · 3 Gaean Wurm · 2 Little Bear · 4 Llanowar Elves · 3 Reaper's Forerunner · 4 Rumbling Baloth
+- **Other (8):** 4 Rancor · 4 Savage Twister
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S76 seed: bodies's the Stampede, the builder's repair under Nothing Sudden's rule. The sixty: −4 Lightning Bolt; +4 Savage Twister. The fifteen: none registered (the field builds one).
+
 ## Jund Dragons — Dragons (B R G)
 
-`dragons` · midrange · game one 38 · matches 38.8
+`dragons` · midrange · game one 38 · matches 39.3
 
 - **Lands (23):** 4 Badlands · 4 Bayou · 1 Blood Crypt · 1 Cairnbrand · 4 Overgrown Tomb · 4 Stomping Ground · 1 Swamp · 4 Taiga
 - **Creatures (34):** 4 Birds of Paradise · 3 Drakuseth, Maw of Flames · 4 Flametongue Kavu · 4 Manaba · 4 Reaper's Forerunner · 4 Shocking Sharpshooter · 3 The Jet Witch · 2 The Ruby Tyrant · 4 Vampire Nighthawk · 2 Voracious Cobra
 - **Other (3):** 3 Savage Twister
-- **Its fifteen (registered):** 4 Savage Twister · 2 Voracious Cobra · 4 Pyroclasm · 3 Seraphina, the Initiative · 2 Clutch Guard
+- **Its fifteen (registered):** 1 Savage Twister · 2 Voracious Cobra · 4 Pyroclasm · 3 Seraphina, the Initiative · 3 Clutch Guard · 2 Drana, Kalastria Bloodchief
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **History:**
-  - contributed — S76 seed: bodies's Jund Dragons, the builder's repair under Nothing Sudden's rule. The sixty: −3 Lightning Bolt; +3 Savage Twister. The fifteen: −2 Putrefy; +2 Clutch Guard.
+  - contributed — S76 seed: bodies's Jund Dragons, the builder's repair under Nothing Sudden's rule. The sixty: −3 Lightning Bolt; +3 Savage Twister. The fifteen: −2 Putrefy; +2 Clutch Guard. S78: the fifteen broke the copy cap over the seventy-five; −3 Savage Twister; +2 Drana, Kalastria Bloodchief, 1 Clutch Guard.
 
 ## Bant Countersnake — Flash and Counters (G W U)
 
-`countersnake` · midrange · game one 47 · matches 38.0
+`countersnake` · midrange · game one 47 · matches 37.4
 
 - **Lands (23):** 2 Breeding Pool · 4 Hallowed Fountain · 1 Ranksmere · 4 Savannah · 1 Shevelport · 2 Temple Garden · 4 Tropical Island · 4 Tundra · 1 Wrackroot
 - **Creatures (24):** 4 Arcane Collector · 4 Mystic Snake · 2 Plumecreed Escort · 4 Reaper's Forerunner · 4 Restoration Angel · 2 The Sower · 4 Vigil Keeper
 - **Other (13):** 4 Control Magic · 4 Intuitive Mastery · 1 Temporal Spring · 4 Wrath of God
-- **Its fifteen (registered):** 4 Dazzling Angel · 4 Tidewall · 3 Wrath of God · 4 Wall of Reverence
+- **Its fifteen (registered):** 4 Dazzling Angel · 4 Tidewall · 4 Wall of Reverence · 2 Clutch Guard · 1 Temporal Spring
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **History:**
-  - contributed — S76 seed: bodies's Bant Countersnake, the builder's repair under Nothing Sudden's rule. The sixty: −2 Essence Scatter, 3 Absorb, 4 Counterspell, 4 Swords to Plowshares; +1 Temporal Spring, 4 Control Magic, 4 Intuitive Mastery, 4 Wrath of God. The fifteen: carried whole.
+  - contributed — S76 seed: bodies's Bant Countersnake, the builder's repair under Nothing Sudden's rule. The sixty: −2 Essence Scatter, 3 Absorb, 4 Counterspell, 4 Swords to Plowshares; +1 Temporal Spring, 4 Control Magic, 4 Intuitive Mastery, 4 Wrath of God. The fifteen: carried whole. S78: the fifteen broke the copy cap over the seventy-five; −3 Wrath of God; +2 Clutch Guard, 1 Temporal Spring.
 
 ## the Rabble — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 42 · matches 36.8
+`rabble` · aggro · game one 41 · matches 36.9
 
 - **Lands (20):** 4 Badlands · 1 Cairnbrand · 10 Mountain · 1 Tallyflame Court · 4 Volcanic Island
 - **Creatures (20):** 4 Boggart Brute · 4 Flametongue Kavu · 4 Goblin Chieftain · 4 Raging Goblin · 4 Seasoned Pyromancer

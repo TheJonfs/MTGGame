@@ -1,138 +1,138 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-25",
+ "when": "2026-12-28",
  "matchesAPairing": 60,
  "byList": {
   "br": {
-   "matches": 60.4,
-   "gameOne": 56.3,
-   "later": 57,
+   "matches": 53.3,
+   "gameOne": 53,
+   "later": 51.7,
    "n": 840
   },
   "brdjinn": {
-   "matches": 56.8,
-   "gameOne": 56.1,
-   "later": 55.4,
+   "matches": 54,
+   "gameOne": 54.9,
+   "later": 52.3,
    "n": 840
   },
   "bw": {
-   "matches": 52.4,
-   "gameOne": 55.6,
-   "later": 50.4,
+   "matches": 53.6,
+   "gameOne": 54.3,
+   "later": 51.7,
    "n": 840
   },
   "elder": {
-   "matches": 67.5,
-   "gameOne": 63,
-   "later": 62.6,
+   "matches": 64.5,
+   "gameOne": 62,
+   "later": 59.8,
    "n": 840
   },
   "mbc": {
-   "matches": 56.3,
-   "gameOne": 52.4,
-   "later": 55.8,
+   "matches": 64.6,
+   "gameOne": 58.6,
+   "later": 61.2,
    "n": 840
   },
   "muster": {
-   "matches": 43.7,
-   "gameOne": 47.3,
-   "later": 45.4,
+   "matches": 43.4,
+   "gameOne": 46.8,
+   "later": 45.3,
    "n": 840
   },
   "naya": {
-   "matches": 45.6,
-   "gameOne": 48,
-   "later": 45.8,
+   "matches": 46.3,
+   "gameOne": 49,
+   "later": 46.7,
    "n": 840
   },
   "rabble": {
    "matches": 52.1,
-   "gameOne": 51,
-   "later": 51.1,
+   "gameOne": 49.4,
+   "later": 51.4,
    "n": 840
   },
   "skies": {
-   "matches": 54,
-   "gameOne": 50.1,
-   "later": 54.5,
+   "matches": 52.9,
+   "gameOne": 49.8,
+   "later": 53.8,
    "n": 840
   },
   "skieswall": {
-   "matches": 43.8,
-   "gameOne": 44.9,
-   "later": 45.7,
+   "matches": 45.7,
+   "gameOne": 44.6,
+   "later": 48.1,
    "n": 840
   },
   "stompy": {
-   "matches": 45.6,
-   "gameOne": 45.5,
-   "later": 47.5,
+   "matches": 44,
+   "gameOne": 43.9,
+   "later": 46.5,
    "n": 840
   },
   "tokens": {
-   "matches": 56.2,
-   "gameOne": 50.5,
-   "later": 55.1,
+   "matches": 53.9,
+   "gameOne": 49.9,
+   "later": 53.9,
    "n": 840
   },
   "urcontrol": {
-   "matches": 27.7,
-   "gameOne": 30.9,
-   "later": 35.3,
+   "matches": 24.5,
+   "gameOne": 29.8,
+   "later": 32.2,
    "n": 840
   },
   "wbbasilisk": {
-   "matches": 20.5,
-   "gameOne": 31.6,
-   "later": 26.7,
+   "matches": 21.5,
+   "gameOne": 31.7,
+   "later": 27,
    "n": 840
   },
   "wskies": {
-   "matches": 67.4,
-   "gameOne": 66.9,
-   "later": 60.5,
+   "matches": 75.5,
+   "gameOne": 72.1,
+   "later": 66.5,
    "n": 840
   }
  },
  "byPair": {
   "brdjinn|br": {
-   "w": 33,
+   "w": 37,
    "n": 60
   },
   "brdjinn|bw": {
-   "w": 48,
-   "n": 60
-  },
-  "brdjinn|elder": {
-   "w": 8,
-   "n": 60
-  },
-  "brdjinn|mbc": {
-   "w": 37,
-   "n": 60
-  },
-  "brdjinn|muster": {
-   "w": 29.5,
-   "n": 60
-  },
-  "brdjinn|naya": {
-   "w": 37,
-   "n": 60
-  },
-  "brdjinn|rabble": {
-   "w": 34,
-   "n": 60
-  },
-  "brdjinn|skies": {
-   "w": 32,
-   "n": 60
-  },
-  "brdjinn|skieswall": {
    "w": 45,
    "n": 60
   },
+  "brdjinn|elder": {
+   "w": 12,
+   "n": 60
+  },
+  "brdjinn|mbc": {
+   "w": 17,
+   "n": 60
+  },
+  "brdjinn|muster": {
+   "w": 30.5,
+   "n": 60
+  },
+  "brdjinn|naya": {
+   "w": 36,
+   "n": 60
+  },
+  "brdjinn|rabble": {
+   "w": 33.5,
+   "n": 60
+  },
+  "brdjinn|skies": {
+   "w": 28,
+   "n": 60
+  },
+  "brdjinn|skieswall": {
+   "w": 47,
+   "n": 60
+  },
   "brdjinn|stompy": {
-   "w": 42,
+   "w": 40,
    "n": 60
   },
   "brdjinn|tokens": {
@@ -140,31 +140,31 @@
    "n": 60
   },
   "brdjinn|urcontrol": {
-   "w": 52,
+   "w": 48,
    "n": 60
   },
   "brdjinn|wbbasilisk": {
-   "w": 44,
+   "w": 46,
    "n": 60
   },
   "brdjinn|wskies": {
-   "w": 13,
-   "n": 60
-  },
-  "br|brdjinn": {
-   "w": 27,
-   "n": 60
-  },
-  "br|bw": {
-   "w": 41,
-   "n": 60
-  },
-  "br|elder": {
    "w": 11,
    "n": 60
   },
+  "br|brdjinn": {
+   "w": 23,
+   "n": 60
+  },
+  "br|bw": {
+   "w": 39,
+   "n": 60
+  },
+  "br|elder": {
+   "w": 14,
+   "n": 60
+  },
   "br|mbc": {
-   "w": 49,
+   "w": 19,
    "n": 60
   },
   "br|muster": {
@@ -172,23 +172,23 @@
    "n": 60
   },
   "br|naya": {
-   "w": 40,
+   "w": 39,
    "n": 60
   },
   "br|rabble": {
-   "w": 32.5,
+   "w": 30,
    "n": 60
   },
   "br|skies": {
-   "w": 33,
+   "w": 34,
    "n": 60
   },
   "br|skieswall": {
-   "w": 42,
+   "w": 31,
    "n": 60
   },
   "br|stompy": {
-   "w": 48,
+   "w": 44,
    "n": 60
   },
   "br|tokens": {
@@ -196,35 +196,35 @@
    "n": 60
   },
   "br|urcontrol": {
-   "w": 49,
+   "w": 52,
    "n": 60
   },
   "br|wbbasilisk": {
-   "w": 54,
+   "w": 51,
    "n": 60
   },
   "br|wskies": {
-   "w": 22,
+   "w": 13,
    "n": 60
   },
   "bw|br": {
-   "w": 19,
+   "w": 21,
    "n": 60
   },
   "bw|brdjinn": {
-   "w": 12,
+   "w": 15,
    "n": 60
   },
   "bw|elder": {
-   "w": 34,
+   "w": 41,
    "n": 60
   },
   "bw|mbc": {
-   "w": 31,
+   "w": 16,
    "n": 60
   },
   "bw|muster": {
-   "w": 31,
+   "w": 30,
    "n": 60
   },
   "bw|naya": {
@@ -232,7 +232,7 @@
    "n": 60
   },
   "bw|rabble": {
-   "w": 27,
+   "w": 31,
    "n": 60
   },
   "bw|skies": {
@@ -240,11 +240,11 @@
    "n": 60
   },
   "bw|skieswall": {
-   "w": 37,
+   "w": 40,
    "n": 60
   },
   "bw|stompy": {
-   "w": 34,
+   "w": 35,
    "n": 60
   },
   "bw|tokens": {
@@ -252,7 +252,7 @@
    "n": 60
   },
   "bw|urcontrol": {
-   "w": 34,
+   "w": 43,
    "n": 60
   },
   "bw|wbbasilisk": {
@@ -260,55 +260,55 @@
    "n": 60
   },
   "bw|wskies": {
-   "w": 28,
+   "w": 25,
    "n": 60
   },
   "elder|br": {
-   "w": 49,
+   "w": 46,
    "n": 60
   },
   "elder|brdjinn": {
-   "w": 52,
+   "w": 48,
    "n": 60
   },
   "elder|bw": {
-   "w": 26,
+   "w": 19,
    "n": 60
   },
   "elder|mbc": {
-   "w": 46,
+   "w": 40,
    "n": 60
   },
   "elder|muster": {
-   "w": 49,
+   "w": 48,
    "n": 60
   },
   "elder|naya": {
-   "w": 47,
-   "n": 60
-  },
-  "elder|rabble": {
-   "w": 37,
-   "n": 60
-  },
-  "elder|skies": {
-   "w": 36,
-   "n": 60
-  },
-  "elder|skieswall": {
-   "w": 38,
-   "n": 60
-  },
-  "elder|stompy": {
    "w": 46,
    "n": 60
   },
-  "elder|tokens": {
+  "elder|rabble": {
+   "w": 40,
+   "n": 60
+  },
+  "elder|skies": {
+   "w": 39,
+   "n": 60
+  },
+  "elder|skieswall": {
    "w": 31,
    "n": 60
   },
+  "elder|stompy": {
+   "w": 45,
+   "n": 60
+  },
+  "elder|tokens": {
+   "w": 30,
+   "n": 60
+  },
   "elder|urcontrol": {
-   "w": 58,
+   "w": 59,
    "n": 60
   },
   "elder|wbbasilisk": {
@@ -316,63 +316,63 @@
    "n": 60
   },
   "elder|wskies": {
-   "w": 22,
+   "w": 21,
    "n": 60
   },
   "mbc|br": {
-   "w": 11,
-   "n": 60
-  },
-  "mbc|brdjinn": {
-   "w": 23,
-   "n": 60
-  },
-  "mbc|bw": {
-   "w": 29,
-   "n": 60
-  },
-  "mbc|elder": {
-   "w": 14,
-   "n": 60
-  },
-  "mbc|muster": {
-   "w": 39,
-   "n": 60
-  },
-  "mbc|naya": {
    "w": 41,
    "n": 60
   },
+  "mbc|brdjinn": {
+   "w": 43,
+   "n": 60
+  },
+  "mbc|bw": {
+   "w": 44,
+   "n": 60
+  },
+  "mbc|elder": {
+   "w": 20,
+   "n": 60
+  },
+  "mbc|muster": {
+   "w": 51,
+   "n": 60
+  },
+  "mbc|naya": {
+   "w": 28,
+   "n": 60
+  },
   "mbc|rabble": {
-   "w": 29.5,
+   "w": 36,
    "n": 60
   },
   "mbc|skies": {
-   "w": 32,
+   "w": 29,
    "n": 60
   },
   "mbc|skieswall": {
-   "w": 37,
+   "w": 40,
    "n": 60
   },
   "mbc|stompy": {
-   "w": 47,
+   "w": 48,
    "n": 60
   },
   "mbc|tokens": {
-   "w": 27,
+   "w": 33,
    "n": 60
   },
   "mbc|urcontrol": {
-   "w": 57,
+   "w": 58,
    "n": 60
   },
   "mbc|wbbasilisk": {
-   "w": 56,
+   "w": 54,
    "n": 60
   },
   "mbc|wskies": {
-   "w": 30,
+   "w": 18,
    "n": 60
   },
   "muster|br": {
@@ -380,39 +380,39 @@
    "n": 60
   },
   "muster|brdjinn": {
-   "w": 30.5,
+   "w": 29.5,
    "n": 60
   },
   "muster|bw": {
-   "w": 29,
-   "n": 60
-  },
-  "muster|elder": {
-   "w": 11,
-   "n": 60
-  },
-  "muster|mbc": {
-   "w": 21,
-   "n": 60
-  },
-  "muster|naya": {
-   "w": 22,
-   "n": 60
-  },
-  "muster|rabble": {
    "w": 30,
    "n": 60
   },
+  "muster|elder": {
+   "w": 12,
+   "n": 60
+  },
+  "muster|mbc": {
+   "w": 9,
+   "n": 60
+  },
+  "muster|naya": {
+   "w": 19,
+   "n": 60
+  },
+  "muster|rabble": {
+   "w": 29,
+   "n": 60
+  },
   "muster|skies": {
-   "w": 25,
+   "w": 32,
    "n": 60
   },
   "muster|skieswall": {
-   "w": 31,
+   "w": 36,
    "n": 60
   },
   "muster|stompy": {
-   "w": 20,
+   "w": 19,
    "n": 60
   },
   "muster|tokens": {
@@ -420,23 +420,23 @@
    "n": 60
   },
   "muster|urcontrol": {
-   "w": 36.5,
+   "w": 43,
    "n": 60
   },
   "muster|wbbasilisk": {
-   "w": 53,
+   "w": 52,
    "n": 60
   },
   "muster|wskies": {
-   "w": 14,
+   "w": 10,
    "n": 60
   },
   "naya|br": {
-   "w": 20,
+   "w": 21,
    "n": 60
   },
   "naya|brdjinn": {
-   "w": 23,
+   "w": 24,
    "n": 60
   },
   "naya|bw": {
@@ -444,39 +444,39 @@
    "n": 60
   },
   "naya|elder": {
-   "w": 13,
+   "w": 14,
    "n": 60
   },
   "naya|mbc": {
-   "w": 19,
-   "n": 60
-  },
-  "naya|muster": {
-   "w": 38,
-   "n": 60
-  },
-  "naya|rabble": {
-   "w": 19,
-   "n": 60
-  },
-  "naya|skies": {
-   "w": 24,
-   "n": 60
-  },
-  "naya|skieswall": {
-   "w": 24,
-   "n": 60
-  },
-  "naya|stompy": {
-   "w": 25,
-   "n": 60
-  },
-  "naya|tokens": {
    "w": 32,
    "n": 60
   },
+  "naya|muster": {
+   "w": 41,
+   "n": 60
+  },
+  "naya|rabble": {
+   "w": 17,
+   "n": 60
+  },
+  "naya|skies": {
+   "w": 20,
+   "n": 60
+  },
+  "naya|skieswall": {
+   "w": 22,
+   "n": 60
+  },
+  "naya|stompy": {
+   "w": 26,
+   "n": 60
+  },
+  "naya|tokens": {
+   "w": 28,
+   "n": 60
+  },
   "naya|urcontrol": {
-   "w": 27,
+   "w": 29,
    "n": 60
   },
   "naya|wbbasilisk": {
@@ -484,35 +484,35 @@
    "n": 60
   },
   "naya|wskies": {
-   "w": 32,
+   "w": 28,
    "n": 60
   },
   "rabble|br": {
-   "w": 27.5,
-   "n": 60
-  },
-  "rabble|brdjinn": {
-   "w": 26,
-   "n": 60
-  },
-  "rabble|bw": {
-   "w": 33,
-   "n": 60
-  },
-  "rabble|elder": {
-   "w": 23,
-   "n": 60
-  },
-  "rabble|mbc": {
-   "w": 30.5,
-   "n": 60
-  },
-  "rabble|muster": {
    "w": 30,
    "n": 60
   },
+  "rabble|brdjinn": {
+   "w": 26.5,
+   "n": 60
+  },
+  "rabble|bw": {
+   "w": 29,
+   "n": 60
+  },
+  "rabble|elder": {
+   "w": 20,
+   "n": 60
+  },
+  "rabble|mbc": {
+   "w": 24,
+   "n": 60
+  },
+  "rabble|muster": {
+   "w": 31,
+   "n": 60
+  },
   "rabble|naya": {
-   "w": 41,
+   "w": 43,
    "n": 60
   },
   "rabble|skies": {
@@ -520,91 +520,91 @@
    "n": 60
   },
   "rabble|skieswall": {
-   "w": 41,
+   "w": 43,
    "n": 60
   },
   "rabble|stompy": {
-   "w": 31.5,
+   "w": 35.5,
    "n": 60
   },
   "rabble|tokens": {
-   "w": 19,
+   "w": 24,
    "n": 60
   },
   "rabble|urcontrol": {
-   "w": 56,
+   "w": 54.5,
    "n": 60
   },
   "rabble|wbbasilisk": {
-   "w": 32.5,
+   "w": 35.5,
    "n": 60
   },
   "rabble|wskies": {
-   "w": 13.5,
+   "w": 9,
    "n": 60
   },
   "skieswall|br": {
-   "w": 18,
-   "n": 60
-  },
-  "skieswall|brdjinn": {
-   "w": 15,
-   "n": 60
-  },
-  "skieswall|bw": {
-   "w": 23,
-   "n": 60
-  },
-  "skieswall|elder": {
-   "w": 22,
-   "n": 60
-  },
-  "skieswall|mbc": {
-   "w": 23,
-   "n": 60
-  },
-  "skieswall|muster": {
    "w": 29,
    "n": 60
   },
+  "skieswall|brdjinn": {
+   "w": 13,
+   "n": 60
+  },
+  "skieswall|bw": {
+   "w": 20,
+   "n": 60
+  },
+  "skieswall|elder": {
+   "w": 29,
+   "n": 60
+  },
+  "skieswall|mbc": {
+   "w": 20,
+   "n": 60
+  },
+  "skieswall|muster": {
+   "w": 24,
+   "n": 60
+  },
   "skieswall|naya": {
-   "w": 36,
+   "w": 38,
    "n": 60
   },
   "skieswall|rabble": {
-   "w": 19,
+   "w": 17,
    "n": 60
   },
   "skieswall|skies": {
-   "w": 22,
+   "w": 24,
    "n": 60
   },
   "skieswall|stompy": {
-   "w": 28,
-   "n": 60
-  },
-  "skieswall|tokens": {
-   "w": 25,
-   "n": 60
-  },
-  "skieswall|urcontrol": {
-   "w": 33,
-   "n": 60
-  },
-  "skieswall|wbbasilisk": {
-   "w": 57,
-   "n": 60
-  },
-  "skieswall|wskies": {
-   "w": 18,
-   "n": 60
-  },
-  "skies|br": {
    "w": 27,
    "n": 60
   },
+  "skieswall|tokens": {
+   "w": 24,
+   "n": 60
+  },
+  "skieswall|urcontrol": {
+   "w": 40,
+   "n": 60
+  },
+  "skieswall|wbbasilisk": {
+   "w": 58,
+   "n": 60
+  },
+  "skieswall|wskies": {
+   "w": 21,
+   "n": 60
+  },
+  "skies|br": {
+   "w": 26,
+   "n": 60
+  },
   "skies|brdjinn": {
-   "w": 28,
+   "w": 32,
    "n": 60
   },
   "skies|bw": {
@@ -612,19 +612,19 @@
    "n": 60
   },
   "skies|elder": {
-   "w": 24,
+   "w": 21,
    "n": 60
   },
   "skies|mbc": {
-   "w": 28,
+   "w": 31,
    "n": 60
   },
   "skies|muster": {
-   "w": 35,
+   "w": 28,
    "n": 60
   },
   "skies|naya": {
-   "w": 36,
+   "w": 40,
    "n": 60
   },
   "skies|rabble": {
@@ -632,7 +632,7 @@
    "n": 60
   },
   "skies|skieswall": {
-   "w": 38,
+   "w": 36,
    "n": 60
   },
   "skies|stompy": {
@@ -640,51 +640,51 @@
    "n": 60
   },
   "skies|tokens": {
-   "w": 33,
+   "w": 31,
    "n": 60
   },
   "skies|urcontrol": {
-   "w": 50.5,
+   "w": 51.5,
    "n": 60
   },
   "skies|wbbasilisk": {
-   "w": 54,
+   "w": 49,
    "n": 60
   },
   "skies|wskies": {
-   "w": 24,
+   "w": 23,
    "n": 60
   },
   "stompy|br": {
-   "w": 12,
+   "w": 16,
    "n": 60
   },
   "stompy|brdjinn": {
-   "w": 18,
+   "w": 20,
    "n": 60
   },
   "stompy|bw": {
-   "w": 26,
+   "w": 25,
    "n": 60
   },
   "stompy|elder": {
-   "w": 14,
+   "w": 15,
    "n": 60
   },
   "stompy|mbc": {
-   "w": 13,
+   "w": 12,
    "n": 60
   },
   "stompy|muster": {
-   "w": 40,
+   "w": 41,
    "n": 60
   },
   "stompy|naya": {
-   "w": 35,
+   "w": 34,
    "n": 60
   },
   "stompy|rabble": {
-   "w": 28.5,
+   "w": 24.5,
    "n": 60
   },
   "stompy|skies": {
@@ -692,23 +692,23 @@
    "n": 60
   },
   "stompy|skieswall": {
-   "w": 32,
+   "w": 33,
    "n": 60
   },
   "stompy|tokens": {
-   "w": 27,
+   "w": 32,
    "n": 60
   },
   "stompy|urcontrol": {
-   "w": 48.5,
+   "w": 44,
    "n": 60
   },
   "stompy|wbbasilisk": {
-   "w": 29,
+   "w": 28,
    "n": 60
   },
   "stompy|wskies": {
-   "w": 22,
+   "w": 7,
    "n": 60
   },
   "tokens|br": {
@@ -724,11 +724,11 @@
    "n": 60
   },
   "tokens|elder": {
-   "w": 29,
+   "w": 30,
    "n": 60
   },
   "tokens|mbc": {
-   "w": 33,
+   "w": 27,
    "n": 60
   },
   "tokens|muster": {
@@ -736,23 +736,23 @@
    "n": 60
   },
   "tokens|naya": {
-   "w": 28,
+   "w": 32,
    "n": 60
   },
   "tokens|rabble": {
-   "w": 41,
+   "w": 36,
    "n": 60
   },
   "tokens|skies": {
-   "w": 27,
+   "w": 29,
    "n": 60
   },
   "tokens|skieswall": {
-   "w": 35,
+   "w": 36,
    "n": 60
   },
   "tokens|stompy": {
-   "w": 33,
+   "w": 28,
    "n": 60
   },
   "tokens|urcontrol": {
@@ -760,55 +760,55 @@
    "n": 60
   },
   "tokens|wbbasilisk": {
-   "w": 53,
+   "w": 46,
    "n": 60
   },
   "tokens|wskies": {
-   "w": 13,
+   "w": 9,
    "n": 60
   },
   "urcontrol|br": {
-   "w": 11,
-   "n": 60
-  },
-  "urcontrol|brdjinn": {
    "w": 8,
    "n": 60
   },
+  "urcontrol|brdjinn": {
+   "w": 12,
+   "n": 60
+  },
   "urcontrol|bw": {
-   "w": 26,
+   "w": 17,
    "n": 60
   },
   "urcontrol|elder": {
-   "w": 2,
+   "w": 1,
    "n": 60
   },
   "urcontrol|mbc": {
-   "w": 3,
+   "w": 2,
    "n": 60
   },
   "urcontrol|muster": {
-   "w": 23.5,
+   "w": 17,
    "n": 60
   },
   "urcontrol|naya": {
-   "w": 33,
+   "w": 31,
    "n": 60
   },
   "urcontrol|rabble": {
-   "w": 4,
+   "w": 5.5,
    "n": 60
   },
   "urcontrol|skies": {
-   "w": 9.5,
+   "w": 8.5,
    "n": 60
   },
   "urcontrol|skieswall": {
-   "w": 27,
+   "w": 20,
    "n": 60
   },
   "urcontrol|stompy": {
-   "w": 11.5,
+   "w": 16,
    "n": 60
   },
   "urcontrol|tokens": {
@@ -816,19 +816,19 @@
    "n": 60
   },
   "urcontrol|wbbasilisk": {
-   "w": 30,
+   "w": 36,
    "n": 60
   },
   "urcontrol|wskies": {
-   "w": 22,
+   "w": 10,
    "n": 60
   },
   "wbbasilisk|br": {
-   "w": 6,
+   "w": 9,
    "n": 60
   },
   "wbbasilisk|brdjinn": {
-   "w": 16,
+   "w": 14,
    "n": 60
   },
   "wbbasilisk|bw": {
@@ -840,11 +840,11 @@
    "n": 60
   },
   "wbbasilisk|mbc": {
-   "w": 4,
+   "w": 6,
    "n": 60
   },
   "wbbasilisk|muster": {
-   "w": 7,
+   "w": 8,
    "n": 60
   },
   "wbbasilisk|naya": {
@@ -852,87 +852,87 @@
    "n": 60
   },
   "wbbasilisk|rabble": {
-   "w": 27.5,
+   "w": 24.5,
    "n": 60
   },
   "wbbasilisk|skies": {
-   "w": 6,
+   "w": 11,
    "n": 60
   },
   "wbbasilisk|skieswall": {
-   "w": 3,
+   "w": 2,
    "n": 60
   },
   "wbbasilisk|stompy": {
-   "w": 31,
-   "n": 60
-  },
-  "wbbasilisk|tokens": {
-   "w": 7,
-   "n": 60
-  },
-  "wbbasilisk|urcontrol": {
-   "w": 30,
-   "n": 60
-  },
-  "wbbasilisk|wskies": {
-   "w": 0,
-   "n": 60
-  },
-  "wskies|br": {
-   "w": 38,
-   "n": 60
-  },
-  "wskies|brdjinn": {
-   "w": 47,
-   "n": 60
-  },
-  "wskies|bw": {
    "w": 32,
    "n": 60
   },
-  "wskies|elder": {
-   "w": 38,
+  "wbbasilisk|tokens": {
+   "w": 14,
    "n": 60
   },
-  "wskies|mbc": {
-   "w": 30,
+  "wbbasilisk|urcontrol": {
+   "w": 24,
    "n": 60
   },
-  "wskies|muster": {
-   "w": 46,
+  "wbbasilisk|wskies": {
+   "w": 1,
    "n": 60
   },
-  "wskies|naya": {
-   "w": 28,
-   "n": 60
-  },
-  "wskies|rabble": {
-   "w": 46.5,
-   "n": 60
-  },
-  "wskies|skies": {
-   "w": 36,
-   "n": 60
-  },
-  "wskies|skieswall": {
-   "w": 42,
-   "n": 60
-  },
-  "wskies|stompy": {
-   "w": 38,
-   "n": 60
-  },
-  "wskies|tokens": {
+  "wskies|br": {
    "w": 47,
    "n": 60
   },
+  "wskies|brdjinn": {
+   "w": 49,
+   "n": 60
+  },
+  "wskies|bw": {
+   "w": 35,
+   "n": 60
+  },
+  "wskies|elder": {
+   "w": 39,
+   "n": 60
+  },
+  "wskies|mbc": {
+   "w": 42,
+   "n": 60
+  },
+  "wskies|muster": {
+   "w": 50,
+   "n": 60
+  },
+  "wskies|naya": {
+   "w": 32,
+   "n": 60
+  },
+  "wskies|rabble": {
+   "w": 51,
+   "n": 60
+  },
+  "wskies|skies": {
+   "w": 37,
+   "n": 60
+  },
+  "wskies|skieswall": {
+   "w": 39,
+   "n": 60
+  },
+  "wskies|stompy": {
+   "w": 53,
+   "n": 60
+  },
+  "wskies|tokens": {
+   "w": 51,
+   "n": 60
+  },
   "wskies|urcontrol": {
-   "w": 38,
+   "w": 50,
    "n": 60
   },
   "wskies|wbbasilisk": {
-   "w": 60,
+   "w": 59,
    "n": 60
   }
  }

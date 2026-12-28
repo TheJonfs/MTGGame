@@ -798,10 +798,6 @@
      "count": 4
     },
     {
-     "cardId": "restoration_angel",
-     "count": 4
-    },
-    {
      "cardId": "wave_of_reckoning",
      "count": 3
     },
@@ -816,6 +812,10 @@
     {
      "cardId": "karmic_mentor",
      "count": 2
+    },
+    {
+     "cardId": "king_of_the_plains",
+     "count": 4
     }
    ],
    "sideboard": [
@@ -856,7 +856,7 @@
      "count": 3
     }
    ],
-   "source": "S69 seed (the planner's): Peasant's White Skies, promoted whole.",
+   "source": "S69 seed (the planner's): Peasant's White Skies, promoted whole. S78 (the basic-land cycle, two seeds): 4 King of the Plains for Restoration Angel.",
    "poolAt": 287,
    "portOf": "peasant:wskies"
   },

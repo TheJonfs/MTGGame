@@ -4,52 +4,50 @@
 
 ## The table of record
 
-12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/nightbower/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-25; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/nightbower/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-27; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| the Muster | Boros Weenie (W R) | aggro | 64.0 | 61 | −5.8 | built |
-| Corona Midrange | Corona Midrange (R W g) | midrange | 63.7 | 61 | −0.3 | registered |
-| Mardu Control | Usher Control (W B R) | midrange | 57.6 | 54 | +0.8 | registered, guided |
-| Sultai Reeve (working name) | Sultai Control (U B g) | control | 55.0 | 55 | −1.6 | registered |
-| Hydro Rock | Hydro Rock (B G u) | midrange | 54.8 | 56 | −0.3 | registered, guided |
-| the Rabble | Mono-Red Goblins (R) | aggro | 53.9 | 53 | −7.5 | registered |
-| Gr Drakonyx | Gr Drakonyx (G R) | midrange | 53.6 | 54 | +0.7 | registered, guided |
-| the Pall | Usher Combo (B w r) | midrange | 50.5 | 49 | −1.8 | registered |
-| Grixis Abyss | Grixis Abyss (U B r) | midrange | 49.2 | 46 | +2.1 | registered, guided |
-| Sultai Mill (working name) | Sultai Mill (U B g) | control | 35.1 | 40 | −2.5 | built |
-| Bant Silt | Bant Mill Walls (U w g) | control | 34.5 | 35 | +10.1 | registered |
-| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 28.3 | 34 | +5.9 | registered |
+| Corona Midrange | Corona Midrange (R W g) | midrange | 69.2 | 61 | +5.8 | registered |
+| the Muster | Boros Weenie (W R) | aggro | 61.4 | 60 | −8.1 | built |
+| Mardu Control | Usher Control (W B R) | midrange | 57.3 | 54 | +1.1 | registered, guided |
+| Hydro Rock | Hydro Rock (B G u) | midrange | 56.3 | 56 | +1.3 | registered, guided |
+| Gr Drakonyx | Gr Drakonyx (G R) | midrange | 55.9 | 54 | +1.8 | registered, guided |
+| the Rabble | Mono-Red Goblins (R) | aggro | 55.3 | 53 | −6.2 | registered |
+| Sultai Reeve (working name) | Sultai Control (U B g) | control | 54.9 | 55 | −1.6 | registered |
+| the Pall | Usher Combo (B w r) | midrange | 48.6 | 49 | −3.1 | registered |
+| Grixis Abyss | Grixis Abyss (U B r) | midrange | 43.3 | 46 | −4.4 | registered, guided |
+| Sultai Mill (working name) | Sultai Mill (U B g) | control | 36.5 | 40 | −1.1 | built |
+| Bant Silt | Bant Mill Walls (U w g) | control | 33.1 | 36 | +8.5 | registered |
+| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 28.3 | 35 | +6.0 | registered |
 
 Archived (kept in the data, out of the field): none.
 
 ## Among the lists above 50 (S71a — a reading lens, not the draw)
 
-The 8 lists above 50 in matches, counted against one another only. A list that gains most of its record from the bottom of the field falls here; the field's seat draw still reads the whole table.
+The 7 lists above 50 in matches, counted against one another only. A list that gains most of its record from the bottom of the field falls here; the field's seat draw still reads the whole table.
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | Corona Midrange | 61.3 ± 4.7 | 63.7 | −2.4 |
-| 2 | the Muster | 57.7 ± 4.7 | 64.0 | −6.3 |
-| 3 | Mardu Control | 51.7 ± 4.8 | 57.6 | −5.9 |
-| 4 | Gr Drakonyx | 49.2 ± 4.8 | 53.6 | −4.4 |
-| 5 | Hydro Rock | 46.4 ± 4.8 | 54.8 | −8.4 |
-| 6 | the Rabble | 45.1 ± 4.8 | 53.9 | −8.8 |
-| 7 | Sultai Reeve (working name) | 45.0 ± 4.8 | 55.0 | −10.0 |
-| 8 | the Pall | 43.6 ± 4.7 | 50.5 | −6.9 |
+| 1 | Corona Midrange | 61.3 ± 5.0 | 69.2 | −8.0 |
+| 2 | the Muster | 56.1 ± 5.1 | 61.4 | −5.3 |
+| 3 | Gr Drakonyx | 49.0 ± 5.2 | 55.9 | −6.9 |
+| 4 | Mardu Control | 48.5 ± 5.2 | 57.3 | −8.8 |
+| 5 | Hydro Rock | 46.0 ± 5.1 | 56.3 | −10.3 |
+| 6 | Sultai Reeve (working name) | 45.6 ± 5.1 | 54.9 | −9.3 |
+| 7 | the Rabble | 43.6 ± 5.1 | 55.3 | −11.7 |
 
 Head to head (the row list's matches won, %):
 
-| | corona | muster | marducontrol | drakonyx | hydrorock | rabble | reeve | pall |
-|---|---|---|---|---|---|---|---|---|
-| **corona** | — | 55 | 58 | 58 | 63 | 72 | 55 | 68 |
-| **muster** | 45 | — | 58 | 68 | 55 | 66 | 50 | 62 |
-| **marducontrol** | 42 | 42 | — | 45 | 57 | 55 | 62 | 60 |
-| **drakonyx** | 43 | 32 | 55 | — | 57 | 52 | 48 | 58 |
-| **hydrorock** | 37 | 45 | 43 | 43 | — | 45 | 62 | 50 |
-| **rabble** | 28 | 34 | 45 | 48 | 55 | — | 57 | 48 |
-| **reeve** | 45 | 50 | 38 | 52 | 38 | 43 | — | 48 |
-| **pall** | 32 | 38 | 40 | 42 | 50 | 52 | 52 | — |
+| | corona | muster | drakonyx | marducontrol | hydrorock | reeve | rabble |
+|---|---|---|---|---|---|---|---|
+| **corona** | — | 53 | 51 | 62 | 65 | 65 | 72 |
+| **muster** | 47 | — | 65 | 57 | 53 | 48 | 67 |
+| **drakonyx** | 49 | 35 | — | 57 | 50 | 52 | 52 |
+| **marducontrol** | 38 | 43 | 43 | — | 53 | 62 | 52 |
+| **hydrorock** | 35 | 47 | 50 | 48 | — | 50 | 47 |
+| **reeve** | 35 | 52 | 48 | 38 | 50 | — | 50 |
+| **rabble** | 28 | 33 | 48 | 48 | 53 | 50 | — |
 
 ## Staples (ADR-170)
 
@@ -57,9 +55,21 @@ Nonland cards outside the restricted list that more than half of the 12 active l
 
 The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6 · Control Magic 6 · Rampaging Baloths 6 · Reaper's Forerunner 6 · The Meathook Massacre 6 · Abyssalume 5.
 
+## Corona Midrange — Corona Midrange (R W g)
+
+`corona` · midrange · game one 61 · matches 69.2
+
+- **Lands (27):** 1 Burnfallow · 1 Hearthspire · 11 Mountain · 9 Plains · 1 Plateau · 1 Sacred Foundry · 1 Shevelport · 1 Taiga · 1 Valakut, the Molten Pinnacle
+- **Creatures (19):** 1 Banishing Cleric · 1 Burnfallow Exuberant · 1 Captain of the Watch · 1 Corontzasol · 1 Daunting Terror · 1 Domain Pouncer · 1 Drakuseth, Maw of Flames · 1 Emeria Angel · 1 Flametongue Kavu · 1 Lumen, the Hearth Fire · 1 Rage Cobra · 1 Revivalist · 1 Reya Dawnbringer · 1 Seasoned Pyromancer · 1 Serra Angel · 1 Siege-Gang Commander · 1 Storm Shaman · 1 The Ruby Tyrant · 1 Wall of Reverence
+- **Other (14):** 1 Angelic Destiny · 1 Correspondence · 1 Discontinuous Flash · 1 Foxglove Dose · 1 Glorious Anthem · 1 Highland Ritual · 1 Intuitive Mastery · 1 Molten Rain · 1 Powerstone Minefield · 1 Pyroclasm · 1 Sacred Helix · 1 Swords to Plowshares · 1 Terrain Collapse · 1 Wrath of God
+- **Its fifteen (registered):** 1 Angel of the Ruins · 1 Artisan of Kozilek · 1 Char · 1 Dawnwing Marshal · 1 Disenchant · 1 Faerie Macabre · 1 Goblin Grenade · 1 Guttersnipe · 1 Karmic Mentor · 1 Lightning Bolt · 1 Restoration Angel · 1 Vigil Keeper · 1 Wave of Reckoning · 1 Tormod's Crypt · 1 Wall of Razors
+- **Its sideboard guide:** none — the general rules sideboard it.
+- **History:**
+  - contributed — S77 seed: naya's Corona Midrange, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Corontzasol, 1 Foxglove Dose, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby, 1 Swords to Plowshares, 1 Taiga, 2 Banishing Cleric, 2 Lumen, the Hearth Fire, 2 Pyroclasm, 2 Sacred Helix, 2 Wall of Reverence, 3 Burnfallow Exuberant, 3 Highland Ritual, 3 Plateau, 3 Sacred Foundry, 3 Storm Shaman, 3 Valakut, the Molten Pinnacle; +1 Angelic Destiny, 1 Captain of the Watch, 1 Correspondence, 1 Daunting Terror, 1 Discontinuous Flash, 1 Domain Pouncer, 1 Drakuseth, Maw of Flames, 1 Emeria Angel, 1 Flametongue Kavu, 1 Glorious Anthem, 1 Intuitive Mastery, 1 Molten Rain, 1 Powerstone Minefield, 1 Rage Cobra, 1 Revivalist, 1 Reya Dawnbringer, 1 Seasoned Pyromancer, 1 Serra Angel, 1 Siege-Gang Commander, 1 Terrain Collapse, 1 The Ruby Tyrant, 1 Wrath of God, 7 Mountain, 8 Plains. The fifteen: −2 Powerstone Minefield, 2 Wrath of God, 3 Flametongue Kavu, 3 Terrain Collapse; +1 Angel of the Ruins, 1 Artisan of Kozilek, 1 Char, 1 Dawnwing Marshal, 1 Disenchant, 1 Faerie Macabre, 1 Goblin Grenade, 1 Guttersnipe, 1 Karmic Mentor, 1 Lightning Bolt. S78: the fifteen broke the copy cap over the seventy-five; −1 Pyroclasm, 1 Wrath of God, 1 Powerstone Minefield, 1 Terrain Collapse, 1 Flametongue Kavu; +1 Restoration Angel, 1 Vigil Keeper, 1 Wave of Reckoning, 1 Tormod's Crypt, 1 Wall of Razors.
+
 ## the Muster — Boros Weenie (W R)
 
-`muster` · aggro · game one 61 · matches 64.0
+`muster` · aggro · game one 60 · matches 61.4
 
 - **Lands (25):** 1 Hearthspire · 7 Mountain · 14 Plains · 1 Plateau · 1 Sacred Foundry · 1 Secluded Steppe
 - **Creatures (21):** 1 Angel of the Ruins · 1 Artisan of Kozilek · 1 Burnfallow Exuberant · 1 Captain of the Watch · 1 Corontzasol · 1 Dawnwing Marshal · 1 Emeria Angel · 1 Flametongue Kavu · 1 Guttersnipe · 1 Karmic Mentor · 1 Lumen, the Hearth Fire · 1 Rage Cobra · 1 Restoration Angel · 1 Reya Dawnbringer · 1 Savannah Lions · 1 Seasoned Pyromancer · 1 Serra Angel · 1 Siege-Gang Commander · 1 Soul Warden · 1 Vigil Keeper · 1 Wall of Reverence
@@ -68,134 +78,108 @@ The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6
 - **History:**
   - contributed — S77 seed: open's the Muster, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Mox Pearl, 1 Mox Ruby, 1 Secluded Steppe, 1 Swords to Plowshares, 2 Dawnwing Marshal, 2 Emeria Angel, 2 Vigil Keeper, 3 Flametongue Kavu, 3 Glorious Anthem, 3 Lightning Bolt, 3 Plateau, 3 Raise the Alarm, 3 Sacred Foundry, 3 Savannah Lions, 3 Soul Warden; +1 Angel of the Ruins, 1 Angelic Destiny, 1 Artisan of Kozilek, 1 Burnfallow Exuberant, 1 Captain of the Watch, 1 Corontzasol, 1 Correspondence, 1 Discontinuous Flash, 1 Foxglove Dose, 1 Guttersnipe, 1 Intuitive Mastery, 1 Karmic Mentor, 1 Lumen, the Hearth Fire, 1 Molten Rain, 1 Powerstone Minefield, 1 Rage Cobra, 1 Restoration Angel, 1 Reya Dawnbringer, 1 Sacred Helix, 1 Seasoned Pyromancer, 1 Serra Angel, 1 Siege-Gang Commander, 1 Terrain Collapse, 1 Wall of Reverence, 1 Wrath of God, 3 Mountain, 7 Plains. The fifteen: none registered (the field builds one).
 
-## Corona Midrange — Corona Midrange (R W g)
-
-`corona` · midrange · game one 61 · matches 63.7
-
-- **Lands (27):** 1 Burnfallow · 1 Hearthspire · 11 Mountain · 9 Plains · 1 Plateau · 1 Sacred Foundry · 1 Shevelport · 1 Taiga · 1 Valakut, the Molten Pinnacle
-- **Creatures (19):** 1 Banishing Cleric · 1 Burnfallow Exuberant · 1 Captain of the Watch · 1 Corontzasol · 1 Daunting Terror · 1 Domain Pouncer · 1 Drakuseth, Maw of Flames · 1 Emeria Angel · 1 Flametongue Kavu · 1 Lumen, the Hearth Fire · 1 Rage Cobra · 1 Revivalist · 1 Reya Dawnbringer · 1 Seasoned Pyromancer · 1 Serra Angel · 1 Siege-Gang Commander · 1 Storm Shaman · 1 The Ruby Tyrant · 1 Wall of Reverence
-- **Other (14):** 1 Angelic Destiny · 1 Correspondence · 1 Discontinuous Flash · 1 Foxglove Dose · 1 Glorious Anthem · 1 Highland Ritual · 1 Intuitive Mastery · 1 Molten Rain · 1 Powerstone Minefield · 1 Pyroclasm · 1 Sacred Helix · 1 Swords to Plowshares · 1 Terrain Collapse · 1 Wrath of God
-- **Its fifteen (registered):** 1 Pyroclasm · 1 Wrath of God · 1 Powerstone Minefield · 1 Terrain Collapse · 1 Flametongue Kavu · 1 Angel of the Ruins · 1 Artisan of Kozilek · 1 Char · 1 Dawnwing Marshal · 1 Disenchant · 1 Faerie Macabre · 1 Goblin Grenade · 1 Guttersnipe · 1 Karmic Mentor · 1 Lightning Bolt
-- **Its sideboard guide:** none — the general rules sideboard it.
-- **History:**
-  - contributed — S77 seed: naya's Corona Midrange, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Corontzasol, 1 Foxglove Dose, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby, 1 Swords to Plowshares, 1 Taiga, 2 Banishing Cleric, 2 Lumen, the Hearth Fire, 2 Pyroclasm, 2 Sacred Helix, 2 Wall of Reverence, 3 Burnfallow Exuberant, 3 Highland Ritual, 3 Plateau, 3 Sacred Foundry, 3 Storm Shaman, 3 Valakut, the Molten Pinnacle; +1 Angelic Destiny, 1 Captain of the Watch, 1 Correspondence, 1 Daunting Terror, 1 Discontinuous Flash, 1 Domain Pouncer, 1 Drakuseth, Maw of Flames, 1 Emeria Angel, 1 Flametongue Kavu, 1 Glorious Anthem, 1 Intuitive Mastery, 1 Molten Rain, 1 Powerstone Minefield, 1 Rage Cobra, 1 Revivalist, 1 Reya Dawnbringer, 1 Seasoned Pyromancer, 1 Serra Angel, 1 Siege-Gang Commander, 1 Terrain Collapse, 1 The Ruby Tyrant, 1 Wrath of God, 7 Mountain, 8 Plains. The fifteen: −2 Powerstone Minefield, 2 Wrath of God, 3 Flametongue Kavu, 3 Terrain Collapse; +1 Angel of the Ruins, 1 Artisan of Kozilek, 1 Char, 1 Dawnwing Marshal, 1 Disenchant, 1 Faerie Macabre, 1 Goblin Grenade, 1 Guttersnipe, 1 Karmic Mentor, 1 Lightning Bolt.
-
 ## Mardu Control — Usher Control (W B R)
 
-`marducontrol` · midrange · game one 54 · matches 57.6
+`marducontrol` · midrange · game one 54 · matches 57.3
 
 - **Lands (24):** 1 Badlands · 1 Blood Crypt · 1 Cairnbrand · 1 Godless Shrine · 3 Mountain · 1 Obsidian Observatory · 7 Plains · 1 Plateau · 1 Sacred Foundry · 1 Scrubland · 6 Swamp
 - **Creatures (24):** 1 Blood Artist · 1 Burnfallow Exuberant · 1 Captain of the Watch · 1 Corontzasol · 1 Drana, Kalastria Bloodchief · 1 Dread Presence · 1 Emeria Angel · 1 Flametongue Kavu · 1 Glory Hound · 1 Hypnotic Specter · 1 Isaura, the Levy · 1 Lumen, the Hearth Fire · 1 Meliyan, the Torment · 1 Restoration Angel · 1 Reya Dawnbringer · 1 Seasoned Pyromancer · 1 Serra Angel · 1 Siege-Gang Commander · 1 Soul Warden · 1 Tainted Phoenix · 1 The Jet Witch · 1 The Usher · 1 Vampire Nighthawk · 1 Vigil Keeper
 - **Other (12):** 1 Angelic Destiny · 1 Bitterblossom · 1 Command of the Depths · 1 Graceful Restoration · 1 Phyrexian Purge · 1 Powerstone Minefield · 1 Sacred Helix · 1 Shadow Summoning · 1 Swords to Plowshares · 1 The Meathook Massacre · 1 Vindicate · 1 Wrath of God
-- **Its fifteen (registered):** 1 Tormod's Crypt · 1 Faerie Macabre · 1 Pyroclasm · 1 Flametongue Kavu · 1 Phyrexian Purge · 1 Sacred Helix · 1 Wrath of God · 1 Correspondence · 1 Daunting Terror · 1 Discontinuous Flash · 1 Disenchant · 1 Domain Pouncer · 1 Drakuseth, Maw of Flames · 1 Foxglove Dose · 1 Intuitive Mastery
+- **Its fifteen (registered):** 1 Tormod's Crypt · 1 Faerie Macabre · 1 Pyroclasm · 1 Correspondence · 1 Daunting Terror · 1 Discontinuous Flash · 1 Disenchant · 1 Domain Pouncer · 1 Drakuseth, Maw of Flames · 1 Foxglove Dose · 1 Intuitive Mastery · 1 Terrain Collapse · 1 Lightning Bolt · 1 Wall of Reverence · 1 Tendrils of Corruption
 - **Its sideboard guide** (the whole plan: the general rules do not run after it):
   - against a graveyard deck: 3 Tormod's Crypt in for Swords to Plowshares, then Vindicate
   - against a graveyard deck: 2 Faerie Macabre in for The Usher
   - against a graveyard deck: 1 Faerie Macabre in for Vindicate
   - against many small creatures (not many creatures of toughness three or more): 3 Pyroclasm in for Swords to Plowshares, then Vindicate, then Phyrexian Purge
-  - against many small creatures (not many creatures of toughness three or more): 2 Flametongue Kavu in for Swords to Plowshares, then Vindicate, then Phyrexian Purge
-  - against many small creatures (not many creatures of toughness three or more): 2 Wrath of God in for Swords to Plowshares, then Vindicate, then Phyrexian Purge
-  - against many small creatures (not many creatures of toughness three or more): 1 Sacred Helix in for Swords to Plowshares, then Vindicate, then Phyrexian Purge
-  - against many creatures of toughness three or more (not many small creatures): 2 Wrath of God in for Swords to Plowshares, then Vindicate
-  - against many creatures of toughness three or more (not many small creatures): 1 Sacred Helix in for Vindicate
   - against many small creatures: 3 Pyroclasm in for Soul Warden, then Blood Artist
-  - against many small creatures: 2 Flametongue Kavu in for Soul Warden, then Blood Artist
-  - against many small creatures: 2 Wrath of God in for Soul Warden, then Blood Artist
-  - against many small creatures: 1 Sacred Helix in for Soul Warden, then Blood Artist
 - **History:**
-  - contributed — S77 seed: open's Mardu Control, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 1 Phyrexian Purge, 1 Swords to Plowshares, 1 Wrath of God, 2 Lumen, the Hearth Fire, 2 Restoration Angel, 2 The Jet Witch, 2 The Usher, 3 Badlands, 3 Blood Artist, 3 Godless Shrine, 3 Plateau, 3 Scrubland, 3 Soul Warden, 3 Vampire Nighthawk, 3 Vindicate; +1 Angelic Destiny, 1 Bitterblossom, 1 Burnfallow Exuberant, 1 Captain of the Watch, 1 Command of the Depths, 1 Corontzasol, 1 Drana, Kalastria Bloodchief, 1 Dread Presence, 1 Emeria Angel, 1 Flametongue Kavu, 1 Glory Hound, 1 Graceful Restoration, 1 Hypnotic Specter, 1 Isaura, the Levy, 1 Meliyan, the Torment, 1 Powerstone Minefield, 1 Reya Dawnbringer, 1 Seasoned Pyromancer, 1 Serra Angel, 1 Shadow Summoning, 1 Siege-Gang Commander, 1 Tainted Phoenix, 1 The Meathook Massacre, 1 Vigil Keeper, 3 Mountain, 6 Swamp, 7 Plains. The fifteen: −1 Flametongue Kavu, 1 Wrath of God, 2 Faerie Macabre, 2 Pyroclasm, 2 Tormod's Crypt; +1 Correspondence, 1 Daunting Terror, 1 Discontinuous Flash, 1 Disenchant, 1 Domain Pouncer, 1 Drakuseth, Maw of Flames, 1 Foxglove Dose, 1 Intuitive Mastery.
-
-## Sultai Reeve (working name) — Sultai Control (U B g)
-
-`reeve` · control · game one 55 · matches 55.0
-
-- **Lands (26):** 1 Bayou · 5 Forest · 5 Island · 1 Nightbower · 1 Overgrown Tomb · 8 Swamp · 1 Tropical Island · 1 Underground Sea · 1 Volmaw · 1 Watery Grave · 1 Wrackroot
-- **Creatures (16):** 1 Abyssalume · 1 Clio, Lady of the Depths · 1 Drana, Kalastria Bloodchief · 1 Dread Presence · 1 Hydroilaur · 1 Mystic Snake · 1 Poison-Tip Archer · 1 Rampaging Baloths · 1 Reaper's Forerunner · 1 Seraphina, the Initiative · 1 The Emerald Keeper · 1 The Jet Witch · 1 The Reeve · 1 Titania, Protector of Argoth · 1 Wall of Blossoms · 1 Zinnia, the Undertow
-- **Other (18):** 1 Aether Mutation · 1 Bitterblossom · 1 Command of the Depths · 1 Confession · 1 Control Magic · 1 Counterspell · 1 Doom Blade · 1 Glimpse the Unthinkable · 1 Harmonize · 1 Hymn to Tourach · 1 Protocol · 1 Putrefy · 1 Rancor · 1 Temporal Spring · 1 Tendrils of Corruption · 1 The Meathook Massacre · 1 Undermine · 1 Zombify
-- **Its fifteen (registered):** 1 Tormod's Crypt · 1 Faerie Macabre · 1 Essence Scatter · 1 Duress · 1 Doom Blade · 1 Airship Crash · 1 Clutch Guard · 1 Correspondence · 1 Daunting Terror · 1 Discontinuous Flash · 1 Domain Pouncer · 1 Faerie Formation · 1 Glory Hound · 1 Revivalist · 1 Terrain Collapse
-- **Its sideboard guide:** none — the general rules sideboard it.
-- **History:**
-  - contributed — S77 seed: sultai's Sultai Reeve (working name), the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Overgrown Tomb, 1 Seraphina, the Initiative, 1 The Reeve, 1 Time Walk, 1 Watery Grave, 2 Control Magic, 2 Protocol, 3 Bayou, 3 Clio, Lady of the Depths, 3 Counterspell, 3 Putrefy, 3 Reaper's Forerunner, 3 Tropical Island, 3 Underground Sea, 3 Wall of Blossoms; +1 Abyssalume, 1 Aether Mutation, 1 Bitterblossom, 1 Command of the Depths, 1 Confession, 1 Doom Blade, 1 Drana, Kalastria Bloodchief, 1 Dread Presence, 1 Glimpse the Unthinkable, 1 Hydroilaur, 1 Hymn to Tourach, 1 Mystic Snake, 1 Poison-Tip Archer, 1 Rampaging Baloths, 1 Rancor, 1 Temporal Spring, 1 Tendrils of Corruption, 1 The Emerald Keeper, 1 The Jet Witch, 1 The Meathook Massacre, 1 Titania, Protector of Argoth, 1 Zinnia, the Undertow, 1 Zombify, 4 Island, 5 Forest, 7 Swamp. The fifteen: −2 Doom Blade, 2 Duress, 2 Essence Scatter, 2 Faerie Macabre, 2 Tormod's Crypt; +1 Airship Crash, 1 Clutch Guard, 1 Correspondence, 1 Daunting Terror, 1 Discontinuous Flash, 1 Domain Pouncer, 1 Faerie Formation, 1 Glory Hound, 1 Revivalist, 1 Terrain Collapse.
+  - contributed — S77 seed: open's Mardu Control, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 1 Phyrexian Purge, 1 Swords to Plowshares, 1 Wrath of God, 2 Lumen, the Hearth Fire, 2 Restoration Angel, 2 The Jet Witch, 2 The Usher, 3 Badlands, 3 Blood Artist, 3 Godless Shrine, 3 Plateau, 3 Scrubland, 3 Soul Warden, 3 Vampire Nighthawk, 3 Vindicate; +1 Angelic Destiny, 1 Bitterblossom, 1 Burnfallow Exuberant, 1 Captain of the Watch, 1 Command of the Depths, 1 Corontzasol, 1 Drana, Kalastria Bloodchief, 1 Dread Presence, 1 Emeria Angel, 1 Flametongue Kavu, 1 Glory Hound, 1 Graceful Restoration, 1 Hypnotic Specter, 1 Isaura, the Levy, 1 Meliyan, the Torment, 1 Powerstone Minefield, 1 Reya Dawnbringer, 1 Seasoned Pyromancer, 1 Serra Angel, 1 Shadow Summoning, 1 Siege-Gang Commander, 1 Tainted Phoenix, 1 The Meathook Massacre, 1 Vigil Keeper, 3 Mountain, 6 Swamp, 7 Plains. The fifteen: −1 Flametongue Kavu, 1 Wrath of God, 2 Faerie Macabre, 2 Pyroclasm, 2 Tormod's Crypt; +1 Correspondence, 1 Daunting Terror, 1 Discontinuous Flash, 1 Disenchant, 1 Domain Pouncer, 1 Drakuseth, Maw of Flames, 1 Foxglove Dose, 1 Intuitive Mastery. S78: the fifteen broke the copy cap over the seventy-five; −1 Flametongue Kavu, 1 Phyrexian Purge, 1 Sacred Helix, 1 Wrath of God; +1 Terrain Collapse, 1 Lightning Bolt, 1 Wall of Reverence, 1 Tendrils of Corruption.
 
 ## Hydro Rock — Hydro Rock (B G u)
 
-`hydrorock` · midrange · game one 56 · matches 54.8
+`hydrorock` · midrange · game one 56 · matches 56.3
 
 - **Lands (28):** 1 Bayou · 1 Breeding Pool · 7 Forest · 4 Island · 1 Nightbower · 1 Overgrown Tomb · 9 Swamp · 1 Tropical Island · 1 Underground Sea · 1 Volmaw · 1 Wrackroot
 - **Creatures (22):** 1 Abyssalume · 1 Clio, Lady of the Depths · 1 Clutch Guard · 1 Daunting Terror · 1 Domain Pouncer · 1 Drana, Kalastria Bloodchief · 1 Dread Presence · 1 Hydroilaur · 1 Mystic Snake · 1 Order Druid · 1 Poison-Tip Archer · 1 Rampaging Baloths · 1 Reaper's Forerunner · 1 Revivalist · 1 Seedborn Muse · 1 Seraphina, the Initiative · 1 The Emerald Keeper · 1 The Jet Witch · 1 The Reeve · 1 Titania, Protector of Argoth · 1 Vampire Nighthawk · 1 Zinnia, the Undertow
 - **Other (10):** 1 Command of the Depths · 1 Control Magic · 1 Correspondence · 1 Discontinuous Flash · 1 Glimpse the Unthinkable · 1 Putrefy · 1 Temporal Spring · 1 The Meathook Massacre · 1 Undermine · 1 Unearth
-- **Its fifteen (registered):** 1 Dungrove Elder · 1 Putrefy · 1 The Meathook Massacre · 1 The Reeve · 1 Drana, Kalastria Bloodchief · 1 Tendrils of Corruption · 1 Poison-Tip Archer · 1 Nekrataal · 1 Seraphina, the Initiative · 1 Vampire Nighthawk · 1 Aether Mutation · 1 Airship Crash · 1 Doom Blade · 1 Essence Scatter · 1 Faerie Formation
+- **Its fifteen (registered):** 1 Dungrove Elder · 1 Tendrils of Corruption · 1 Nekrataal · 1 Aether Mutation · 1 Airship Crash · 1 Doom Blade · 1 Essence Scatter · 1 Faerie Formation · 1 Glory Hound · 1 Terrain Collapse · 1 Arcanis the Omnipotent · 1 Undead Gargantuan · 1 Bitterblossom · 1 Tidewall · 1 Protocol
 - **Its sideboard guide** (the whole plan: the general rules do not run after it):
-  - against a creature deck or artifacts and enchantments: 2 Putrefy in for Seedborn Muse, then Mystic Snake
   - against a creature deck: 1 Tendrils of Corruption in for Unearth
 - **History:**
-  - contributed — S77 seed: sultai's Hydro Rock, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Breeding Pool, 1 Demonic Tutor, 1 Earthrise, 1 Hydroilaur, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Rampaging Baloths, 1 Seraphina, the Initiative, 1 The Meathook Massacre, 1 Time Walk, 2 Reaper's Forerunner, 2 The Jet Witch, 2 Vampire Nighthawk, 3 Bayou, 3 Order Druid, 3 Overgrown Tomb, 3 Tropical Island, 3 Underground Sea, 3 Unearth; +1 Abyssalume, 1 Clio, Lady of the Depths, 1 Clutch Guard, 1 Command of the Depths, 1 Control Magic, 1 Correspondence, 1 Daunting Terror, 1 Discontinuous Flash, 1 Domain Pouncer, 1 Drana, Kalastria Bloodchief, 1 Dread Presence, 1 Glimpse the Unthinkable, 1 Poison-Tip Archer, 1 Revivalist, 1 Temporal Spring, 1 The Emerald Keeper, 1 Titania, Protector of Argoth, 1 Undermine, 1 Zinnia, the Undertow, 4 Island, 5 Forest, 9 Swamp. The fifteen: −1 Putrefy, 1 The Meathook Massacre, 3 Dungrove Elder; +1 Aether Mutation, 1 Airship Crash, 1 Doom Blade, 1 Essence Scatter, 1 Faerie Formation. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds).
-
-## the Rabble — Mono-Red Goblins (R)
-
-`rabble` · aggro · game one 53 · matches 53.9
-
-- **Lands (22):** 1 Badlands · 1 Cairnbrand · 18 Mountain · 1 Tallyflame Court · 1 Volcanic Island
-- **Creatures (18):** 1 Artisan of Kozilek · 1 Boggart Brute · 1 Burnfallow Exuberant · 1 Dragon Mage · 1 Drakuseth, Maw of Flames · 1 Flametongue Kavu · 1 Goblin Chieftain · 1 Goblin Matron · 1 Guttersnipe · 1 Rage Cobra · 1 Raging Goblin · 1 Seasoned Pyromancer · 1 Shocking Sharpshooter · 1 Siege-Gang Commander · 1 Storm Shaman · 1 The Ruby Tyrant · 1 Wall of Razors · 1 Young Pyromancer
-- **Other (20):** 1 Abrade · 1 Altar of Dementia · 1 Basilisk Collar · 1 Blaze · 1 Bonesplitter · 1 Char · 1 Correspondence · 1 Dragon Fodder · 1 Foxglove Dose · 1 Goblin Grenade · 1 Highland Ritual · 1 Hordeling Outburst · 1 Intuitive Mastery · 1 Lightning Bolt · 1 Loxodon Warhammer · 1 Mind Stone · 1 Molten Rain · 1 Pyroclasm · 1 Shock · 1 Terrain Collapse
-- **Its fifteen (registered):** 1 The Ruby Tyrant · 1 Abrade · 1 Tormod's Crypt · 1 Faerie Macabre · 1 Arc Mage · 1 Brute Force · 1 Darksteel Myr · 1 Daunting Terror · 1 Furnace Whelp · 1 Goblin Piker · 1 Gray Ogre · 1 Hill Giant · 1 Orcish Lumberjack · 1 Skirk Prospector · 1 Thundersnake
-- **Its sideboard guide:** none — the general rules sideboard it.
-- **History:**
-  - contributed — S77 seed: open's the Rabble, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 Siege-Gang Commander, 3 Badlands, 3 Char, 3 Dragon Fodder, 3 Flametongue Kavu, 3 Goblin Chieftain, 3 Goblin Grenade, 3 Hordeling Outburst, 3 Lightning Bolt, 3 Raging Goblin, 3 Seasoned Pyromancer, 3 Volcanic Island; +1 Abrade, 1 Altar of Dementia, 1 Artisan of Kozilek, 1 Basilisk Collar, 1 Blaze, 1 Boggart Brute, 1 Bonesplitter, 1 Burnfallow Exuberant, 1 Correspondence, 1 Dragon Mage, 1 Drakuseth, Maw of Flames, 1 Foxglove Dose, 1 Goblin Matron, 1 Guttersnipe, 1 Highland Ritual, 1 Intuitive Mastery, 1 Loxodon Warhammer, 1 Mind Stone, 1 Molten Rain, 1 Pyroclasm, 1 Rage Cobra, 1 Shock, 1 Shocking Sharpshooter, 1 Storm Shaman, 1 Terrain Collapse, 1 The Ruby Tyrant, 1 Wall of Razors, 1 Young Pyromancer, 10 Mountain. The fifteen: −2 Abrade, 3 Faerie Macabre, 3 The Ruby Tyrant, 3 Tormod's Crypt; +1 Arc Mage, 1 Brute Force, 1 Darksteel Myr, 1 Daunting Terror, 1 Furnace Whelp, 1 Goblin Piker, 1 Gray Ogre, 1 Hill Giant, 1 Orcish Lumberjack, 1 Skirk Prospector, 1 Thundersnake.
+  - contributed — S77 seed: sultai's Hydro Rock, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Breeding Pool, 1 Demonic Tutor, 1 Earthrise, 1 Hydroilaur, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Rampaging Baloths, 1 Seraphina, the Initiative, 1 The Meathook Massacre, 1 Time Walk, 2 Reaper's Forerunner, 2 The Jet Witch, 2 Vampire Nighthawk, 3 Bayou, 3 Order Druid, 3 Overgrown Tomb, 3 Tropical Island, 3 Underground Sea, 3 Unearth; +1 Abyssalume, 1 Clio, Lady of the Depths, 1 Clutch Guard, 1 Command of the Depths, 1 Control Magic, 1 Correspondence, 1 Daunting Terror, 1 Discontinuous Flash, 1 Domain Pouncer, 1 Drana, Kalastria Bloodchief, 1 Dread Presence, 1 Glimpse the Unthinkable, 1 Poison-Tip Archer, 1 Revivalist, 1 Temporal Spring, 1 The Emerald Keeper, 1 Titania, Protector of Argoth, 1 Undermine, 1 Zinnia, the Undertow, 4 Island, 5 Forest, 9 Swamp. The fifteen: −1 Putrefy, 1 The Meathook Massacre, 3 Dungrove Elder; +1 Aether Mutation, 1 Airship Crash, 1 Doom Blade, 1 Essence Scatter, 1 Faerie Formation. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds). S78: the fifteen broke the copy cap over the seventy-five; −1 Putrefy, 1 The Meathook Massacre, 1 The Reeve, 1 Drana, Kalastria Bloodchief, 1 Poison-Tip Archer, 1 Seraphina, the Initiative, 1 Vampire Nighthawk; +1 Glory Hound, 1 Terrain Collapse, 1 Arcanis the Omnipotent, 1 Undead Gargantuan, 1 Bitterblossom, 1 Tidewall, 1 Protocol.
 
 ## Gr Drakonyx — Gr Drakonyx (G R)
 
-`drakonyx` · midrange · game one 54 · matches 53.6
+`drakonyx` · midrange · game one 54 · matches 55.9
 
 - **Lands (26):** 1 Burnfallow · 13 Forest · 9 Mountain · 1 Stomping Ground · 1 Taiga · 1 Valakut, the Molten Pinnacle
 - **Creatures (33):** 1 Artisan of Kozilek · 1 Baru, Wurmspeaker · 1 Birds of Paradise · 1 Burnfallow Exuberant · 1 Clutch Guard · 1 Daunting Terror · 1 Domain Pouncer · 1 Dragon Mage · 1 Drakonyx · 1 Drakuseth, Maw of Flames · 1 Dungrove Elder · 1 Flametongue Kavu · 1 Gaean Wurm · 1 Glory Hound · 1 Goblin Chieftain · 1 Guttersnipe · 1 Manaba · 1 Order Druid · 1 Pelakka Wurm · 1 Penumbra Wurm · 1 Rage Cobra · 1 Rampaging Baloths · 1 Reaper's Forerunner · 1 Seasoned Pyromancer · 1 Seedborn Muse · 1 Siege-Gang Commander · 1 The Emerald Keeper · 1 The Ruby Tyrant · 1 Titania, Protector of Argoth · 1 Voracious Cobra · 1 Wall of Razors · 1 Young Pyromancer · 1 Yuloke, the Animus
 - **Other (1):** 1 Savage Twister
-- **Its fifteen (registered):** 1 Voracious Cobra · 1 Pyroclasm · 1 Seasoned Pyromancer · 1 The Ruby Tyrant · 1 Airship Crash · 1 Correspondence · 1 Faerie Macabre · 1 Foxglove Dose · 1 Goblin Grenade · 1 Harmonize · 1 Intuitive Mastery · 1 Lightning Bolt · 1 Molten Rain · 1 Rancor · 1 Shocking Sharpshooter
+- **Its fifteen (registered):** 1 Pyroclasm · 1 Airship Crash · 1 Correspondence · 1 Faerie Macabre · 1 Foxglove Dose · 1 Goblin Grenade · 1 Harmonize · 1 Intuitive Mastery · 1 Lightning Bolt · 1 Molten Rain · 1 Rancor · 1 Shocking Sharpshooter · 1 Terrain Collapse · 1 Char · 1 Tormod's Crypt
 - **Its sideboard guide** (the whole plan: the general rules do not run after it):
   - against wide: 4 Pyroclasm in for Birds of Paradise
-  - against wide: 4 Voracious Cobra in for Manaba
-  - against wide: 3 The Ruby Tyrant in for The Emerald Keeper
 - **History:**
-  - contributed — S77 seed: temur's Gr Drakonyx, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby, 2 The Emerald Keeper, 3 Birds of Paradise, 3 Burnfallow Exuberant, 3 Drakonyx, 3 Flametongue Kavu, 3 Manaba, 3 Order Druid, 3 Reaper's Forerunner, 3 Stomping Ground, 3 Taiga, 3 Valakut, the Molten Pinnacle; +1 Artisan of Kozilek, 1 Baru, Wurmspeaker, 1 Clutch Guard, 1 Daunting Terror, 1 Domain Pouncer, 1 Dragon Mage, 1 Drakuseth, Maw of Flames, 1 Dungrove Elder, 1 Gaean Wurm, 1 Glory Hound, 1 Goblin Chieftain, 1 Guttersnipe, 1 Penumbra Wurm, 1 Rage Cobra, 1 Savage Twister, 1 Seasoned Pyromancer, 1 Seedborn Muse, 1 Siege-Gang Commander, 1 The Ruby Tyrant, 1 Titania, Protector of Argoth, 1 Voracious Cobra, 1 Wall of Razors, 1 Young Pyromancer, 1 Yuloke, the Animus, 3 Mountain, 9 Forest. The fifteen: −2 The Ruby Tyrant, 3 Pyroclasm, 3 Seasoned Pyromancer, 3 Voracious Cobra; +1 Airship Crash, 1 Correspondence, 1 Faerie Macabre, 1 Foxglove Dose, 1 Goblin Grenade, 1 Harmonize, 1 Intuitive Mastery, 1 Lightning Bolt, 1 Molten Rain, 1 Rancor, 1 Shocking Sharpshooter.
+  - contributed — S77 seed: temur's Gr Drakonyx, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby, 2 The Emerald Keeper, 3 Birds of Paradise, 3 Burnfallow Exuberant, 3 Drakonyx, 3 Flametongue Kavu, 3 Manaba, 3 Order Druid, 3 Reaper's Forerunner, 3 Stomping Ground, 3 Taiga, 3 Valakut, the Molten Pinnacle; +1 Artisan of Kozilek, 1 Baru, Wurmspeaker, 1 Clutch Guard, 1 Daunting Terror, 1 Domain Pouncer, 1 Dragon Mage, 1 Drakuseth, Maw of Flames, 1 Dungrove Elder, 1 Gaean Wurm, 1 Glory Hound, 1 Goblin Chieftain, 1 Guttersnipe, 1 Penumbra Wurm, 1 Rage Cobra, 1 Savage Twister, 1 Seasoned Pyromancer, 1 Seedborn Muse, 1 Siege-Gang Commander, 1 The Ruby Tyrant, 1 Titania, Protector of Argoth, 1 Voracious Cobra, 1 Wall of Razors, 1 Young Pyromancer, 1 Yuloke, the Animus, 3 Mountain, 9 Forest. The fifteen: −2 The Ruby Tyrant, 3 Pyroclasm, 3 Seasoned Pyromancer, 3 Voracious Cobra; +1 Airship Crash, 1 Correspondence, 1 Faerie Macabre, 1 Foxglove Dose, 1 Goblin Grenade, 1 Harmonize, 1 Intuitive Mastery, 1 Lightning Bolt, 1 Molten Rain, 1 Rancor, 1 Shocking Sharpshooter. S78: the fifteen broke the copy cap over the seventy-five; −1 Voracious Cobra, 1 Seasoned Pyromancer, 1 The Ruby Tyrant; +1 Terrain Collapse, 1 Char, 1 Tormod's Crypt.
+
+## the Rabble — Mono-Red Goblins (R)
+
+`rabble` · aggro · game one 53 · matches 55.3
+
+- **Lands (22):** 1 Badlands · 1 Cairnbrand · 18 Mountain · 1 Tallyflame Court · 1 Volcanic Island
+- **Creatures (18):** 1 Artisan of Kozilek · 1 Boggart Brute · 1 Burnfallow Exuberant · 1 Dragon Mage · 1 Drakuseth, Maw of Flames · 1 Flametongue Kavu · 1 Goblin Chieftain · 1 Goblin Matron · 1 Guttersnipe · 1 Rage Cobra · 1 Raging Goblin · 1 Seasoned Pyromancer · 1 Shocking Sharpshooter · 1 Siege-Gang Commander · 1 Storm Shaman · 1 The Ruby Tyrant · 1 Wall of Razors · 1 Young Pyromancer
+- **Other (20):** 1 Abrade · 1 Altar of Dementia · 1 Basilisk Collar · 1 Blaze · 1 Bonesplitter · 1 Char · 1 Correspondence · 1 Dragon Fodder · 1 Foxglove Dose · 1 Goblin Grenade · 1 Highland Ritual · 1 Hordeling Outburst · 1 Intuitive Mastery · 1 Lightning Bolt · 1 Loxodon Warhammer · 1 Mind Stone · 1 Molten Rain · 1 Pyroclasm · 1 Shock · 1 Terrain Collapse
+- **Its fifteen (registered):** 1 Tormod's Crypt · 1 Faerie Macabre · 1 Arc Mage · 1 Brute Force · 1 Darksteel Myr · 1 Daunting Terror · 1 Furnace Whelp · 1 Goblin Piker · 1 Gray Ogre · 1 Hill Giant · 1 Orcish Lumberjack · 1 Skirk Prospector · 1 Thundersnake · 1 Primal of the Mountains
+- **Its sideboard guide:** none — the general rules sideboard it.
+- **History:**
+  - contributed — S77 seed: open's the Rabble, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 Siege-Gang Commander, 3 Badlands, 3 Char, 3 Dragon Fodder, 3 Flametongue Kavu, 3 Goblin Chieftain, 3 Goblin Grenade, 3 Hordeling Outburst, 3 Lightning Bolt, 3 Raging Goblin, 3 Seasoned Pyromancer, 3 Volcanic Island; +1 Abrade, 1 Altar of Dementia, 1 Artisan of Kozilek, 1 Basilisk Collar, 1 Blaze, 1 Boggart Brute, 1 Bonesplitter, 1 Burnfallow Exuberant, 1 Correspondence, 1 Dragon Mage, 1 Drakuseth, Maw of Flames, 1 Foxglove Dose, 1 Goblin Matron, 1 Guttersnipe, 1 Highland Ritual, 1 Intuitive Mastery, 1 Loxodon Warhammer, 1 Mind Stone, 1 Molten Rain, 1 Pyroclasm, 1 Rage Cobra, 1 Shock, 1 Shocking Sharpshooter, 1 Storm Shaman, 1 Terrain Collapse, 1 The Ruby Tyrant, 1 Wall of Razors, 1 Young Pyromancer, 10 Mountain. The fifteen: −2 Abrade, 3 Faerie Macabre, 3 The Ruby Tyrant, 3 Tormod's Crypt; +1 Arc Mage, 1 Brute Force, 1 Darksteel Myr, 1 Daunting Terror, 1 Furnace Whelp, 1 Goblin Piker, 1 Gray Ogre, 1 Hill Giant, 1 Orcish Lumberjack, 1 Skirk Prospector, 1 Thundersnake. S78: the fifteen broke the copy cap over the seventy-five; −1 The Ruby Tyrant, 1 Abrade; +1 Primal of the Mountains (14 cards).
+
+## Sultai Reeve (working name) — Sultai Control (U B g)
+
+`reeve` · control · game one 55 · matches 54.9
+
+- **Lands (26):** 1 Bayou · 5 Forest · 5 Island · 1 Nightbower · 1 Overgrown Tomb · 8 Swamp · 1 Tropical Island · 1 Underground Sea · 1 Volmaw · 1 Watery Grave · 1 Wrackroot
+- **Creatures (16):** 1 Abyssalume · 1 Clio, Lady of the Depths · 1 Drana, Kalastria Bloodchief · 1 Dread Presence · 1 Hydroilaur · 1 Mystic Snake · 1 Poison-Tip Archer · 1 Rampaging Baloths · 1 Reaper's Forerunner · 1 Seraphina, the Initiative · 1 The Emerald Keeper · 1 The Jet Witch · 1 The Reeve · 1 Titania, Protector of Argoth · 1 Wall of Blossoms · 1 Zinnia, the Undertow
+- **Other (18):** 1 Aether Mutation · 1 Bitterblossom · 1 Command of the Depths · 1 Confession · 1 Control Magic · 1 Counterspell · 1 Doom Blade · 1 Glimpse the Unthinkable · 1 Harmonize · 1 Hymn to Tourach · 1 Protocol · 1 Putrefy · 1 Rancor · 1 Temporal Spring · 1 Tendrils of Corruption · 1 The Meathook Massacre · 1 Undermine · 1 Zombify
+- **Its fifteen (registered):** 1 Tormod's Crypt · 1 Faerie Macabre · 1 Essence Scatter · 1 Duress · 1 Airship Crash · 1 Clutch Guard · 1 Correspondence · 1 Daunting Terror · 1 Discontinuous Flash · 1 Domain Pouncer · 1 Faerie Formation · 1 Glory Hound · 1 Revivalist · 1 Terrain Collapse · 1 Arcanis the Omnipotent
+- **Its sideboard guide:** none — the general rules sideboard it.
+- **History:**
+  - contributed — S77 seed: sultai's Sultai Reeve (working name), the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Overgrown Tomb, 1 Seraphina, the Initiative, 1 The Reeve, 1 Time Walk, 1 Watery Grave, 2 Control Magic, 2 Protocol, 3 Bayou, 3 Clio, Lady of the Depths, 3 Counterspell, 3 Putrefy, 3 Reaper's Forerunner, 3 Tropical Island, 3 Underground Sea, 3 Wall of Blossoms; +1 Abyssalume, 1 Aether Mutation, 1 Bitterblossom, 1 Command of the Depths, 1 Confession, 1 Doom Blade, 1 Drana, Kalastria Bloodchief, 1 Dread Presence, 1 Glimpse the Unthinkable, 1 Hydroilaur, 1 Hymn to Tourach, 1 Mystic Snake, 1 Poison-Tip Archer, 1 Rampaging Baloths, 1 Rancor, 1 Temporal Spring, 1 Tendrils of Corruption, 1 The Emerald Keeper, 1 The Jet Witch, 1 The Meathook Massacre, 1 Titania, Protector of Argoth, 1 Zinnia, the Undertow, 1 Zombify, 4 Island, 5 Forest, 7 Swamp. The fifteen: −2 Doom Blade, 2 Duress, 2 Essence Scatter, 2 Faerie Macabre, 2 Tormod's Crypt; +1 Airship Crash, 1 Clutch Guard, 1 Correspondence, 1 Daunting Terror, 1 Discontinuous Flash, 1 Domain Pouncer, 1 Faerie Formation, 1 Glory Hound, 1 Revivalist, 1 Terrain Collapse. S78: the fifteen broke the copy cap over the seventy-five; −1 Doom Blade; +1 Arcanis the Omnipotent.
 
 ## the Pall — Usher Combo (B w r)
 
-`pall` · midrange · game one 49 · matches 50.5
+`pall` · midrange · game one 49 · matches 48.6
 
 - **Lands (25):** 1 Badlands · 1 Blood Crypt · 1 Cairnbrand · 1 Godless Shrine · 4 Mountain · 7 Plains · 1 Scrubland · 9 Swamp
 - **Creatures (20):** 1 Angel of the Ruins · 1 Artisan of Kozilek · 1 Blood Artist · 1 Burnfallow Exuberant · 1 Corontzasol · 1 Dawnwing Marshal · 1 Drana, Kalastria Bloodchief · 1 Emeria Angel · 1 Flametongue Kavu · 1 Hypnotic Specter · 1 Isaura, the Levy · 1 Lumen, the Hearth Fire · 1 Meliyan, the Torment · 1 Tainted Phoenix · 1 The Jet Witch · 1 The Usher · 1 Typhoid Rats · 1 Vampire Nighthawk · 1 Vigil Keeper · 1 Wall of Reverence
 - **Other (15):** 1 Angelic Destiny · 1 Bitterblossom · 1 Buried Alive · 1 Command of the Depths · 1 Dark Ritual · 1 Graceful Restoration · 1 Phyrexian Purge · 1 Powerstone Minefield · 1 Sacred Helix · 1 Shadow Summoning · 1 Tendrils of Corruption · 1 The Meathook Massacre · 1 Vindicate · 1 Wrath of God · 1 Zombify
-- **Its fifteen (registered):** 1 Tendrils of Corruption · 1 Drana, Kalastria Bloodchief · 1 Nekrataal · 1 Hymn to Tourach · 1 Indulgent Aristocrat · 1 Hypnotic Specter · 1 Correspondence · 1 Daunting Terror · 1 Discontinuous Flash · 1 Disenchant · 1 Domain Pouncer · 1 Drakuseth, Maw of Flames · 1 Dread Presence · 1 Faerie Macabre · 1 Foxglove Dose
+- **Its fifteen (registered):** 1 Nekrataal · 1 Hymn to Tourach · 1 Indulgent Aristocrat · 1 Correspondence · 1 Daunting Terror · 1 Discontinuous Flash · 1 Disenchant · 1 Domain Pouncer · 1 Drakuseth, Maw of Flames · 1 Dread Presence · 1 Faerie Macabre · 1 Foxglove Dose · 1 Glory Hound · 1 Swords to Plowshares · 1 Pyroclasm
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **Its plan** (loop): The Usher; set up by Buried Alive; started by Zombify, The Usher, Cairnbrand; dig The Jet Witch, Demonic Tutor; fuel Dark Ritual, Black Lotus, Mox Jet, Mox Pearl, Mox Ruby.
 - **History:**
-  - contributed — S77 seed: open's the Pall, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 1 Tendrils of Corruption, 3 Badlands, 3 Blood Artist, 3 Blood Crypt, 3 Buried Alive, 3 Dark Ritual, 3 Godless Shrine, 3 Scrubland, 3 The Jet Witch, 3 The Usher, 3 Typhoid Rats, 3 Vampire Nighthawk, 3 Zombify; +1 Angel of the Ruins, 1 Angelic Destiny, 1 Artisan of Kozilek, 1 Bitterblossom, 1 Burnfallow Exuberant, 1 Command of the Depths, 1 Corontzasol, 1 Dawnwing Marshal, 1 Drana, Kalastria Bloodchief, 1 Emeria Angel, 1 Flametongue Kavu, 1 Graceful Restoration, 1 Hypnotic Specter, 1 Isaura, the Levy, 1 Lumen, the Hearth Fire, 1 Meliyan, the Torment, 1 Phyrexian Purge, 1 Powerstone Minefield, 1 Sacred Helix, 1 Shadow Summoning, 1 Tainted Phoenix, 1 The Meathook Massacre, 1 Vigil Keeper, 1 Vindicate, 1 Wall of Reverence, 1 Wrath of God, 4 Mountain, 5 Swamp, 7 Plains. The fifteen: −1 Tendrils of Corruption, 2 Hypnotic Specter, 3 Hymn to Tourach, 3 Indulgent Aristocrat; +1 Correspondence, 1 Daunting Terror, 1 Discontinuous Flash, 1 Disenchant, 1 Domain Pouncer, 1 Drakuseth, Maw of Flames, 1 Dread Presence, 1 Faerie Macabre, 1 Foxglove Dose. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds).
+  - contributed — S77 seed: open's the Pall, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Jet, 1 Mox Pearl, 1 Mox Ruby, 1 Tendrils of Corruption, 3 Badlands, 3 Blood Artist, 3 Blood Crypt, 3 Buried Alive, 3 Dark Ritual, 3 Godless Shrine, 3 Scrubland, 3 The Jet Witch, 3 The Usher, 3 Typhoid Rats, 3 Vampire Nighthawk, 3 Zombify; +1 Angel of the Ruins, 1 Angelic Destiny, 1 Artisan of Kozilek, 1 Bitterblossom, 1 Burnfallow Exuberant, 1 Command of the Depths, 1 Corontzasol, 1 Dawnwing Marshal, 1 Drana, Kalastria Bloodchief, 1 Emeria Angel, 1 Flametongue Kavu, 1 Graceful Restoration, 1 Hypnotic Specter, 1 Isaura, the Levy, 1 Lumen, the Hearth Fire, 1 Meliyan, the Torment, 1 Phyrexian Purge, 1 Powerstone Minefield, 1 Sacred Helix, 1 Shadow Summoning, 1 Tainted Phoenix, 1 The Meathook Massacre, 1 Vigil Keeper, 1 Vindicate, 1 Wall of Reverence, 1 Wrath of God, 4 Mountain, 5 Swamp, 7 Plains. The fifteen: −1 Tendrils of Corruption, 2 Hypnotic Specter, 3 Hymn to Tourach, 3 Indulgent Aristocrat; +1 Correspondence, 1 Daunting Terror, 1 Discontinuous Flash, 1 Disenchant, 1 Domain Pouncer, 1 Drakuseth, Maw of Flames, 1 Dread Presence, 1 Faerie Macabre, 1 Foxglove Dose. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds). S78: the fifteen broke the copy cap over the seventy-five; −1 Tendrils of Corruption, 1 Drana, Kalastria Bloodchief, 1 Hypnotic Specter; +1 Glory Hound, 1 Swords to Plowshares, 1 Pyroclasm.
 
 ## Grixis Abyss — Grixis Abyss (U B r)
 
-`abyssalume` · midrange · game one 46 · matches 49.2
+`abyssalume` · midrange · game one 46 · matches 43.3
 
 - **Lands (28):** 1 Badlands · 1 Barren Moor · 1 Cairnbrand · 6 Island · 1 Lonely Sandbar · 5 Mountain · 8 Swamp · 1 Tallyflame Court · 1 Underground Sea · 1 Volcanic Island · 1 Volmaw · 1 Watery Grave
 - **Creatures (18):** 1 Abyssalume · 1 Clio, Lady of the Depths · 1 Clutch Guard · 1 Daunting Terror · 1 Drakuseth, Maw of Flames · 1 Drana, Kalastria Bloodchief · 1 Dread Presence · 1 Faerie Formation · 1 Flametongue Kavu · 1 Glory Hound · 1 Meliyan, the Torment · 1 Revivalist · 1 Tainted Phoenix · 1 The Jet Witch · 1 The Ruby Tyrant · 1 The Stoker · 1 Tidewall · 1 Vampire Nighthawk
 - **Other (14):** 1 Aetherbolt · 1 Bitterblossom · 1 Command of the Depths · 1 Control Magic · 1 Correspondence · 1 Discontinuous Flash · 1 Experimental Overload · 1 Glimpse the Unthinkable · 1 Intuitive Mastery · 1 Phyrexian Purge · 1 Pyroclasm · 1 Terrain Collapse · 1 The Meathook Massacre · 1 Undermine
-- **Its fifteen (registered):** 1 Foxglove Dose · 1 Protocol · 1 Nyxathid · 1 Control Magic · 1 Nekrataal · 1 Flametongue Kavu · 1 Lightning Bolt · 1 Arcanis the Omnipotent · 1 Essence Scatter · 1 Faerie Macabre · 1 Hymn to Tourach · 1 Hypnotic Specter · 1 Odile, the Tallyflame · 1 Seasoned Pyromancer · 1 Siege-Gang Commander
+- **Its fifteen (registered):** 1 Foxglove Dose · 1 Protocol · 1 Nyxathid · 1 Nekrataal · 1 Lightning Bolt · 1 Arcanis the Omnipotent · 1 Essence Scatter · 1 Faerie Macabre · 1 Hymn to Tourach · 1 Hypnotic Specter · 1 Odile, the Tallyflame · 1 Seasoned Pyromancer · 1 Siege-Gang Commander · 1 Undead Gargantuan · 1 Rage Cobra
 - **Its sideboard guide** (then the general rules run on what is left):
   - against many small creatures or wide: 3 Lightning Bolt in for Command of the Depths
-  - against many small creatures or wide: 2 Flametongue Kavu in for Command of the Depths, then The Jet Witch
   - against many small creatures or wide: 2 Nekrataal in for The Jet Witch
   - against many small creatures or wide: 2 Foxglove Dose in for The Jet Witch, then Correspondence
-  - against shrinks (not many small creatures or wide): 2 Flametongue Kavu in for Pyroclasm
   - against shrinks (not many small creatures or wide): 2 Protocol in for Pyroclasm, then The Meathook Massacre
-  - against shrinks: 2 Control Magic in for The Meathook Massacre
   - against shrinks (not many small creatures or wide): 2 Foxglove Dose in for Tidewall
   - against shrinks: 2 Nyxathid in for Tidewall, then Command of the Depths
   - against shrinks (not many small creatures or wide): 3 Lightning Bolt in for Command of the Depths
 - **History:**
-  - contributed — S77 seed: grixis's Grixis Abyss, the builder's repair under Nightbower's rule. The sixty: −1 Abyssalume, 1 Barren Moor, 1 Black Lotus, 1 Correspondence, 1 Demonic Tutor, 1 Flametongue Kavu, 1 Library of Alexandria, 1 Lonely Sandbar, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 Time Walk, 2 Pyroclasm, 2 The Jet Witch, 2 The Meathook Massacre, 2 Tidewall, 2 Vampire Nighthawk, 3 Badlands, 3 Clio, Lady of the Depths, 3 Command of the Depths, 3 Underground Sea, 3 Volcanic Island, 3 Watery Grave; +1 Aetherbolt, 1 Bitterblossom, 1 Clutch Guard, 1 Control Magic, 1 Daunting Terror, 1 Discontinuous Flash, 1 Drakuseth, Maw of Flames, 1 Dread Presence, 1 Experimental Overload, 1 Faerie Formation, 1 Glimpse the Unthinkable, 1 Glory Hound, 1 Intuitive Mastery, 1 Meliyan, the Torment, 1 Phyrexian Purge, 1 Revivalist, 1 Tainted Phoenix, 1 Terrain Collapse, 1 The Ruby Tyrant, 1 The Stoker, 1 Undermine, 5 Mountain, 6 Island, 8 Swamp. The fifteen: −1 Control Magic, 1 Flametongue Kavu, 1 Foxglove Dose, 1 Nekrataal, 1 Nyxathid, 1 Protocol, 2 Lightning Bolt; +1 Arcanis the Omnipotent, 1 Essence Scatter, 1 Faerie Macabre, 1 Hymn to Tourach, 1 Hypnotic Specter, 1 Odile, the Tallyflame, 1 Seasoned Pyromancer, 1 Siege-Gang Commander.
+  - contributed — S77 seed: grixis's Grixis Abyss, the builder's repair under Nightbower's rule. The sixty: −1 Abyssalume, 1 Barren Moor, 1 Black Lotus, 1 Correspondence, 1 Demonic Tutor, 1 Flametongue Kavu, 1 Library of Alexandria, 1 Lonely Sandbar, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 Time Walk, 2 Pyroclasm, 2 The Jet Witch, 2 The Meathook Massacre, 2 Tidewall, 2 Vampire Nighthawk, 3 Badlands, 3 Clio, Lady of the Depths, 3 Command of the Depths, 3 Underground Sea, 3 Volcanic Island, 3 Watery Grave; +1 Aetherbolt, 1 Bitterblossom, 1 Clutch Guard, 1 Control Magic, 1 Daunting Terror, 1 Discontinuous Flash, 1 Drakuseth, Maw of Flames, 1 Dread Presence, 1 Experimental Overload, 1 Faerie Formation, 1 Glimpse the Unthinkable, 1 Glory Hound, 1 Intuitive Mastery, 1 Meliyan, the Torment, 1 Phyrexian Purge, 1 Revivalist, 1 Tainted Phoenix, 1 Terrain Collapse, 1 The Ruby Tyrant, 1 The Stoker, 1 Undermine, 5 Mountain, 6 Island, 8 Swamp. The fifteen: −1 Control Magic, 1 Flametongue Kavu, 1 Foxglove Dose, 1 Nekrataal, 1 Nyxathid, 1 Protocol, 2 Lightning Bolt; +1 Arcanis the Omnipotent, 1 Essence Scatter, 1 Faerie Macabre, 1 Hymn to Tourach, 1 Hypnotic Specter, 1 Odile, the Tallyflame, 1 Seasoned Pyromancer, 1 Siege-Gang Commander. S78: the fifteen broke the copy cap over the seventy-five; −1 Control Magic, 1 Flametongue Kavu; +1 Undead Gargantuan, 1 Rage Cobra.
 
 ## Sultai Mill (working name) — Sultai Mill (U B g)
 
-`mill` · control · game one 40 · matches 35.1
+`mill` · control · game one 40 · matches 36.5
 
 - **Lands (25):** 1 Bayou · 4 Forest · 8 Island · 1 Nightbower · 5 Swamp · 1 Thawing Glaciers · 1 Tropical Island · 1 Underground Sea · 1 Volmaw · 1 Watery Grave · 1 Wrackroot
 - **Creatures (23):** 1 Abyssalume · 1 Arcanis the Omnipotent · 1 Baru, Wurmspeaker · 1 Clio, Lady of the Depths · 1 Dungrove Elder · 1 Faerie Formation · 1 Hedron Crab · 1 Hydroilaur · 1 Hypnotic Specter · 1 Mystic Snake · 1 Pelakka Wurm · 1 Poison-Tip Archer · 1 Rampaging Baloths · 1 Reaper's Forerunner · 1 Seraphina, the Initiative · 1 Silt Spirit · 1 The Jet Witch · 1 The Reeve · 1 The Sapphire Sage · 1 Tidewall · 1 Traumatizer · 1 Vampire Nighthawk · 1 Zinnia, the Undertow
@@ -206,25 +190,25 @@ The most played: Flametongue Kavu 7 · The Jet Witch 7 · Burnfallow Exuberant 6
 
 ## Bant Silt — Bant Mill Walls (U w g)
 
-`silt` · control · game one 35 · matches 34.5
+`silt` · control · game one 36 · matches 33.1
 
 - **Lands (26):** 1 Breeding Pool · 7 Forest · 6 Island · 5 Plains · 1 Ranksmere · 1 Savannah · 1 Shevelport · 1 Temple Garden · 1 Tropical Island · 1 Tundra · 1 Wrackroot
 - **Creatures (32):** 1 Arcane Collector · 1 Arcanis the Omnipotent · 1 Birds of Paradise · 1 Captain of the Watch · 1 Clutch Guard · 1 Domain Pouncer · 1 Dungrove Elder · 1 Emeria Angel · 1 Faerie Formation · 1 Faldor, the Muster · 1 Frondland Felidar · 1 Glory Hound · 1 Hedron Crab · 1 Manaba · 1 Mystic Snake · 1 Ovna, the Enchantress · 1 Pelakka Wurm · 1 Rampaging Baloths · 1 Reaper's Forerunner · 1 Revivalist · 1 Reya Dawnbringer · 1 Serra Angel · 1 Silt Spirit · 1 The Emerald Keeper · 1 The Sapphire Sage · 1 The Sower · 1 Tidewall · 1 Titania, Protector of Argoth · 1 Traumatizer · 1 Wall of Reverence · 1 Whelkin · 1 Zinnia, the Undertow
 - **Other (2):** 1 Absorb · 1 Control Magic
-- **Its fifteen (registered):** 1 Wave of Reckoning · 1 Control Magic · 1 Banishing Cleric · 1 Wall of Blossoms · 1 Airship Crash · 1 Command of the Depths · 1 Correspondence · 1 Discontinuous Flash · 1 Disenchant · 1 Essence Scatter · 1 Faerie Macabre · 1 Intuitive Mastery · 1 Protocol · 1 Swords to Plowshares · 1 Tormod's Crypt
+- **Its fifteen (registered):** 1 Wave of Reckoning · 1 Banishing Cleric · 1 Wall of Blossoms · 1 Airship Crash · 1 Command of the Depths · 1 Correspondence · 1 Discontinuous Flash · 1 Disenchant · 1 Essence Scatter · 1 Faerie Macabre · 1 Intuitive Mastery · 1 Protocol · 1 Swords to Plowshares · 1 Tormod's Crypt · 1 Temporal Spring
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **History:**
-  - contributed — S77 seed: bant's Bant Silt, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Time Walk, 1 Tundra, 1 Wall of Reverence, 2 Arcane Collector, 2 Manaba, 2 Whelkin, 3 Birds of Paradise, 3 Breeding Pool, 3 Hedron Crab, 3 Savannah, 3 Silt Spirit, 3 Temple Garden, 3 Tidewall, 3 Traumatizer, 3 Tropical Island; +1 Absorb, 1 Arcanis the Omnipotent, 1 Captain of the Watch, 1 Clutch Guard, 1 Control Magic, 1 Domain Pouncer, 1 Dungrove Elder, 1 Emeria Angel, 1 Faerie Formation, 1 Faldor, the Muster, 1 Frondland Felidar, 1 Glory Hound, 1 Mystic Snake, 1 Ovna, the Enchantress, 1 Pelakka Wurm, 1 Rampaging Baloths, 1 Reaper's Forerunner, 1 Revivalist, 1 Reya Dawnbringer, 1 Serra Angel, 1 The Emerald Keeper, 1 The Sapphire Sage, 1 Titania, Protector of Argoth, 1 Zinnia, the Undertow, 5 Plains, 6 Island, 7 Forest. The fifteen: −2 Wall of Blossoms, 3 Banishing Cleric, 3 Control Magic, 3 Wave of Reckoning; +1 Airship Crash, 1 Command of the Depths, 1 Correspondence, 1 Discontinuous Flash, 1 Disenchant, 1 Essence Scatter, 1 Faerie Macabre, 1 Intuitive Mastery, 1 Protocol, 1 Swords to Plowshares, 1 Tormod's Crypt.
+  - contributed — S77 seed: bant's Bant Silt, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Time Walk, 1 Tundra, 1 Wall of Reverence, 2 Arcane Collector, 2 Manaba, 2 Whelkin, 3 Birds of Paradise, 3 Breeding Pool, 3 Hedron Crab, 3 Savannah, 3 Silt Spirit, 3 Temple Garden, 3 Tidewall, 3 Traumatizer, 3 Tropical Island; +1 Absorb, 1 Arcanis the Omnipotent, 1 Captain of the Watch, 1 Clutch Guard, 1 Control Magic, 1 Domain Pouncer, 1 Dungrove Elder, 1 Emeria Angel, 1 Faerie Formation, 1 Faldor, the Muster, 1 Frondland Felidar, 1 Glory Hound, 1 Mystic Snake, 1 Ovna, the Enchantress, 1 Pelakka Wurm, 1 Rampaging Baloths, 1 Reaper's Forerunner, 1 Revivalist, 1 Reya Dawnbringer, 1 Serra Angel, 1 The Emerald Keeper, 1 The Sapphire Sage, 1 Titania, Protector of Argoth, 1 Zinnia, the Undertow, 5 Plains, 6 Island, 7 Forest. The fifteen: −2 Wall of Blossoms, 3 Banishing Cleric, 3 Control Magic, 3 Wave of Reckoning; +1 Airship Crash, 1 Command of the Depths, 1 Correspondence, 1 Discontinuous Flash, 1 Disenchant, 1 Essence Scatter, 1 Faerie Macabre, 1 Intuitive Mastery, 1 Protocol, 1 Swords to Plowshares, 1 Tormod's Crypt. S78: the fifteen broke the copy cap over the seventy-five; −1 Control Magic; +1 Temporal Spring.
 
 ## Countersnake — Four-Colour Countersnake (G U w b)
 
-`countersnake` · midrange · game one 34 · matches 28.3
+`countersnake` · midrange · game one 35 · matches 28.3
 
 - **Lands (23):** 1 Bayou · 4 Forest · 5 Island · 1 Obsidian Observatory · 2 Plains · 1 Savannah · 1 Shevelport · 5 Swamp · 1 Tropical Island · 1 Underground Sea · 1 Wrackroot
 - **Creatures (26):** 1 Abyssalume · 1 Birds of Paradise · 1 Clio, Lady of the Depths · 1 Deadly Recluse · 1 Faerie Formation · 1 Faldor, the Muster · 1 Frondland Felidar · 1 Hydroilaur · 1 Isaura, the Levy · 1 Mystic Snake · 1 Ovna, the Enchantress · 1 Poison-Tip Archer · 1 Rampaging Baloths · 1 Reaper's Forerunner · 1 Restoration Angel · 1 Seraphina, the Initiative · 1 The Dredger · 1 The Emerald Keeper · 1 The Jet Witch · 1 The Reeve · 1 The Sower · 1 The Warden · 1 Tidewall · 1 Wall of Blossoms · 1 Whelkin · 1 Zinnia, the Undertow
 - **Other (11):** 1 Absorb · 1 Control Magic · 1 Counterspell · 1 Glimpse the Unthinkable · 1 Putrefy · 1 Shadow Summoning · 1 Swords to Plowshares · 1 The Meathook Massacre · 1 Undermine · 1 Vindicate · 1 Wrath of God
-- **Its fifteen (registered):** 1 Tormod's Crypt · 1 Faerie Macabre · 1 Tidewall · 1 Wall of Blossoms · 1 Deadly Recluse · 1 Treetop Snarespinner · 1 Drana, Kalastria Bloodchief · 1 Temporal Spring · 1 Protocol · 1 Essence Scatter · 1 Airship Crash · 1 Clutch Guard · 1 Daunting Terror · 1 Disenchant · 1 Domain Pouncer
+- **Its fifteen (registered):** 1 Tormod's Crypt · 1 Faerie Macabre · 1 Treetop Snarespinner · 1 Drana, Kalastria Bloodchief · 1 Temporal Spring · 1 Protocol · 1 Essence Scatter · 1 Airship Crash · 1 Clutch Guard · 1 Daunting Terror · 1 Disenchant · 1 Domain Pouncer · 1 Command of the Depths · 1 Traumatizer · 1 Tendrils of Corruption
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **History:**
-  - contributed — S77 seed: open's Countersnake, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Deadly Recluse, 1 Demonic Tutor, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Mystic Snake, 1 Tidewall, 1 Time Walk, 1 Wall of Blossoms, 2 Clio, Lady of the Depths, 2 The Sower, 3 Bayou, 3 Birds of Paradise, 3 Counterspell, 3 Reaper's Forerunner, 3 Restoration Angel, 3 Savannah, 3 Swords to Plowshares, 3 Tropical Island, 3 Underground Sea; +1 Abyssalume, 1 Control Magic, 1 Faerie Formation, 1 Faldor, the Muster, 1 Frondland Felidar, 1 Glimpse the Unthinkable, 1 Hydroilaur, 1 Isaura, the Levy, 1 Ovna, the Enchantress, 1 Poison-Tip Archer, 1 Putrefy, 1 Rampaging Baloths, 1 Seraphina, the Initiative, 1 Shadow Summoning, 1 The Dredger, 1 The Emerald Keeper, 1 The Jet Witch, 1 The Meathook Massacre, 1 The Reeve, 1 The Warden, 1 Undermine, 1 Vindicate, 1 Whelkin, 1 Wrath of God, 1 Zinnia, the Undertow, 2 Plains, 4 Forest, 5 Island, 5 Swamp. The fifteen: −1 Essence Scatter, 1 Faerie Macabre, 1 Protocol, 1 Temporal Spring, 1 Tormod's Crypt; +1 Airship Crash, 1 Clutch Guard, 1 Daunting Terror, 1 Disenchant, 1 Domain Pouncer.
+  - contributed — S77 seed: open's Countersnake, the builder's repair under Nightbower's rule. The sixty: −1 Black Lotus, 1 Deadly Recluse, 1 Demonic Tutor, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Mystic Snake, 1 Tidewall, 1 Time Walk, 1 Wall of Blossoms, 2 Clio, Lady of the Depths, 2 The Sower, 3 Bayou, 3 Birds of Paradise, 3 Counterspell, 3 Reaper's Forerunner, 3 Restoration Angel, 3 Savannah, 3 Swords to Plowshares, 3 Tropical Island, 3 Underground Sea; +1 Abyssalume, 1 Control Magic, 1 Faerie Formation, 1 Faldor, the Muster, 1 Frondland Felidar, 1 Glimpse the Unthinkable, 1 Hydroilaur, 1 Isaura, the Levy, 1 Ovna, the Enchantress, 1 Poison-Tip Archer, 1 Putrefy, 1 Rampaging Baloths, 1 Seraphina, the Initiative, 1 Shadow Summoning, 1 The Dredger, 1 The Emerald Keeper, 1 The Jet Witch, 1 The Meathook Massacre, 1 The Reeve, 1 The Warden, 1 Undermine, 1 Vindicate, 1 Whelkin, 1 Wrath of God, 1 Zinnia, the Undertow, 2 Plains, 4 Forest, 5 Island, 5 Swamp. The fifteen: −1 Essence Scatter, 1 Faerie Macabre, 1 Protocol, 1 Temporal Spring, 1 Tormod's Crypt; +1 Airship Crash, 1 Clutch Guard, 1 Daunting Terror, 1 Disenchant, 1 Domain Pouncer. S78: the fifteen broke the copy cap over the seventy-five; −1 Tidewall, 1 Wall of Blossoms, 1 Deadly Recluse; +1 Command of the Depths, 1 Traumatizer, 1 Tendrils of Corruption.
 

@@ -3,10 +3,11 @@ import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadCardPool } from "@shandalar/cards/loader";
-import { CONSTRUCTED_FORMATS, HIGH_GROUNDS, OPEN_FORMAT, PHASE_THREE_DRAFTS, POWER_IDS, phaseThreeJourneyRule } from "./formats.js";
+import { CONSTRUCTED_FORMATS, HIGH_GROUNDS, OPEN_FORMAT, PHASE_THREE_DRAFTS, POWER_IDS, phaseThreeJourneyRule, fieldFormat } from "./formats.js";
 import { authoredLists } from "./authored-lists.js";
 import { buildConstructedDeck, buildSideboard, cardLegal, copyCap } from "./constructed-builder.js";
-import { checkDeck, copyLimit, describeDeckRule, isBasic, tierKey, validateDeckRule, type DeckRule } from "./legality.js";
+import { checkDeck, copyLimit, describeDeckRule, isBasic, sideboardProblem, tierKey, validateDeckRule, type DeckRule } from "./legality.js";
+import { FORMAT_DECKS } from "@shandalar/sim/open-decks";
 import type { Decklist } from "./state.js";
 import { answersCreatures, answersRelics } from "./sideboard-ai.js";
 
@@ -132,10 +133,10 @@ describe("S75 Part 2 — landsWithin, creatureShape, and forty cards", () => {
 });
 
 describe("S75 — the five draft gates", () => {
-  it("are drafts: on no door; each bans the Power in the Convocation's reading and keeps the High Grounds at one; the Journey's reading lets the Power back", () => {
+  it("are on no door but Hearthspire's (Chris, 2026-12-28); each bans the Power in the Convocation's reading and keeps the High Grounds at one; the Journey's reading lets the Power back", () => {
     expect(PHASE_THREE_DRAFTS.map((f) => f.ground)).toEqual(["burnfallow", "ranksmere", "nightbower", "hearthspire", "volmaw"]);
     for (const f of PHASE_THREE_DRAFTS) {
-      expect(CONSTRUCTED_FORMATS.some((c) => c.id === f.id), f.id).toBe(false);
+      expect(CONSTRUCTED_FORMATS.some((c) => c.id === f.id), f.id).toBe(f.ground === "hearthspire");
       expect(validateDeckRule(f.rule, f.id)).toEqual([]);
       for (const p of POWER_IDS) { expect(cardLegal(d(p), f.rule), `${f.id} ${p}`).toBe(false); if (p !== "library_of_alexandria" || f.ground !== "burnfallow") expect(cardLegal(d(p), phaseThreeJourneyRule(f)), `${f.id} journey ${p}`).toBe(true); }
       for (const g of HIGH_GROUNDS) expect(copyCap(d(g), f.rule)).toBe(1);
@@ -166,5 +167,19 @@ describe("S75 — the five draft gates", () => {
     expect(b.deck.filter((e) => d(e.cardId).types.includes("Land")).every((e) => isBasic(e.cardId) || (HIGH_GROUNDS as readonly string[]).includes(e.cardId))).toBe(true);
     expect(b.cut.some((c) => c.cardId === "bayou")).toBe(true);
     expect(b.check.ok).toBe(true);
+  });
+});
+
+describe("S78: a registered fifteen is legal beside its sixty, the two halves added together", () => {
+  it("four in the sixty and two in the fifteen is six", () => {
+    expect(sideboardProblem([{ cardId: "putrefy", count: 4 }], [{ cardId: "putrefy", count: 2 }], { label: "x" }, cards)).toMatch(/×6 exceeds/);
+    expect(sideboardProblem([{ cardId: "putrefy", count: 2 }, { cardId: "swamp", count: 30 }], [{ cardId: "putrefy", count: 2 }, { cardId: "swamp", count: 3 }], { label: "x" }, cards)).toBeNull();
+  });
+  it("every registered list of every field passes", () => {
+    const bad: string[] = [];
+    for (const [id, decks] of Object.entries(FORMAT_DECKS)) for (const l of Object.values(decks)) {
+      const p = l.sideboard ? sideboardProblem([...l.decklist], [...l.sideboard], fieldFormat(id)!.rule, cards) : null; if (p) bad.push(`${id}:${l.key}: ${p}`);
+    }
+    expect(bad).toEqual([]);
   });
 });

@@ -19,7 +19,7 @@ import { loadCardPool } from "@shandalar/cards/loader";
 import { FORMAT_DECKS } from "@shandalar/sim/open-decks";
 import { fieldFormat, type ConstructedFormat } from "./formats.js";
 import { buildConstructedDeck, buildSideboard, scaledTo } from "./constructed-builder.js";
-import { checkDeck, isBasic, unsized } from "./legality.js";
+import { checkDeck, isBasic, sideboardProblem, unsized } from "./legality.js";
 import { answersCreatures, answersRelics } from "./sideboard-ai.js";
 import type { CardRatingTable } from "./rating.js";
 import type { Decklist } from "./state.js";
@@ -38,14 +38,6 @@ const asMap = (l: Decklist) => new Map(l.map((e) => [e.cardId, e.count]));
 /** The repair is made at sixty with no ceiling (a forty-card format's lists are cut afterwards). */
 const sixty: ConstructedFormat = { ...format, rule: { ...unsized(format.rule), minCards: 60 } };
 
-/** A registered fifteen beside its deck: fifteen cards at most, and the seventy-five within the copy caps and the
- * per-card rules (open-gen-cli's check, which is not exported). True when it has a problem. */
-function checkSideboardList(deck: Decklist, side: Decklist, rule: ConstructedFormat["rule"], cards: typeof pool): string | null {
-  const n = size(side); if (n > 15) return `${n} cards`;
-  const both = [...deck, ...side.filter((e) => !isBasic(e.cardId))];
-  const c = checkDeck(both, null, unsized(rule), cards);
-  return c.ok ? null : c.problems.join("; ");
-}
 const diff = (a: Decklist, b: Decklist) => {
   const A = asMap(a), B = asMap(b), out: string[] = [], inn: string[] = [];
   for (const id of new Set([...A.keys(), ...B.keys()])) { const d = (B.get(id) ?? 0) - (A.get(id) ?? 0); if (d < 0) out.push(`${-d} ${name(id)}`); if (d > 0) inn.push(`${d} ${name(id)}`); }
@@ -78,7 +70,7 @@ for (const spec of SPECS) {
   const swapLine = d.out.length ? `−${d.out.join(", ")}; +${d.in.join(", ")}` : "nothing";
   let side: Decklist | undefined = l.sideboard ? [...l.sideboard] : undefined, sideNote = "none registered (the field builds one)", whole = false;
   if (side) {
-    if (!checkSideboardList(deck, side, format.rule as never, pool)) { whole = true; sideNote = "carried whole"; }
+    if (!sideboardProblem(deck, side, format.rule as never, pool)) { whole = true; sideNote = "carried whole"; }
     else {
       // drop what the rule takes one copy at a time, then fill from the builder's fifteen for the new deck
       const kept: Decklist = [];
@@ -87,7 +79,7 @@ for (const spec of SPECS) {
       for (const e of built) for (let i = 0; i < e.count && size(kept) < 15; i++) { const trial = [...kept]; const at = trial.find((x) => x.cardId === e.cardId); if (at) trial[trial.indexOf(at)] = { cardId: e.cardId, count: at.count + 1 }; else trial.push({ cardId: e.cardId, count: 1 }); if (!partialProblem(deck, trial)) { kept.length = 0; kept.push(...trial); } }
       const sd = diff(side, kept);
       side = kept; sideNote = `−${sd.out.join(", ") || "nothing"}; +${sd.in.join(", ") || "nothing"}`;
-      if (size(side) !== 15 || checkSideboardList(deck, side, format.rule as never, pool)) { sideNote += ` — NOT a legal fifteen (${size(side)} cards): dropped`; side = undefined; }
+      if (size(side) !== 15 || sideboardProblem(deck, side, format.rule as never, pool)) { sideNote += ` — NOT a legal fifteen (${size(side)} cards): dropped`; side = undefined; }
     }
   }
   const g = fileOf(f).guides?.[k];
@@ -114,7 +106,7 @@ function partialProblem(deck: Decklist, side: Decklist): boolean {
   // pad with a basic the deck may always add, so only the cards themselves are judged
   const basic = ["swamp", "island", "forest", "mountain", "plains"].find((b) => pool.has(b) && isBasic(b))!;
   const padded = filler > 0 ? [...side.filter((e) => e.cardId !== basic), { cardId: basic, count: filler + (side.find((e) => e.cardId === basic)?.count ?? 0) }] : side;
-  return !!checkSideboardList(deck, padded, format!.rule as never, pool);
+  return !!sideboardProblem(deck, padded, format!.rule as never, pool);
 }
 
 const head = [`### ${format.name} — ${lists.length} seeds${failed.length ? `, ${failed.length} the repair could not make legal` : ""}`, "", "| list | from | archetype | leaves the sixty | comes in | lands before | lands after | result | the fifteen |", "|---|---|---|---|---|---|---|---|---|", ...report];
