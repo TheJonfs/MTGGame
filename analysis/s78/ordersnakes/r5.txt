@@ -1,0 +1,7 @@
+1 decks, 0 bad 
+11 jobs, failed 0 23 s
+fleur          53.5 (-1.5±3.2) corona 59 drakon 55 hydror 54 abyssa 57 rabble 43 muster 48 reeve 53 marduc 48 pall 56 counte 48 mill 67
+2 decks, 0 bad 
+22 jobs, failed 0 40 s
+fleur          54.5 (-1.9±3.1) corona 61 drakon 58 hydror 51 abyssa 69 rabble 47 muster 52 reeve 51 marduc 48 pall 48 counte 56 mill 58
+baloths        57.4 (+1.0±1.1) corona 62 drakon 53 hydror 56 abyssa 69 rabble 50 muster 60 reeve 52 marduc 58 pall 48 counte 55 mill 68

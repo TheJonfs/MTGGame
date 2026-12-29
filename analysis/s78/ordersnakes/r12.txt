@@ -1,0 +1,9 @@
+base       54.1  +0.00 ± 0.00  n 2200  by seed [0.0, 0.0]
+mtnfor     55.0  +0.95 ± 0.85  n 2200  by seed [1.1, 0.8]
+swpfor     55.6  +1.50 ± 0.80  n 2200  by seed [0.7, 2.3]
+cinqfor    55.3  +1.25 ± 1.01  n 2200  by seed [1.0, 1.5]
+cinqbal    55.0  +0.95 ± 0.77  n 2200  by seed [0.7, 1.2]
+keepfor    54.2  +0.09 ± 1.15  n 2200  by seed [0.0, 0.2]
+houndfor   54.4  +0.30 ± 1.14  n 2200  by seed [-0.4, 1.0]
+base by opponent {'corona': 63, 'drakonyx': 56, 'hydrorock': 56, 'abyssalume': 58, 'rabble': 46, 'muster': 53, 'reeve': 51, 'marducontrol': 52, 'pall': 50, 'countersnake': 51, 'mill': 58}
+277 s

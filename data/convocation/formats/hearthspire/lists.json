@@ -145,12 +145,72 @@
      "wide"
     ]
    }
+  ],
+  "ordersnakes": [
+   {
+    "in": "wall_of_razors",
+    "n": 3,
+    "out": [
+     "shocking_sharpshooter"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "wall_of_blossoms",
+    "n": 4,
+    "out": [
+     "rage_cobra",
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "dungrove_elder",
+    "n": 2,
+    "out": [
+     "glory_hound",
+     "clutch_guard"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "treetop_snarespinner",
+    "n": 1,
+    "out": [
+     "daunting_terror"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "airship_crash",
+    "n": 3,
+    "out": [
+     "glory_hound",
+     "clutch_guard",
+     "daunting_terror"
+    ],
+    "when": [
+     "creatureDeck"
+    ],
+    "unless": [
+     "wide"
+    ]
+   }
   ]
  },
  "guidesOnly": [
   "drakonyx",
   "hydrorock",
-  "marducontrol"
+  "marducontrol",
+  "ordersnakes"
  ],
  "outRules": {},
  "lists": [
@@ -1897,6 +1957,178 @@
     {
      "cardId": "wall_of_air",
      "count": 2
+    }
+   ]
+  },
+  {
+   "key": "ordersnakes",
+   "name": "Order Snakes",
+   "title": "Fight and Fetch (G R B)",
+   "archetype": "midrange",
+   "poolAt": 340,
+   "source": "S78 (Chris's, 2026-12-29): 15–1 in the Swiss and 3–0 in the bracket of a Hearthspire Grand Convocation (event 501247; 37–10 in the games logged, 18–0 on the play and 19–10 on the draw; the match lost was to Mardu Control in round 13; the third game of the final, against the Rabble, was lost once and restarted, on his word). Order Druid into one-of legends and fatties — Drakonyx, Rampaging Baloths, The Reaper, Hydroilaur (17–1 in games where he cracked one) — over Manaba, Birds, Rage Cobra and Shocking Sharpshooter, with Flametongue Kavu and Reaper's Forerunner to fight; a single Cinquefont, five for five when it reached the battlefield. The sixty and the fifteen as he played them; the guide is read from his swaps.",
+   "decklist": [
+    {
+     "cardId": "birds_of_paradise",
+     "count": 3
+    },
+    {
+     "cardId": "manaba",
+     "count": 3
+    },
+    {
+     "cardId": "clutch_guard",
+     "count": 1
+    },
+    {
+     "cardId": "glory_hound",
+     "count": 1
+    },
+    {
+     "cardId": "foxglove_dose",
+     "count": 2
+    },
+    {
+     "cardId": "rage_cobra",
+     "count": 3
+    },
+    {
+     "cardId": "shocking_sharpshooter",
+     "count": 3
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 3
+    },
+    {
+     "cardId": "order_druid",
+     "count": 3
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 3
+    },
+    {
+     "cardId": "seasoned_pyromancer",
+     "count": 2
+    },
+    {
+     "cardId": "voracious_cobra",
+     "count": 1
+    },
+    {
+     "cardId": "the_emerald_keeper",
+     "count": 1
+    },
+    {
+     "cardId": "the_reaper",
+     "count": 1
+    },
+    {
+     "cardId": "the_cinquefont",
+     "count": 1
+    },
+    {
+     "cardId": "rampaging_baloths",
+     "count": 1
+    },
+    {
+     "cardId": "pelakka_wurm",
+     "count": 1
+    },
+    {
+     "cardId": "hydroilaur",
+     "count": 1
+    },
+    {
+     "cardId": "drakonyx",
+     "count": 1
+    },
+    {
+     "cardId": "swamp",
+     "count": 1
+    },
+    {
+     "cardId": "mountain",
+     "count": 3
+    },
+    {
+     "cardId": "forest",
+     "count": 4
+    },
+    {
+     "cardId": "badlands",
+     "count": 1
+    },
+    {
+     "cardId": "bayou",
+     "count": 1
+    },
+    {
+     "cardId": "blood_crypt",
+     "count": 3
+    },
+    {
+     "cardId": "burnfallow",
+     "count": 1
+    },
+    {
+     "cardId": "cairnbrand",
+     "count": 1
+    },
+    {
+     "cardId": "nightbower",
+     "count": 1
+    },
+    {
+     "cardId": "overgrown_tomb",
+     "count": 3
+    },
+    {
+     "cardId": "taiga",
+     "count": 1
+    },
+    {
+     "cardId": "stomping_ground",
+     "count": 3
+    },
+    {
+     "cardId": "daunting_terror",
+     "count": 1
+    },
+    {
+     "cardId": "correspondence",
+     "count": 1
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "wall_of_razors",
+     "count": 3
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 4
+    },
+    {
+     "cardId": "airship_crash",
+     "count": 3
+    },
+    {
+     "cardId": "dungrove_elder",
+     "count": 2
+    },
+    {
+     "cardId": "treetop_snarespinner",
+     "count": 1
+    },
+    {
+     "cardId": "seedborn_muse",
+     "count": 1
+    },
+    {
+     "cardId": "penumbra_wurm",
+     "count": 1
     }
    ]
   }

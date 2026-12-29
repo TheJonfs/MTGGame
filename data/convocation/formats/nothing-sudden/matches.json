@@ -1,96 +1,96 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-27",
+ "when": "2026-12-29",
  "matchesAPairing": 60,
  "byList": {
   "countersnake": {
-   "matches": 37.4,
-   "gameOne": 43.6,
-   "later": 41.2,
+   "matches": 37.7,
+   "gameOne": 42.5,
+   "later": 41.8,
    "n": 840
   },
   "dragons": {
-   "matches": 39.3,
-   "gameOne": 40.9,
-   "later": 43.6,
+   "matches": 37.8,
+   "gameOne": 40.1,
+   "later": 42.5,
    "n": 840
   },
   "drakonyx": {
-   "matches": 60.5,
-   "gameOne": 59,
-   "later": 55.2,
+   "matches": 65.7,
+   "gameOne": 63.5,
+   "later": 58.8,
    "n": 840
   },
   "elder": {
-   "matches": 64.6,
-   "gameOne": 58,
-   "later": 60.4,
+   "matches": 62.6,
+   "gameOne": 57.1,
+   "later": 58.5,
    "n": 840
   },
   "emeraldsnakes": {
-   "matches": 68.9,
-   "gameOne": 64,
-   "later": 60.8,
+   "matches": 66.2,
+   "gameOne": 61.4,
+   "later": 59.5,
    "n": 840
   },
   "flashsnakes": {
-   "matches": 66.1,
-   "gameOne": 59.3,
-   "later": 61.4,
+   "matches": 72.3,
+   "gameOne": 66.1,
+   "later": 64.6,
    "n": 840
   },
   "marducontrol": {
    "matches": 59.8,
-   "gameOne": 57.1,
+   "gameOne": 56.7,
    "later": 56.7,
    "n": 840
   },
   "massocrafts": {
-   "matches": 47.3,
-   "gameOne": 47.8,
-   "later": 48.3,
+   "matches": 45.8,
+   "gameOne": 46.6,
+   "later": 47.5,
    "n": 840
   },
   "mbmid": {
-   "matches": 41.9,
-   "gameOne": 43.1,
-   "later": 46.2,
+   "matches": 40,
+   "gameOne": 41.5,
+   "later": 44.7,
    "n": 840
   },
   "minefield": {
-   "matches": 27.9,
-   "gameOne": 32.5,
+   "matches": 27.5,
+   "gameOne": 31.4,
    "later": 33.8,
    "n": 840
   },
   "rabble": {
-   "matches": 36.9,
-   "gameOne": 40.9,
-   "later": 42.1,
+   "matches": 36.1,
+   "gameOne": 40.4,
+   "later": 41.5,
    "n": 840
   },
   "reaperclio": {
-   "matches": 67.3,
-   "gameOne": 62.5,
-   "later": 62.5,
+   "matches": 66.5,
+   "gameOne": 61.2,
+   "later": 62.1,
    "n": 840
   },
   "stampede": {
-   "matches": 41,
-   "gameOne": 47.1,
-   "later": 43.3,
+   "matches": 40,
+   "gameOne": 44.9,
+   "later": 43.2,
    "n": 840
   },
   "thicket": {
-   "matches": 42.1,
-   "gameOne": 45.1,
-   "later": 44.8,
+   "matches": 41.1,
+   "gameOne": 44.2,
+   "later": 44.3,
    "n": 840
   },
   "wurmspeaker": {
-   "matches": 48.9,
-   "gameOne": 49,
-   "later": 49,
+   "matches": 51,
+   "gameOne": 52.4,
+   "later": 49.9,
    "n": 840
   }
  },
@@ -112,7 +112,7 @@
    "n": 60
   },
   "countersnake|flashsnakes": {
-   "w": 17,
+   "w": 16,
    "n": 60
   },
   "countersnake|marducontrol": {
@@ -148,7 +148,7 @@
    "n": 60
   },
   "countersnake|wurmspeaker": {
-   "w": 34,
+   "w": 37,
    "n": 60
   },
   "dragons|countersnake": {
@@ -156,7 +156,7 @@
    "n": 60
   },
   "dragons|drakonyx": {
-   "w": 20,
+   "w": 12,
    "n": 60
   },
   "dragons|elder": {
@@ -168,7 +168,7 @@
    "n": 60
   },
   "dragons|flashsnakes": {
-   "w": 17,
+   "w": 14,
    "n": 60
   },
   "dragons|marducontrol": {
@@ -204,7 +204,7 @@
    "n": 60
   },
   "dragons|wurmspeaker": {
-   "w": 27,
+   "w": 25,
    "n": 60
   },
   "drakonyx|countersnake": {
@@ -212,31 +212,31 @@
    "n": 60
   },
   "drakonyx|dragons": {
-   "w": 40,
+   "w": 48,
    "n": 60
   },
   "drakonyx|elder": {
-   "w": 16,
+   "w": 22,
    "n": 60
   },
   "drakonyx|emeraldsnakes": {
-   "w": 26,
+   "w": 36,
    "n": 60
   },
   "drakonyx|flashsnakes": {
-   "w": 25,
+   "w": 20,
    "n": 60
   },
   "drakonyx|marducontrol": {
-   "w": 28,
+   "w": 29,
    "n": 60
   },
   "drakonyx|massocrafts": {
-   "w": 35,
+   "w": 43,
    "n": 60
   },
   "drakonyx|mbmid": {
-   "w": 41.5,
+   "w": 44.5,
    "n": 60
   },
   "drakonyx|minefield": {
@@ -244,23 +244,23 @@
    "n": 60
   },
   "drakonyx|rabble": {
-   "w": 43,
+   "w": 44,
    "n": 60
   },
   "drakonyx|reaperclio": {
-   "w": 34,
+   "w": 36,
    "n": 60
   },
   "drakonyx|stampede": {
-   "w": 42,
+   "w": 46,
    "n": 60
   },
   "drakonyx|thicket": {
-   "w": 43,
+   "w": 46,
    "n": 60
   },
   "drakonyx|wurmspeaker": {
-   "w": 34,
+   "w": 36,
    "n": 60
   },
   "elder|countersnake": {
@@ -272,7 +272,7 @@
    "n": 60
   },
   "elder|drakonyx": {
-   "w": 44,
+   "w": 38,
    "n": 60
   },
   "elder|emeraldsnakes": {
@@ -280,7 +280,7 @@
    "n": 60
   },
   "elder|flashsnakes": {
-   "w": 27,
+   "w": 20,
    "n": 60
   },
   "elder|marducontrol": {
@@ -316,7 +316,7 @@
    "n": 60
   },
   "elder|wurmspeaker": {
-   "w": 34,
+   "w": 30,
    "n": 60
   },
   "emeraldsnakes|countersnake": {
@@ -328,7 +328,7 @@
    "n": 60
   },
   "emeraldsnakes|drakonyx": {
-   "w": 34,
+   "w": 24,
    "n": 60
   },
   "emeraldsnakes|elder": {
@@ -336,7 +336,7 @@
    "n": 60
   },
   "emeraldsnakes|flashsnakes": {
-   "w": 34,
+   "w": 26,
    "n": 60
   },
   "emeraldsnakes|marducontrol": {
@@ -372,63 +372,63 @@
    "n": 60
   },
   "emeraldsnakes|wurmspeaker": {
-   "w": 49,
+   "w": 44,
    "n": 60
   },
   "flashsnakes|countersnake": {
-   "w": 43,
+   "w": 44,
    "n": 60
   },
   "flashsnakes|dragons": {
-   "w": 43,
+   "w": 46,
    "n": 60
   },
   "flashsnakes|drakonyx": {
-   "w": 35,
-   "n": 60
-  },
-  "flashsnakes|elder": {
-   "w": 33,
-   "n": 60
-  },
-  "flashsnakes|emeraldsnakes": {
-   "w": 26,
-   "n": 60
-  },
-  "flashsnakes|marducontrol": {
-   "w": 37,
-   "n": 60
-  },
-  "flashsnakes|massocrafts": {
    "w": 40,
    "n": 60
   },
+  "flashsnakes|elder": {
+   "w": 40,
+   "n": 60
+  },
+  "flashsnakes|emeraldsnakes": {
+   "w": 34,
+   "n": 60
+  },
+  "flashsnakes|marducontrol": {
+   "w": 36,
+   "n": 60
+  },
+  "flashsnakes|massocrafts": {
+   "w": 41,
+   "n": 60
+  },
   "flashsnakes|mbmid": {
-   "w": 42.5,
+   "w": 47,
    "n": 60
   },
   "flashsnakes|minefield": {
-   "w": 55,
+   "w": 58,
    "n": 60
   },
   "flashsnakes|rabble": {
-   "w": 41,
+   "w": 44,
    "n": 60
   },
   "flashsnakes|reaperclio": {
-   "w": 33,
-   "n": 60
-  },
-  "flashsnakes|stampede": {
    "w": 38,
    "n": 60
   },
+  "flashsnakes|stampede": {
+   "w": 41,
+   "n": 60
+  },
   "flashsnakes|thicket": {
-   "w": 48,
+   "w": 52,
    "n": 60
   },
   "flashsnakes|wurmspeaker": {
-   "w": 41,
+   "w": 46,
    "n": 60
   },
   "marducontrol|countersnake": {
@@ -440,7 +440,7 @@
    "n": 60
   },
   "marducontrol|drakonyx": {
-   "w": 32,
+   "w": 31,
    "n": 60
   },
   "marducontrol|elder": {
@@ -452,7 +452,7 @@
    "n": 60
   },
   "marducontrol|flashsnakes": {
-   "w": 23,
+   "w": 24,
    "n": 60
   },
   "marducontrol|massocrafts": {
@@ -496,7 +496,7 @@
    "n": 60
   },
   "massocrafts|drakonyx": {
-   "w": 25,
+   "w": 17,
    "n": 60
   },
   "massocrafts|elder": {
@@ -508,7 +508,7 @@
    "n": 60
   },
   "massocrafts|flashsnakes": {
-   "w": 20,
+   "w": 19,
    "n": 60
   },
   "massocrafts|marducontrol": {
@@ -540,7 +540,7 @@
    "n": 60
   },
   "massocrafts|wurmspeaker": {
-   "w": 42,
+   "w": 39,
    "n": 60
   },
   "mbmid|countersnake": {
@@ -552,7 +552,7 @@
    "n": 60
   },
   "mbmid|drakonyx": {
-   "w": 18.5,
+   "w": 15.5,
    "n": 60
   },
   "mbmid|elder": {
@@ -564,7 +564,7 @@
    "n": 60
   },
   "mbmid|flashsnakes": {
-   "w": 17.5,
+   "w": 13,
    "n": 60
   },
   "mbmid|marducontrol": {
@@ -596,7 +596,7 @@
    "n": 60
   },
   "mbmid|wurmspeaker": {
-   "w": 20.5,
+   "w": 12,
    "n": 60
   },
   "minefield|countersnake": {
@@ -620,7 +620,7 @@
    "n": 60
   },
   "minefield|flashsnakes": {
-   "w": 5,
+   "w": 2,
    "n": 60
   },
   "minefield|marducontrol": {
@@ -664,7 +664,7 @@
    "n": 60
   },
   "rabble|drakonyx": {
-   "w": 17,
+   "w": 16,
    "n": 60
   },
   "rabble|elder": {
@@ -676,7 +676,7 @@
    "n": 60
   },
   "rabble|flashsnakes": {
-   "w": 19,
+   "w": 16,
    "n": 60
   },
   "rabble|marducontrol": {
@@ -708,7 +708,7 @@
    "n": 60
   },
   "rabble|wurmspeaker": {
-   "w": 12,
+   "w": 9,
    "n": 60
   },
   "reaperclio|countersnake": {
@@ -720,7 +720,7 @@
    "n": 60
   },
   "reaperclio|drakonyx": {
-   "w": 26,
+   "w": 24,
    "n": 60
   },
   "reaperclio|elder": {
@@ -732,7 +732,7 @@
    "n": 60
   },
   "reaperclio|flashsnakes": {
-   "w": 27,
+   "w": 22,
    "n": 60
   },
   "reaperclio|marducontrol": {
@@ -776,7 +776,7 @@
    "n": 60
   },
   "stampede|drakonyx": {
-   "w": 18,
+   "w": 14,
    "n": 60
   },
   "stampede|elder": {
@@ -788,7 +788,7 @@
    "n": 60
   },
   "stampede|flashsnakes": {
-   "w": 22,
+   "w": 19,
    "n": 60
   },
   "stampede|marducontrol": {
@@ -820,7 +820,7 @@
    "n": 60
   },
   "stampede|wurmspeaker": {
-   "w": 18,
+   "w": 16.5,
    "n": 60
   },
   "thicket|countersnake": {
@@ -832,7 +832,7 @@
    "n": 60
   },
   "thicket|drakonyx": {
-   "w": 17,
+   "w": 14,
    "n": 60
   },
   "thicket|elder": {
@@ -844,7 +844,7 @@
    "n": 60
   },
   "thicket|flashsnakes": {
-   "w": 12,
+   "w": 8,
    "n": 60
   },
   "thicket|marducontrol": {
@@ -876,31 +876,31 @@
    "n": 60
   },
   "thicket|wurmspeaker": {
-   "w": 20,
+   "w": 19,
    "n": 60
   },
   "wurmspeaker|countersnake": {
-   "w": 26,
+   "w": 23,
    "n": 60
   },
   "wurmspeaker|dragons": {
-   "w": 33,
+   "w": 35,
    "n": 60
   },
   "wurmspeaker|drakonyx": {
-   "w": 26,
+   "w": 24,
    "n": 60
   },
   "wurmspeaker|elder": {
-   "w": 26,
+   "w": 30,
    "n": 60
   },
   "wurmspeaker|emeraldsnakes": {
-   "w": 11,
+   "w": 16,
    "n": 60
   },
   "wurmspeaker|flashsnakes": {
-   "w": 19,
+   "w": 14,
    "n": 60
   },
   "wurmspeaker|marducontrol": {
@@ -908,11 +908,11 @@
    "n": 60
   },
   "wurmspeaker|massocrafts": {
-   "w": 18,
+   "w": 21,
    "n": 60
   },
   "wurmspeaker|mbmid": {
-   "w": 39.5,
+   "w": 48,
    "n": 60
   },
   "wurmspeaker|minefield": {
@@ -920,7 +920,7 @@
    "n": 60
   },
   "wurmspeaker|rabble": {
-   "w": 48,
+   "w": 51,
    "n": 60
   },
   "wurmspeaker|reaperclio": {
@@ -928,11 +928,11 @@
    "n": 60
   },
   "wurmspeaker|stampede": {
-   "w": 42,
+   "w": 43.5,
    "n": 60
   },
   "wurmspeaker|thicket": {
-   "w": 40,
+   "w": 41,
    "n": 60
   }
  }

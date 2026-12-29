@@ -3029,6 +3029,14 @@ describe("book of shame 175 (post-S72 — the Order Druid, R-132)", () => {
     expect(druid().searchChoice(mkView({ battlefield: bf }), req)).toEqual({ type: "searchPick", objectId: "l2" });
     expect(druid(["orderfind"]).searchChoice(mkView({ battlefield: bf }), req)).toEqual({ type: "searchPick", objectId: "l1" }); // the old castable-soon pick
   });
+  it("fetchland (on trial): Rampaging Baloths over the Wurm while a land waits in hand; the Wurm with none, and by default", () => {
+    const req = { player: 0, purpose: "searchLibrary", actions: [{ type: "searchPick", objectId: "l1" }, { type: "searchPick", objectId: "l2" }, { type: "declineSearch" }], revealed: [{ objectId: "l1", cardId: "rampaging_baloths" }, { objectId: "l2", cardId: "pelakka_wurm" }], source: { cardId: "order_druid", effects: [{ type: "searchLibrary", predicate: "creatureCard", color: "G", to: "battlefield" }] } } as unknown as ActionRequest;
+    const trial = new HeuristicAgent(1, pool, { archetype: "midrange", opponentDecklist: [{ cardId: "swamp", count: 17 }], temperature: 0.35, decklist: deck, trial: ["fetchland"] });
+    const withLand = mkView({ battlefield: bf, hand: [{ objectId: "h_f", cardId: "forest" }] }), without = mkView({ battlefield: bf, hand: [{ objectId: "h_e", cardId: "llanowar_elves" }] });
+    expect(trial.searchChoice(withLand, req)).toEqual({ type: "searchPick", objectId: "l1" });
+    expect(trial.searchChoice(without, req)).toEqual({ type: "searchPick", objectId: "l2" });
+    expect(druid().searchChoice(withLand, req)).toEqual({ type: "searchPick", objectId: "l2" });
+  });
   it("orderfind: the remaining library is the decklist less what we see; the activation is priced at the Wurm it finds", () => {
     const a = druid();
     expect(a.remainingLibrary(mkView({ battlefield: bf }))!.filter((c) => c === "order_druid")).toHaveLength(3);
@@ -3046,6 +3054,14 @@ describe("book of shame 175 (post-S72 — the Order Druid, R-132)", () => {
     const drawn = { ...mkView({ battlefield: bf, activePlayer: 1, step: "MAIN1" }), stack: [{ id: "s1", kind: "spell", cardId: "divination", controller: 1, targets: [] }] } as unknown as GameView;
     expect(a.selfSacSearchGated(drawn, act)).toBe(true); // a draw spell is no threat: wait for the end step
     expect(druid(["orderfind"]).selfSacSearchGated(mkView({ battlefield: bf, step: "MAIN1" }), act)).toBe(false);
+  });
+  it("book of shame 211 (sacupkeep — Chris's OrderSnakes run): the Druid is cracked in our own upkeep, not held for their end step; our main phase stays shut", () => {
+    const upkeep = mkView({ battlefield: bf, step: "UPKEEP" }), theirs = mkView({ battlefield: bf, step: "UPKEEP", activePlayer: 1 }), a = druid();
+    expect(a.selfSacSearchGated(upkeep, act)).toBe(false);
+    expect(a.scorePriorityAction(upkeep, act)).toBeGreaterThan(a.scorePriorityAction(upkeep, pass));
+    expect(druid(["sacupkeep"]).selfSacSearchGated(upkeep, act)).toBe(true);
+    expect(a.selfSacSearchGated(theirs, act)).toBe(true);
+    expect(a.selfSacSearchGated(mkView({ battlefield: bf, step: "MAIN1" }), act)).toBe(true);
   });
   it("book of shame 177 (S73a): the gate is the creature search's alone — Evolving Wilds is cracked in our own main phase as before", () => {
     const wilds = mkView({ battlefield: [{ id: "ew", cardId: "evolving_wilds", controller: 0 }], step: "MAIN1" });

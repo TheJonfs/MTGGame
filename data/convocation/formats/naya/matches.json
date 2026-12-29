@@ -1,84 +1,84 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-28",
+ "when": "2026-12-29",
  "matchesAPairing": 60,
  "byList": {
   "auras": {
-   "matches": 44.9,
-   "gameOne": 43.9,
-   "later": 47.7,
+   "matches": 44,
+   "gameOne": 43.6,
+   "later": 46.7,
    "n": 720
   },
   "corona": {
    "matches": 60.3,
-   "gameOne": 53.3,
-   "later": 59.8,
+   "gameOne": 53.5,
+   "later": 59.7,
    "n": 720
   },
   "emeraldsnakes": {
-   "matches": 62.5,
-   "gameOne": 65.6,
-   "later": 54.2,
+   "matches": 61.4,
+   "gameOne": 64.9,
+   "later": 53.5,
    "n": 720
   },
   "lifegain": {
-   "matches": 47.8,
-   "gameOne": 48.1,
-   "later": 49.8,
+   "matches": 47.3,
+   "gameOne": 47.9,
+   "later": 49.3,
    "n": 720
   },
   "minefield": {
-   "matches": 48.3,
-   "gameOne": 47.8,
+   "matches": 48.1,
+   "gameOne": 47.4,
    "later": 48.9,
    "n": 720
   },
   "muster": {
-   "matches": 44,
-   "gameOne": 48.9,
-   "later": 44.8,
+   "matches": 43.4,
+   "gameOne": 48.6,
+   "later": 44.4,
    "n": 720
   },
   "rabble": {
-   "matches": 61,
-   "gameOne": 54.4,
-   "later": 58,
+   "matches": 60.4,
+   "gameOne": 54.2,
+   "later": 57.6,
    "n": 720
   },
   "snakes": {
-   "matches": 50.1,
-   "gameOne": 52.8,
-   "later": 48.8,
+   "matches": 49.9,
+   "gameOne": 52.6,
+   "later": 48.6,
    "n": 720
   },
   "stompy": {
-   "matches": 53.1,
-   "gameOne": 47.5,
-   "later": 54.8,
+   "matches": 53.3,
+   "gameOne": 47.6,
+   "later": 54.9,
    "n": 720
   },
   "tokens": {
-   "matches": 55.1,
-   "gameOne": 52.9,
-   "later": 53.8,
+   "matches": 55.6,
+   "gameOne": 53.1,
+   "later": 54,
    "n": 720
   },
   "tollgate": {
-   "matches": 34,
+   "matches": 34.1,
    "gameOne": 38.2,
-   "later": 38.6,
+   "later": 38.9,
    "n": 720
   },
   "warband": {
-   "matches": 45,
-   "gameOne": 46.4,
-   "later": 46.5,
+   "matches": 44.4,
+   "gameOne": 46.5,
+   "later": 45.8,
    "n": 720
   },
   "wurms": {
-   "matches": 43.9,
-   "gameOne": 50.2,
-   "later": 43.7,
+   "matches": 47.9,
+   "gameOne": 51.9,
+   "later": 47.1,
    "n": 720
   }
  },
@@ -128,7 +128,7 @@
    "n": 60
   },
   "auras|wurms": {
-   "w": 26,
+   "w": 19,
    "n": 60
   },
   "corona|auras": {
@@ -224,7 +224,7 @@
    "n": 60
   },
   "emeraldsnakes|wurms": {
-   "w": 50,
+   "w": 42,
    "n": 60
   },
   "lifegain|auras": {
@@ -272,7 +272,7 @@
    "n": 60
   },
   "lifegain|wurms": {
-   "w": 46,
+   "w": 42,
    "n": 60
   },
   "minefield|auras": {
@@ -320,7 +320,7 @@
    "n": 60
   },
   "minefield|wurms": {
-   "w": 10,
+   "w": 8,
    "n": 60
   },
   "muster|auras": {
@@ -368,7 +368,7 @@
    "n": 60
   },
   "muster|wurms": {
-   "w": 31,
+   "w": 27,
    "n": 60
   },
   "rabble|auras": {
@@ -416,7 +416,7 @@
    "n": 60
   },
   "rabble|wurms": {
-   "w": 40,
+   "w": 36,
    "n": 60
   },
   "snakes|auras": {
@@ -464,7 +464,7 @@
    "n": 60
   },
   "snakes|wurms": {
-   "w": 41,
+   "w": 39,
    "n": 60
   },
   "stompy|auras": {
@@ -512,7 +512,7 @@
    "n": 60
   },
   "stompy|wurms": {
-   "w": 31,
+   "w": 33,
    "n": 60
   },
   "tokens|auras": {
@@ -560,7 +560,7 @@
    "n": 60
   },
   "tokens|wurms": {
-   "w": 29,
+   "w": 32,
    "n": 60
   },
   "tollgate|auras": {
@@ -608,7 +608,7 @@
    "n": 60
   },
   "tollgate|wurms": {
-   "w": 17,
+   "w": 18,
    "n": 60
   },
   "warband|auras": {
@@ -656,11 +656,11 @@
    "n": 60
   },
   "warband|wurms": {
-   "w": 40,
+   "w": 36,
    "n": 60
   },
   "wurms|auras": {
-   "w": 34,
+   "w": 41,
    "n": 60
   },
   "wurms|corona": {
@@ -668,43 +668,43 @@
    "n": 60
   },
   "wurms|emeraldsnakes": {
-   "w": 10,
+   "w": 18,
    "n": 60
   },
   "wurms|lifegain": {
-   "w": 14,
+   "w": 18,
    "n": 60
   },
   "wurms|minefield": {
-   "w": 50,
+   "w": 52,
    "n": 60
   },
   "wurms|muster": {
-   "w": 29,
+   "w": 33,
    "n": 60
   },
   "wurms|rabble": {
-   "w": 20,
+   "w": 24,
    "n": 60
   },
   "wurms|snakes": {
-   "w": 19,
+   "w": 21,
    "n": 60
   },
   "wurms|stompy": {
-   "w": 29,
+   "w": 27,
    "n": 60
   },
   "wurms|tokens": {
-   "w": 31,
+   "w": 28,
    "n": 60
   },
   "wurms|tollgate": {
-   "w": 43,
+   "w": 42,
    "n": 60
   },
   "wurms|warband": {
-   "w": 20,
+   "w": 24,
    "n": 60
   }
  }

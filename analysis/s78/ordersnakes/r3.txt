@@ -1,0 +1,5 @@
+3 decks, 0 bad 
+15 jobs, failed 0 23 s
+base           59.0 (+0.0±0.0) counte 54 mill 70 reeve 49 hydror 54 abyssa 68
+orrin          52.5 (-6.5±5.0) counte 49 mill 54 reeve 42 hydror 58 abyssa 60
+orrin2         53.0 (-6.0±5.1) counte 51 mill 57 reeve 52 hydror 49 abyssa 56

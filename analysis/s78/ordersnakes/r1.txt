@@ -1,0 +1,12 @@
+10 decks, 0 bad 
+110 jobs, failed 0 193 s
+base           54.9 (+0.0±0.0) corona 55 drakon 45 hydror 60 abyssa 56 rabble 54 muster 56 reeve 59 marduc 47 pall 56 counte 51 mill 65
+baloths        55.6 (+0.7±1.1) corona 58 drakon 45 hydror 60 abyssa 58 rabble 53 muster 58 reeve 58 marduc 48 pall 56 counte 53 mill 65
+terror         56.5 (+1.6±3.0) corona 58 drakon 59 hydror 57 abyssa 62 rabble 49 muster 48 reeve 59 marduc 50 pall 52 counte 54 mill 74
+putrefy        53.2 (-1.7±3.2) corona 61 drakon 53 hydror 48 abyssa 53 rabble 41 muster 50 reeve 51 marduc 51 pall 53 counte 57 mill 67
+bolt           52.6 (-2.3±3.4) corona 56 drakon 53 hydror 56 abyssa 48 rabble 47 muster 50 reeve 60 marduc 47 pall 46 counte 49 mill 67
+noshoot        54.0 (-0.9±3.6) corona 68 drakon 54 hydror 62 abyssa 53 rabble 53 muster 40 reeve 52 marduc 47 pall 55 counte 46 mill 64
+walls          50.0 (-4.9±3.2) corona 60 drakon 47 hydror 56 abyssa 53 rabble 38 muster 44 reeve 50 marduc 44 pall 44 counte 51 mill 63
+crash          47.6 (-7.3±3.2) corona 56 drakon 45 hydror 50 abyssa 46 rabble 37 muster 45 reeve 53 marduc 41 pall 47 counte 44 mill 60
+land           54.4 (-0.5±3.0) corona 58 drakon 55 hydror 54 abyssa 56 rabble 48 muster 51 reeve 59 marduc 48 pall 53 counte 50 mill 66
+seraphina      54.7 (-0.2±3.1) corona 60 drakon 57 hydror 57 abyssa 56 rabble 46 muster 51 reeve 57 marduc 47 pall 49 counte 52 mill 70

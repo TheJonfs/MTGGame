@@ -4,49 +4,47 @@
 
 ## The table of record
 
-13 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/naya/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-28; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+13 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/naya/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-29; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| Emerald Snakes | Snake Keeper (G R) | midrange | 62.5 | 63 | −11.4 | registered |
-| the Rabble (Naya) | Mono-Red Goblins (R) | aggro | 61.0 | 56 | +3.6 | built |
-| Corona Midrange | Corona Midrange (R W g) | midrange | 60.3 | 58 | +6.5 | registered |
-| the Watch | Boros Tokens (W R) | aggro | 55.1 | 52 | +0.9 | built |
-| the Stampede | Gruul Stompy (R G) | aggro | 53.1 | 49 | +7.3 | built |
-| the Brood | Naya Snakes and Angels (R G W) | midrange | 50.1 | 52 | −4.0 | registered, guided |
-| the Minefield | Naya Valakut (R W G, Moxen) | control | 48.3 | 46 | +1.1 | registered |
-| the Chantry | Naya Lifegain (R G W) | midrange | 47.8 | 46 | +1.7 | built |
-| the Warband | Boros Goblins (R w) | aggro | 45.0 | 50 | +0.1 | built |
-| the Thicket | Selesnya Auras (G W) | aggro | 44.9 | 43 | +3.8 | built |
-| the Muster | Boros Weenie (W R) | aggro | 44.0 | 46 | −4.1 | built |
-| Mono-Green Wurms | Mono-Green Ramp (G) | midrange | 43.9 | 51 | −6.5 | built |
-| the Tollgate | Naya Control (R G W) | control | 34.0 | 37 | +0.4 | registered |
+| Emerald Snakes | Snake Keeper (G R) | midrange | 61.4 | 64 | −11.4 | registered |
+| the Rabble (Naya) | Mono-Red Goblins (R) | aggro | 60.4 | 56 | +3.4 | built |
+| Corona Midrange | Corona Midrange (R W g) | midrange | 60.3 | 58 | +6.2 | registered |
+| the Watch | Boros Tokens (W R) | aggro | 55.6 | 52 | +0.9 | built |
+| the Stampede | Gruul Stompy (R G) | aggro | 53.3 | 49 | +7.3 | built |
+| the Brood | Naya Snakes and Angels (R G W) | midrange | 49.9 | 53 | −4.0 | registered, guided |
+| the Minefield | Naya Valakut (R W G, Moxen) | control | 48.1 | 47 | +1.5 | registered |
+| Mono-Green Wurms | Mono-Green Ramp (G) | midrange | 47.9 | 51 | −4.8 | built |
+| the Chantry | Naya Lifegain (R G W) | midrange | 47.3 | 46 | +1.4 | built |
+| the Warband | Boros Goblins (R w) | aggro | 44.4 | 49 | −0.7 | built |
+| the Thicket | Selesnya Auras (G W) | aggro | 44.0 | 43 | +3.1 | built |
+| the Muster | Boros Weenie (W R) | aggro | 43.4 | 46 | −4.2 | built |
+| the Tollgate | Naya Control (R G W) | control | 34.1 | 37 | +0.7 | registered |
 
 Archived (kept in the data, out of the field): none.
 
 ## Among the lists above 50 (S71a — a reading lens, not the draw)
 
-The 6 lists above 50 in matches, counted against one another only. A list that gains most of its record from the bottom of the field falls here; the field's seat draw still reads the whole table.
+The 5 lists above 50 in matches, counted against one another only. A list that gains most of its record from the bottom of the field falls here; the field's seat draw still reads the whole table.
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | the Rabble (Naya) | 59.2 ± 5.6 | 61.0 | −1.8 |
-| 2 | the Stampede | 51.7 ± 5.7 | 53.1 | −1.4 |
-| 3 | Emerald Snakes | 51.3 ± 5.7 | 62.5 | −11.2 |
-| 4 | Corona Midrange | 50.3 ± 5.7 | 60.3 | −10.0 |
-| 5 | the Watch | 48.2 ± 5.7 | 55.1 | −6.9 |
-| 6 | the Brood | 39.3 ± 5.5 | 50.1 | −10.8 |
+| 1 | the Rabble (Naya) | 56.9 ± 6.3 | 60.4 | −3.5 |
+| 2 | Emerald Snakes | 49.6 ± 6.3 | 61.4 | −11.8 |
+| 3 | the Stampede | 48.8 ± 6.3 | 53.3 | −4.5 |
+| 4 | the Watch | 48.5 ± 6.3 | 55.6 | −7.1 |
+| 5 | Corona Midrange | 46.3 ± 6.3 | 60.3 | −14.0 |
 
 Head to head (the row list's matches won, %):
 
-| | rabble | stompy | emeraldsnakes | corona | tokens | snakes |
-|---|---|---|---|---|---|---|
-| **rabble** | — | 70 | 57 | 52 | 49 | 68 |
-| **stompy** | 30 | — | 50 | 63 | 52 | 63 |
-| **emeraldsnakes** | 43 | 50 | — | 48 | 57 | 58 |
-| **corona** | 48 | 37 | 52 | — | 48 | 67 |
-| **tokens** | 51 | 48 | 43 | 52 | — | 47 |
-| **snakes** | 32 | 37 | 42 | 33 | 53 | — |
+| | rabble | emeraldsnakes | stompy | tokens | corona |
+|---|---|---|---|---|---|
+| **rabble** | — | 57 | 70 | 49 | 52 |
+| **emeraldsnakes** | 43 | — | 50 | 57 | 48 |
+| **stompy** | 30 | 50 | — | 52 | 63 |
+| **tokens** | 51 | 43 | 48 | — | 52 |
+| **corona** | 48 | 52 | 37 | 48 | — |
 
 ## Staples (ADR-170)
 
@@ -56,7 +54,7 @@ The most played: Lightning Bolt 7 · Flametongue Kavu 7 · Sacred Helix 6 · Lum
 
 ## Emerald Snakes — Snake Keeper (G R)
 
-`emeraldsnakes` · midrange · game one 63 · matches 62.5
+`emeraldsnakes` · midrange · game one 64 · matches 61.4
 
 - **Lands (21):** 4 Taiga · 4 Stomping Ground · 1 Shevelport · 4 Savannah · 4 Temple Garden · 4 Forest
 - **Creatures (32):** 4 Birds of Paradise · 4 Manaba · 4 Rage Cobra · 4 The Emerald Keeper · 4 Reaper's Forerunner · 4 Flametongue Kavu · 4 Gaean Wurm · 4 Elvish Visionary
@@ -68,7 +66,7 @@ The most played: Lightning Bolt 7 · Flametongue Kavu 7 · Sacred Helix 6 · Lum
 
 ## the Rabble (Naya) — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 56 · matches 61.0
+`rabble` · aggro · game one 56 · matches 60.4
 
 - **Lands (20):** 20 Mountain
 - **Creatures (18):** 4 Raging Goblin · 4 Goblin Chieftain · 4 Seasoned Pyromancer · 2 Siege-Gang Commander · 4 Primal of the Mountains
@@ -91,7 +89,7 @@ The most played: Lightning Bolt 7 · Flametongue Kavu 7 · Sacred Helix 6 · Lum
 
 ## the Watch — Boros Tokens (W R)
 
-`tokens` · aggro · game one 52 · matches 55.1
+`tokens` · aggro · game one 52 · matches 55.6
 
 - **Lands (19):** 4 Sacred Foundry · 4 Plateau · 1 Hearthspire · 4 Plains · 6 Mountain
 - **Creatures (18):** 4 Soul Warden · 4 Young Pyromancer · 1 Flametongue Kavu · 2 Dawnwing Marshal · 4 Captain of the Watch · 2 Emeria Angel · 1 Lumen, the Hearth Fire
@@ -102,7 +100,7 @@ The most played: Lightning Bolt 7 · Flametongue Kavu 7 · Sacred Helix 6 · Lum
 
 ## the Stampede — Gruul Stompy (R G)
 
-`stompy` · aggro · game one 49 · matches 53.1
+`stompy` · aggro · game one 49 · matches 53.3
 
 - **Lands (19):** 4 Stomping Ground · 4 Taiga · 9 Forest · 2 Mountain
 - **Creatures (30):** 4 Llanowar Elves · 2 Birds of Paradise · 4 Dungrove Elder · 4 Centaur Courser · 4 Rumbling Baloth · 3 Gaean Wurm · 4 Flametongue Kavu · 3 Reaper's Forerunner · 2 Baru, Wurmspeaker
@@ -113,7 +111,7 @@ The most played: Lightning Bolt 7 · Flametongue Kavu 7 · Sacred Helix 6 · Lum
 
 ## the Brood — Naya Snakes and Angels (R G W)
 
-`snakes` · midrange · game one 52 · matches 50.1
+`snakes` · midrange · game one 53 · matches 49.9
 
 - **Lands (21):** 4 Savannah · 4 Taiga · 4 Plateau · 1 Shevelport · 1 Stomping Ground · 1 Temple Garden · 1 Sacred Foundry · 2 Tranquil Thicket · 1 Plains · 1 Mountain · 1 Forest
 - **Creatures (33):** 4 Lumen, the Hearth Fire · 4 Restoration Angel · 4 Reaper's Forerunner · 4 Rage Cobra · 4 Manaba · 4 Birds of Paradise · 4 The Emerald Keeper · 3 Shocking Sharpshooter · 2 Karmic Mentor
@@ -135,7 +133,7 @@ The most played: Lightning Bolt 7 · Flametongue Kavu 7 · Sacred Helix 6 · Lum
 
 ## the Minefield — Naya Valakut (R W G, Moxen)
 
-`minefield` · control · game one 46 · matches 48.3
+`minefield` · control · game one 47 · matches 48.1
 
 - **Lands (23):** 1 Library of Alexandria · 1 Burnfallow · 1 Hearthspire · 1 Shevelport · 4 Taiga · 4 Plateau · 1 Sacred Foundry · 1 Stomping Ground · 4 Valakut, the Molten Pinnacle · 1 Savannah · 4 Mountain
 - **Creatures (12):** 4 Burnfallow Exuberant · 4 Wood Elves · 4 Wall of Blossoms
@@ -145,9 +143,20 @@ The most played: Lightning Bolt 7 · Flametongue Kavu 7 · Sacred Helix 6 · Lum
 - **History:**
   - contributed — Post-S70 (Chris, 2026-11-03): his Open list (15-1, Champion of the Umbel; see the Open's entry), the first Valakut list in Naya. The 60 as played; the fifteen without the Open's graveyard answers (2 Faerie Macabre, 4 Tormod's Crypt — no graveyard deck in Naya; the Macabres are not Naya's colours), its six slots 2 Drakuseth, 2 Lightning Bolt, 2 Char (Chris's top end and burn). By trial (150 matches a pairing, paired): the AI's rules bring Swords to Plowshares in for three Walls of Blossoms (−2.6 ± 1.4 in matches); Bolt, Char, Disenchant and Drakuseth never come in, so this fifteen plays as the bare nine for the pilot and is Chris's to use. A working name.
 
+## Mono-Green Wurms — Mono-Green Ramp (G)
+
+`wurms` · midrange · game one 51 · matches 47.9
+
+- **Lands (22):** 20 Forest · 2 Tranquil Thicket
+- **Creatures (34):** 4 Llanowar Elves · 4 Birds of Paradise · 4 Wood Elves · 4 Seedborn Muse · 3 Gaean Wurm · 2 Pelakka Wurm · 3 Baru, Wurmspeaker · 2 Treetop Snarespinner · 2 The Emerald Keeper · 4 Order Druid · 2 Rampaging Baloths
+- **Other (4):** 1 Black Lotus · 1 Mox Emerald · 2 Prey Upon
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S64 seed (the planner's): the Open's Wurmspeaker whole. S73a (the vintage audit): 4 order_druid for rampant_growth.
+
 ## the Chantry — Naya Lifegain (R G W)
 
-`lifegain` · midrange · game one 46 · matches 47.8
+`lifegain` · midrange · game one 46 · matches 47.3
 
 - **Lands (22):** 4 Plateau · 4 Savannah · 4 Taiga · 4 Sacred Foundry · 2 Temple Garden · 1 Hearthspire · 1 Plains · 1 Mountain · 1 Forest
 - **Creatures (24):** 4 Soul Warden · 4 The Fordkeeper · 4 Grazing Gladehart · 2 Lumen, the Hearth Fire · 4 Vitalist · 2 Flametongue Kavu · 2 Karmic Mentor · 2 Dazzling Angel
@@ -158,7 +167,7 @@ The most played: Lightning Bolt 7 · Flametongue Kavu 7 · Sacred Helix 6 · Lum
 
 ## the Warband — Boros Goblins (R w)
 
-`warband` · aggro · game one 50 · matches 45.0
+`warband` · aggro · game one 49 · matches 44.4
 
 - **Lands (22):** 4 Plateau · 4 Sacred Foundry · 1 Hearthspire · 11 Mountain · 2 Plains
 - **Creatures (22):** 4 Skirk Prospector · 4 Goblin Piker · 4 Goblin Chieftain · 2 Boggart Brute · 3 Siege-Gang Commander · 3 Lumen, the Hearth Fire · 2 Flametongue Kavu
@@ -169,7 +178,7 @@ The most played: Lightning Bolt 7 · Flametongue Kavu 7 · Sacred Helix 6 · Lum
 
 ## the Thicket — Selesnya Auras (G W)
 
-`auras` · aggro · game one 43 · matches 44.9
+`auras` · aggro · game one 43 · matches 44.0
 
 - **Lands (22):** 4 Savannah · 4 Temple Garden · 8 Forest · 5 Plains · 1 Shevelport
 - **Creatures (18):** 4 Gladecover Scout · 4 Blurred Mongoose · 4 Ovna, the Enchantress · 4 Dungrove Elder · 2 The Emerald Keeper
@@ -180,7 +189,7 @@ The most played: Lightning Bolt 7 · Flametongue Kavu 7 · Sacred Helix 6 · Lum
 
 ## the Muster — Boros Weenie (W R)
 
-`muster` · aggro · game one 46 · matches 44.0
+`muster` · aggro · game one 46 · matches 43.4
 
 - **Lands (22):** 4 Plateau · 4 Sacred Foundry · 1 Hearthspire · 7 Plains · 4 Mountain · 2 Secluded Steppe
 - **Creatures (21):** 4 Savannah Lions · 4 Soul Warden · 2 Suntail Hawk · 4 Fencing Ace · 3 Emeria Angel · 4 Flametongue Kavu
@@ -189,20 +198,9 @@ The most played: Lightning Bolt 7 · Flametongue Kavu 7 · Sacred Helix 6 · Lum
 - **History:**
   - contributed — S64 seed (the planner's): the Open's Muster whole. S73a (ADR-201, the High Grounds): 1 hearthspire for 1 plains.
 
-## Mono-Green Wurms — Mono-Green Ramp (G)
-
-`wurms` · midrange · game one 51 · matches 43.9
-
-- **Lands (22):** 20 Forest · 2 Tranquil Thicket
-- **Creatures (34):** 4 Llanowar Elves · 4 Birds of Paradise · 4 Wood Elves · 4 Seedborn Muse · 3 Gaean Wurm · 2 Pelakka Wurm · 3 Baru, Wurmspeaker · 2 Treetop Snarespinner · 2 The Emerald Keeper · 4 Order Druid · 2 Rampaging Baloths
-- **Other (4):** 1 Black Lotus · 1 Mox Emerald · 2 Prey Upon
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S64 seed (the planner's): the Open's Wurmspeaker whole. S73a (the vintage audit): 4 order_druid for rampant_growth.
-
 ## the Tollgate — Naya Control (R G W)
 
-`tollgate` · control · game one 37 · matches 34.0
+`tollgate` · control · game one 37 · matches 34.1
 
 - **Lands (24):** 4 Plateau · 4 Taiga · 4 Savannah · 2 Sacred Foundry · 2 Stomping Ground · 2 Temple Garden · 2 Plains · 1 Hearthspire · 1 Mountain · 1 Forest · 1 Shevelport
 - **Creatures (14):** 4 The Fordkeeper · 4 Wall of Blossoms · 4 Flametongue Kavu · 2 Reaper's Forerunner

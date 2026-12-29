@@ -4,22 +4,22 @@
 
 ## The table of record
 
-12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/bodies/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-25; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/bodies/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-29; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| Emerald Snakes | Snake Keeper (G R) | midrange | 72.7 | 65 | +1.3 | registered |
-| Reaper Clio | Snakes and Clio (G B u r) | midrange | 69.5 | 66 | −8.2 | registered |
-| Mardu Control | Usher Midrange (W B R) | midrange | 65.0 | 58 | +2.0 | registered, guided |
-| Mono-Black Clio | Vampires and Clio (B u r) | midrange | 58.0 | 55 | −1.9 | registered, guided |
-| Bant Countersnake | Flash and Counters (G W U) | midrange | 52.0 | 51 | +1.3 | registered |
-| the Stampede | Gruul Stompy (G R) | aggro | 51.5 | 48 | +5.0 | built |
-| the Muster | Boros Weenie (W r) | aggro | 49.1 | 47 | −1.0 | built |
-| the Rabble | Goblins (R u b) | aggro | 43.3 | 42 | −0.1 | registered |
-| the Aerie | Azorius Skies (W U) | midrange | 38.3 | 43 | +1.8 | registered, guided |
-| Jund Dragons | Dragons (B R G) | midrange | 37.4 | 44 | −1.7 | registered |
-| Mono-Black Midrange | Mono-Black Midrange (B) | midrange | 35.7 | 40 | −0.7 | registered |
-| the Wurmspeaker | Wurm Ramp (G) | midrange | 27.4 | 41 | +2.2 | built |
+| Emerald Snakes | Snake Keeper (G R) | midrange | 71.4 | 65 | +1.7 | registered |
+| Reaper Clio | Snakes and Clio (G B u r) | midrange | 69.1 | 66 | −8.1 | registered |
+| Mardu Control | Usher Midrange (W B R) | midrange | 64.8 | 59 | +2.6 | registered, guided |
+| Mono-Black Clio | Vampires and Clio (B u r) | midrange | 58.0 | 55 | −1.3 | registered, guided |
+| Bant Countersnake | Flash and Counters (G W U) | midrange | 52.6 | 51 | +2.5 | registered |
+| the Stampede | Gruul Stompy (G R) | aggro | 50.5 | 47 | +4.9 | built |
+| the Muster | Boros Weenie (W r) | aggro | 48.2 | 46 | −0.7 | built |
+| the Rabble | Goblins (R u b) | aggro | 43.0 | 42 | −0.4 | registered |
+| the Aerie | Azorius Skies (W U) | midrange | 37.7 | 42 | +1.4 | registered, guided |
+| Jund Dragons | Dragons (B R G) | midrange | 37.4 | 44 | −2.1 | registered |
+| Mono-Black Midrange | Mono-Black Midrange (B) | midrange | 35.2 | 40 | −0.7 | registered |
+| the Wurmspeaker | Wurm Ramp (G) | midrange | 32.3 | 44 | +0.3 | built |
 
 Archived (kept in the data, out of the field): Countersnake.
 
@@ -29,23 +29,23 @@ The 6 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | Emerald Snakes | 64.0 ± 5.4 | 72.7 | −8.7 |
-| 2 | Reaper Clio | 54.7 ± 5.6 | 69.5 | −14.8 |
-| 3 | Mardu Control | 53.7 ± 5.6 | 65.0 | −11.3 |
-| 4 | Mono-Black Clio | 45.7 ± 5.6 | 58.0 | −12.3 |
-| 5 | Bant Countersnake | 43.0 ± 5.6 | 52.0 | −9.0 |
-| 6 | the Stampede | 39.0 ± 5.5 | 51.5 | −12.5 |
+| 1 | Emerald Snakes | 61.7 ± 5.5 | 71.4 | −9.7 |
+| 2 | Reaper Clio | 54.0 ± 5.6 | 69.1 | −15.1 |
+| 3 | Mardu Control | 53.3 ± 5.6 | 64.8 | −11.5 |
+| 4 | Mono-Black Clio | 47.0 ± 5.6 | 58.0 | −11.0 |
+| 5 | Bant Countersnake | 44.3 ± 5.6 | 52.6 | −8.3 |
+| 6 | the Stampede | 39.7 ± 5.5 | 50.5 | −10.8 |
 
 Head to head (the row list's matches won, %):
 
 | | emeraldsnakes | reaperclio | marducontrol | mbclio | bantsnake | stampede |
 |---|---|---|---|---|---|---|
-| **emeraldsnakes** | — | 68 | 50 | 68 | 62 | 72 |
-| **reaperclio** | 32 | — | 35 | 68 | 65 | 73 |
-| **marducontrol** | 50 | 65 | — | 53 | 33 | 67 |
-| **mbclio** | 32 | 32 | 47 | — | 72 | 47 |
-| **bantsnake** | 38 | 35 | 67 | 28 | — | 47 |
-| **stampede** | 28 | 27 | 33 | 53 | 53 | — |
+| **emeraldsnakes** | — | 70 | 50 | 68 | 62 | 58 |
+| **reaperclio** | 30 | — | 35 | 68 | 65 | 72 |
+| **marducontrol** | 50 | 65 | — | 53 | 33 | 65 |
+| **mbclio** | 32 | 32 | 47 | — | 72 | 53 |
+| **bantsnake** | 38 | 35 | 67 | 28 | — | 53 |
+| **stampede** | 42 | 28 | 35 | 47 | 47 | — |
 
 ## Staples (ADR-170)
 
@@ -55,7 +55,7 @@ The most played: Flametongue Kavu 7 · Reaper's Forerunner 5 · Birds of Paradis
 
 ## Emerald Snakes — Snake Keeper (G R)
 
-`emeraldsnakes` · midrange · game one 65 · matches 72.7
+`emeraldsnakes` · midrange · game one 65 · matches 71.4
 
 - **Lands (21):** 2 Bayou · 4 Taiga · 4 Stomping Ground · 1 Tallyflame Court · 1 Wrackroot · 1 Shevelport · 1 Cairnbrand · 4 Tropical Island · 1 Volcanic Island · 2 Forest
 - **Creatures (32):** 4 Birds of Paradise · 4 Manaba · 4 Rage Cobra · 4 The Emerald Keeper · 4 Reaper's Forerunner · 4 Flametongue Kavu · 4 Gaean Wurm · 4 Clutch Guard
@@ -67,7 +67,7 @@ The most played: Flametongue Kavu 7 · Reaper's Forerunner 5 · Birds of Paradis
 
 ## Reaper Clio — Snakes and Clio (G B u r)
 
-`reaperclio` · midrange · game one 66 · matches 69.5
+`reaperclio` · midrange · game one 66 · matches 69.1
 
 - **Lands (21):** 4 Taiga · 4 Bayou · 4 Tropical Island · 1 Cairnbrand · 1 Tallyflame Court · 1 Wrackroot · 2 Badlands · 2 Volcanic Island · 2 Underground Sea
 - **Creatures (36):** 4 Reaper's Forerunner · 4 Manaba · 4 Rage Cobra · 3 The Reaper · 4 Clio, Lady of the Depths · 4 Birds of Paradise · 4 Wall of Blossoms · 4 Flametongue Kavu · 3 Mystic Snake · 1 The Reeve · 1 Drana, Kalastria Bloodchief
@@ -79,7 +79,7 @@ The most played: Flametongue Kavu 7 · Reaper's Forerunner 5 · Birds of Paradis
 
 ## Mardu Control — Usher Midrange (W B R)
 
-`marducontrol` · midrange · game one 58 · matches 65.0
+`marducontrol` · midrange · game one 59 · matches 64.8
 
 - **Lands (21):** 4 Badlands · 4 Scrubland · 4 Plateau · 4 Godless Shrine · 1 Cairnbrand · 1 Obsidian Observatory · 2 Blood Crypt · 1 Sacred Foundry
 - **Creatures (26):** 3 Lumen, the Hearth Fire · 3 Restoration Angel · 3 The Jet Witch · 4 Vampire Nighthawk · 4 Blood Artist · 4 Soul Warden · 3 The Usher · 2 Flametongue Kavu
@@ -121,7 +121,7 @@ The most played: Flametongue Kavu 7 · Reaper's Forerunner 5 · Birds of Paradis
 
 ## Bant Countersnake — Flash and Counters (G W U)
 
-`bantsnake` · midrange · game one 51 · matches 52.0
+`bantsnake` · midrange · game one 51 · matches 52.6
 
 - **Lands (23):** 1 Shevelport · 1 Ranksmere · 4 Tropical Island · 4 Tundra · 1 Wrackroot · 4 Savannah · 4 Hallowed Fountain · 2 Breeding Pool · 2 Temple Garden
 - **Creatures (24):** 4 Arcane Collector · 2 Plumecreed Escort · 4 Reaper's Forerunner · 4 Vigil Keeper · 4 Mystic Snake · 4 Restoration Angel · 2 The Sower
@@ -133,7 +133,7 @@ The most played: Flametongue Kavu 7 · Reaper's Forerunner 5 · Birds of Paradis
 
 ## the Stampede — Gruul Stompy (G R)
 
-`stampede` · aggro · game one 48 · matches 51.5
+`stampede` · aggro · game one 47 · matches 50.5
 
 - **Lands (20):** 4 Stomping Ground · 4 Taiga · 10 Forest · 2 Mountain
 - **Creatures (32):** 4 Llanowar Elves · 2 Birds of Paradise · 4 Dungrove Elder · 4 Daunting Terror · 4 Rumbling Baloth · 3 Gaean Wurm · 4 Flametongue Kavu · 3 Reaper's Forerunner · 2 Baru, Wurmspeaker · 2 Little Bear
@@ -144,7 +144,7 @@ The most played: Flametongue Kavu 7 · Reaper's Forerunner 5 · Birds of Paradis
 
 ## the Muster — Boros Weenie (W r)
 
-`muster` · aggro · game one 47 · matches 49.1
+`muster` · aggro · game one 46 · matches 48.2
 
 - **Lands (22):** 4 Plateau · 4 Sacred Foundry · 1 Hearthspire · 7 Plains · 4 Mountain · 2 Secluded Steppe
 - **Creatures (24):** 4 Savannah Lions · 4 Soul Warden · 2 Suntail Hawk · 1 Fencing Ace · 3 Emeria Angel · 4 Flametongue Kavu · 3 Vigil Keeper · 3 Dawnwing Marshal
@@ -155,7 +155,7 @@ The most played: Flametongue Kavu 7 · Reaper's Forerunner 5 · Birds of Paradis
 
 ## the Rabble — Goblins (R u b)
 
-`rabble` · aggro · game one 42 · matches 43.3
+`rabble` · aggro · game one 42 · matches 43.0
 
 - **Lands (20):** 1 Cairnbrand · 4 Badlands · 1 Tallyflame Court · 4 Volcanic Island · 10 Mountain
 - **Creatures (24):** 4 Raging Goblin · 4 Goblin Chieftain · 4 Seasoned Pyromancer · 4 Flametongue Kavu · 3 Siege-Gang Commander · 4 Boggart Brute · 1 Goblin Matron
@@ -167,7 +167,7 @@ The most played: Flametongue Kavu 7 · Reaper's Forerunner 5 · Birds of Paradis
 
 ## the Aerie — Azorius Skies (W U)
 
-`aerie` · midrange · game one 43 · matches 38.3
+`aerie` · midrange · game one 42 · matches 37.7
 
 - **Lands (22):** 4 Hallowed Fountain · 4 Tundra · 1 Obsidian Observatory · 5 Plains · 8 Island
 - **Creatures (27):** 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Plumecreed Escort · 4 Restoration Angel · 2 Traumatizer · 2 Karmic Mentor · 3 Serra Angel · 3 Emeria Angel · 1 Faerie Formation
@@ -192,7 +192,7 @@ The most played: Flametongue Kavu 7 · Reaper's Forerunner 5 · Birds of Paradis
 
 ## Mono-Black Midrange — Mono-Black Midrange (B)
 
-`mbmid` · midrange · game one 40 · matches 35.7
+`mbmid` · midrange · game one 40 · matches 35.2
 
 - **Lands (24):** 1 Cairnbrand · 1 Nightbower · 1 Obsidian Observatory · 1 Volmaw · 4 Badlands · 4 Bayou · 4 Scrubland · 4 Underground Sea · 4 Barren Moor
 - **Creatures (31):** 4 Daunting Terror · 4 Nyxathid · 4 Hypnotic Specter · 3 The Jet Witch · 4 Vampire Nighthawk · 4 Revivalist · 3 Glory Hound · 2 Drana, Kalastria Bloodchief · 3 Nekrataal
@@ -204,7 +204,7 @@ The most played: Flametongue Kavu 7 · Reaper's Forerunner 5 · Birds of Paradis
 
 ## the Wurmspeaker — Wurm Ramp (G)
 
-`wurmspeaker` · midrange · game one 41 · matches 27.4
+`wurmspeaker` · midrange · game one 44 · matches 32.3
 
 - **Lands (22):** 20 Forest · 2 Tranquil Thicket
 - **Creatures (35):** 4 Llanowar Elves · 4 Birds of Paradise · 4 Wood Elves · 4 Seedborn Muse · 3 Gaean Wurm · 3 Pelakka Wurm · 3 Baru, Wurmspeaker · 2 Treetop Snarespinner · 2 The Emerald Keeper · 4 Order Druid · 2 Rampaging Baloths

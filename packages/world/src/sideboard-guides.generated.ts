@@ -3565,6 +3565,99 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
   ]
  },
  {
+  "key": "hearthspire:ordersnakes",
+  "fifteen": [
+   {
+    "cardId": "wall_of_razors",
+    "count": 3
+   },
+   {
+    "cardId": "wall_of_blossoms",
+    "count": 4
+   },
+   {
+    "cardId": "airship_crash",
+    "count": 3
+   },
+   {
+    "cardId": "dungrove_elder",
+    "count": 2
+   },
+   {
+    "cardId": "treetop_snarespinner",
+    "count": 1
+   },
+   {
+    "cardId": "seedborn_muse",
+    "count": 1
+   },
+   {
+    "cardId": "penumbra_wurm",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "wall_of_razors",
+    "n": 3,
+    "out": [
+     "shocking_sharpshooter"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "wall_of_blossoms",
+    "n": 4,
+    "out": [
+     "rage_cobra",
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "dungrove_elder",
+    "n": 2,
+    "out": [
+     "glory_hound",
+     "clutch_guard"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "treetop_snarespinner",
+    "n": 1,
+    "out": [
+     "daunting_terror"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "airship_crash",
+    "n": 3,
+    "out": [
+     "glory_hound",
+     "clutch_guard",
+     "daunting_terror"
+    ],
+    "when": [
+     "creatureDeck"
+    ],
+    "unless": [
+     "wide"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
   "key": "ranksmere:hydrorock",
   "fifteen": [
    {
@@ -5780,6 +5873,7 @@ export const LIST_GUIDES: Record<string, string> = {
  "hearthspire:drakonyx": "hearthspire:drakonyx",
  "hearthspire:hydrorock": "hearthspire:hydrorock",
  "hearthspire:abyssalume": "hearthspire:abyssalume",
+ "hearthspire:ordersnakes": "hearthspire:ordersnakes",
  "ranksmere:hydrorock": "ranksmere:hydrorock",
  "ranksmere:massocrafts": "sultai:massocrafts",
  "ranksmere:drakonyx": "temur:drakonyx",

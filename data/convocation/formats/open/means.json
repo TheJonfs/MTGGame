@@ -1,6 +1,6 @@
 {
  "_comment": "A format's game-one means (S46): each list's win rate against the other active lists on the registered sixties. Written by `pnpm open:rr --format <id> --merge <shards> --record` — do not edit by hand. `pnpm open:gen` reads it with matches.json into the field's strength table (S63 Part 2).",
- "when": "2026-12-25",
+ "when": "2026-12-29",
  "source": "19000 games, 100 a pairing",
  "byList": {
   "countersnake": 44,
@@ -15,13 +15,13 @@
   "minefield": 47,
   "muster": 46,
   "pall": 65,
-  "pinnacle": 59,
+  "pinnacle": 58,
   "rabble": 54,
   "reaperclio": 67,
   "sweep": 44,
-  "tollgate": 40,
+  "tollgate": 39,
   "warband": 45,
   "writ": 44,
-  "wurmspeaker": 39
+  "wurmspeaker": 43
  }
 }

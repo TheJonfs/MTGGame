@@ -1,0 +1,5 @@
+3 decks, 0 bad 
+33 jobs, failed 0 67 s
+siege          54.5 (-0.5±3.5) corona 60 drakon 58 hydror 53 abyssa 57 rabble 47 muster 47 reeve 57 marduc 46 pall 43 counte 59 mill 72
+exub           50.8 (-4.1±3.2) corona 63 drakon 46 hydror 62 abyssa 52 rabble 42 muster 44 reeve 50 marduc 40 pall 44 counte 54 mill 62
+siegepyro      50.7 (-4.2±3.2) corona 57 drakon 50 hydror 60 abyssa 55 rabble 39 muster 41 reeve 51 marduc 41 pall 45 counte 53 mill 66

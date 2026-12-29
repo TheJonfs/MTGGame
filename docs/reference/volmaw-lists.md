@@ -4,24 +4,24 @@
 
 ## The table of record
 
-14 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/volmaw/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-27; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+14 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/volmaw/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-29; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| the Rabble | Mono-Red Goblins (R) | aggro | 69.4 | 63 | −0.2 | registered |
-| Sultai Reeve (working name) | Sultai Control (U B g) | control | 65.6 | 61 | +1.0 | registered |
-| the Stampede | Gruul Stompy (R G) | aggro | 64.5 | 57 | −3.8 | built |
-| Sultai Mill (working name) | Sultai Mill (U B g) | control | 62.1 | 63 | −5.6 | built |
-| Gr Drakonyx | Gr Drakonyx (G R) | midrange | 55.6 | 53 | −2.8 | registered, guided |
-| the Undertow | Dimir Mill (U B) | control | 55.4 | 59 | −6.5 | built |
-| the Undertow | Dimir Mill (U B) | control | 54.4 | 59 | −3.4 | built |
-| Grixis Abyss | Grixis Abyss (U B r) | midrange | 48.6 | 42 | +8.2 | registered, guided |
-| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 43.5 | 44 | +2.1 | registered |
-| the Kindling | Mono-Red Spells (R) | aggro | 43.1 | 43 | +2.1 | built |
-| Corona Midrange | Corona Midrange (R W g) | midrange | 41.3 | 45 | −1.6 | registered |
-| Hydro Rock | Hydro Rock (B G u) | midrange | 39.7 | 48 | −4.9 | registered, guided |
-| the Writ | Dimir Control (U B) | control | 37.6 | 41 | +4.3 | registered |
-| UB Mill | Dimir Mill (U B) | control | 19.4 | 20 | +10.0 | built |
+| the Rabble | Mono-Red Goblins (R) | aggro | 69.2 | 63 | +0.2 | registered |
+| Sultai Reeve (working name) | Sultai Control (U B g) | control | 64.5 | 60 | +1.0 | registered |
+| the Stampede | Gruul Stompy (R G) | aggro | 63.8 | 56 | −3.8 | built |
+| Gr Drakonyx | Gr Drakonyx (G R) | midrange | 63.6 | 59 | −1.7 | registered, guided |
+| Sultai Mill (working name) | Sultai Mill (U B g) | control | 61.3 | 62 | −5.3 | built |
+| the Undertow | Dimir Mill (U B) | control | 54.1 | 59 | −7.5 | built |
+| the Undertow | Dimir Mill (U B) | control | 54.0 | 59 | −3.4 | built |
+| Grixis Abyss | Grixis Abyss (U B r) | midrange | 47.3 | 42 | +7.9 | registered, guided |
+| the Kindling | Mono-Red Spells (R) | aggro | 42.8 | 42 | +2.7 | built |
+| Countersnake | Four-Colour Countersnake (G U w b) | midrange | 42.7 | 43 | +2.0 | registered |
+| Hydro Rock | Hydro Rock (B G u) | midrange | 42.4 | 51 | −6.4 | registered, guided |
+| Corona Midrange | Corona Midrange (R W g) | midrange | 39.4 | 43 | −1.7 | registered |
+| the Writ | Dimir Control (U B) | control | 36.1 | 41 | +5.1 | registered |
+| UB Mill | Dimir Mill (U B) | control | 18.8 | 20 | +9.9 | built |
 
 Archived (kept in the data, out of the field): none.
 
@@ -31,25 +31,25 @@ The 7 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | the Rabble | 66.4 ± 4.9 | 69.4 | −3.0 |
-| 2 | the Stampede | 60.1 ± 5.1 | 64.5 | −4.4 |
-| 3 | Gr Drakonyx | 50.1 ± 5.2 | 55.6 | −5.5 |
-| 4 | Sultai Reeve (working name) | 49.2 ± 5.2 | 65.6 | −16.4 |
-| 5 | Sultai Mill (working name) | 48.3 ± 5.2 | 62.1 | −13.8 |
-| 6 | the Undertow | 40.0 ± 5.1 | 55.4 | −15.4 |
-| 7 | the Undertow | 35.8 ± 5.0 | 54.4 | −18.6 |
+| 1 | the Rabble | 66.5 ± 4.9 | 69.2 | −2.7 |
+| 2 | the Stampede | 59.9 ± 5.1 | 63.8 | −3.9 |
+| 3 | Gr Drakonyx | 58.1 ± 5.1 | 63.6 | −5.5 |
+| 4 | Sultai Reeve (working name) | 46.7 ± 5.2 | 64.5 | −17.8 |
+| 5 | Sultai Mill (working name) | 46.7 ± 5.2 | 61.3 | −14.6 |
+| 6 | the Undertow | 37.2 ± 5.0 | 54.1 | −16.9 |
+| 7 | the Undertow | 35.0 ± 4.9 | 54.0 | −19.0 |
 
 Head to head (the row list's matches won, %):
 
 | | rabble | stompy | drakonyx | reeve | mill | undertow | undertowg |
 |---|---|---|---|---|---|---|---|
 | **rabble** | — | 49 | 48 | 65 | 72 | 80 | 85 |
-| **stompy** | 51 | — | 58 | 38 | 78 | 72 | 63 |
-| **drakonyx** | 53 | 42 | — | 33 | 57 | 50 | 67 |
-| **reeve** | 35 | 62 | 67 | — | 28 | 52 | 52 |
-| **mill** | 28 | 22 | 43 | 72 | — | 63 | 62 |
-| **undertow** | 20 | 28 | 50 | 48 | 37 | — | 57 |
-| **undertowg** | 15 | 37 | 33 | 48 | 38 | 43 | — |
+| **stompy** | 51 | — | 57 | 38 | 78 | 72 | 63 |
+| **drakonyx** | 52 | 43 | — | 48 | 67 | 67 | 72 |
+| **reeve** | 35 | 62 | 52 | — | 28 | 52 | 52 |
+| **mill** | 28 | 22 | 33 | 72 | — | 63 | 62 |
+| **undertow** | 20 | 28 | 33 | 48 | 37 | — | 57 |
+| **undertowg** | 15 | 37 | 28 | 48 | 38 | 43 | — |
 
 ## Staples (ADR-170)
 
@@ -59,7 +59,7 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 7 · Tidewall 6 · V
 
 ## the Rabble — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 63 · matches 69.4
+`rabble` · aggro · game one 63 · matches 69.2
 
 - **Lands (15):** 3 Badlands · 1 Cairnbrand · 8 Mountain · 3 Volcanic Island
 - **Creatures (11):** 3 Flametongue Kavu · 3 Goblin Chieftain · 2 Raging Goblin · 2 Seasoned Pyromancer · 1 Siege-Gang Commander
@@ -71,7 +71,7 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 7 · Tidewall 6 · V
 
 ## Sultai Reeve (working name) — Sultai Control (U B g)
 
-`reeve` · control · game one 61 · matches 65.6
+`reeve` · control · game one 60 · matches 64.5
 
 - **Lands (17):** 3 Bayou · 1 Forest · 3 Island · 1 Nightbower · 1 Overgrown Tomb · 1 Swamp · 2 Tropical Island · 2 Underground Sea · 1 Volmaw · 1 Watery Grave · 1 Wrackroot
 - **Creatures (11):** 3 Clio, Lady of the Depths · 3 Reaper's Forerunner · 1 Seraphina, the Initiative · 1 The Reeve · 3 Wall of Blossoms
@@ -83,7 +83,7 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 7 · Tidewall 6 · V
 
 ## the Stampede — Gruul Stompy (R G)
 
-`stompy` · aggro · game one 57 · matches 64.5
+`stompy` · aggro · game one 56 · matches 63.8
 
 - **Lands (15):** 8 Forest · 1 Mountain · 3 Stomping Ground · 3 Taiga
 - **Creatures (20):** 1 Baru, Wurmspeaker · 1 Birds of Paradise · 3 Centaur Courser · 3 Dungrove Elder · 3 Flametongue Kavu · 2 Gaean Wurm · 3 Llanowar Elves · 2 Reaper's Forerunner · 2 Rumbling Baloth
@@ -92,20 +92,9 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 7 · Tidewall 6 · V
 - **History:**
   - contributed — S77 seed: jund's the Stampede, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Emerald, 1 Mox Ruby; +3 Forest. The fifteen: none registered (the field builds one).
 
-## Sultai Mill (working name) — Sultai Mill (U B g)
-
-`mill` · control · game one 63 · matches 62.1
-
-- **Lands (17):** 1 Bayou · 5 Island · 1 Nightbower · 1 Swamp · 1 Thawing Glaciers · 1 Tropical Island · 2 Underground Sea · 1 Volmaw · 3 Watery Grave · 1 Wrackroot
-- **Creatures (15):** 3 Clio, Lady of the Depths · 3 Hedron Crab · 3 Silt Spirit · 2 Tidewall · 2 Traumatizer · 2 Zinnia, the Undertow
-- **Other (8):** 2 Control Magic · 2 Counterspell · 1 Essence Scatter · 3 Glimpse the Unthinkable
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S77 seed: sultai's Sultai Mill (working name), the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +3 Island. The fifteen: none registered (the field builds one).
-
 ## Gr Drakonyx — Gr Drakonyx (G R)
 
-`drakonyx` · midrange · game one 53 · matches 55.6
+`drakonyx` · midrange · game one 59 · matches 63.6
 
 - **Lands (17):** 1 Burnfallow · 4 Forest · 4 Mountain · 3 Stomping Ground · 3 Taiga · 2 Valakut, the Molten Pinnacle
 - **Creatures (23):** 3 Birds of Paradise · 3 Burnfallow Exuberant · 3 Drakonyx · 3 Flametongue Kavu · 3 Manaba · 3 Order Druid · 3 Reaper's Forerunner · 2 The Emerald Keeper
@@ -118,9 +107,20 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 7 · Tidewall 6 · V
 - **History:**
   - contributed — S77 seed: temur's Gr Drakonyx, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby; +1 Savage Twister, 3 Forest. The fifteen: carried whole.
 
+## Sultai Mill (working name) — Sultai Mill (U B g)
+
+`mill` · control · game one 62 · matches 61.3
+
+- **Lands (17):** 1 Bayou · 5 Island · 1 Nightbower · 1 Swamp · 1 Thawing Glaciers · 1 Tropical Island · 2 Underground Sea · 1 Volmaw · 3 Watery Grave · 1 Wrackroot
+- **Creatures (15):** 3 Clio, Lady of the Depths · 3 Hedron Crab · 3 Silt Spirit · 2 Tidewall · 2 Traumatizer · 2 Zinnia, the Undertow
+- **Other (8):** 2 Control Magic · 2 Counterspell · 1 Essence Scatter · 3 Glimpse the Unthinkable
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S77 seed: sultai's Sultai Mill (working name), the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +3 Island. The fifteen: none registered (the field builds one).
+
 ## the Undertow — Dimir Mill (U B)
 
-`undertow` · control · game one 59 · matches 55.4
+`undertow` · control · game one 59 · matches 54.1
 
 - **Lands (17):** 3 Evolving Wilds · 6 Island · 2 Swamp · 1 Thawing Glaciers · 2 Underground Sea · 3 Watery Grave
 - **Creatures (13):** 3 Clio, Lady of the Depths · 3 Hedron Crab · 3 Tidewall · 2 Traumatizer · 2 Vampire Nighthawk
@@ -131,7 +131,7 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 7 · Tidewall 6 · V
 
 ## the Undertow — Dimir Mill (U B)
 
-`undertowg` · control · game one 59 · matches 54.4
+`undertowg` · control · game one 59 · matches 54.0
 
 - **Lands (17):** 3 Evolving Wilds · 5 Island · 2 Swamp · 1 Thawing Glaciers · 3 Underground Sea · 3 Watery Grave
 - **Creatures (13):** 3 Clio, Lady of the Depths · 3 Hedron Crab · 3 Tidewall · 2 Traumatizer · 2 Vampire Nighthawk
@@ -142,7 +142,7 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 7 · Tidewall 6 · V
 
 ## Grixis Abyss — Grixis Abyss (U B r)
 
-`abyssalume` · midrange · game one 42 · matches 48.6
+`abyssalume` · midrange · game one 42 · matches 47.3
 
 - **Lands (19):** 3 Badlands · 1 Barren Moor · 1 Cairnbrand · 1 Lonely Sandbar · 3 Swamp · 1 Tallyflame Court · 3 Underground Sea · 3 Volcanic Island · 3 Watery Grave
 - **Creatures (12):** 1 Abyssalume · 3 Clio, Lady of the Depths · 1 Drana, Kalastria Bloodchief · 1 Flametongue Kavu · 2 The Jet Witch · 2 Tidewall · 2 Vampire Nighthawk
@@ -162,9 +162,20 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 7 · Tidewall 6 · V
 - **History:**
   - contributed — S77 seed: grixis's Grixis Abyss, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 Time Walk; +2 Undermine, 5 Swamp. The fifteen: carried whole.
 
+## the Kindling — Mono-Red Spells (R)
+
+`kindling` · aggro · game one 42 · matches 42.8
+
+- **Lands (15):** 15 Mountain
+- **Creatures (11):** 1 Arc Mage · 1 Furnace Whelp · 3 Guttersnipe · 2 Seasoned Pyromancer · 1 The Ruby Tyrant · 3 Young Pyromancer
+- **Other (14):** 1 Abrade · 2 Blaze · 3 Char · 1 Hordeling Outburst · 3 Lightning Bolt · 1 Pyroclasm · 3 Shock
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S77 seed: grixis's the Kindling, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Ruby; +2 Mountain. The fifteen: none registered (the field builds one).
+
 ## Countersnake — Four-Colour Countersnake (G U w b)
 
-`countersnake` · midrange · game one 44 · matches 43.5
+`countersnake` · midrange · game one 43 · matches 42.7
 
 - **Lands (15):** 3 Bayou · 1 Forest · 1 Island · 1 Obsidian Observatory · 3 Savannah · 1 Shevelport · 2 Tropical Island · 2 Underground Sea · 1 Wrackroot
 - **Creatures (17):** 3 Birds of Paradise · 2 Clio, Lady of the Depths · 1 Deadly Recluse · 1 Mystic Snake · 3 Reaper's Forerunner · 3 Restoration Angel · 2 The Sower · 1 Tidewall · 1 Wall of Blossoms
@@ -174,32 +185,9 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 7 · Tidewall 6 · V
 - **History:**
   - contributed — S77 seed: open's Countersnake, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Sapphire, 1 Time Walk; +2 Absorb, 2 Forest, 2 Island. The fifteen: carried whole.
 
-## the Kindling — Mono-Red Spells (R)
-
-`kindling` · aggro · game one 43 · matches 43.1
-
-- **Lands (15):** 15 Mountain
-- **Creatures (11):** 1 Arc Mage · 1 Furnace Whelp · 3 Guttersnipe · 2 Seasoned Pyromancer · 1 The Ruby Tyrant · 3 Young Pyromancer
-- **Other (14):** 1 Abrade · 2 Blaze · 3 Char · 1 Hordeling Outburst · 3 Lightning Bolt · 1 Pyroclasm · 3 Shock
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S77 seed: grixis's the Kindling, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Ruby; +2 Mountain. The fifteen: none registered (the field builds one).
-
-## Corona Midrange — Corona Midrange (R W g)
-
-`corona` · midrange · game one 45 · matches 41.3
-
-- **Lands (18):** 1 Burnfallow · 1 Hearthspire · 5 Mountain · 1 Plains · 3 Plateau · 3 Sacred Foundry · 1 Shevelport · 1 Taiga · 2 Valakut, the Molten Pinnacle
-- **Creatures (13):** 2 Banishing Cleric · 3 Burnfallow Exuberant · 1 Corontzasol · 2 Lumen, the Hearth Fire · 3 Storm Shaman · 2 Wall of Reverence
-- **Other (9):** 1 Foxglove Dose · 3 Highland Ritual · 2 Pyroclasm · 2 Sacred Helix · 1 Swords to Plowshares
-- **Its fifteen (registered):** 1 Pyroclasm · 3 Wrath of God · 3 Powerstone Minefield · 4 Terrain Collapse · 4 Flametongue Kavu
-- **Its sideboard guide:** none — the general rules sideboard it.
-- **History:**
-  - contributed — S77 seed: naya's Corona Midrange, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby; +1 Plains, 4 Mountain. The fifteen: carried whole.
-
 ## Hydro Rock — Hydro Rock (B G u)
 
-`hydrorock` · midrange · game one 48 · matches 39.7
+`hydrorock` · midrange · game one 51 · matches 42.4
 
 - **Lands (19):** 3 Bayou · 1 Breeding Pool · 2 Forest · 1 Nightbower · 3 Overgrown Tomb · 3 Swamp · 3 Tropical Island · 3 Underground Sea
 - **Creatures (15):** 1 Hydroilaur · 1 Mystic Snake · 3 Order Druid · 1 Rampaging Baloths · 2 Reaper's Forerunner · 1 Seedborn Muse · 1 Seraphina, the Initiative · 2 The Jet Witch · 1 The Reeve · 2 Vampire Nighthawk
@@ -211,9 +199,21 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 7 · Tidewall 6 · V
 - **History:**
   - contributed — S77 seed: sultai's Hydro Rock, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Time Walk; +1 Forest, 3 Putrefy, 4 Swamp. The fifteen: carried whole. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds). S78: the fifteen broke the copy cap over the seventy-five; −1 Putrefy; +1 Control Magic.
 
+## Corona Midrange — Corona Midrange (R W g)
+
+`corona` · midrange · game one 43 · matches 39.4
+
+- **Lands (18):** 1 Burnfallow · 1 Hearthspire · 5 Mountain · 1 Plains · 3 Plateau · 3 Sacred Foundry · 1 Shevelport · 1 Taiga · 2 Valakut, the Molten Pinnacle
+- **Creatures (13):** 2 Banishing Cleric · 3 Burnfallow Exuberant · 1 Corontzasol · 2 Lumen, the Hearth Fire · 3 Storm Shaman · 2 Wall of Reverence
+- **Other (9):** 1 Foxglove Dose · 3 Highland Ritual · 2 Pyroclasm · 2 Sacred Helix · 1 Swords to Plowshares
+- **Its fifteen (registered):** 1 Pyroclasm · 3 Wrath of God · 3 Powerstone Minefield · 4 Terrain Collapse · 4 Flametongue Kavu
+- **Its sideboard guide:** none — the general rules sideboard it.
+- **History:**
+  - contributed — S77 seed: naya's Corona Midrange, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Pearl, 1 Mox Ruby; +1 Plains, 4 Mountain. The fifteen: carried whole.
+
 ## the Writ — Dimir Control (U B)
 
-`writ` · control · game one 41 · matches 37.6
+`writ` · control · game one 41 · matches 36.1
 
 - **Lands (15):** 6 Island · 3 Swamp · 3 Underground Sea · 3 Watery Grave
 - **Creatures (13):** 2 Arcane Collector · 3 Clio, Lady of the Depths · 1 Drana, Kalastria Bloodchief · 2 The Jet Witch · 2 Tidewall · 3 Vampire Nighthawk
@@ -225,7 +225,7 @@ The most played: Clio, Lady of the Depths 7 · Counterspell 7 · Tidewall 6 · V
 
 ## UB Mill — Dimir Mill (U B)
 
-`ubmill` · control · game one 20 · matches 19.4
+`ubmill` · control · game one 20 · matches 18.8
 
 - **Lands (15):** 6 Island · 6 Swamp · 3 Watery Grave
 - **Creatures (12):** 3 Hedron Crab · 3 Moaning Wall · 2 Traumatizer · 2 Typhoid Rats · 2 Vampire Nighthawk

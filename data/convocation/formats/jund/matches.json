@@ -1,72 +1,72 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-28",
+ "when": "2026-12-29",
  "matchesAPairing": 60,
  "byList": {
   "ashen": {
-   "matches": 50.5,
-   "gameOne": 56.8,
-   "later": 47.9,
+   "matches": 50.2,
+   "gameOne": 56.7,
+   "later": 47.8,
    "n": 600
   },
   "auras": {
-   "matches": 57.4,
+   "matches": 56.9,
    "gameOne": 49.8,
-   "later": 57.1,
+   "later": 56.6,
    "n": 600
   },
   "bfh": {
-   "matches": 30.4,
-   "gameOne": 35.7,
-   "later": 36.7,
+   "matches": 29.6,
+   "gameOne": 34.3,
+   "later": 35.9,
    "n": 600
   },
   "dragons": {
-   "matches": 40.1,
-   "gameOne": 44.9,
-   "later": 42.1,
+   "matches": 39.4,
+   "gameOne": 43.8,
+   "later": 41.8,
    "n": 600
   },
   "emeraldsnakes": {
-   "matches": 60.4,
-   "gameOne": 60.8,
-   "later": 54.6,
+   "matches": 59.6,
+   "gameOne": 60,
+   "later": 54.4,
    "n": 600
   },
   "kindling": {
-   "matches": 50.9,
-   "gameOne": 54.1,
-   "later": 48.1,
+   "matches": 49.9,
+   "gameOne": 53.4,
+   "later": 47.5,
    "n": 600
   },
   "rabble": {
-   "matches": 62.5,
-   "gameOne": 54.6,
-   "later": 60.6,
+   "matches": 61.5,
+   "gameOne": 53.4,
+   "later": 60.2,
    "n": 600
   },
   "reaper": {
-   "matches": 66.6,
+   "matches": 66.4,
    "gameOne": 61.7,
-   "later": 62.1,
+   "later": 61.8,
    "n": 600
   },
   "stompy": {
-   "matches": 49.4,
-   "gameOne": 44.8,
-   "later": 52.3,
+   "matches": 48.4,
+   "gameOne": 44.3,
+   "later": 51.6,
    "n": 600
   },
   "sweep": {
-   "matches": 45.2,
+   "matches": 44.7,
    "gameOne": 44.9,
-   "later": 48.4,
+   "later": 48,
    "n": 600
   },
   "wurmspeaker": {
-   "matches": 36.6,
-   "gameOne": 41.9,
-   "later": 40.1,
+   "matches": 43.4,
+   "gameOne": 47.8,
+   "later": 44.2,
    "n": 600
   }
  },
@@ -108,7 +108,7 @@
    "n": 60
   },
   "ashen|wurmspeaker": {
-   "w": 46,
+   "w": 44,
    "n": 60
   },
   "auras|ashen": {
@@ -148,7 +148,7 @@
    "n": 60
   },
   "auras|wurmspeaker": {
-   "w": 27,
+   "w": 24,
    "n": 60
   },
   "bfh|ashen": {
@@ -188,7 +188,7 @@
    "n": 60
   },
   "bfh|wurmspeaker": {
-   "w": 21,
+   "w": 16,
    "n": 60
   },
   "dragons|ashen": {
@@ -228,7 +228,7 @@
    "n": 60
   },
   "dragons|wurmspeaker": {
-   "w": 41,
+   "w": 37,
    "n": 60
   },
   "emeraldsnakes|ashen": {
@@ -268,7 +268,7 @@
    "n": 60
   },
   "emeraldsnakes|wurmspeaker": {
-   "w": 49,
+   "w": 44,
    "n": 60
   },
   "kindling|ashen": {
@@ -308,7 +308,7 @@
    "n": 60
   },
   "kindling|wurmspeaker": {
-   "w": 38,
+   "w": 32,
    "n": 60
   },
   "rabble|ashen": {
@@ -348,7 +348,7 @@
    "n": 60
   },
   "rabble|wurmspeaker": {
-   "w": 39.5,
+   "w": 33.5,
    "n": 60
   },
   "reaper|ashen": {
@@ -388,7 +388,7 @@
    "n": 60
   },
   "reaper|wurmspeaker": {
-   "w": 51,
+   "w": 50,
    "n": 60
   },
   "stompy|ashen": {
@@ -428,7 +428,7 @@
    "n": 60
   },
   "stompy|wurmspeaker": {
-   "w": 32,
+   "w": 26,
    "n": 60
   },
   "sweep|ashen": {
@@ -468,47 +468,47 @@
    "n": 60
   },
   "sweep|wurmspeaker": {
-   "w": 36,
-   "n": 60
-  },
-  "wurmspeaker|ashen": {
-   "w": 14,
-   "n": 60
-  },
-  "wurmspeaker|auras": {
    "w": 33,
    "n": 60
   },
+  "wurmspeaker|ashen": {
+   "w": 16,
+   "n": 60
+  },
+  "wurmspeaker|auras": {
+   "w": 36,
+   "n": 60
+  },
   "wurmspeaker|bfh": {
-   "w": 39,
+   "w": 44,
    "n": 60
   },
   "wurmspeaker|dragons": {
-   "w": 19,
+   "w": 23,
    "n": 60
   },
   "wurmspeaker|emeraldsnakes": {
-   "w": 11,
+   "w": 16,
    "n": 60
   },
   "wurmspeaker|kindling": {
-   "w": 22,
-   "n": 60
-  },
-  "wurmspeaker|rabble": {
-   "w": 20.5,
-   "n": 60
-  },
-  "wurmspeaker|reaper": {
-   "w": 9,
-   "n": 60
-  },
-  "wurmspeaker|stompy": {
    "w": 28,
    "n": 60
   },
+  "wurmspeaker|rabble": {
+   "w": 26.5,
+   "n": 60
+  },
+  "wurmspeaker|reaper": {
+   "w": 10,
+   "n": 60
+  },
+  "wurmspeaker|stompy": {
+   "w": 34,
+   "n": 60
+  },
   "wurmspeaker|sweep": {
-   "w": 24,
+   "w": 27,
    "n": 60
   }
  }

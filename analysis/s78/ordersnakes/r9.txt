@@ -1,0 +1,11 @@
+hearthspire:silt (OrderSnakes+Baloths): off 54.6 | up +1.36 ± 1.60 (changed 29/660) | upland +1.97 ± 1.65 (changed 31/660) | cast/cracked {'off': [321, 83], 'up': [321, 179], 'upland': [321, 179]}
+hearthspire:hydrorock: off 46.7 | up +3.26 ± 2.20 (changed 58/660) | upland +2.80 ± 2.29 (changed 62/660) | cast/cracked {'off': [363, 120], 'up': [364, 219], 'upland': [365, 219]}
+hearthspire:drakonyx: off 54.5 | up -0.98 ± 2.06 (changed 49/660) | upland -0.45 ± 2.04 (changed 47/660) | cast/cracked {'off': [347, 97], 'up': [347, 185], 'upland': [347, 185]}
+nothing-sudden:flashsnakes: off 56.2 | up +9.05 ± 2.32 (changed 106/840) | upland +8.57 ± 2.28 (changed 102/840) | cast/cracked {'off': [592, 209], 'up': [592, 448], 'upland': [592, 448]}
+nothing-sudden:drakonyx: off 60.2 | up +4.52 ± 1.96 (changed 72/840) | upland +4.29 ± 1.90 (changed 68/840) | cast/cracked {'off': [495, 156], 'up': [495, 347], 'upland': [495, 347]}
+sultai:hydrorock: off 67.3 | up +3.18 ± 2.42 (changed 67/660) | upland +3.48 ± 2.38 (changed 65/660) | cast/cracked {'off': [463, 253], 'up': [460, 375], 'upland': [461, 376]}
+jund:wurmspeaker: off 41.6 | up +5.50 ± 2.20 (changed 47/600) | upland +6.33 ± 2.35 (changed 54/600) | cast/cracked {'off': [364, 144], 'up': [364, 206], 'upland': [364, 206]}
+sultai:wurmspeaker: off 39.5 | up +5.45 ± 2.52 (changed 74/660) | upland +6.21 ± 2.56 (changed 77/660) | cast/cracked {'off': [429, 242], 'up': [429, 316], 'upland': [429, 316]}
+ALL up +4.09 ± 0.78 over 5580
+ALL upland +4.27 ± 0.78 over 5580
+275 s

@@ -1,0 +1,35 @@
+LADDER exit 0 0
+42,43c42,43
+<     open:wurmspeaker (ramp) seat0: 175/200 (87.5%), mean turns 14.5
+<     open:wurmspeaker (ramp) seat1: 174/200 (87.0%), mean turns 14.7
+---
+>     open:wurmspeaker (ramp) seat0: 181/200 (90.5%), mean turns 13.8
+>     open:wurmspeaker (ramp) seat1: 176/200 (88.0%), mean turns 14.5
+87,88c87,88
+<     open:wurmspeaker (ramp) seat0: 200/200 (100.0%), mean turns 12.4
+<     open:wurmspeaker (ramp) seat1: 200/200 (100.0%), mean turns 13.0
+---
+>     open:wurmspeaker (ramp) seat0: 200/200 (100.0%), mean turns 12.1
+>     open:wurmspeaker (ramp) seat1: 200/200 (100.0%), mean turns 12.6
+LADDER-DIFF-END
+  info/per-deck (majority in every deck's hands over pairings — deck-imbalance measure, NOT a gate; ADR-061): yes
+  gate/mirror (majority in every mirror, both seatings): PASS
+  lists (ADR-204 — a ramp list and a counted-size list, each against itself; REPORT ONLY in S74, not a gate): heuristic vs sane
+  info/per-deck (majority in every deck's hands over pairings — deck-imbalance measure, NOT a gate; ADR-061): yes
+  gate/mirror (majority in every mirror, both seatings): PASS
+  lists (ADR-204 — a ramp list and a counted-size list, each against itself; REPORT ONLY in S74, not a gate): heuristic vs random
+# The cast census — /Users/christopherjones/MTGGame/packages/agents/src (3040 games) against /Users/christopherjones/MTGGame/packages/agents/src (3040 games)
+
+A rate is uses per game in which the engine offered the use at least once. Flagged: a rate that fell by 33% or more, with 30 offered games or more in both runs and 10 uses or more before.
+
+## Flags: 0
+
+None.
+
+## Rises of half or more (for reading, not flags): 1
+
+| card | use | before | after |
+|---|---|---|---|
+| Order Druid | ability | 0.69 (51) | 1.18 (51) |
+
+GATE-DONE

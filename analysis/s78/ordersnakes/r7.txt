@@ -1,0 +1,38 @@
+
+snakes: 151 positions, median turn 5, AI picks pelakka_wurm
+  drakonyx              94.0  vs AI's  +2.6 ± 4.9   land in hand 95 (111) / none 92 (40)
+  rampaging_baloths     93.4  vs AI's  +2.0 ± 4.3   land in hand 94 (111) / none 92 (40)
+  pelakka_wurm          91.4  vs AI's  +0.0 ± 0.0   land in hand 90 (111) / none 95 (40)
+  the_reaper            90.7  vs AI's  -0.7 ± 4.7   land in hand 90 (111) / none 92 (40)
+  hydroilaur            88.7  vs AI's  -2.6 ± 4.9   land in hand 88 (111) / none 90 (40)
+  THE RULE vs AI's +2.6 ± 4.1
+
+hdrak: 256 positions, median turn 5, AI picks pelakka_wurm
+  rampaging_baloths     89.1  vs AI's  +2.3 ± 3.6   land in hand 91 (193) / none 83 (63)
+  drakonyx              87.5  vs AI's  +0.8 ± 3.9   land in hand 90 (193) / none 81 (63)
+  pelakka_wurm          86.7  vs AI's  +0.0 ± 0.0   land in hand 89 (193) / none 81 (63)
+  THE RULE vs AI's +2.0 ± 3.3
+
+hydro: 207 positions, median turn 3, AI picks hydroilaur
+  rampaging_baloths     91.8  vs AI's  +2.4 ± 4.7   land in hand 95 (189) / none 61 (18)
+  hydroilaur            89.4  vs AI's  +0.0 ± 0.0   land in hand 91 (189) / none 72 (18)
+  the_reeve             77.5  vs AI's -11.8 ± 6.4   land in hand 80 (189) / none 56 (18)
+  seedborn_muse         76.8  vs AI's -12.6 ± 6.3   land in hand 79 (189) / none 56 (18)
+  THE RULE vs AI's +3.4 ± 4.5
+
+flash: 214 positions, median turn 5, AI picks drakonyx
+  rampaging_baloths     93.5  vs AI's  +5.1 ± 3.7   land in hand 96 (168) / none 85 (46)
+  drakonyx              88.3  vs AI's  +0.0 ± 0.0   land in hand 92 (168) / none 74 (46)
+  hydroilaur            87.9  vs AI's  -0.5 ± 4.6   land in hand 89 (168) / none 85 (46)
+  the_sower             86.4  vs AI's  -1.9 ± 4.5   land in hand 88 (168) / none 80 (46)
+  the_reeve             74.1  vs AI's -14.3 ± 5.8   land in hand 75 (168) / none 71 (46)
+  THE RULE vs AI's +2.8 ± 2.9
+
+wurm: 302 positions, median turn 4, AI picks pelakka_wurm
+  rampaging_baloths     93.7  vs AI's  +2.0 ± 3.2   land in hand 97 (204) / none 88 (98)
+  pelakka_wurm          91.7  vs AI's  +0.0 ± 0.0   land in hand 93 (204) / none 90 (98)
+  baru_wurmspeaker      73.5  vs AI's -18.2 ± 5.1   land in hand 72 (204) / none 78 (98)
+  seedborn_muse         72.5  vs AI's -19.2 ± 4.7   land in hand 70 (204) / none 78 (98)
+  THE RULE vs AI's +2.6 ± 2.7
+
+THE RULE, all lists: +2.7 ± 1.5 1130

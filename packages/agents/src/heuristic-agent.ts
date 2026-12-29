@@ -1557,7 +1557,7 @@ export class HeuristicAgent implements Agent {
   }
 
   /** Book 175 (R-132, the Order Druid): an ability that SACRIFICES its source to search onto the battlefield is an instant-
-   * speed tutor — spent at the opponent's end step (the mana is spare; the find is ready on our turn), or at once when the
+   * speed tutor — spent in our own upkeep (book 211) or at the opponent's end step (the mana is spare; the find is ready on our turn), or at once when the
    * source is about to be lost (an opposing spell or ability on the stack targets it, or it is in a blocked or blocking
    * combat it does not survive — read as: it is in combat at all, damage step not yet dealt). Off: "orderfind". */
   selfSacSearchGated(view: GameView, action: Action): boolean {
@@ -1567,6 +1567,9 @@ export class HeuristicAgent implements Agent {
     if (this.sourceThreatened(view, action.objectId)) return false;
     const inCombat = view.combat.attackers.includes(action.objectId) || view.combat.blocks.some((b) => b.blocker === action.objectId || b.attacker === action.objectId);
     if (inCombat && (view.step === "DECLARE_BLOCKERS")) return false;
+    // Book 211 (how Chris plays his Order Druids; +5.1 ± 0.9 in matches over eight lists): cracked in our own upkeep, the first
+    // chance it has — it was cracked in 39% of the games it was cast in, 67% now. Off: "sacupkeep".
+    if (!this.profile.off?.includes("sacupkeep") && view.activePlayer === view.you && view.step === "UPKEEP" && view.stack.length === 0) return false;
     return !(view.activePlayer !== view.you && view.step === "END" && view.stack.length === 0);
   }
 
@@ -1708,7 +1711,11 @@ export class HeuristicAgent implements Agent {
     if (!this.profile.off?.includes("orderfind") && (request.source?.effects ?? []).some((e) => e.type === "searchLibrary" && e.to === "battlefield" && e.predicate === "creatureCard")) {
       const legendHeld = (c: string) => (this.def(c)?.supertypes ?? []).includes("Legendary") && view.battlefield.some((o) => o.controller === view.you && o.cardId === c);
       const ok = picks.filter((a) => !legendHeld(cardOf.get(a.objectId) ?? ""));
-      const w = (a: (typeof picks)[number]) => reanimationWorth(this.def(cardOf.get(a.objectId) ?? ""));
+      // On trial ("fetchland" — S78, Chris's Order Druid): a body that makes a creature token when a land enters is worth
+      // that token too while a land waits in hand (the forced-fetch study: Baloths over the Wurm with a land, not without).
+      const land = !!this.profile.trial?.includes("fetchland") && view.hand.some((c) => this.def(c.cardId)?.types.includes("Land"));
+      const landfall = (c: string) => (land ? (this.def(c)?.abilities ?? []) : []).reduce((n, ab) => n + (ab.kind === "triggered" && ab.event === "LAND_ENTERS_UNDER_YOUR_CONTROL" ? ab.effects.reduce((m, e) => m + (e.type === "createToken" ? this.def(e.tokenId)?.power ?? 0 : 0), 0) : 0), 0);
+      const w = (a: (typeof picks)[number]) => { const c = cardOf.get(a.objectId) ?? ""; return reanimationWorth(this.def(c)) + landfall(c); };
       if (ok.length) return [...ok].sort((a, b) => w(b) - w(a) || (cardOf.get(a.objectId) ?? "").localeCompare(cardOf.get(b.objectId) ?? ""))[0]!;
     }
     // Book 179 (Drakonyx; Earthrise reads it too): a search for ANY land onto the battlefield, in a list with an ENGINE

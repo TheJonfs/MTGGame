@@ -1,0 +1,14 @@
+hearthspire:drakonyx: 53.1 -> 52.7 (-0.40 ± 0.60) results changed 8/880
+hearthspire:hydrorock: 47.3 -> 47.7 (+0.40 ± 0.75) results changed 12/880
+hearthspire:silt (OrderSnakes+Baloths): 55.1 -> 55.2 (+0.11 ± 0.39) results changed 3/880
+ALL +0.04 ± 0.34 over 2640; 89s
+jund:wurmspeaker: 38.8 -> 38.8 (+0.00 ± 0.69) results changed 2/400
+sultai:wurmspeaker: 38.2 -> 38.0 (-0.23 ± 0.44) results changed 1/440
+nothing-sudden:flashsnakes: 56.4 -> 56.6 (+0.18 ± 0.78) results changed 5/560
+nothing-sudden:drakonyx: 58.0 -> 57.5 (-0.54 ± 0.60) results changed 3/560
+sultai:hydrorock: 68.4 -> 66.6 (-1.82 ± 1.40) results changed 10/440
+ALL -0.46 ± 0.37 over 2400; 95s
+sultai:hydrorock: 65.8 -> 65.6 (-0.15 ± 0.89) results changed 9/660
+hearthspire:hydrorock: 51.9 -> 51.7 (-0.15 ± 0.66) results changed 5/660
+hearthspire:drakonyx: 50.0 -> 50.0 (+0.00 ± 0.42) results changed 2/660
+ALL -0.10 ± 0.40 over 1980; 82s

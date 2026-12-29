@@ -1,0 +1,55 @@
+691 positions; AI default [('pelakka_wurm', 691)] turns [(5, 400), (6, 291)]
+
+all: 691
+  the_cinquefont        92.9  vs Baloths  -2.7 ± 2.0   winning turn 11.5
+  the_manafleur         92.2  vs Baloths  -3.5 ± 2.1   winning turn 11.4
+  rampaging_baloths     95.7  vs Baloths  +0.0 ± 0.0   winning turn 9.9
+  drakonyx              97.4  vs Baloths  +1.7 ± 1.7   winning turn 9.7
+  the_reaper            92.2  vs Baloths  -3.5 ± 2.1   winning turn 11.5
+  hydroilaur            91.9  vs Baloths  -3.8 ± 2.0   winning turn 11.6
+  pelakka_wurm          89.0  vs Baloths  -6.7 ± 2.2   winning turn 11.5
+
+turn<=6: 691
+  the_cinquefont        92.9  vs Baloths  -2.7 ± 2.0   winning turn 11.5
+  the_manafleur         92.2  vs Baloths  -3.5 ± 2.1   winning turn 11.4
+  rampaging_baloths     95.7  vs Baloths  +0.0 ± 0.0   winning turn 9.9
+  drakonyx              97.4  vs Baloths  +1.7 ± 1.7   winning turn 9.7
+  the_reaper            92.2  vs Baloths  -3.5 ± 2.1   winning turn 11.5
+  hydroilaur            91.9  vs Baloths  -3.8 ± 2.0   winning turn 11.6
+  pelakka_wurm          89.0  vs Baloths  -6.7 ± 2.2   winning turn 11.5
+
+Control Magic lists: 390
+  the_cinquefont        91.0  vs Baloths  -4.6 ± 2.9   winning turn 11.7
+  the_manafleur         91.8  vs Baloths  -3.8 ± 2.8   winning turn 11.5
+  rampaging_baloths     95.6  vs Baloths  +0.0 ± 0.0   winning turn 9.8
+  drakonyx              97.2  vs Baloths  +1.5 ± 2.4   winning turn 9.9
+  the_reaper            91.5  vs Baloths  -4.1 ± 2.9   winning turn 11.4
+  hydroilaur            90.5  vs Baloths  -5.1 ± 3.0   winning turn 11.6
+  pelakka_wurm          88.2  vs Baloths  -7.4 ± 3.1   winning turn 11.7
+
+other lists: 301
+  the_cinquefont        95.3  vs Baloths  -0.3 ± 2.5   winning turn 11.3
+  the_manafleur         92.7  vs Baloths  -3.0 ± 3.2   winning turn 11.2
+  rampaging_baloths     95.7  vs Baloths  +0.0 ± 0.0   winning turn 10.0
+  drakonyx              97.7  vs Baloths  +2.0 ± 2.2   winning turn 9.4
+  the_reaper            93.0  vs Baloths  -2.7 ± 3.2   winning turn 11.6
+  hydroilaur            93.7  vs Baloths  -2.0 ± 2.6   winning turn 11.5
+  pelakka_wurm          90.0  vs Baloths  -5.6 ± 3.2   winning turn 11.2
+
+foe 0-1 creatures: 564
+  the_cinquefont        94.7  vs Baloths  -2.5 ± 2.0   winning turn 11.2
+  the_manafleur         94.5  vs Baloths  -2.7 ± 2.0   winning turn 10.8
+  rampaging_baloths     97.2  vs Baloths  +0.0 ± 0.0   winning turn 9.5
+  drakonyx              98.4  vs Baloths  +1.2 ± 1.5   winning turn 9.3
+  the_reaper            94.0  vs Baloths  -3.2 ± 2.1   winning turn 11.1
+  hydroilaur            93.4  vs Baloths  -3.7 ± 2.1   winning turn 11.2
+  pelakka_wurm          90.4  vs Baloths  -6.7 ± 2.4   winning turn 11.1
+
+foe 2+ creatures: 127
+  the_cinquefont        85.0  vs Baloths  -3.9 ± 6.0   winning turn 13.4
+  the_manafleur         81.9  vs Baloths  -7.1 ± 7.0   winning turn 14.2
+  rampaging_baloths     89.0  vs Baloths  +0.0 ± 0.0   winning turn 11.8
+  drakonyx              92.9  vs Baloths  +3.9 ± 6.0   winning turn 11.6
+  the_reaper            84.3  vs Baloths  -4.7 ± 6.9   winning turn 13.4
+  hydroilaur            85.0  vs Baloths  -3.9 ± 6.0   winning turn 13.4
+  pelakka_wurm          82.7  vs Baloths  -6.3 ± 5.7   winning turn 13.1

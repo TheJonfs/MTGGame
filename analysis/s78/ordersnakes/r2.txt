@@ -1,0 +1,5 @@
+3 decks, 0 bad 
+33 jobs, failed 0 64 s
+base           56.4 (+0.0±0.0) corona 64 drakon 51 hydror 54 abyssa 68 rabble 50 muster 57 reeve 49 marduc 57 pall 46 counte 54 mill 70
+terror         56.5 (+0.1±3.1) corona 66 drakon 57 hydror 54 abyssa 70 rabble 49 muster 55 reeve 51 marduc 54 pall 47 counte 53 mill 65
+both           57.3 (+0.9±3.1) corona 64 drakon 55 hydror 56 abyssa 73 rabble 51 muster 55 reeve 52 marduc 54 pall 50 counte 54 mill 66

@@ -1,22 +1,22 @@
 {
  "_comment": "A format's game-one means (S46): each list's win rate against the other active lists on the registered sixties. Written by `pnpm open:rr --format <id> --merge <shards> --record` — do not edit by hand. `pnpm open:gen` reads it with matches.json into the field's strength table (S63 Part 2).",
- "when": "2026-12-27",
+ "when": "2026-12-29",
  "source": "10500 games, 100 a pairing",
  "byList": {
-  "countersnake": 47,
+  "countersnake": 46,
   "dragons": 38,
-  "drakonyx": 60,
-  "elder": 61,
-  "emeraldsnakes": 64,
-  "flashsnakes": 56,
+  "drakonyx": 64,
+  "elder": 58,
+  "emeraldsnakes": 62,
+  "flashsnakes": 65,
   "marducontrol": 55,
-  "massocrafts": 50,
-  "mbmid": 42,
+  "massocrafts": 48,
+  "mbmid": 41,
   "minefield": 34,
   "rabble": 41,
-  "reaperclio": 61,
-  "stampede": 50,
-  "thicket": 42,
-  "wurmspeaker": 48
+  "reaperclio": 60,
+  "stampede": 48,
+  "thicket": 41,
+  "wurmspeaker": 50
  }
 }
