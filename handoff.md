@@ -32,7 +32,7 @@
 | Volmaw (no door) | the Stampede 73.5 | the Undertow 71.4 |
 
 - **Tests**: 1,579 passed, 2 skipped, no failures and no Errors line (2026-12-31, in three shards); typecheck clean.
-- **Git**: Session 79 is the last commit (`b1c883fc`, pushed), so the deployed site plays pilot 213 on v1.8 and without Burnfallow. **Session 80 is uncommitted**; commit and push are Chris's word, the push after `pnpm build:web`.
+- **Git**: Session 80 is committed (`a30e6be9`, its analysis `613be83d`) and **not pushed**. The deployed site is Session 79's: pilot 213 on v1.8, without Burnfallow. Push only when Chris asks, after `pnpm build:web`.
 
 ## This session
 Brief `docs/briefs/session-80-brief.md`, Parts 0 to 5 done. Matches are 160 a pairing over two seeds unless said.
