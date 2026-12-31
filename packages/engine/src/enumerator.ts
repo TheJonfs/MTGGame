@@ -6,7 +6,7 @@ import { characteristics, maxLandDrops } from "./characteristics.js";
 import { sacrificeCandidates, returnToHandCandidates, tapCreatureCandidates } from "./sacrifice.js";
 import { abilitiesOf } from "./granted.js";
 import type { EngineCtx } from "./ctx.js";
-import { canPay, producibleSymbols } from "./mana.js";
+import { canPay, producibleSymbols, tapBonusSymbols } from "./mana.js";
 import { getObject, type PlayerId } from "./state.js";
 import { specsReadX, specsWithX, targetCombinations } from "./targeting.js";
 
@@ -154,6 +154,7 @@ export function legalActions(ctx: EngineCtx, player: PlayerId): Action[] {
         }
       }
       if (firstSym === null) continue;
+      for (const s of tapBonusSymbols(ctx, obj.cardId, player)) produced[s] = (produced[s] ?? 0) + 1; // R-145: the additional mana goes back too
       if (Object.entries(produced).some(([sym, n]) => pool[sym as keyof typeof pool] < n)) continue; // spent — no takeback
       if (offered.has(firstSym)) continue;
       offered.add(firstSym);
@@ -203,6 +204,7 @@ export function legalActions(ctx: EngineCtx, player: PlayerId): Action[] {
       const timing = ability.equip ? "sorcery" : (ability.timing ?? "instant"); // equip is sorcery-speed by rule (702.6b)
       if (timing === "sorcery" && !atSorcerySpeed) return;
       if (ability.cost.tap && (obj.tapped || (obj.summoningSick && !characteristics(ctx, id).keywords.has("haste")))) return;
+      if (ability.oncePerTurn && obj.activatedOnce?.turn === state.turn && obj.activatedOnce.indices.includes(abilityIndex)) return; // R-144
       // S36 (R-096 word 2): "Activate only if you have exactly N cards in hand" (Library of Alexandria).
       if (ability.activateOnlyIf && state.players[player].hand.length !== ability.activateOnlyIf.handSize) return;
       if (ability.cost.sacrifice && sacrificeCandidates(ctx, player, id, ability.cost.sacrifice.predicate).length === 0) return;

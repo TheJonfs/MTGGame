@@ -16,7 +16,7 @@ import { characteristics, expireEndOfTurnEffects, untapsDuringOthersUntap } from
 import { makeEffectContext, makeInitEffectContext, specOfFlatIndex } from "./effect-context.js";
 import { attackerChoices, blockerChoices, bottomChoices, discardChoices, effectiveAbilityCost, legalActions } from "./enumerator.js";
 import type { GameEventMap } from "./events.js";
-import { autoPay, canPay, emptyManaPools, tapForMana, untapForMana } from "./mana.js";
+import { autoPay, canPay, emptyManaPools, tapBonusSymbols, tapForMana, untapForMana } from "./mana.js";
 import { untapPermanent } from "./untap.js";
 import { applyModifiers, type Modifier } from "./modifiers.js";
 import { loseLife, discardCard, drawCard } from "./ops.js";
@@ -82,7 +82,9 @@ export type RequestPurpose =
   /** Post-S77 (R-137, Wash Out): choose a colour as an effect resolves. */
   | "chooseColor"
   /** Post-S77 (R-139, Snap): choose a land to untap as an effect resolves, or stop. */
-  | "chooseUntap";
+  | "chooseUntap"
+  /** Post-S80 (R-144, Gaea's Touch): choose a land card in hand to put onto the battlefield as an effect resolves, or none. */
+  | "putLand";
 
 /** ADR-048: identity + pending effects of the thing asking for targets, so
  * agents can classify (rule 8 / evaluation) without guessing the source. */
@@ -723,6 +725,11 @@ export class Game {
         if (!ability || ability.kind !== "activated") throw new Error("no such activated ability");
         const zone = ability.zone ?? "battlefield";
         if (obj.zone !== zone) throw new Error(`ability of ${obj.cardId} is activatable from the ${zone}, not the ${obj.zone} (A5)`);
+        if (ability.oncePerTurn) { // R-144 (CR 602.5b): marked as it is activated — a countered activation is still the turn's one
+          const used = obj.activatedOnce?.turn === state.turn ? obj.activatedOnce.indices : [];
+          if (used.includes(action.abilityIndex)) throw new Error("activate only once each turn");
+          obj.activatedOnce = { turn: state.turn, indices: [...used, action.abilityIndex] };
+        }
         if (ability.cost.tap) {
           if (obj.tapped) throw new Error("tap cost on tapped object");
           obj.tapped = true;
@@ -839,6 +846,8 @@ export class Game {
               for (const sym of parseManaProduction(e.mana)) pool[sym.symbol] += 1;
             }
           }
+          // R-145: "whenever you tap a Mountain for mana" — a mana ability with {T} in its cost, whatever else it costs
+          if (ability.cost.tap) for (const s of tapBonusSymbols(this.ctx, obj.cardId, player)) pool[s] += 1;
           // post-S59 (the Manaba): a mana ability's other effects resolve with it, at once (CR 605.3b — no stack)
           const riders = manaAbilityRiders(ability);
           if (riders.length) { const ectx = makeInitEffectContext(this.ctx, player); for (const e of riders) resolveEffect(e, ectx); }

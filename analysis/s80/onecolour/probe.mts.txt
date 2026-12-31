@@ -1,0 +1,60 @@
+// usage: npx tsx packages/world/src/_probe.mts <row> <arm> [seeds] [off,words]   — 6 lists of the format, both seats
+import { loadCardPool } from "@shandalar/cards/loader";
+import { runMatch, type Action, type ActionRequest, type Agent, type GameView } from "@shandalar/engine";
+import { HeuristicAgent, difficultyProfile } from "@shandalar/agents";
+import { FORMAT_FIELD } from "@shandalar/sim/open-decks";
+const cards = loadCardPool("data/cards").cards;
+const ROWS: Record<string, { f: string; k: string; from: string; card: string; opps: string[] }> = {
+  marshal: { f: "burnfallow", k: "monowhite", from: "glorious_anthem", card: "marshal_of_the_pure", opps: ["rabble", "monoblack", "monogreen", "reeve", "muster", "hydrorock"] },
+  marshalking: { f: "burnfallow", k: "monowhite", from: "king_of_the_plains", card: "marshal_of_the_pure", opps: ["rabble", "monoblack", "monogreen", "reeve", "muster", "hydrorock"] },
+  tide: { f: "burnfallow", k: "rabble", from: "goblin_grenade", card: "molten_tide", opps: ["monowhite", "monoblack", "monogreen", "reeve", "muster", "hydrorock"] },
+  bribery: { f: "burnfallow", k: "monoblue", from: "", card: "bribery", opps: ["rabble", "monoblack", "monogreen", "reeve", "muster", "hydrorock"] },
+  nightmare: { f: "burnfallow", k: "monoblack", from: "", card: "nightmare", opps: ["rabble", "monowhite", "monogreen", "reeve", "muster", "hydrorock"] },
+  touch: { f: "burnfallow", k: "monogreen", from: "rancor", card: "gaeas_touch", opps: ["rabble", "monoblack", "monowhite", "reeve", "muster", "hydrorock"] },
+};
+const TWO: Record<string, [string, number][]> = { bribery: [["control_magic", 2]], nightmare: [["drana_kalastria_bloodchief", 2]] };
+const [, , row, arm, seeds = "10", off = ""] = process.argv, R = ROWS[row!]!, N = Number(seeds);
+const base = FORMAT_FIELD[R.f]![R.k]!, froms = TWO[row!] ?? [[R.from, 4]] as [string, number][];
+// `big:<card>` as the arm: a big-mana mono-red list (Blaze, Dragon Mage, a third and fourth Siege-Gang) with four of <card>
+const BIG = [["cairnbrand", 1], ["mountain", 23], ["primal_of_the_mountains", 4], ["seasoned_pyromancer", 4], ["siege_gang_commander", 4], ["flametongue_kavu", 4], ["dragon_mage", 4], ["blaze", 4], ["char", 4], ["lightning_bolt", 4]] as const;
+if (arm!.startsWith("big:")) R.card = arm!.slice(4);
+const deck = arm!.startsWith("big:") ? [...BIG.map(([cardId, count]) => ({ cardId, count })), { cardId: R.card, count: 4 }] : arm === "base" ? base.decklist : [...base.decklist.map((e) => { const c = froms.find((x) => x[0] === e.cardId); return c ? { ...e, count: e.count - c[1] } : e; }).filter((e) => e.count > 0), { cardId: R.card, count: froms.reduce((n, x) => n + x[1], 0) }];
+const c: Record<string, number> = {}, bump = (k: string, n = 1) => (c[k] = (c[k] ?? 0) + n);
+const isLand = (id: string) => cards.get(id)!.types.includes("Land");
+class Mine implements Agent {
+  tideTurn = -1; after = 0; last: GameView | null = null; seenAtk = -1; atk = 0; seenBig = new Set<string>();
+  constructor(private inner: HeuristicAgent, private me: number) {}
+  settle() { if (this.tideTurn >= 0) { bump(this.after ? "tide: a spell or ability followed" : "tide: NOTHING followed"); this.tideTurn = -1; this.after = 0; } }
+  async chooseAction(v: GameView, r: ActionRequest): Promise<Action> {
+    if (v.turn !== this.tideTurn) this.settle();
+    const a = await this.inner.chooseAction(v, r);
+    const mine = v.activePlayer === this.me, where = `${mine ? "our" : "their"} ${v.step}`;
+    const cardOf = (id: string) => v.hand.find((h) => h.objectId === id)?.cardId ?? v.battlefield.find((b) => b.id === id)?.cardId;
+    if (this.tideTurn === v.turn && (a.type === "castSpell" || a.type === "activateAbility")) this.after++;
+    if (a.type === "castSpell" && cardOf(a.objectId) === R.card) { bump("cast"); bump(`cast in ${where}`); if (R.card === "molten_tide") { this.tideTurn = v.turn; this.after = 0; } }
+    if (a.type === "activateAbility" && cardOf(a.objectId) === R.card) {
+      const f = v.hand.filter((h) => h.cardId === "forest").length;
+      if (a.abilityIndex === 0) { bump(`touch: used in ${where}`); if (!f) bump("touch: used with NO Forest in hand"); }
+      else { bump(`touch: sacrificed in ${where}`); bump("touch: lands when sacrificed", v.battlefield.filter((b) => b.controller === this.me && isLand(b.cardId)).length); if (f) bump("touch: sacrificed with a Forest in hand"); }
+    }
+    if (r.purpose === "putLand") bump(a.type === "putLand" ? "touch: a Forest put" : "touch: DECLINED");
+    if (r.purpose === "searchLibrary" && r.source?.cardId === "bribery") bump(`bribery: ${a.type === "searchPick" ? r.revealed!.find((x) => x.objectId === a.objectId)!.cardId : "DECLINED"}`);
+    // the whole attack, read at every decision (an all-out attack is never asked for its "done")
+    if (R.card === "marshal_of_the_pure" && mine && v.battlefield.some((b) => b.controller === this.me && b.cardId === R.card)) {
+      if (v.turn !== this.seenAtk) { bump("marshal: our turns with one out"); if (this.atk) { bump("marshal: attacks made"); bump("marshal: attackers", this.atk); } this.seenAtk = v.turn; this.atk = 0; }
+      this.atk = Math.max(this.atk, v.combat.attackers.length + (a.type === "declareAttacker" ? 1 : 0));
+    }
+    for (const b of v.battlefield) if (b.controller === this.me && b.cardId === "nightmare" && !this.seenBig.has(b.id)) { this.seenBig.add(b.id); bump("nightmare: size on arrival", b.power ?? 0); }
+    return a;
+  }
+}
+let wins = 0, games = 0; const by: Record<string, string> = {};
+for (const ok of R.opps) { let w0 = 0; for (let s = 1; s <= N; s++) for (const seat of [0, 1] as const) {
+  const o = FORMAT_FIELD[R.f]![ok]!;
+  const me = { name: "me", decklist: deck, agent: "h" as const }, them = { name: o.name, decklist: o.decklist, agent: "h" as const };
+  const prof = difficultyProfile("master", base.archetype as never, deck, o.decklist); if (off) (prof as { off?: string[] }).off = [...((prof as { off?: string[] }).off ?? []), ...off.split(",")];
+  const w = new Mine(new HeuristicAgent(s * 2 + 1, cards, prof), seat), other = new HeuristicAgent(s * 2 + 2, cards, difficultyProfile("master", o.archetype as never, o.decklist, deck));
+  const res = await runMatch({ seed: s * 31 + seat + 500, players: seat === 0 ? [me, them] : [them, me], rules: { startingLife: 20, handSize: 7, mulligan: "london", maxTurns: 100 } }, cards, seat === 0 ? [w, other] : [other, w]);
+  w.settle(); games++; if (res.winner === seat) { wins++; w0++; }
+} by[ok] = `${w0}/${N * 2}`; }
+console.log(`${row} ${arm}${off ? ` off ${off}` : ""}: ${wins}/${games}`, JSON.stringify(by)); for (const [k, n] of Object.entries(c).sort()) console.log("   ", k, n);

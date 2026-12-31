@@ -1,0 +1,28 @@
+{
+  "id": "bribery",
+  "name": "Bribery",
+  "source": "real",
+  "manaCost": "{3}{U}{U}",
+  "types": [
+    "Sorcery"
+  ],
+  "targets": [
+    {
+      "count": 1,
+      "predicate": "opponentPlayer",
+      "zone": "any"
+    }
+  ],
+  "spellEffect": [
+    {
+      "type": "searchLibrary",
+      "predicate": "creatureCard",
+      "to": "battlefield",
+      "whose": "target"
+    }
+  ],
+  "art": {
+    "fallback": "rendered"
+  },
+  "shopTier": 3
+}

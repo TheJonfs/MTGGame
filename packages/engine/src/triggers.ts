@@ -2,7 +2,7 @@ import type { EngineCtx } from "./ctx.js";
 import type { Action } from "./actions.js";
 import { targetCombinations } from "./targeting.js";
 import { nextTimestamp, type PendingTrigger, type PlayerId, type StackItem } from "./state.js";
-import type { InterveningIf } from "@shandalar/cards";
+import { cardColors, type InterveningIf } from "@shandalar/cards";
 import { characteristics, staticActive } from "./characteristics.js";
 
 /**
@@ -277,6 +277,7 @@ export function wireTriggerCollection(ctx: EngineCtx): void {
           const ctrl = a.condition?.controller ?? "any";
           if (ctrl === "you" && obj.controller !== perm.controller) return;
           if (ctrl === "opponent" && obj.controller === perm.controller) return;
+          if (a.condition?.color && !cardColors(ctx.defs.def(obj.cardId)).includes(a.condition.color)) return; // R-142 (Marshal of the Pure)
           pend(permId, perm.cardId, perm.controller, i, { objectId: id, cardId: obj.cardId, player: obj.controller });
         });
       }

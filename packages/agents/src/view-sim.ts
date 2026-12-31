@@ -252,6 +252,9 @@ let simOff: readonly string[] = [];
  * it can see (hand, its permanents, its graveyard) — set by the agent before it scores; null when unknown. */
 let simLibrary: readonly string[] | null = null;
 export function setSimLibrary(cards: readonly string[] | null): void { simLibrary = cards; }
+/** Book 217 (`bribery` — post-S80): the opponent's list, for a search of THEIR library (R-143); null when it is not known. */
+let simTheirLibrary: readonly string[] | null = null;
+export function setSimTheirLibrary(cards: readonly string[] | null): void { simTheirLibrary = cards; }
 /** Book 175: the best card a search to the battlefield can find in the predicted library — by the reanimator's body worth. */
 export function bestSearchFind(e: { predicate: string; color?: string; monocolored?: true; manaValueAtMost?: number }, library: readonly string[], defs: Map<string, CardDef>): CardDef | null {
   let best: CardDef | null = null, bestW = -1;
@@ -1116,8 +1119,9 @@ function applyEffect(
       // (summoning-sick; its enter trigger is not played out). Off "orderfind", or an unknown library: the flat credit.
       // S73a: a land search keeps the flat credit. Book 175 sent it through the creature find, which returns nothing for a
       // land, so Rampant Growth, Wood Elves, Evolving Wilds and the Glaciers were priced at no credit at all.
-      if (e.to !== "battlefield" || simOff.includes("orderfind") || !simLibrary || (e.predicate !== "creatureCard" && e.predicate !== "anyCard")) return 0.5;
-      const d = bestSearchFind(e, simLibrary, defs);
+      const library = e.whose === "target" ? simTheirLibrary : simLibrary;
+      if (e.to !== "battlefield" || simOff.includes("orderfind") || !library || (e.predicate !== "creatureCard" && e.predicate !== "anyCard")) return 0.5;
+      const d = bestSearchFind(e, library, defs);
       if (!d) return 0;
       const creature = d.types.includes("Creature");
       view.battlefield.push({ id: `pred_${predSeq++}`, cardId: d.id, controller: me as 0 | 1, tapped: e.entersTapped === true, damage: 0, attachedTo: null,

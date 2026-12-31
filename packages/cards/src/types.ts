@@ -177,6 +177,14 @@ export interface CountPredicate {
   /** Exclude the source itself ("other attacking Goblins"). */
   other?: boolean;
   attacking?: boolean;
+  /** Post-S80 (R-142, Chris's Marshal of the Pure: "each other attacking white creature you control"): only permanents of
+   * this colour (CR 105.2 — a gold or hybrid card is each of its colours; ADR-019). */
+  color?: "W" | "U" | "B" | "R" | "G";
+  /** R-142: declared as a blocker this combat. */
+  blocking?: true;
+  /** R-142: leave out the triggering event's own object ("each OTHER attacking …" said of the attacker). Resolved
+   * triggered abilities only; nothing is left out where there is no event. */
+  otherThanEvent?: true;
 }
 /** ADR-028: amounts are literals, "X", or a minimal value reference (no arithmetic).
  * ADR-075 A4 adds counting refs: permanents matching a predicate, cards in a graveyard,
@@ -336,6 +344,9 @@ export type EffectBase =
       subtype?: string;
       cardType?: string;
       other?: boolean;
+      /** R-142 (Marshal of the Pure: "it gets +1/+0"): the triggering event's object — the attacker or blocker; a no-op if
+       * it has left the battlefield. Instead of target/scope. */
+      eventObject?: true;
       /** ADR-076: keyword-filtered scopes ("creatures with flying" / "without flying" — Gravitational Shift). */
       withKeyword?: Keyword;
       withoutKeyword?: Keyword;
@@ -390,7 +401,14 @@ export type EffectBase =
    * ends it); `creatureCard` beside the land/any/subtype predicates. */
   /** Post-S72 (R-132, the Order Druid: "a green creature card"): `color` narrows the find to cards of that colour (CR 105.2,
    * 202.2 — read off the mana cost, ADR-019); the study filters `monocolored` (that colour alone) and `manaValueAtMost`. */
-  | { type: "searchLibrary"; predicate: "basicLand" | "landCard" | "anyCard" | "creatureCard" | `subtype:${string}`; to: "hand" | "battlefield" | "graveyard"; entersTapped?: boolean; count?: number; color?: "W" | "U" | "B" | "R" | "G"; monocolored?: true; manaValueAtMost?: number }
+  | { type: "searchLibrary"; predicate: "basicLand" | "landCard" | "anyCard" | "creatureCard" | `subtype:${string}`; to: "hand" | "battlefield" | "graveyard"; entersTapped?: boolean; count?: number; color?: "W" | "U" | "B" | "R" | "G"; monocolored?: true; manaValueAtMost?: number; /** Post-S80 (R-143, Bribery): the TARGET player's library, the find entering under the searcher's control; that player's library is shuffled. */ whose?: "target" }
+  /** Post-S80 (R-144, Gaea's Touch: "You may put a basic Forest card from your hand onto the battlefield"): a choice as the
+   * effect resolves, one card or none. Not a land play (CR 305.4): the turn's land drop is untouched and LAND_PLAYED does
+   * not fire; landfall does. */
+  | { type: "putLandFromHand"; subtype?: string; basic?: true }
+  /** Post-S80 (R-145, Molten Tide: "Until end of turn, whenever you tap a Mountain for mana, add an additional {R}"): a
+   * triggered mana ability for the turn (CR 605.1b) — it resolves at once, without the stack (605.4a). One a resolution. */
+  | { type: "tapManaBonus"; subtype: string; mana: string; duration: "UNTIL_END_OF_TURN" }
   /** ADR-075 A8: blink — exile the target and return it to the battlefield under your control as a new object (ETBs fire).
    * Post-S71a (R-129, Chris's Discontinuous Flash): `under: "owner"` — under its OWNER's control (a stolen permanent goes home). */
   | { type: "exileThenReturn"; target: number; under: "yourControl" | "owner" }
@@ -470,6 +488,8 @@ export const EFFECT_TYPES: readonly EffectType[] = [
   "gainControl",
   "exchangeControl",
   "searchLibrary",
+  "putLandFromHand", // post-S80 (R-144)
+  "tapManaBonus", // post-S80 (R-145)
   "addMana",
   "exileThenReturn",
   "grantAbility",
@@ -562,6 +582,8 @@ export interface TriggerCondition {
   /** S40 (R-097, Voracious Cobra): DEALS_DAMAGE only — combat damage only / damage dealt to a creature only. */
   combat?: true;
   recipient?: "creature";
+  /** Post-S80 (R-142, Marshal of the Pure): observed ATTACKS / BLOCKS only — the declared creature is of this colour. */
+  color?: "W" | "U" | "B" | "R" | "G";
   /** S64 (R-110, Mentor of the Meek): ENTERS_BATTLEFIELD only — the entering creature's power, as it is on the
    * battlefield immediately after it enters (an Anthem counts), is at most N (CR 603.2, 603.6a). */
   powerAtMost?: number;
@@ -652,6 +674,9 @@ export interface ActivatedAbilityDef {
   activateOnlyIf?: { handSize: number };
   
   timing?: "instant" | "sorcery";
+  /** Post-S80 (R-144, Gaea's Touch): "Activate only once each turn" — it follows the object through a control change (CR
+   * 602.5b); a new object starts fresh (400.7). */
+  oncePerTurn?: true;
   targets?: TargetSpec[];
   effects: Effect[];
   /** Equip ability (CR 702.6): sorcery-timing attach of this permanent to the target. Effects must be empty. */

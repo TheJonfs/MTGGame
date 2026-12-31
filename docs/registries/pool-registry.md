@@ -275,6 +275,7 @@ Resolved per `docs/art/printings.md`; regenerate with `pnpm art:fetch`. Flagged 
 | brainstorm | ice | 61 | Christopher Rush | 8d42d7aa-7f53-4cfc-842a-086aab2448d1 |
 | brainsurge | mh3 | 399 | Liiga Smilshkalne | 95a6997b-a8b1-4655-a9b0-5f9a305ca96e |
 | breeding_pool | rvr | 399 | Rob Alexander | f920e32c-8a4b-4152-be3a-02810f3e5f13 |
+| bribery | mmq | 62 | Andrew Robinson | dfc0ea8a-62f6-49e8-8eec-9748870bc596 |
 | brute_force | plc | 116 | Wayne Reynolds | 82d43220-1e4e-4b61-9844-51c8bb5dde35 |
 | buried_alive | wth | 63 | Brian Horton | 56b92eb5-72b0-46b4-8b16-8a7a7ac80f56 |
 | captain_of_the_watch | m10 | 6 | Greg Staples | e6c26b98-790e-403b-b94b-261a4c92e721 |
@@ -318,6 +319,7 @@ Resolved per `docs/art/printings.md`; regenerate with `pnpm art:fetch`. Flagged 
 | forgotten_cave | ons | 317 | Tony Szczudlo | c5202668-a32c-4473-b272-e86264992576 |
 | frondland_felidar | iko | 186 | Steve Prescott | ab220695-e1a9-45ec-a1b1-5a82c9c90a03 |
 | furnace_whelp | 5dn | 65 | Matt Cavotta | a1726eba-c471-40bd-a487-40d910b75d64 |
+| gaeas_touch | drk | 77 | Mark Poole | 0e1ae3d6-6d96-4db6-bbc4-cee91bae6cf7 |
 | giant_growth | lea | 197 | Sandra Everingham | 367dbefe-3366-408e-9fcf-7dc00f8cc201 |
 | gladecover_scout | m12 | 178 | Allen Williams | 26710d5c-01d1-498b-9f54-521dfd195843 |
 | glare_of_subdual | rav | 207 | Zoltan Boros & Gabor Szikszai | ed6166c1-3c2e-47af-873e-d3b39f42bd27 |
@@ -371,6 +373,7 @@ Resolved per `docs/art/printings.md`; regenerate with `pnpm art:fetch`. Flagged 
 | mox_sapphire | lea | 265 | Dan Frazier | 82da0972-b17b-4600-9efd-e9430a0db04b |
 | mystic_snake | apc | 112 | Daren Bader | f098a28c-5f9b-4a2c-b109-c342365eb948 |
 | nekrataal | vis | 66 | Adrian Smith | dba3e342-88b7-4692-a3f7-a3f56c0cf6b5 |
+| nightmare | lea | 118 | Melissa A. Benson | b8cdd6a7-f772-4ccb-914f-63f52ed54d6b |
 | nyxathid | con | 49 | Raymond Swanland | 80c706ef-5a31-419d-83a3-d60522c14451 |
 | orcish_lumberjack | ice | 210 | Dan Frazier | 21ef13e3-658c-43a3-a290-4c5dde8e8b55 |
 | overgrown_tomb | rvr | 407 | Rob Alexander | 15c1114f-5f7c-4ecf-8aac-e48853df008b |
@@ -922,3 +925,13 @@ The `shopTier` column (`1 | 2 | 3 | R`) is repo-canonical **on the card defs the
 | lord_of_the_swamps | Lord of the Swamps | tested | Creature — Vampire 3/3 {2}{B}{B}, T2 (Chris); two `static`s conditioned on a `count` of basic lands of the type (R-140): `grantKeyword` menace and lifelink at two; `modifyPT` +2/+2 at four | Custom (Chris, 2026-12-26), his art, name and printed face. +6.8 ± 3.7 in Mono-Black Removal for Nekrataal; -1.4 in BR Removal. |
 | primal_of_the_mountains | Primal of the Mountains | tested | Creature — Elemental 3/3 {2}{R}{R}, T2 (Chris); two `static`s conditioned on a `count` of basic lands of the type (R-140): `grantKeyword` haste and `grantAbility` {R}: `modifyPT` +1/+0 until end of turn, at two; `modifyPT` +2/+2 at four | Custom (Chris, 2026-12-26), his art, name and printed face. +7.5 ± 3.3 in the Rabble for Flametongue Kavu. The one to watch: the pilot plans no attack around the pump (book 210 only takes the kill). |
 | alpha_of_the_forests | Alpha of the Forests | tested | Creature — Snake 3/3 {2}{G}{G}, T2 (Chris); two `static`s conditioned on a `count` of basic lands of the type (R-140): `grantKeyword` reach at two; trigger `DEALT_DAMAGE` (`onlyWhile` two basics, R-141): `createToken` snake_1_1_g; `modifyPT` +2/+2 at four | Custom (Chris, 2026-12-26), his art, name and printed face. +3.0 in Dungrove Auras. One Snake for damage dealt at the same time (R-128 as amended). |
+
+## Post-Session 80 additions — five that reward one colour (Chris, 2026-12-31)
+
+| id | name | status | vocabulary | notes |
+|---|---|---|---|---|
+| marshal_of_the_pure | Marshal of the Pure | tested | Creature — Human Soldier 2/2 {W}{W}{W}, T3; two triggers, `ATTACKS` and `BLOCKS` (source any, yours, `color` W): `modifyPT` `eventObject` +1/+0 (+0/+1) for each other white creature declared (R-142) | Custom (Chris), his name, text, art and printed face. Two attackers get +2 in all, three +6, four +12; it need not attack, and two stack. Book 216. |
+| bribery | Bribery | tested | Sorcery {3}{U}{U}, T3; target `opponentPlayer`; `searchLibrary` creatureCard to battlefield, `whose` target (R-143) | Real (Mercadian Masques #62, Andrew Robinson; Scryfall-verified 2026-12-31). Book 217. |
+| nightmare | Nightmare | tested | Creature — Nightmare Horse {5}{B}, flying, T2; `static` `modifyPT` by a `count` of Swamps you control, on a printed 0/0 (Dungrove Elder's shape) | Real (Alpha #118, Melissa A. Benson; Scryfall-verified 2026-12-31). No new word, no pilot rule. As with the Elder, its size is read on the battlefield only: in a graveyard or library the engine sees 0/0 (CR 604.3 would count there too). |
+| molten_tide | Molten Tide | tested | Instant {R}, T1; `tapManaBonus` Mountain {R} until end of turn (R-145) | The prepared spell of Pyre Rhymer (FRA; text Scryfall-verified 2026-12-31) as a card of its own; encoded custom, with Chris's art and printed face. Paid by a Mountain it leaves what Highland Ritual leaves. Book 214. |
+| gaeas_touch | Gaea's Touch | tested | Enchantment {G}{G}, T1; activated {0}, sorcery timing, `oncePerTurn`: `putLandFromHand` a basic Forest (R-144); activated, `sacrifice` self: `addMana` {G}{G} | Real (The Dark #77, Mark Poole; Scryfall-verified 2026-12-31). Chosen over Overgrowth: it rewards Forests in hand, where Overgrowth needs one land of any kind. Book 215. |

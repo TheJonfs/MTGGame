@@ -39,6 +39,10 @@ export interface EffectContext {
   /** Object ids selected by a scope, evaluated now (ADR-020 params: subtype/cardType/other). */
   /** R-139: the controller untaps up to `count` lands of their choice, one logged pick at a time (or stops). */
   untapLandsUpTo(count: number): Promise<void>;
+  /** R-144: the controller may put one matching land card from hand onto the battlefield (a logged choice; not a land play). */
+  putLandFromHand(filter: { subtype?: string; basic?: true }): Promise<void>;
+  /** R-145: until end of turn, each time the controller taps a permanent with this subtype for mana, this much more. */
+  addTapManaBonus(subtype: string, mana: string): void;
   /** R-137: the controller chooses a colour as the effect resolves (a logged decision among the five). */
   chooseColor(): Promise<Color>;
   objectsInScope(scope: Scope, params?: { subtype?: string; cardType?: string; other?: boolean; tapped?: boolean; withCounter?: CounterKind; powerAtLeast?: number; color?: Color }): string[];
@@ -70,7 +74,7 @@ export interface EffectContext {
    * asked) or decline; the library is ALWAYS shuffled after (CR 701.19),
    * through the logged game RNG. Async: it is a DecisionRequest.
    */
-  searchLibrary(player: number, predicate: "basicLand" | "landCard" | "anyCard" | "creatureCard" | `subtype:${string}`, to: "hand" | "battlefield" | "graveyard", entersTapped: boolean, count?: number, filter?: SearchFilter): Promise<void>;
+  searchLibrary(player: number, predicate: "basicLand" | "landCard" | "anyCard" | "creatureCard" | `subtype:${string}`, to: "hand" | "battlefield" | "graveyard", entersTapped: boolean, count?: number, filter?: SearchFilter, libraryOf?: number): Promise<void>;
   /** ADR-075 A8: exile the object and return it to the battlefield under the effect controller's control as a new object (ETBs fire). */
   exileThenReturn(objectId: string, under?: "yourControl" | "owner"): Promise<void> | void;
   /** S36 (R-096 word 1): schedule the resolving ability's SOURCE to return to its owner's hand at the beginning of the next cleanup step. */
@@ -250,6 +254,11 @@ const implemented: Partial<Record<EffectType, EffectResolver>> = {
     // P/T deltas may reference X, positively or negated (Drana: -0/-X and +X/+0).
     const pt = (v: PTAmount): number =>
       v === "X" ? ctx.amount("X") : v === "-X" ? -ctx.amount("X") : typeof v === "number" ? v : ctx.amount(v);
+    if (e.eventObject) { // R-142 (Marshal of the Pure): the attacker or blocker, while it is still on the battlefield
+      const id = ctx.eventObject();
+      if (id !== null) ctx.addContinuousEffect({ kind: "modifyPT", objectId: id, power: pt(e.power), toughness: pt(e.toughness), duration: e.duration });
+      return;
+    }
     // S73a (R-135, Abyssalume's "other creatures get -1/-1 until end of turn"): the RESOLVED mass form honours the scope's
     // filters as the static form does — `other` spares the source. The set is fixed as the effect resolves (611.2c).
     const filtered = e.target === undefined && e.scope !== undefined && (e.other || e.subtype || e.cardType);
@@ -307,7 +316,19 @@ const implemented: Partial<Record<EffectType, EffectResolver>> = {
 
   searchLibrary: async (e, ctx) => {
     if (e.type !== "searchLibrary") throw new Error("resolver mismatch");
-    for (const p of ctx.players("you")) await ctx.searchLibrary(p, e.predicate, e.to, e.entersTapped === true, e.count ?? 1, { ...(e.color ? { color: e.color } : {}), ...(e.monocolored ? { monocolored: true as const } : {}), ...(e.manaValueAtMost !== undefined ? { manaValueAtMost: e.manaValueAtMost } : {}) });
+    // R-143 (Bribery): the target player's library — nothing if the target is illegal (the spell fizzled before this)
+    if (e.whose === "target" && ctx.players("target").length === 0) return;
+    for (const p of ctx.players("you")) await ctx.searchLibrary(p, e.predicate, e.to, e.entersTapped === true, e.count ?? 1, { ...(e.color ? { color: e.color } : {}), ...(e.monocolored ? { monocolored: true as const } : {}), ...(e.manaValueAtMost !== undefined ? { manaValueAtMost: e.manaValueAtMost } : {}) }, e.whose === "target" ? ctx.players("target")[0] : undefined);
+  },
+
+  putLandFromHand: async (e, ctx) => {
+    if (e.type !== "putLandFromHand") throw new Error("resolver mismatch");
+    await ctx.putLandFromHand({ ...(e.subtype ? { subtype: e.subtype } : {}), ...(e.basic ? { basic: true as const } : {}) });
+  },
+
+  tapManaBonus: (e, ctx) => {
+    if (e.type !== "tapManaBonus") throw new Error("resolver mismatch");
+    ctx.addTapManaBonus(e.subtype, e.mana);
   },
 
   createToken: (e, ctx) => {

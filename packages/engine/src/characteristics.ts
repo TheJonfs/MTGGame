@@ -293,4 +293,5 @@ export function isCreature(ctx: EngineCtx, objectId: string): boolean {
 /** Remove UNTIL_END_OF_TURN effects (cleanup step). */
 export function expireEndOfTurnEffects(state: GameState): void {
   state.continuousEffects = state.continuousEffects.filter((ce) => ce.duration !== "UNTIL_END_OF_TURN");
+  delete state.tapManaBonuses; // R-145
 }

@@ -3134,5 +3134,47 @@
     "art_crop": "",
     "normal": "",
     "via": "text only (our art)"
+  },
+  "bribery": {
+    "scryfallId": "dfc0ea8a-62f6-49e8-8eec-9748870bc596",
+    "set": "mmq",
+    "set_name": "Mercadian Masques",
+    "collector_number": "62",
+    "artist": "Andrew Robinson",
+    "name": "Bribery",
+    "mana_cost": "{3}{U}{U}",
+    "type_line": "Sorcery",
+    "oracle_text": "Search target opponent's library for a creature card and put that card onto the battlefield under your control. Then that player shuffles.",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/d/f/dfc0ea8a-62f6-49e8-8eec-9748870bc596.jpg?1783945970",
+    "normal": "https://cards.scryfall.io/normal/front/d/f/dfc0ea8a-62f6-49e8-8eec-9748870bc596.jpg?1783945970",
+    "via": "override mmq lowest collector"
+  },
+  "gaeas_touch": {
+    "scryfallId": "0e1ae3d6-6d96-4db6-bbc4-cee91bae6cf7",
+    "set": "drk",
+    "set_name": "The Dark",
+    "collector_number": "77",
+    "artist": "Mark Poole",
+    "name": "Gaea's Touch",
+    "mana_cost": "{G}{G}",
+    "type_line": "Enchantment",
+    "oracle_text": "{0}: You may put a basic Forest card from your hand onto the battlefield. Activate only as a sorcery and only once each turn.\nSacrifice this enchantment: Add {G}{G}.",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/0/e/0e1ae3d6-6d96-4db6-bbc4-cee91bae6cf7.jpg?1783947932",
+    "normal": "https://cards.scryfall.io/normal/front/0/e/0e1ae3d6-6d96-4db6-bbc4-cee91bae6cf7.jpg?1783947932",
+    "via": "override drk lowest collector"
+  },
+  "nightmare": {
+    "scryfallId": "b8cdd6a7-f772-4ccb-914f-63f52ed54d6b",
+    "set": "lea",
+    "set_name": "Limited Edition Alpha",
+    "collector_number": "118",
+    "artist": "Melissa A. Benson",
+    "name": "Nightmare",
+    "mana_cost": "{5}{B}",
+    "type_line": "Creature — Nightmare Horse",
+    "oracle_text": "Flying (This creature can't be blocked except by creatures with flying or reach.)\nNightmare's power and toughness are each equal to the number of Swamps you control.",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/b/8/b8cdd6a7-f772-4ccb-914f-63f52ed54d6b.jpg?1783948692",
+    "normal": "https://cards.scryfall.io/normal/front/b/8/b8cdd6a7-f772-4ccb-914f-63f52ed54d6b.jpg?1783948692",
+    "via": "override lea lowest collector"
   }
 }

@@ -38,6 +38,8 @@ export type Action =
   | { type: "chooseColor"; color: "W" | "U" | "B" | "R" | "G" }
   /** Post-S77 (R-139, Snap): a land chosen to untap as an effect resolves (`declineOptional` stops). */
   | { type: "untapLand"; objectId: string }
+  /** Post-S80 (R-144, Gaea's Touch): a land card in hand put onto the battlefield as an effect resolves (`declineOptional` puts none). */
+  | { type: "putLand"; objectId: string }
   | { type: "sacrifice"; objectId: string }
   | { type: "keepLegend"; objectId: string }
   | { type: "acceptOptional" }

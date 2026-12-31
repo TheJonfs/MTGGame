@@ -57,6 +57,9 @@ export interface GameObject {
   xPaid?: number;
   /** Post-S72 (R-131, Nyxathid): the player chosen as this permanent entered (`entersChoose`). Battlefield-only state. */
   chosenPlayer?: PlayerId;
+  /** Post-S80 (R-144, Gaea's Touch): the once-each-turn abilities (by index) activated on `turn`. Battlefield-only state; it
+   * stays with the object when its controller changes (CR 602.5b). */
+  activatedOnce?: { turn: number; indices: number[] };
 }
 
 /** Pool slots per producible symbol; {C} is colorless, spendable only on generic costs (S3). */
@@ -205,6 +208,9 @@ export interface GameState {
   /** Post-S72 (R-133): a creature's last-known P/T as it left the battlefield, keyed by its battlefield id (CR 608.2h) — read
    * by `sourceToughness` and (S73) `sourcePower` when the ability's source is gone. Cleared whenever the stack and the pending triggers are empty. */
   lastKnownPT?: Record<string, { power: number; toughness: number }>;
+  /** Post-S80 (R-145, Molten Tide): "until end of turn, whenever you tap a <subtype> for mana, add an additional <mana>" —
+   * one entry a resolution; emptied with the other until-end-of-turn effects at cleanup. */
+  tapManaBonuses?: { player: PlayerId; subtype: string; mana: string }[];
 }
 
 export interface LawSequence {

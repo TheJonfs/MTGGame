@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { loadCardPool } from "@shandalar/cards/loader";
-import type { ActionRequest, GameView } from "@shandalar/engine";
+import type { Action, ActionRequest, GameView } from "@shandalar/engine";
 import { readdirSync, readFileSync } from "node:fs";
 import { HeuristicAgent, RETURN_SWING } from "./heuristic-agent.js";
 import { viewAbilityAt } from "./granted-view.js";
@@ -3704,5 +3704,59 @@ describe("book of shame 213 (S79 Part 3 — our casts into open counter mana; mo
     const mk = (off: string[]) => new HeuristicAgent(1, pool, { archetype: "midrange", opponentDecklist: [{ cardId: "island", count: 24 }, { cardId: "counterspell", count: 8 }], temperature: 0.12, ...(off.length ? { off } : {}) });
     const read = (a: HeuristicAgent) => { const s = a.openManaRead(v, all, all.map((x) => a.scorePriorityAction(v, x))).scores; return s.indexOf(Math.max(...s)); };
     expect(read(mk([]))).toBe(0); expect(read(mk(["openmana"]))).toBe(1);
+  });
+});
+
+describe("books of shame 214 to 217 (post-S80 — Chris's one-colour five; analysis/s80/onecolour)", () => {
+  const mk = (off: string[] = []) => new HeuristicAgent(1, pool, { archetype: "midrange", opponentDecklist: [{ cardId: "swamp", count: 17 }, { cardId: "pelakka_wurm", count: 4 }], temperature: 0.35, ...(off.length ? { off } : {}) });
+  const lands = (n: number, cardId: string) => Array.from({ length: n }, (_, i) => ({ id: `${cardId}${i}`, cardId, controller: 0 as const }));
+  const beats = (a: HeuristicAgent, v: GameView, action: Action) => a.scorePriorityAction(v, action) > a.scorePriorityAction(v, { type: "pass" });
+  it("book of shame 214 (tideburst — 41 of 43 Molten Tides cast into nothing): cast for the card it brings into reach, for an unblocked Primal's kill, and never for nothing", () => {
+    const tide = { type: "castSpell" as const, objectId: "mt", targets: [] };
+    const v = (n: number, other: string) => mkView({ step: "MAIN1", hand: [{ objectId: "mt", cardId: "molten_tide" }, { objectId: "x", cardId: other }], battlefield: lands(n, "mountain") });
+    expect(beats(mk(), v(4, "siege_gang_commander"), tide)).toBe(true); // four Mountains make six: the Commander's five
+    expect(mk().scorePriorityAction(v(3, "siege_gang_commander"), tide)).toBe(-Infinity); // three make four
+    expect(mk().scorePriorityAction(v(5, "siege_gang_commander"), tide)).toBe(-Infinity); // the lands pay for it already
+    expect(mk().scorePriorityAction({ ...v(4, "siege_gang_commander"), step: "UPKEEP" }, tide)).toBe(-Infinity);
+    expect(mk(["tideburst"]).scorePriorityAction(v(3, "siege_gang_commander"), tide)).toBeGreaterThan(-Infinity); // the old pilot threw it away
+    // the resolved Tide is counted: three untapped Mountains are six mana
+    expect(mk().bonusUnits({ ...v(3, "shock"), tapManaBonuses: [{ player: 0, subtype: "Mountain", mana: "{R}" }] })).toEqual(["R", "R", "R"]);
+    // an unblocked 5/5 Primal, the opponent at nine, four Mountains: three Mountains make six
+    const kill = (life: number) => { const w = mkView({ step: "DECLARE_BLOCKERS", activePlayer: 0, life: [20, life], hand: [{ objectId: "mt", cardId: "molten_tide" }], battlefield: [...lands(4, "mountain"), { id: "pm", cardId: "primal_of_the_mountains", controller: 0, tapped: true }], combat: { attackers: ["pm"], blocks: [] } }); for (const o of w.battlefield) if (o.id === "pm") { o.power = 5; o.toughness = 5; } return w; };
+    expect(beats(mk(), kill(11), tide)).toBe(true);
+    expect(mk().scorePriorityAction(kill(12), tide)).toBe(-Infinity); // a point short
+    expect(mk().scorePriorityAction(kill(9), tide)).toBe(-Infinity); // the four Mountains do it alone
+  });
+  it("book of shame 215 (landput — 89 of 103 uses of Gaea's Touch with no Forest in hand; cashed with Forests still to put): used for a land in hand and before the land drop, kept while lands are left for it", async () => {
+    const use = { type: "activateAbility" as const, objectId: "gt", abilityIndex: 0, targets: [] }, cash = { ...use, abilityIndex: 1 };
+    const v = (hand: string[], over: Parameters<typeof mkView>[0] = {}) => mkView({ step: "MAIN1", hand: hand.map((cardId, i) => ({ objectId: `h${i}`, cardId })), battlefield: [...lands(2, "forest"), { id: "gt", cardId: "gaeas_touch", controller: 0 }], ...over });
+    expect(mk().landsToPut(v(["forest", "taiga", "grizzly_bears"]), "gt")).toEqual({ n: 1, ability: 0 }); // a Taiga is a Forest, not a basic
+    expect(mk().scorePriorityAction(v(["taiga"]), use)).toBe(-Infinity);
+    const req = (acts: Action[]): ActionRequest => ({ player: 0, purpose: "priority", actions: acts });
+    const land = { type: "playLand" as const, objectId: "h0" };
+    expect(await mk().chooseAction(v(["forest"]), req([{ type: "pass" }, land, use]))).toEqual(use);
+    expect(await mk().chooseAction(v(["taiga"]), req([{ type: "pass" }, land, use]))).toEqual(land);
+    // four Forests down, the Baloths two short: cashed for them with one Forest left, not with two
+    const baloths = (n: number, used: boolean) => { const w = v([...Array(n).fill("forest"), "rampaging_baloths"], { battlefield: [...lands(4, "forest"), { id: "gt", cardId: "gaeas_touch", controller: 0 }] }); if (used) w.battlefield.find((o) => o.id === "gt")!.activatedOnce = [0]; return w; };
+    expect(beats(mk(), baloths(1, true), cash)).toBe(true);
+    expect(mk().scorePriorityAction(baloths(1, false), cash)).toBe(-Infinity); // the Forest first
+    expect(mk().scorePriorityAction(baloths(2, true), cash)).toBe(-Infinity);
+    expect(beats(mk(["landput"]), baloths(2, true), cash)).toBe(true);
+  });
+  it("book of shame 216 (declaredpump — Marshal of the Pure, +27 wins in 480 with it): the attack is weighed with each attacker's bonus for the others; only white creatures, only with a Marshal", async () => {
+    const v = (marshal: boolean) => mkView({ step: "DECLARE_ATTACKERS", activePlayer: 0, life: [20, 12], battlefield: [...["a", "b", "c"].map((id) => ({ id, cardId: "savannah_lions", controller: 0 as const })), { id: "g", cardId: "grizzly_bears", controller: 0 }, ...(marshal ? [{ id: "m", cardId: "marshal_of_the_pure", controller: 0 as const, tapped: true }] : [])] });
+    const read = (a: HeuristicAgent, w: GameView, ids: string[], event: "ATTACKS" | "BLOCKS" = "ATTACKS") => a.declarationPump(w, viewCreatures(w), ids, event).filter((c) => ids.includes(c.id)).map((c) => [c.power, c.toughness]);
+    const base = read(mk(), v(false), ["a", "b", "c", "g"]);
+    expect(read(mk(), v(true), ["a", "b", "c", "g"])).toEqual([...base.slice(0, 3).map(([p, t]) => [p! + 2, t]), base[3]]);
+    expect(read(mk(), v(true), ["a", "b"], "BLOCKS")).toEqual(base.slice(0, 2).map(([p, t]) => [p, t! + 1]));
+    expect(read(mk(["declaredpump"]), v(true), ["a", "b", "c", "g"])).toEqual(base);
+    // three Lions into an empty board: 2 + 2 + 2 and two each — twelve, the win
+    expect(await mk().scoreAttackSet(v(true), viewCreatures(v(true)), 0, ["a", "b", "c"])).toBeGreaterThan(500);
+    expect(await mk().scoreAttackSet(v(false), viewCreatures(v(false)), 0, ["a", "b", "c"])).toBeLessThan(500);
+  });
+  it("book of shame 217 (bribery): the search is priced by the opponent's list, not our own", () => {
+    const v = mkView({ step: "MAIN1", hand: [{ objectId: "br", cardId: "bribery" }], battlefield: lands(5, "island") }), cast = { type: "castSpell" as const, objectId: "br", targets: [{ kind: "player" as const, player: 1 }] };
+    const none = new HeuristicAgent(1, pool, { archetype: "midrange", opponentDecklist: [{ cardId: "swamp", count: 40 }], temperature: 0.35 });
+    expect(mk().scorePriorityAction(v, cast)).toBeGreaterThan(none.scorePriorityAction(v, cast) + 2);
   });
 });

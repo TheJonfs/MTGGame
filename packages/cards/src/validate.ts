@@ -272,12 +272,14 @@ function validateModes(modes: unknown, err: (m: string) => void, warnings: strin
   }
 }
 
-const COUNT_PRED_KEYS = ["cardType", "subtype", "controller", "other", "attacking", "basic"];
+const COUNT_PRED_KEYS = ["cardType", "subtype", "controller", "other", "attacking", "basic", "color", "blocking", "otherThanEvent"];
 function validCountPredicate(p: unknown): boolean {
   if (!isRecord(p)) return false;
   for (const k of Object.keys(p)) if (!COUNT_PRED_KEYS.includes(k)) return false;
   if (p.cardType !== undefined && !CARD_TYPES.includes(p.cardType as CardType)) return false;
   if (p.controller !== undefined && !["you", "opponent", "any"].includes(p.controller as string)) return false;
+  if (p.color !== undefined && !["W", "U", "B", "R", "G"].includes(p.color as string)) return false; // R-142
+  if ((p.blocking !== undefined && p.blocking !== true) || (p.otherThanEvent !== undefined && p.otherThanEvent !== true)) return false; // R-142
   return true;
 }
 /** S26: +1/+1, −1/−1, or a NAMED kind — one lowercase word (the accumulator class; Clio's "depth"). */
@@ -360,6 +362,10 @@ function validateAbility(a: unknown, err: (m: string) => void, warnings: string[
           if (a.event !== "ENTERS_BATTLEFIELD") err(`condition powerAtMost lives only on ENTERS_BATTLEFIELD triggers (S64, R-110)`);
           if (!Number.isInteger(a.condition.powerAtMost) || (a.condition.powerAtMost as number) < 0) err(`condition powerAtMost must be a whole number (S64)`);
         }
+        if (isRecord(a.condition) && a.condition.color !== undefined) { // R-142
+          if ((a.event !== "ATTACKS" && a.event !== "BLOCKS") || (a.condition.source !== "any" && a.condition.source !== "other")) err(`condition color lives only on observed ATTACKS / BLOCKS triggers (R-142)`);
+          if (!["W", "U", "B", "R", "G"].includes(a.condition.color as string)) err(`condition color must be W|U|B|R|G (R-142)`);
+        }
         if (isRecord(a.condition) && (a.condition.combat !== undefined || a.condition.recipient !== undefined)) {
           if (a.event !== "DEALS_DAMAGE") err(`condition combat/recipient live only on DEALS_DAMAGE triggers (S40)`);
           if (a.condition.combat !== undefined && a.condition.combat !== true) err(`condition combat must be true when present (S40)`);
@@ -412,6 +418,7 @@ function validateAbility(a: unknown, err: (m: string) => void, warnings: string[
     case "activated": {
       if (!isRecord(a.cost)) err(`activated ability missing cost`);
       else {
+        if (a.oncePerTurn !== undefined && a.oncePerTurn !== true) err(`oncePerTurn must be true when present (R-144)`);
         if (a.cost.mana !== undefined && typeof a.cost.mana === "string") {
           try {
             parseManaCost(a.cost.mana);
@@ -615,7 +622,10 @@ const EFFECT_SHAPE: Record<Effect["type"], (e: Record<string, unknown>, err: (m:
   modifyPT: (e, err) => {
     needPT(e, "power", err);
     needPT(e, "toughness", err);
-    needTargetOrScope(e, err);
+    if (e.eventObject !== undefined) { // R-142
+      if (e.eventObject !== true || e.target !== undefined || e.scope !== undefined) err(`modifyPT eventObject must be true and stands instead of target/scope (R-142)`);
+      if (e.duration !== "UNTIL_END_OF_TURN") err(`modifyPT eventObject lasts until end of turn (R-142)`);
+    } else needTargetOrScope(e, err);
     needDuration(e, err);
   },
   grantKeyword: (e, err) => {
@@ -717,7 +727,17 @@ const EFFECT_SHAPE: Record<Effect["type"], (e: Record<string, unknown>, err: (m:
     if (e.sequence !== "next") err(`createLaw sequence must be "next" (S27)`);
     if (e.order !== undefined && (!Array.isArray(e.order) || e.order.length === 0 || (e.order as unknown[]).some((x) => typeof x !== "string"))) err(`createLaw.order must be a non-empty array of law card ids (S42a)`);
   },
+  putLandFromHand: (e, err) => { // R-144
+    if (e.subtype !== undefined && typeof e.subtype !== "string") err(`putLandFromHand subtype must be a string`);
+    if (e.basic !== undefined && e.basic !== true) err(`putLandFromHand basic must be true when present`);
+  },
+  tapManaBonus: (e, err) => { // R-145
+    if (typeof e.subtype !== "string") err(`tapManaBonus needs a land subtype`);
+    if (typeof e.mana !== "string" || !/^(\{[WUBRGC]\})+$/.test(e.mana)) err(`tapManaBonus mana must be plain symbols such as {R}`);
+    if (e.duration !== "UNTIL_END_OF_TURN") err(`tapManaBonus lasts until end of turn`);
+  },
   searchLibrary: (e, err) => {
+    if (e.whose !== undefined && e.whose !== "target") err(`searchLibrary whose must be "target" when present (R-143)`);
     if (typeof e.predicate !== "string" || !(SEARCH_PREDICATE.test(e.predicate) || e.predicate === "creatureCard" || e.predicate === "landCard")) err(`searchLibrary predicate must be basicLand|landCard|anyCard|creatureCard|subtype:<Subtype> (ADR-068/076; S30; post-S70 landCard)`);
     if (e.to !== "hand" && e.to !== "battlefield" && e.to !== "graveyard") err(`searchLibrary "to" must be hand|battlefield|graveyard (S30)`);
     if (e.entersTapped !== undefined && e.to !== "battlefield") err(`searchLibrary entersTapped only applies to battlefield destination`);

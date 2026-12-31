@@ -1,0 +1,44 @@
+{
+  "id": "gaeas_touch",
+  "name": "Gaea's Touch",
+  "source": "real",
+  "manaCost": "{G}{G}",
+  "types": [
+    "Enchantment"
+  ],
+  "abilities": [
+    {
+      "kind": "activated",
+      "cost": {
+        "mana": "{0}"
+      },
+      "timing": "sorcery",
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "type": "putLandFromHand",
+          "subtype": "Forest",
+          "basic": true
+        }
+      ]
+    },
+    {
+      "kind": "activated",
+      "cost": {
+        "sacrifice": {
+          "predicate": "self"
+        }
+      },
+      "effects": [
+        {
+          "type": "addMana",
+          "mana": "{G}{G}"
+        }
+      ]
+    }
+  ],
+  "art": {
+    "fallback": "rendered"
+  },
+  "shopTier": 1
+}

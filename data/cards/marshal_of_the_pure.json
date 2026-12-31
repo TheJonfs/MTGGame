@@ -1,0 +1,80 @@
+{
+  "id": "marshal_of_the_pure",
+  "name": "Marshal of the Pure",
+  "source": "custom",
+  "manaCost": "{W}{W}{W}",
+  "types": [
+    "Creature"
+  ],
+  "subtypes": [
+    "Human",
+    "Soldier"
+  ],
+  "power": 2,
+  "toughness": 2,
+  "text": "Whenever a white creature you control attacks, it gets +1/+0 for each other attacking white creature you control.\nWhenever a white creature you control blocks, it gets +0/+1 for each other blocking white creature you control.",
+  "abilities": [
+    {
+      "kind": "triggered",
+      "event": "ATTACKS",
+      "condition": {
+        "source": "any",
+        "controller": "you",
+        "color": "W"
+      },
+      "effects": [
+        {
+          "type": "modifyPT",
+          "power": {
+            "ref": "count",
+            "predicate": {
+              "cardType": "Creature",
+              "color": "W",
+              "controller": "you",
+              "attacking": true,
+              "otherThanEvent": true
+            }
+          },
+          "toughness": 0,
+          "eventObject": true,
+          "duration": "UNTIL_END_OF_TURN"
+        }
+      ],
+      "optional": false
+    },
+    {
+      "kind": "triggered",
+      "event": "BLOCKS",
+      "condition": {
+        "source": "any",
+        "controller": "you",
+        "color": "W"
+      },
+      "effects": [
+        {
+          "type": "modifyPT",
+          "power": 0,
+          "toughness": {
+            "ref": "count",
+            "predicate": {
+              "cardType": "Creature",
+              "color": "W",
+              "controller": "you",
+              "blocking": true,
+              "otherThanEvent": true
+            }
+          },
+          "eventObject": true,
+          "duration": "UNTIL_END_OF_TURN"
+        }
+      ],
+      "optional": false
+    }
+  ],
+  "art": {
+    "asset": "/custom-art/marshal_of_the_pure.png",
+    "fallback": "rendered"
+  },
+  "printedAsset": "marshal_of_the_pure.jpg",
+  "shopTier": 3
+}

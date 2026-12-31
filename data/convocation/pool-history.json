@@ -165,6 +165,10 @@
    "added": "2026-08-24",
    "pool": 131
   },
+  "bribery": {
+   "added": "2026-12-31",
+   "pool": 345
+  },
   "brute_force": {
    "added": "2026-08-19",
    "pool": 20
@@ -437,6 +441,10 @@
    "added": "2026-08-23",
    "pool": 109
   },
+  "gaeas_touch": {
+   "added": "2026-12-31",
+   "pool": 345
+  },
   "gallows_djinn": {
    "added": "2026-08-27",
    "pool": 174
@@ -649,6 +657,10 @@
    "added": "2026-10-10",
    "pool": 265
   },
+  "marshal_of_the_pure": {
+   "added": "2026-12-31",
+   "pool": 345
+  },
   "master_decoy": {
    "added": "2026-08-23",
    "pool": 109
@@ -688,6 +700,10 @@
   "molten_rain": {
    "added": "2026-11-03",
    "pool": 304
+  },
+  "molten_tide": {
+   "added": "2026-12-31",
+   "pool": 345
   },
   "moss_viper": {
    "added": "2026-08-23",
@@ -732,6 +748,10 @@
   "nightbower": {
    "added": "2026-10-29",
    "pool": 292
+  },
+  "nightmare": {
+   "added": "2026-12-31",
+   "pool": 345
   },
   "notion_flayer": {
    "added": "2026-10-30",

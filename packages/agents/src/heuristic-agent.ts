@@ -3,7 +3,7 @@ import { parseManaCost, manaValue, cardColors, type CardDef, type Effect, type R
 import type { Action, ActionRequest, Agent, GameView, PlayerId } from "@shandalar/engine";
 import { preferSide, targetSide, classifyEffects, effectsForAction, ptSign } from "./effect-classification.js";
 import { DEFAULT_CONSTANTS, deterrence, evaluate, legendLoopWorth, legendLoopWorth99, LOOP_GAIN_WORTH, LOOP_WORTH, millPerDamage, millValue, objectValue, reanimationWorth, type AiProfile, type EvalConstants } from "./evaluator.js";
-import { predictAction, exchangeStaticsGain, setSimLibrary, bounceColorChoice } from "./view-sim.js";
+import { predictAction, exchangeStaticsGain, setSimLibrary, setSimTheirLibrary, bounceColorChoice } from "./view-sim.js";
 import { viewAbilityAt } from "./granted-view.js";
 import { PlanPlay } from "./plan-play.js";
 import { countersWhat, holdChance, isFast, isFlashBody, openThreat, type OpenThreat } from "./open-threat.js";
@@ -113,6 +113,8 @@ export class HeuristicAgent implements Agent {
         const mine = request.actions.find((a) => a.type === "untapLand" && view.battlefield.some((b) => b.id === a.objectId && b.controller === view.you));
         return mine ?? request.actions.find((a) => a.type === "declineOptional") ?? request.actions[0]!;
       }
+      case "putLand": // book 215 (R-144, Gaea's Touch): a land the turn's drop did not pay for
+        return request.actions.find((a) => a.type === "putLand") ?? request.actions[0]!;
       case "chooseColor": { // post-S77 (R-137, Wash Out): the colour whose return swings the board most our way
         const { color } = bounceColorChoice(view, this.defs, this.C, view.you);
         return request.actions.find((a) => a.type === "chooseColor" && a.color === color) ?? request.actions[0]!;
@@ -334,6 +336,7 @@ export class HeuristicAgent implements Agent {
   /** Exposed for the book-of-shame suite: the score one action would get. */
   scorePriorityAction(view: GameView, action: Action): number {
     setSimLibrary(this.remainingLibrary(view)); // book 175: what a search onto the battlefield can find
+    setSimTheirLibrary(this.profile.off?.includes("bribery") || !this.profile.opponentDecklist.length ? null : this.profile.opponentDecklist.map((e) => e.cardId)); // book 217
     if (action.type === "pass") {
       return evaluate(view, this.profile, this.defs) + this.counterHoldBonus(view) + this.flashHoldBonus(view);
     }
@@ -354,6 +357,7 @@ export class HeuristicAgent implements Agent {
     // popped only when its three mana of the chosen colour enable a cast this step that we
     // couldn't otherwise pay, and only in the colour that cast wants. Every other colour, and
     // every idle window, stays at -Infinity (the S15 blunder guard holds).
+    if (this.landPutIdle(view, action)) return -Infinity; // book 215
     const burst = this.manaBurst(view, action);
     // S55 (book 103): a combo list's fuel answers to its plan first — a Ritual that would enable only a fair card stays in hand
     if (burst !== null && this.profile.plan && this.planGated(view, action)) return -Infinity;
@@ -693,7 +697,7 @@ export class HeuristicAgent implements Agent {
       return (d.abilities ?? []).some((ab) => ab.kind === "triggered" && ab.event === "LAND_ENTERS_UNDER_YOUR_CONTROL");
     });
     if (!landfallInHand) return null;
-    const rest = candidates.filter((a) => a.type !== "playLand");
+    const rest = candidates.filter((a) => a.type !== "playLand" && !(a.type === "activateAbility" && this.landsToPut(view, a.objectId)?.ability === a.abilityIndex)); // book 215: nor a land put from hand
     return rest.length > 0 ? rest : null;
   }
 
@@ -743,7 +747,8 @@ export class HeuristicAgent implements Agent {
     if (action.type === "castSpell") {
       const card = view.hand.find((c) => c.objectId === action.objectId);
       const d = card ? this.def(card.cardId) : undefined;
-      if (!d || !d.spellEffect || d.spellEffect.length === 0 || !d.spellEffect.every((e) => e.type === "addMana")) return null;
+      if (!d || !d.spellEffect || d.spellEffect.length === 0 || !d.spellEffect.every((e) => this.burstEffect(e))) return null;
+      for (const e of d.spellEffect) if (e.type === "tapManaBonus") for (let i = this.bonusTaps(view, e.subtype, d.manaCost); i > 0; i--) { produced += (e.mana.match(/\{/g) ?? []).length; fixedColors.push(...(e.mana.match(/[WUBRG]/g) ?? [])); } // book 214
       for (const e of d.spellEffect) if (e.type === "addMana" && e.mana) for (let i = this.burstTimes(view, e); i > 0; i--) { produced += (e.mana.match(/\{/g) ?? []).length; fixedColors.push(...(e.mana.match(/[WUBRG]/g) ?? [])); }
       ownCost = Math.max(1, manaValue(parseManaCost(d.manaCost)));
       produced -= ownCost; // net of its own cost
@@ -806,7 +811,9 @@ export class HeuristicAgent implements Agent {
       const hasMana = (d.abilities ?? []).some((a) => a.kind === "activated" && a.cost.tap && !a.cost.sacrifice && a.effects.every((e) => e.type === "addMana" && !e.choice));
       return hasMana && (isLand || true);
     }).length;
-    const available = pool + producers;
+    const available = pool + producers + this.bonusUnits(view).length; // book 214: under a Tide a Mountain is two
+    // Book 214: after blocks, a Tide is also for the self-pump of an unblocked attacker (the Primal) when it makes the kill
+    if (action.type === "castSpell" && (this.def(view.hand.find((c) => c.objectId === action.objectId)?.cardId ?? "")?.spellEffect ?? []).some((e) => e.type === "tapManaBonus") && this.pumpKill(view, available + produced) && !this.pumpKill(view, available)) return { enables: true };
     // Post-S43 (Chris: "a Dark Ritual and then nothing" — 68 of 82 Rituals wasted in a probe, 50 of them in the
     // AI's own upkeep or draw step): the burst's mana empties at the step's end, so the card it enables must be
     // castable in THIS step — a sorcery-speed card only in our main phase on an empty stack.
@@ -922,7 +929,7 @@ export class HeuristicAgent implements Agent {
       // it at all (Buried Alive without a reanimator, a second copy of a legend: the gates say no).
       // (never asked of a card that is itself a burst — a Ritual enabling a Ritual would ask the first again — nor
       // from inside another burst's question: one level of asking)
-      const itselfBurst = !!d.spellEffect?.length && d.spellEffect.every((e) => e.type === "addMana");
+      const itselfBurst = !!d.spellEffect?.length && d.spellEffect.every((e) => this.burstEffect(e));
       if (!d.targets?.length && !d.modes && !/\{X\}/.test(d.manaCost) && asked && !itselfBurst && this.burstAsking === 0) {
         this.burstAsking += 1;
         try {
@@ -994,6 +1001,58 @@ export class HeuristicAgent implements Agent {
     if (specs.length === 0) return false; // untargeted: its effects need no targets
     const effects = d.modes && action.mode !== undefined ? d.modes[action.mode]?.effects ?? [] : d.spellEffect ?? [];
     return effects.length > 0 && effects.every((e) => "target" in e || "targetSpec" in e);
+  }
+
+  /** Book 214 (`tideburst` — post-S80, Chris's Molten Tide; the probe: 41 of 43 cast into nothing): "until end of turn,
+   * whenever you tap a Mountain for mana, add {R}" is a mana burst like a Ritual — cast only for a card, an X or a kill it
+   * brings into reach. What it makes is one for each untapped Mountain left once it is paid for (`bonusTaps`); once it
+   * has resolved, every count of our open mana reads the extra (`bonusUnits`). Off: "tideburst". */
+  private burstEffect(e: Effect): boolean {
+    return e.type === "addMana" || (e.type === "tapManaBonus" && !this.profile.off?.includes("tideburst"));
+  }
+  private readyWith(view: GameView, subtype: string): GameView["battlefield"] {
+    return view.battlefield.filter((o) => { const d = o.controller === view.you && this.canActNow(o) ? this.def(o.cardId) : undefined; return !!d && (d.subtypes ?? []).includes(subtype) && (d.abilities ?? []).some((a) => a.kind === "activated" && a.cost.tap && !a.cost.sacrifice && a.effects.every((e) => e.type === "addMana" && !e.choice)); });
+  }
+  private bonusTaps(view: GameView, subtype: string, ownCost: string): number {
+    const ready = this.readyWith(view, subtype), pips = ownCost.match(/[WUBRG]/g) ?? [];
+    const elsewhere = pips.every((p) => (view.manaPool as Record<string, number>)[p]! > 0) || this.manaSources(view).some((s) => !ready.some((o) => o.id === s.id) && pips.every((p) => s.colors.includes(p)));
+    return Math.max(0, ready.length - (elsewhere ? 0 : 1));
+  }
+  /** The additional mana our untapped lands would make this turn under a resolved Tide, a colour each. Exposed. */
+  bonusUnits(view: GameView): string[] {
+    return (view.tapManaBonuses ?? []).filter((b) => b.player === view.you).flatMap((b) => this.readyWith(view, b.subtype).flatMap(() => b.mana.match(/[WUBRGC]/g) ?? []));
+  }
+  /** Would `mana` spent on the self-pump of an unblocked attacker of ours be lethal now (blocks declared, stack empty)? */
+  private pumpKill(view: GameView, mana: number): boolean {
+    if (view.activePlayer !== view.you || view.step !== "DECLARE_BLOCKERS" || view.stack.length > 0) return false;
+    const free = view.battlefield.filter((o) => o.controller === view.you && view.combat.attackers.includes(o.id) && !view.combat.blocks.some((b) => b.attacker === o.id));
+    const hits = (o: { keywords: string[] }) => (o.keywords.includes("double strike") ? 2 : 1), through = free.reduce((n, o) => n + (o.power ?? 0) * hits(o), 0);
+    for (const o of free) for (let i = 0; ; i++) {
+      const ab = viewAbilityAt(view, this.defs, o.id, i); if (!ab) break;
+      if (ab.kind !== "activated" || !ab.cost.mana || ab.cost.tap || ab.cost.sacrifice || ab.equip || ab.modes || !ab.effects.length || !ab.effects.every((e) => e.type === "modifyPT" && e.scope === "self" && typeof e.power === "number" && e.power > 0)) continue;
+      const each = ab.effects.reduce((n, e) => n + (e.type === "modifyPT" && typeof e.power === "number" ? e.power : 0), 0);
+      if (through + Math.floor(mana / Math.max(1, manaValue(parseManaCost(ab.cost.mana)))) * each * hits(o) >= view.life[1 - view.you]!) return true;
+    }
+    return false;
+  }
+  /** Book 215 (`landput` — post-S80, Gaea's Touch; the probe: 89 of 103 uses with no Forest in hand, and sacrificed with
+   * Forests still to put): the ability that puts a land from hand is used only for a land in hand, and before the
+   * turn's land drop, which another land can take; and its permanent is not cashed for mana while this turn's use is
+   * still to come, or while two or more such lands are left for later turns. Off: "landput". Exposed. */
+  landsToPut(view: GameView, objectId: string): { n: number; ability: number } | null {
+    const abs = this.def(view.battlefield.find((o) => o.id === objectId)?.cardId ?? "")?.abilities ?? [];
+    const ability = abs.findIndex((a) => a.kind === "activated" && a.effects.some((e) => e.type === "putLandFromHand"));
+    const e = ability < 0 ? undefined : (abs[ability] as { effects: Effect[] }).effects.find((x) => x.type === "putLandFromHand");
+    if (!e || e.type !== "putLandFromHand") return null;
+    return { ability, n: view.hand.filter((c) => { const d = this.def(c.cardId); return !!d && d.types.includes("Land") && (!e.basic || !!d.supertypes?.includes("Basic")) && (!e.subtype || !!d.subtypes?.includes(e.subtype)); }).length };
+  }
+  private landPutIdle(view: GameView, action: Action): boolean {
+    if (action.type !== "activateAbility" || this.profile.off?.includes("landput")) return false;
+    const put = this.landsToPut(view, action.objectId);
+    if (!put) return false;
+    if (action.abilityIndex === put.ability) return put.n === 0;
+    const used = view.battlefield.find((o) => o.id === action.objectId)?.activatedOnce?.includes(put.ability);
+    return put.n >= 2 || (put.n === 1 && !used && view.activePlayer === view.you && view.step === "MAIN1");
   }
 
   /** Post-S70 (R-122): how many times a spell's `addMana` repeats on this board — a count of our permanents. */
@@ -1098,6 +1157,7 @@ export class HeuristicAgent implements Agent {
       }
       if (cols.size > 0) sources.push([...cols]);
     }
+    for (const c of this.bonusUnits(view)) sources.push([c]); // book 214
     const ritualCost = parseManaCost(this.def(view.hand.find((c) => c.objectId === ritualId)?.cardId ?? "")?.manaCost ?? "");
     const cardCost = parseManaCost(costText);
     const pipsOf = (text: string) => text.match(/\{([WUBRG])\}/g)?.map((x) => x[1]!) ?? [];
@@ -1838,7 +1898,7 @@ export class HeuristicAgent implements Agent {
       if (!next || !found) this.pendingPay = null;
       if (found) return found;
     }
-    const candidates = this.pruneExchanges(view, request.actions.filter((a) => a.type !== "tapForMana" && a.type !== "untapForMana")); // S25 r3: takebacks are human conveniences
+    const candidates = this.pruneExchanges(view, request.actions.filter((a) => a.type !== "tapForMana" && a.type !== "untapForMana" && !this.landPutIdle(view, a))); // book 215; S25 r3: takebacks are human conveniences
     if (candidates.length === 1) return candidates[0]!;
     // S35 Part 3 (Chris: Oriel skipped her first land twice; measured 24.7% of apprentice first main phases
     // passed over an available land when pass was the only alternative — the softmax at 1.2 over a small
@@ -1850,6 +1910,7 @@ export class HeuristicAgent implements Agent {
     }
     // r9: a landfall permanent in hand is cast before the land drop (book 56).
     const first = this.landfallFirstCandidates(view, candidates) ?? candidates;
+    if (!this.profile.off?.includes("landput")) { const put = first.find((a) => a.type === "activateAbility" && this.landsToPut(view, a.objectId)?.ability === a.abilityIndex); if (put) return put; } // book 215: before the land drop
     const pool = this.watcherFirstCandidates(view, first) ?? first; // post-S48 (book 87)
     this.offered = candidates; // S55: the plan reads what the engine actually offers (colours and timing included)
     const scores = pool.map((a) => this.scorePriorityAction(view, a));
@@ -1986,7 +2047,7 @@ export class HeuristicAgent implements Agent {
   burstHold(view: GameView, pick: Action): string | null {
     if (pick.type !== "castSpell" || this.profile.off?.includes("burstpay")) return null;
     const d = this.def(view.hand.find((c) => c.objectId === pick.objectId)?.cardId ?? "");
-    if (!d?.spellEffect?.length || !d.spellEffect.every((e) => e.type === "addMana")) return null;
+    if (!d?.spellEffect?.length || !d.spellEffect.every((e) => this.burstEffect(e))) return null;
     const made = new Set(d.spellEffect.flatMap((e) => ((e as { mana?: string }).mana ?? "").match(/[WUBRGC]/g) ?? []));
     let best: { mv: number; pips: string[] } | null = null;
     for (const c of view.hand) {
@@ -2690,7 +2751,7 @@ export class HeuristicAgent implements Agent {
       .filter((c): c is SimObject => !!c);
     // S68 (Part 1): each blocker is weighed as it will stand once the battlefield's BLOCKS triggers hit it
     if (!this.profile.off?.includes("triggercharge")) {
-      const ch = this.charged(view, available, available.map((c) => c.id), "BLOCKS").creatures;
+      const ch = this.charged(view, available, available.map((c) => c.id), "BLOCKS", /*pump*/ false).creatures;
       available.splice(0, available.length, ...ch);
     }
     const blocks: { blocker: string; attacker: string }[] = [];
@@ -3757,7 +3818,7 @@ export class HeuristicAgent implements Agent {
     if (!ab || ab.kind !== "activated" || !ab.cost.mana || ab.cost.tap || ab.cost.sacrifice || ab.equip || ab.modes || (ab.zone && ab.zone !== "battlefield")) return 0;
     if (ab.effects.length === 0 || !ab.effects.every((e) => e.type === "modifyPT" && e.scope === "self" && e.duration === "UNTIL_END_OF_TURN" && typeof e.power === "number" && e.power > 0)) return 0;
     const each = ab.effects.reduce((n, e) => n + (e.type === "modifyPT" && typeof e.power === "number" ? e.power : 0), 0);
-    const cost = Math.max(1, manaValue(parseManaCost(ab.cost.mana))), open = this.manaSources(view).length + Object.values(view.manaPool).reduce((n, x) => n + x, 0);
+    const cost = Math.max(1, manaValue(parseManaCost(ab.cost.mana))), open = this.manaSources(view).length + this.bonusUnits(view).length + Object.values(view.manaPool).reduce((n, x) => n + x, 0);
     const hits = (o: { keywords: string[] }) => (o.keywords.includes("double strike") ? 2 : 1);
     const through = view.battlefield.filter((o) => combat.attackers.includes(o.id) && !combat.blocks.some((b) => b.attacker === o.id)).reduce((n, o) => n + (o.power ?? 0) * hits(o), 0);
     const foe = view.life[1 - view.you]!;
@@ -4691,10 +4752,41 @@ export class HeuristicAgent implements Agent {
     }
     return n;
   }
+  /** Book 216 (`declaredpump` — post-S80, Chris's Marshal of the Pure; the probe: 23 attacks in 48 with one out, the bonus
+   * unseen): the creatures as they stand once the battlefield's "whenever a creature you control attacks (blocks), it
+   * gets …" triggers have resolved on the declared `ids` — each counts the others declared with it. Read for both
+   * players' permanents. The blockers the defender has yet to choose are weighed without it. Exposed. */
+  declarationPump(view: GameView, creatures: SimObject[], ids: readonly string[], event: "ATTACKS" | "BLOCKS"): SimObject[] {
+    if (this.profile.off?.includes("declaredpump") || ids.length === 0) return creatures;
+    const by = new Map<string, { p: number; t: number }>(), objs = ids.map((id) => view.battlefield.find((b) => b.id === id)).filter((o): o is GameView["battlefield"][number] => !!o);
+    const fits = (o: (typeof objs)[number], who: number, c: { controller?: string; color?: string; subtype?: string; cardType?: string }, side: "you" | "any") => {
+      const d = this.def(o.cardId), want = c.controller ?? side;
+      return !!d && (want === "any" || (o.controller === who) === (want === "you")) && (!c.color || cardColors(d).includes(c.color as never)) && (!c.subtype || !!d.subtypes?.includes(c.subtype)) && (!c.cardType || d.types.includes(c.cardType as never));
+    };
+    for (const p of view.battlefield) for (const a of this.def(p.cardId)?.abilities ?? []) {
+      if (a.kind !== "triggered" || a.event !== event || !(a.condition?.source === "any" || a.condition?.source === "other")) continue;
+      for (const e of a.effects) {
+        if (e.type !== "modifyPT" || !e.eventObject) continue;
+        for (const o of objs) {
+          if ((a.condition.source === "other" && o.id === p.id) || !fits(o, p.controller, { controller: a.condition.controller ?? "any", ...(a.condition.color ? { color: a.condition.color } : {}) }, "any")) continue;
+          const val = (v: typeof e.power): number => {
+            if (typeof v === "number") return v;
+            if (typeof v !== "object" || v.ref !== "count" || (event === "ATTACKS" ? !v.predicate.attacking : !v.predicate.blocking)) return 0;
+            const pred = v.predicate;
+            return objs.filter((x) => !(pred.otherThanEvent && x.id === o.id) && !(pred.other && x.id === p.id) && fits(x, p.controller, pred as { controller?: string }, "you")).length;
+          };
+          const had = by.get(o.id) ?? { p: 0, t: 0 };
+          by.set(o.id, { p: had.p + val(e.power), t: had.t + val(e.toughness) });
+        }
+      }
+    }
+    return by.size === 0 ? creatures : creatures.map((c) => { const b = by.get(c.id); return b ? { ...c, power: c.power + b.p, toughness: c.toughness + b.t } : c; });
+  }
   /** S68 (Part 1): the creatures with the declaration charge applied to `ids` — and the ones it kills before combat
    * (they deal no damage: power 0, already lethal). */
-  private charged(view: GameView, creatures: SimObject[], ids: readonly string[], event: "ATTACKS" | "BLOCKS"): { creatures: SimObject[]; dead: Set<string> } {
+  private charged(view: GameView, creatures: SimObject[], ids: readonly string[], event: "ATTACKS" | "BLOCKS", pump = true): { creatures: SimObject[]; dead: Set<string> } {
     const dead = new Set<string>();
+    if (pump) creatures = this.declarationPump(view, creatures, ids, event); // book 216
     if (this.profile.off?.includes("triggercharge")) return { creatures, dead };
     const out = creatures.map((c) => {
       if (!ids.includes(c.id)) return c;

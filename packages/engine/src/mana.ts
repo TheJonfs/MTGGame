@@ -59,6 +59,16 @@ export function producibleSymbols(ctx: EngineCtx, objectId: string): ManaSymbol[
   return out;
 }
 
+/** Post-S80 (R-145, Molten Tide): the additional mana `player` gets for tapping this permanent for mana this turn — a
+ * triggered mana ability, so it is there at once (CR 605.4a). Each resolution adds its own. The subtype is the printed
+ * one: a Taiga is a Mountain, whichever colour it is tapped for. */
+export function tapBonusSymbols(ctx: EngineCtx, cardId: string, player: PlayerId): ManaSymbol[] {
+  const bonuses = ctx.state.tapManaBonuses;
+  if (!bonuses?.length) return [];
+  const subtypes = ctx.defs.def(cardId).subtypes ?? [];
+  return bonuses.filter((b) => b.player === player && subtypes.includes(b.subtype)).flatMap((b) => parseManaProduction(b.mana).map((s) => s.symbol));
+}
+
 /** Untapped producers in auto-pay order: lands and other non-creatures first
  * (battlefield order within each group), creature producers LAST — auto-pay
  * spends a Llanowar Elves only when nothing else can pay, so the body stays
@@ -96,6 +106,7 @@ export function solvePayment(
   x = 0,
   excludeProducers: readonly string[] = [],
 ): PaymentPlan | null {
+  if (ctx.state.tapManaBonuses?.some((b) => b.player === player)) return solveWithBonus(ctx, player, cost, x, excludeProducers); // R-145
   const pool = ctx.state.players[player].manaPool;
   const producers = untappedProducers(ctx, player).filter((p) => !excludeProducers.includes(p.id));
   const { colored, generic, hybrid } = totalCost(cost, x);
@@ -178,6 +189,73 @@ export function solvePayment(
 }
 
 /**
+ * R-145: the same assignment when a tap can make more than one mana. Each producer is a MAIN unit (one of its symbols) and
+ * one BONUS unit per additional symbol; using any of them taps the producer, and what is not used floats. Feasibility is
+ * the matching over every unit plus the count for generic, so no payable cost is refused. To leave less mana floating it
+ * prefers, in order, units of a producer already tapped, then (while two or more mana are wanted) producers with a bonus,
+ * then the plain solver's own order. Separate from `solvePayment` so every board without such an effect pays as it
+ * always did (saved games replay).
+ */
+function solveWithBonus(ctx: EngineCtx, player: PlayerId, cost: ManaCost, x: number, excludeProducers: readonly string[]): PaymentPlan | null {
+  const pool = ctx.state.players[player].manaPool;
+  const { colored, generic, hybrid } = totalCost(cost, x);
+  type Unit = { id: string; symbols: ManaSymbol[]; kind: "pool" | "main" | "bonus"; creature: boolean; bonus: number; i: number };
+  const units: Unit[] = [];
+  const poolLeft = { ...pool };
+  const pips: Color[][] = [];
+  for (const c of COLORS) {
+    const fromPool = Math.min(poolLeft[c], colored[c]);
+    poolLeft[c] -= fromPool;
+    for (let i = fromPool; i < colored[c]; i++) pips.push([c]);
+  }
+  const firstHybrid = pips.length;
+  for (const h of hybrid) pips.push(h);
+  for (const s of MANA_SYMBOLS) for (let i = 0; i < poolLeft[s]; i++) units.push({ id: `pool:${s}:${i}`, symbols: [s], kind: "pool", creature: false, bonus: 0, i: units.length });
+  for (const p of untappedProducers(ctx, player)) {
+    if (excludeProducers.includes(p.id)) continue;
+    const extra = tapBonusSymbols(ctx, getObject(ctx.state, p.id).cardId, player);
+    units.push({ id: p.id, symbols: p.symbols, kind: "main", creature: p.creature, bonus: extra.length, i: units.length });
+    for (const s of extra) units.push({ id: p.id, symbols: [s], kind: "bonus", creature: p.creature, bonus: extra.length, i: units.length });
+  }
+  const matchOf: number[] = units.map(() => -1); // unit → pip
+  const tapped = () => new Set(units.filter((u, i) => u.kind !== "pool" && matchOf[i] !== -1).map((u) => u.id));
+  const wanted = pips.length + generic;
+  const better = (used: ReadonlySet<string>, many: boolean) => (a: Unit, b: Unit) =>
+    Number(a.kind !== "pool") - Number(b.kind !== "pool") || Number(!used.has(a.id)) - Number(!used.has(b.id)) || Number(a.creature) - Number(b.creature)
+    || (many ? b.bonus - a.bonus : a.bonus - b.bonus) || new Set(a.symbols).size - new Set(b.symbols).size || a.i - b.i;
+  const assign = (pip: number, seen: Set<number>): boolean => {
+    const used = tapped();
+    for (const u of units.filter((v) => pips[pip]!.some((c) => v.symbols.includes(c))).sort(better(used, wanted - pip >= 2))) {
+      if (seen.has(u.i)) continue;
+      seen.add(u.i);
+      if (matchOf[u.i] === -1 || assign(matchOf[u.i]!, seen)) { matchOf[u.i] = pip; return true; }
+    }
+    return false;
+  };
+  for (let pip = 0; pip < pips.length; pip++) if (!assign(pip, new Set())) return null;
+
+  const paidAs = (u: Unit): Color => pips[matchOf[u.i]!]!.find((c) => u.symbols.includes(c))!;
+  const hybridColors: Color[] = hybrid.map(() => "W" as Color);
+  for (const u of units) if (matchOf[u.i]! >= firstHybrid) hybridColors[matchOf[u.i]! - firstHybrid] = paidAs(u);
+
+  // Generic: what floats or will float from the producers already tapped, then further producers.
+  const chosen = new Map<string, ManaSymbol | null>(); // producer → its main unit's symbol, null while free
+  for (const u of [...units].sort((a, b) => matchOf[a.i]! - matchOf[b.i]!)) if (u.kind !== "pool" && matchOf[u.i] !== -1) {
+    if (u.kind === "main") chosen.set(u.id, paidAs(u));
+    else if (!chosen.has(u.id)) chosen.set(u.id, null);
+  }
+  let owed = generic - units.filter((u) => matchOf[u.i] === -1 && (u.kind === "pool" || chosen.has(u.id))).length;
+  while (owed > 0) {
+    const next = units.filter((u) => u.kind === "main" && !chosen.has(u.id)).sort(better(new Set(), owed >= 2))[0];
+    if (!next) return null;
+    chosen.set(next.id, null);
+    owed -= 1 + next.bonus;
+  }
+  const mainOf = (id: string) => units.find((u) => u.id === id && u.kind === "main")!;
+  return { taps: [...chosen].map(([id, symbol]) => ({ id, symbol: symbol ?? (mainOf(id).symbols.includes("C") ? "C" : mainOf(id).symbols[0]!) })), hybrid: hybridColors };
+}
+
+/**
  * Can `player` pay `cost` using floating mana plus untapped producers?
  * `excludeProducers`: objects whose mana can't help — e.g. the ability's own
  * source when {T} is part of the cost being paid (it can't tap twice).
@@ -210,6 +288,7 @@ export function untapForMana(ctx: EngineCtx, objectId: string, symbol?: ManaSymb
   const pool = ctx.state.players[obj.controller].manaPool;
   const produced: ManaSymbol[] = [];
   for (const e of ability.effects) if (e.type === "addMana" && e.mana) for (const sym of parseManaProduction(e.mana)) produced.push(sym.symbol);
+  produced.push(...tapBonusSymbols(ctx, obj.cardId, obj.controller)); // R-145
   const need: Partial<Record<ManaSymbol, number>> = {};
   for (const sym of produced) need[sym] = (need[sym] ?? 0) + 1;
   for (const [sym, n] of Object.entries(need)) {
@@ -242,6 +321,7 @@ export function tapForMana(ctx: EngineCtx, objectId: string, symbol?: ManaSymbol
     if (e.type !== "addMana" || !e.mana) continue;
     for (const sym of parseManaProduction(e.mana)) pool[sym.symbol] += 1;
   }
+  if (ability.cost.tap) for (const s of tapBonusSymbols(ctx, obj.cardId, obj.controller)) pool[s] += 1; // R-145
 }
 
 /**

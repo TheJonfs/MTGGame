@@ -34,7 +34,7 @@ import { characteristics, isCreature } from "./characteristics.js";
  */
 export type EffectRequester = (
   player: PlayerId,
-  purpose: "discard" | "searchLibrary" | "putOnTop" | "chooseSacrifice" | "chooseName" | "orderTop" | "mayShuffle" | "chooseAttachHost" | "chooseColor" | "chooseUntap",
+  purpose: "discard" | "searchLibrary" | "putOnTop" | "chooseSacrifice" | "chooseName" | "orderTop" | "mayShuffle" | "chooseAttachHost" | "chooseColor" | "chooseUntap" | "putLand",
   actions: Action[],
   revealed?: { objectId: string; cardId: string }[],
   source?: { cardId: string; effects: Effect[] },
@@ -255,6 +255,8 @@ export function makeEffectContext(ctx: EngineCtx, item: StackItem, requester?: E
         const live = item.sourceId ? ctx.state.objects[item.sourceId]?.xPaid : undefined;
         return (item.eventContext?.amount ?? live ?? 0) * (a.times ?? 1); // post-S68 (R-117): times −1 for "−X/−X"
       }
+      // R-142 (Marshal of the Pure): "each other attacking …" — other than the event's object, not the source.
+      if (a.ref === "count" && a.predicate.otherThanEvent) return evaluateValueRef(ctx, a, controller, item.sourceId ?? item.objectId, item.eventContext?.objectId);
       // A4 counting refs: evaluated NOW, from the controller's point of view (608.2h: Tendrils' X at resolution).
       return evaluateValueRef(ctx, a, controller, item.sourceId ?? item.objectId);
     },
@@ -352,6 +354,29 @@ export function makeEffectContext(ctx: EngineCtx, item: StackItem, requester?: E
         if (pick.type !== "untapLand" || !tapped.includes(pick.objectId)) throw new Error("chooseUntap: expected one of the offered lands");
         untapPermanent(ctx, pick.objectId);
       }
+    },
+
+    async putLandFromHand(filter: { subtype?: string; basic?: true }): Promise<void> {
+      // R-144 (Gaea's Touch; CR 305.4, 608.2d): one matching land card, or none — not a land play. With none in hand nothing is asked.
+      const seen = new Set<string>();
+      const cards = ctx.state.players[controller].hand.filter((id) => {
+        const def = ctx.defs.def(getObject(ctx.state, id).cardId);
+        if (!def.types.includes("Land") || (filter.basic && !(def.supertypes ?? []).includes("Basic")) || (filter.subtype && !(def.subtypes ?? []).includes(filter.subtype))) return false;
+        if (seen.has(def.id)) return false; // identical cards are one decision
+        seen.add(def.id);
+        return true;
+      });
+      if (cards.length === 0) return;
+      if (!requester) throw new Error("putLandFromHand needs an agent (not available at initialization)");
+      const actions: Action[] = [...cards.map((objectId) => ({ type: "putLand" as const, objectId })), { type: "declineOptional" as const }];
+      const pick = await requester(controller, "putLand", actions, undefined, { cardId: item.sourceCardId, effects: item.effects });
+      if (pick.type === "declineOptional") return;
+      if (pick.type !== "putLand" || !cards.includes(pick.objectId)) throw new Error("putLand: expected one of the offered cards");
+      moveObject(ctx, pick.objectId, "battlefield", { controller });
+    },
+
+    addTapManaBonus(subtype: string, mana: string): void {
+      (ctx.state.tapManaBonuses ??= []).push({ player: controller, subtype, mana }); // R-145
     },
 
     async chooseColor(): Promise<Color> {
@@ -517,9 +542,11 @@ export function makeEffectContext(ctx: EngineCtx, item: StackItem, requester?: E
  * (CR 701.19) through the logged game RNG, so replay reproduces it. */
 function searchOp(ctx: EngineCtx, requester?: EffectRequester, source?: { cardId: string; effects: Effect[] }) {
   return {
-    async searchLibrary(playerNum: number, predicate: "basicLand" | "landCard" | "anyCard" | "creatureCard" | `subtype:${string}`, to: "hand" | "battlefield" | "graveyard", entersTapped: boolean, count = 1, filter: SearchFilter = {}): Promise<void> {
+    async searchLibrary(playerNum: number, predicate: "basicLand" | "landCard" | "anyCard" | "creatureCard" | `subtype:${string}`, to: "hand" | "battlefield" | "graveyard", entersTapped: boolean, count = 1, filter: SearchFilter = {}, libraryOf?: number): Promise<void> {
       const player = playerNum as PlayerId;
-      const p = ctx.state.players[player];
+      // R-143 (Bribery): the searcher looks through another player's library; that library is the one shuffled.
+      const owner = (libraryOf ?? player) as PlayerId;
+      const p = ctx.state.players[owner];
       // S30 (R-093, Buried Alive): "up to N" — one logged pick per card (the picked card leaves the
       // library before the next pick's candidates are drawn), decline ends the search early.
       for (let n = 0; n < count; n++) {
@@ -553,14 +580,14 @@ function searchOp(ctx: EngineCtx, requester?: EffectRequester, source?: { cardId
         }
         if (pick.type !== "searchPick") break; // nothing to find, or the player stops
         const foundCardId = getObject(ctx.state, pick.objectId).cardId; // before the move — ids die on zone moves
-        moveObject(ctx, pick.objectId, to, to === "battlefield" ? { tapped: entersTapped } : {});
+        moveObject(ctx, pick.objectId, to, to === "battlefield" ? { tapped: entersTapped, ...(owner !== player ? { controller: player } : {}) } : {});
         // S22 r4 (CR 701.19.4): a restricted search reveals its find (Goblin Matron's Goblin,
         // Rampant Growth's basic); anyCard (Demonic Tutor) stays hidden.
         if (predicate !== "anyCard") ctx.bus.emit("SEARCH_REVEAL", { player, cardId: foundCardId });
       }
       // Shuffle always follows a search (CR 701.19) — logged RNG, replay-covered.
       p.library = ctx.rng.shuffle(p.library, "shuffle");
-      ctx.bus.emit("SHUFFLED", { player }); // S24 r3: the shuffle sound's event
+      ctx.bus.emit("SHUFFLED", { player: owner }); // S24 r3: the shuffle sound's event
     },
   };
 }
@@ -985,6 +1012,12 @@ export function makeInitEffectContext(ctx: EngineCtx, player: PlayerId): EffectC
     async chooseColor(): Promise<Color> {
       throw new Error("initialization effects cannot choose a colour");
     },
+    async putLandFromHand(): Promise<void> {
+      throw new Error("initialization effects cannot put a land from hand");
+    },
+    addTapManaBonus(): void {
+      throw new Error("initialization effects cannot add mana");
+    },
     async untapLandsUpTo(): Promise<void> {
       throw new Error("initialization effects cannot choose lands to untap");
     },
@@ -1009,7 +1042,7 @@ export function isStackOnlyRef(v: ValueRef): v is StackOnlyRef {
   return STACK_ONLY.has(v.ref);
 }
 
-export function evaluateValueRef(ctx: EngineCtx, ref: Exclude<ValueRef, StackOnlyRef>, controller: PlayerId, sourceId?: string): number {
+export function evaluateValueRef(ctx: EngineCtx, ref: Exclude<ValueRef, StackOnlyRef>, controller: PlayerId, sourceId?: string, eventObjectId?: string): number {
   if (ref.ref === "countersOnSelf") {
     // S26 (member eight — Clio): the source's own counters of a kind, live, times the bounded literal.
     // Zero when the source is gone (a graveyard card holds no counters — CR 122.2 by construction).
@@ -1051,6 +1084,9 @@ export function evaluateValueRef(ctx: EngineCtx, ref: Exclude<ValueRef, StackOnl
     if (pred.subtype && !(def.subtypes ?? []).includes(pred.subtype)) return false;
     if (pred.basic && !(def.supertypes ?? []).includes("Basic")) return false; // R-140
     if (pred.attacking && !ctx.state.combat.attackers.includes(id)) return false;
+    if (pred.blocking && !ctx.state.combat.blocks.some((b) => b.blocker === id)) return false; // R-142
+    if (pred.color && !cardColors(def).includes(pred.color)) return false; // R-142
+    if (pred.otherThanEvent && id === eventObjectId) return false; // R-142
     return true;
   });
   if (ref.ref === "count") return ids.length;

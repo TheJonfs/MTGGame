@@ -48,6 +48,8 @@ export interface GameView {
     /** Post-S53 (Chris: the field never killed Clio): the counters on it, when any — public (CR 122) — so an agent can
      * read a counter-scaled effect (Clio's depth counters, each −1/−0 to every opposing creature). */
     counters?: Record<string, number>;
+    /** Post-S80 (R-144): its once-each-turn abilities already activated this turn, by index. Public. */
+    activatedOnce?: number[];
     /** Post-S71a (Correspondence, the Lumen line): its control reverts at cleanup — the latest control effect on it ends
      * this turn (Lumen's borrow). Public: a change of control is visible to both players. */
     controlUntilEndOfTurn?: boolean;
@@ -72,6 +74,8 @@ export interface GameView {
   graveyardObjects: [{ objectId: string; cardId: string }[], { objectId: string; cardId: string }[]];
   /** S17: the viewing seat's floating mana (public; the opponent's is visible on the board too but unneeded). */
   manaPool: { W: number; U: number; B: number; R: number; G: number; C: number };
+  /** Post-S80 (R-145, Molten Tide): the turn's "whenever you tap a <subtype> for mana, add …", by player. Public. */
+  tapManaBonuses?: { player: PlayerId; subtype: string; mana: string }[];
   /** S22 (A10 word 3): battlefield objects awaiting their end-step sacrifice — PUBLIC (both players
    * watched the temporary reanimation). The blink classification prices the launder off this. */
   pendingEndStepSacrifices: string[];
@@ -126,6 +130,7 @@ export function buildView(ctx: EngineCtx, player: PlayerId): GameView {
         ...(chars.cantAttack ? { cantAttack: true } : {}),
         ...(o.summoningSick && isCreature && !chars.keywords.has("haste") ? { summoningSick: true } : {}),
         ...(Object.values(o.counters).some((n) => n) ? { counters: Object.fromEntries(Object.entries(o.counters).filter(([, n]) => n)) } : {}),
+        ...(o.activatedOnce?.turn === s.turn ? { activatedOnce: [...o.activatedOnce.indices] } : {}),
         ...(borrowedThisTurn(s, id, o.controller) ? { controlUntilEndOfTurn: true } : {}),
         ...(o.owner !== o.controller ? { owner: o.owner } : {}),
         ...(o.isToken ? { token: true } : {}),
@@ -145,6 +150,7 @@ export function buildView(ctx: EngineCtx, player: PlayerId): GameView {
       s.players[0].graveyard.map((id) => getObject(s, id).cardId),
       s.players[1].graveyard.map((id) => getObject(s, id).cardId),
     ],
+    ...(s.tapManaBonuses?.length ? { tapManaBonuses: s.tapManaBonuses.map((b) => ({ ...b })) } : {}),
     pendingEndStepSacrifices: s.endStepSacrifices.map((e) => e.objectId).filter((id) => s.objects[id]?.zone === "battlefield"),
     pendingCleanupReturns: s.cleanupReturns.map((e) => e.objectId).filter((id) => s.objects[id]?.zone === "battlefield"),
   };

@@ -1,0 +1,24 @@
+{
+  "id": "molten_tide",
+  "name": "Molten Tide",
+  "source": "custom",
+  "manaCost": "{R}",
+  "types": [
+    "Instant"
+  ],
+  "text": "Until end of turn, whenever you tap a Mountain for mana, add an additional {R}.",
+  "spellEffect": [
+    {
+      "type": "tapManaBonus",
+      "subtype": "Mountain",
+      "mana": "{R}",
+      "duration": "UNTIL_END_OF_TURN"
+    }
+  ],
+  "art": {
+    "asset": "/custom-art/molten_tide.png",
+    "fallback": "rendered"
+  },
+  "printedAsset": "molten_tide.jpg",
+  "shopTier": 1
+}

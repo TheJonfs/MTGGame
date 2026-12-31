@@ -432,13 +432,14 @@ function DialogModal({ c, phase, pool, oracle, onHoverOption, printed }: { c: Ma
     chooseName: "Name a card — a card is then revealed at random from your hand",
     chooseColor: "Choose a colour",
     chooseUntap: "Choose a land to untap, or stop",
+    putLand: "Put a land from your hand onto the battlefield, or not",
     chooseSacrifice: "Choose a permanent to sacrifice",
     legendRule: "Legend rule: choose which to keep",
     orderTriggers: "Choose which trigger goes on the stack next",
     orderBlockerDamage: "Choose which blocker takes damage next",
     optionalTrigger: "Use this ability?",
     chooseTarget: "Choose targets",
-    searchLibrary: "Search your library",
+    searchLibrary: (req.source?.effects ?? []).some((e) => e.type === "searchLibrary" && e.whose === "target") ? "Search the opponent's library" : "Search your library",
     chooseAttachHost: "Choose what it enchants as it enters", // post-S65 (R-114, CR 303.4f)
   };
   // S15 (ADR-068 Amendment 1): the search dialog — the matching cards as a

@@ -3,9 +3,9 @@
 *ADR-203: four sections and nothing else. The record is `docs/decision-updates/s80.md`; earlier sessions are `s79.md` back to `s72.md` beside it. How to run: `docs/implementer-notes.md`, "How to run" and "Standing procedures".*
 
 ## State of the world
-- **The game**: a rules engine, a world, a Convocation of **eighteen formats** with fields and a door, and a pilot. Pool **340**, forty cards a mono colour; R-141 is the last rule entry. `pnpm viewer` runs it.
-- **The pilot is version 213** and did not change this session. **The rating table is v1.9**, built on it; the builder, the drafter and the sideboard AI read it.
-- **Tables of record**: all eighteen formats and the two gates without a door (Nightbower, Volmaw) stand on pilot 213 and v1.9, 60 matches a pairing on one seed. A list's own error is 3 to 4 points. The study control `open-no-power` is still pilot 195's.
+- **The game**: a rules engine, a world, a Convocation of **eighteen formats** with fields and a door, and a pilot. Pool **345**, forty-one cards a mono colour; R-145 is the last rule entry. `pnpm viewer` runs it.
+- **The pilot is version 217.** Books 214 to 217 play the five cards added after the session and touch nothing else. **The rating table is v1.9**, built on pilot 213, and has not seen those five; the builder, the drafter and the sideboard AI read it.
+- **Tables of record**: all eighteen formats and the two gates without a door (Nightbower, Volmaw) stand on pilot 213 and v1.9 (books 214 to 217 change none of their games), 60 matches a pairing on one seed. A list's own error is 3 to 4 points. The study control `open-no-power` is still pilot 195's.
 - **Leaders, in matches**:
 
 | Format | First | Second |
@@ -31,8 +31,8 @@
 | Nightbower (no door) | the Muster 68.0 | Mardu Control 65.9 |
 | Volmaw (no door) | the Stampede 73.5 | the Undertow 71.4 |
 
-- **Tests**: 1,579 passed, 2 skipped, no failures and no Errors line (2026-12-31, in three shards); typecheck clean.
-- **Git**: Session 80 is committed (`a30e6be9`, its analysis `613be83d`) and **not pushed**. The deployed site is Session 79's: pilot 213 on v1.8, without Burnfallow. Push only when Chris asks, after `pnpm build:web`.
+- **Tests**: 1,609 passed, 2 skipped, no failures and no Errors line (2026-12-31, in three shards); typecheck clean.
+- **Git**: Session 80 is committed (`a30e6be9`, its analysis `613be83d`) and **not pushed**; the five cards after it are committed on top, not pushed either. The deployed site is Session 79's: pilot 213 on v1.8, without Burnfallow. Push only when Chris asks, after `pnpm build:web`.
 
 ## This session
 Brief `docs/briefs/session-80-brief.md`, Parts 0 to 5 done. Matches are 160 a pairing over two seeds unless said.
@@ -111,6 +111,18 @@ Brief `docs/briefs/session-80-brief.md`, Parts 0 to 5 done. Matches are 160 a pa
 
 Its lists do best in Nothing Sudden, Burnfallow and Nightbower, and worst in Bodies and the Open.
 
+**After the brief, with Chris (2026-12-31): five cards that reward one colour**, less firmly than the basic-land cycle. The record is the last section of `s80.md`.
+
+| Card | | Its rule | Read in Burnfallow's mono lists |
+|---|---|---|---|
+| Marshal of the Pure | {W}{W}{W} 2/2, custom, tier 3 | R-142 | 257 wins of 480 in the place of Glorious Anthem, which makes 239 |
+| Bribery | tier 3 | R-143 | 178 of 480 for two Control Magics, against 181: level |
+| Nightmare | tier 2 | none new | 292 of 480 for two Dranas, against 299: level |
+| Molten Tide | {R} instant, custom, tier 1 | R-145 | the Rabble has no use for it; in a big-mana red list 216 of 480, against Highland Ritual's 239 |
+| Gaea's Touch | tier 1 | R-144 | 221 of 480 for Rancor, which makes 252 |
+
+- Four of the five needed a pilot rule (books 214 to 217). None is in a registered list.
+
 **Deviations**
 1. **Bant's Thicket was fixed outside the brief's five lists.** v1.9 sided its Pacifism out and it fell 6.2 points; `protect` on Pacifism is +4.1 ± 2.1, and it is back at 47.4.
 2. Volmaw's trials were half length (80 a pairing). Only the Reeve, which fell short of the bar, was re-read at full length: −0.6 ± 2.3, so its seed stays.
@@ -128,6 +140,11 @@ Numbers are kept; new ones start at 184. Owner in brackets: **I** the implemente
 - **187 [P]** — **Daunting Terror is in all three of Nothing Weak's leaders**: a 3/3 for two that the rule lets in, where nearly every other two-drop is out. Not measured: no trial took it out.
 - **188 [C]** — **The Stampede at Volmaw** loses to no built list. Kept by ruling; the first thing to re-read when the other seven are built.
 - **189 [I]** — The Mox Jets nine built fifteens gained in v1.9 are never sided in: a wasted slot, not a loss.
+
+*The five new cards*
+- **190 [C]** — None has a home. The Marshal is the one that earned a trial in matches (mono-white at Burnfallow, White Skies); the other four want a list built around them.
+- **191 [P]** — **The rating has not seen them**, and Peasant's score lacks the three it may play (Nightmare, Molten Tide, Gaea's Touch). They read their tier's mean until the next rebuild.
+- **192 [I]** — The pilot weighs the Marshal's block bonus once blocks are chosen, not while it chooses them, and it does not plan an attack around a Tide and a pump.
 
 *The gates and the tables*
 - **148 [C]** — First drafts for him to correct: Corona at Hearthspire, Gr Drakonyx at Burnfallow, Hydro Rock at Nightbower, Grixis Abyss at Volmaw. Bant Silt suits no gate in the pilot's hands.
@@ -192,9 +209,8 @@ Numbers are kept; new ones start at 184. Owner in brackets: **I** the implemente
 3. **First drafts to correct**: the four lists in 148; the third Counterspell for Time Walk in Alpha Blue at Burnfallow; the working names *Dungrove Druids*, *Specters*, *Weenie* and *Forty-Card Mill*; the Pall and Countersnake at Hearthspire.
 4. **His to build, as he means to**: the white-blue Whelkin and Silt Spirit list, for Nothing Weak; a slower white list for Frontier Outpost.
 5. **Events that would teach most after that**: one with the King, the Lord or the Primal in a list of his; Peasant against White Skies; a list of his against the Rabble in each gate.
-6. **Rulings still open**: the prize-only cards in the Cube (161); the Command in Sultai Mill's fifteen (137); flash in Nothing Sudden (141); the Flash Snakes fifteen (142); the UR Storm sixty (156).
-
-**Coming from Chris**: a new five-card cycle, one a colour, that rewards playing one colour less firmly than the basic-land cycle.
+6. **Homes for the five new cards** (190), if he wants one of them in a list before the next rebuild.
+7. **Rulings still open**: the prize-only cards in the Cube (161); the Command in Sultai Mill's fifteen (137); flash in Nothing Sudden (141); the Flash Snakes fifteen (142); the UR Storm sixty (156).
 
 **From the planner**
 - *To rule on*: the forced-run line at 1,500 (184); re-reading every built sideboard after a rebuild (185); whether the sweeper rule counts tokens (186); Mono-Black Removal's Naya matchup (172).

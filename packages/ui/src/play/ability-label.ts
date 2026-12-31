@@ -77,7 +77,9 @@ export function effectText(e: Effect): string {
     case "exchangeControl": return "Exchange control";
     case "sacrifice": return "Sacrifice";
     case "discard": return `${who(x.who) === "you" ? "Discard" : "Target player discards"}`;
-    case "searchLibrary": return `Search your library${x.predicate === "basicLand" ? " for a basic land" : x.predicate === "landCard" ? " for a land" : x.predicate === "creatureCard" ? " for a creature" : typeof x.predicate === "string" && x.predicate.startsWith("subtype:") ? ` for ${article(x.predicate.slice(8))}` : ""}`;
+    case "putLandFromHand": return `Put a ${x.basic ? "basic " : ""}${typeof x.subtype === "string" ? x.subtype : "land"} from your hand onto the battlefield`; // post-S80 (R-144)
+    case "tapManaBonus": return `Until end of turn, tapping a ${String(x.subtype)} for mana adds ${String(x.mana)} more`; // post-S80 (R-145)
+    case "searchLibrary": return `Search ${x.whose === "target" ? "the opponent's" : "your"} library${x.predicate === "basicLand" ? " for a basic land" : x.predicate === "landCard" ? " for a land" : x.predicate === "creatureCard" ? " for a creature" : typeof x.predicate === "string" && x.predicate.startsWith("subtype:") ? ` for ${article(x.predicate.slice(8))}` : ""}`;
     case "returnFromGraveyard": return x.to === "battlefield" ? "Return from a graveyard to the battlefield" : "Return from your graveyard to your hand";
     case "modifyPT": { const p = amount(x.power), t = amount(x.toughness); const sign = (v: string | null) => (v === null ? "X" : Number(v) >= 0 || v === "X" ? `+${v}` : v); const s = x.scope === "creaturesYouControl" ? "Creatures you control get " : x.scope === "allCreatures" ? "Creatures get " : ""; return `${s}${sign(p)}/${sign(t)}`; }
     case "grantKeyword": return `${x.scope === "creaturesYouControl" ? "Creatures you control gain" : "Gains"} ${String(x.keyword)}`;
