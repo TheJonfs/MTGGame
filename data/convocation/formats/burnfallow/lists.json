@@ -336,12 +336,102 @@
      "small"
     ]
    }
+  ],
+  "monoblue": [
+   {
+    "in": "gravitational_shift",
+    "n": 3,
+    "out": [
+     "clique_caller"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "traumatizer",
+    "n": 3,
+    "out": [
+     "protocol",
+     "correspondence"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "wall_of_air",
+    "n": 4,
+    "out": [
+     "control_magic",
+     "correspondence",
+     "silt_spirit"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "faerie_formation",
+    "n": 1,
+    "out": [
+     "silt_spirit"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "protocol",
+    "n": 2,
+    "out": [
+     "tidewall",
+     "snap"
+    ],
+    "when": [
+     "creatureDeck",
+     "large",
+     "small",
+     "counters",
+     "killers",
+     "shrinks"
+    ],
+    "unless": [
+     "wide"
+    ]
+   },
+   {
+    "in": "wall_of_air",
+    "n": 4,
+    "out": [
+     "the_sapphire_sage",
+     "snap",
+     "clique_caller"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "wide"
+    ]
+   },
+   {
+    "in": "tidewall",
+    "n": 2,
+    "out": [
+     "silt_spirit"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
   ]
  },
  "guidesOnly": [
   "drakonyx",
   "hydrorock",
-  "marducontrol"
+  "marducontrol",
+  "monoblue"
  ],
  "outRules": {},
  "lists": [
@@ -1536,6 +1626,382 @@
     {
      "cardId": "glimpse_the_unthinkable",
      "count": 4
+    }
+   ]
+  },
+  {
+   "key": "monowhite",
+   "name": "White Weenie (working name)",
+   "title": "Mono-White Weenie (W)",
+   "archetype": "aggro",
+   "poolAt": 340,
+   "source": "S80 (built for the gate, 2026-12-30): from the Muster cut to white, with four King of the Plains, Vigil Keepers and Emeria Angels under four Glorious Anthem on twenty-two Plains. 56.1 ± 2.3 in matches against the field as it stood (160 a pairing, two seeds), 59 against the Rabble. The King is worth +2.1 ± 1.5 over Restoration Angel. White Skies as Peasant has it made 44 there. The fifteen is the field builder's.",
+   "decklist": [
+    {
+     "cardId": "plains",
+     "count": 22
+    },
+    {
+     "cardId": "savannah_lions",
+     "count": 4
+    },
+    {
+     "cardId": "soul_warden",
+     "count": 4
+    },
+    {
+     "cardId": "dawnwing_marshal",
+     "count": 4
+    },
+    {
+     "cardId": "banishing_cleric",
+     "count": 4
+    },
+    {
+     "cardId": "king_of_the_plains",
+     "count": 4
+    },
+    {
+     "cardId": "emeria_angel",
+     "count": 4
+    },
+    {
+     "cardId": "captain_of_the_watch",
+     "count": 2
+    },
+    {
+     "cardId": "glorious_anthem",
+     "count": 4
+    },
+    {
+     "cardId": "vigil_keeper",
+     "count": 4
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "discontinuous_flash",
+     "count": 2
+    },
+    {
+     "cardId": "disenchant",
+     "count": 2
+    },
+    {
+     "cardId": "domain_pouncer",
+     "count": 2
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 2
+    },
+    {
+     "cardId": "revivalist",
+     "count": 2
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 2
+    },
+    {
+     "cardId": "wall_of_reverence",
+     "count": 1
+    },
+    {
+     "cardId": "wrath_of_god",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": "monoblack",
+   "name": "Mono-Black Specters (working name)",
+   "title": "Mono-Black Midrange (B)",
+   "archetype": "midrange",
+   "poolAt": 340,
+   "source": "S80 (built for the gate, 2026-12-30): from the Barrow without the Power, on the land-count payoffs: four Lord of the Swamps, Dread Presence and Tendrils of Corruption on twenty-four Swamps, with Nyxathid behind Hymn to Tourach and Hypnotic Specter. 67.1 ± 2.3 in matches against the field as it stood, 65 against the Rabble. The Lord is worth +4.3 ± 1.9 over Nekrataal. The fifteen is the field builder's.",
+   "decklist": [
+    {
+     "cardId": "swamp",
+     "count": 24
+    },
+    {
+     "cardId": "vampire_nighthawk",
+     "count": 4
+    },
+    {
+     "cardId": "hypnotic_specter",
+     "count": 4
+    },
+    {
+     "cardId": "lord_of_the_swamps",
+     "count": 4
+    },
+    {
+     "cardId": "dread_presence",
+     "count": 4
+    },
+    {
+     "cardId": "nyxathid",
+     "count": 4
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 2
+    },
+    {
+     "cardId": "tendrils_of_corruption",
+     "count": 4
+    },
+    {
+     "cardId": "doom_blade",
+     "count": 4
+    },
+    {
+     "cardId": "the_meathook_massacre",
+     "count": 2
+    },
+    {
+     "cardId": "hymn_to_tourach",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "command_of_the_depths",
+     "count": 2
+    },
+    {
+     "cardId": "daunting_terror",
+     "count": 2
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 2
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 2
+    },
+    {
+     "cardId": "moaning_wall",
+     "count": 1
+    },
+    {
+     "cardId": "terror",
+     "count": 3
+    },
+    {
+     "cardId": "the_jet_witch",
+     "count": 1
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "key": "monogreen",
+   "name": "Dungrove Druids (working name)",
+   "title": "Mono-Green Fat (G)",
+   "archetype": "midrange",
+   "poolAt": 340,
+   "source": "S80 (built for the gate, 2026-12-30): Dungrove Auras with the Wurmspeaker's Order Druids: four Alpha of the Forests, Dungrove Elder and Gaean Wurm on twenty-three Forests, Rancor and Blanchwood Armor. 74.9 ± 2.3 in matches against the field as it stood, 63 against the Rabble: OVER THE FIELD CLAUSE'S LINE (ADR-168), for Chris to rule. The Alpha is worth +6.6 ± 1.4 over Rumbling Baloth. The fifteen is the field builder's.",
+   "decklist": [
+    {
+     "cardId": "forest",
+     "count": 23
+    },
+    {
+     "cardId": "alpha_of_the_forests",
+     "count": 4
+    },
+    {
+     "cardId": "dungrove_elder",
+     "count": 4
+    },
+    {
+     "cardId": "gaean_wurm",
+     "count": 4
+    },
+    {
+     "cardId": "order_druid",
+     "count": 4
+    },
+    {
+     "cardId": "llanowar_elves",
+     "count": 4
+    },
+    {
+     "cardId": "reapers_forerunner",
+     "count": 4
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 3
+    },
+    {
+     "cardId": "blanchwood_armor",
+     "count": 4
+    },
+    {
+     "cardId": "rampaging_baloths",
+     "count": 2
+    },
+    {
+     "cardId": "rancor",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "airship_crash",
+     "count": 4
+    },
+    {
+     "cardId": "clutch_guard",
+     "count": 2
+    },
+    {
+     "cardId": "domain_pouncer",
+     "count": 1
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 2
+    },
+    {
+     "cardId": "glory_hound",
+     "count": 1
+    },
+    {
+     "cardId": "the_emerald_keeper",
+     "count": 2
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 2
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "key": "monoblue",
+   "name": "Alpha Blue",
+   "title": "Mono-Blue Control (U)",
+   "archetype": "control",
+   "poolAt": 340,
+   "source": "S80 (a port, ADR-200): Chris's Alpha Blue as registered in Grixis, under Burnfallow's rule: the four duals, the Library, the Lotus and the three Moxen are Islands, and Time Walk a third Counterspell (the implementer's pick, his to correct). His fifteen and his guide. 46.3 ± 2.3 in matches against the field as it stood, 16 against the Rabble. The Master is worth +8.7 ± 2.2 over Mist Raven.",
+   "decklist": [
+    {
+     "cardId": "island",
+     "count": 21
+    },
+    {
+     "cardId": "tallyflame_court",
+     "count": 1
+    },
+    {
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "master_of_the_islands",
+     "count": 4
+    },
+    {
+     "cardId": "silt_spirit",
+     "count": 4
+    },
+    {
+     "cardId": "clique_caller",
+     "count": 3
+    },
+    {
+     "cardId": "the_sapphire_sage",
+     "count": 1
+    },
+    {
+     "cardId": "faerie_formation",
+     "count": 1
+    },
+    {
+     "cardId": "wash_out",
+     "count": 3
+    },
+    {
+     "cardId": "control_magic",
+     "count": 2
+    },
+    {
+     "cardId": "protocol",
+     "count": 2
+    },
+    {
+     "cardId": "counterspell",
+     "count": 3
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 2
+    },
+    {
+     "cardId": "correspondence",
+     "count": 2
+    },
+    {
+     "cardId": "command_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "snap",
+     "count": 2
+    },
+    {
+     "cardId": "brainstorm",
+     "count": 2
+    },
+    {
+     "cardId": "ponder",
+     "count": 1
+    },
+    {
+     "cardId": "tidewall",
+     "count": 1
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "wall_of_air",
+     "count": 4
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 3
+    },
+    {
+     "cardId": "gravitational_shift",
+     "count": 3
+    },
+    {
+     "cardId": "protocol",
+     "count": 2
+    },
+    {
+     "cardId": "tidewall",
+     "count": 2
+    },
+    {
+     "cardId": "faerie_formation",
+     "count": 1
     }
    ]
   }

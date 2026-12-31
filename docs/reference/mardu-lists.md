@@ -4,22 +4,22 @@
 
 ## The table of record
 
-12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/mardu/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-30; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+12 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/mardu/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-31; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| Mardu Control | Usher Control (W B R) | midrange | 72.3 | 59 | +7.7 | registered |
-| the Rabble (Mardu) | Mono-Red Goblins (R) | aggro | 60.0 | 56 | +4.7 | registered |
-| the Watch (Mardu) | Boros Tokens (W R) | aggro | 59.8 | 54 | +5.1 | built |
-| the Chancel (Mardu) | Orzhov Control (W B) | midrange | 54.4 | 52 | −3.1 | built |
-| the Pall | Usher Combo (B w r) | combo | 53.5 | 63 | −13.9 | registered |
-| the Witch | Witch Presence (B w r) | midrange | 47.7 | 48 | −8.6 | registered, guided |
-| the Warband (Mardu) | Boros Goblins (R w) | aggro | 47.6 | 47 | +3.2 | built |
-| the Muster (Mardu) | Boros Weenie (W R) | aggro | 45.5 | 47 | +2.0 | built |
-| the Levy | Orzhov Landfall (W B) | midrange | 41.8 | 41 | +3.7 | registered |
-| the Roll (Mardu) | Orzhov Tokens (W B) | aggro | 41.7 | 47 | −0.8 | built |
-| the Kindling | Mono-Red Spells (R) | aggro | 40.2 | 42 | +2.5 | built |
-| the Ashen | Rakdos Removal (B R) | midrange | 35.6 | 44 | −1.7 | built |
+| Mardu Control | Usher Control (W B R) | midrange | 72.0 | 59 | +7.5 | registered |
+| the Watch (Mardu) | Boros Tokens (W R) | aggro | 60.9 | 54 | +6.1 | built |
+| the Rabble (Mardu) | Mono-Red Goblins (R) | aggro | 60.2 | 56 | +4.8 | registered |
+| the Chancel (Mardu) | Orzhov Control (W B) | midrange | 56.1 | 52 | −1.1 | built |
+| the Pall | Usher Combo (B w r) | combo | 53.3 | 63 | −14.1 | registered |
+| the Witch | Witch Presence (B w r) | midrange | 47.8 | 48 | −8.5 | registered, guided |
+| the Warband (Mardu) | Boros Goblins (R w) | aggro | 47.3 | 47 | +2.8 | built |
+| the Muster (Mardu) | Boros Weenie (W R) | aggro | 44.4 | 47 | +0.5 | built |
+| the Levy | Orzhov Landfall (W B) | midrange | 41.8 | 41 | +3.9 | registered |
+| the Roll (Mardu) | Orzhov Tokens (W B) | aggro | 41.4 | 47 | −0.9 | built |
+| the Kindling | Mono-Red Spells (R) | aggro | 39.4 | 42 | +1.5 | built |
+| the Ashen | Rakdos Removal (B R) | midrange | 35.6 | 44 | −1.6 | built |
 
 Archived (kept in the data, out of the field): none.
 
@@ -29,21 +29,21 @@ The 5 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | Mardu Control | 66.3 ± 6.0 | 72.3 | −6.0 |
-| 2 | the Watch (Mardu) | 53.8 ± 6.3 | 59.8 | −6.0 |
-| 3 | the Pall | 51.7 ± 6.3 | 53.5 | −1.8 |
-| 4 | the Rabble (Mardu) | 40.4 ± 6.2 | 60.0 | −19.6 |
-| 5 | the Chancel (Mardu) | 37.9 ± 6.1 | 54.4 | −16.5 |
+| 1 | Mardu Control | 65.0 ± 6.0 | 72.0 | −7.0 |
+| 2 | the Watch (Mardu) | 54.6 ± 6.3 | 60.9 | −6.3 |
+| 3 | the Pall | 50.0 ± 6.3 | 53.3 | −3.3 |
+| 4 | the Rabble (Mardu) | 41.3 ± 6.2 | 60.2 | −19.0 |
+| 5 | the Chancel (Mardu) | 39.2 ± 6.2 | 56.1 | −16.9 |
 
 Head to head (the row list's matches won, %):
 
 | | marducontrol | watch | pall | rabble | chancel |
 |---|---|---|---|---|---|
-| **marducontrol** | — | 63 | 60 | 68 | 73 |
-| **watch** | 37 | — | 63 | 72 | 43 |
-| **pall** | 40 | 37 | — | 52 | 78 |
-| **rabble** | 32 | 28 | 48 | — | 53 |
-| **chancel** | 27 | 57 | 22 | 47 | — |
+| **marducontrol** | — | 63 | 60 | 67 | 70 |
+| **watch** | 37 | — | 63 | 72 | 47 |
+| **pall** | 40 | 37 | — | 52 | 72 |
+| **rabble** | 33 | 28 | 48 | — | 55 |
+| **chancel** | 30 | 53 | 28 | 45 | — |
 
 ## Staples (ADR-170)
 
@@ -53,7 +53,7 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 
 ## Mardu Control — Usher Control (W B R)
 
-`marducontrol` · midrange · game one 59 · matches 72.3
+`marducontrol` · midrange · game one 59 · matches 72.0
 
 - **Lands (20):** 4 Badlands · 4 Scrubland · 4 Plateau · 4 Godless Shrine · 1 Cairnbrand · 1 Obsidian Observatory · 1 Blood Crypt · 1 Sacred Foundry
 - **Creatures (24):** 3 Lumen, the Hearth Fire · 3 Restoration Angel · 3 The Jet Witch · 4 Vampire Nighthawk · 4 Blood Artist · 4 Soul Warden · 3 The Usher
@@ -63,9 +63,20 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 - **History:**
   - contributed — S66 seed (the planner's): Chris's Mardu Control whole, its fifteen with it — Mardu-legal as it stands.
 
+## the Watch (Mardu) — Boros Tokens (W R)
+
+`watch` · aggro · game one 54 · matches 60.9
+
+- **Lands (19):** 4 Sacred Foundry · 4 Plateau · 1 Hearthspire · 4 Plains · 6 Mountain
+- **Creatures (18):** 4 Soul Warden · 4 Young Pyromancer · 1 Flametongue Kavu · 1 Dawnwing Marshal · 3 Vigil Keeper · 4 Captain of the Watch · 1 Lumen, the Hearth Fire
+- **Other (23):** 1 Black Lotus · 1 Mox Ruby · 1 Mox Pearl · 4 Raise the Alarm · 4 Dragon Fodder · 4 Hordeling Outburst · 4 Glorious Anthem · 4 Lightning Bolt
+- **Its fifteen:** built by the field's builder for each seat (none registered).
+- **History:**
+  - contributed — S66 seed (the planner's): Naya's Watch (RW Tokens) whole (Mardu-legal as it stands). Post-S66 (Chris, 2026-10-18): two Emeria Angels and a Dawnwing Marshal out for three Vigil Keepers (+4.8 ± 1.0 in matches, paired; +7.5 against the Usher decks, +3.2 against the rest). S73a (ADR-201, the High Grounds): 1 hearthspire for 1 plains.
+
 ## the Rabble (Mardu) — Mono-Red Goblins (R)
 
-`rabble` · aggro · game one 56 · matches 60.0
+`rabble` · aggro · game one 56 · matches 60.2
 
 - **Lands (19):** 1 Cairnbrand · 4 Badlands · 14 Mountain
 - **Creatures (18):** 4 Raging Goblin · 4 Goblin Chieftain · 4 Seasoned Pyromancer · 4 Flametongue Kavu · 2 Siege-Gang Commander
@@ -75,20 +86,9 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 - **History:**
   - contributed — S66 seed (the planner's): the Open's Rabble whole but for its blue mana — its four Volcanic Islands, the Tallyflame Court and Mox Sapphire out under ADR-181, six Mountains in (Badlands, Cairnbrand and Mox Jet stay: black is Mardu's).
 
-## the Watch (Mardu) — Boros Tokens (W R)
-
-`watch` · aggro · game one 54 · matches 59.8
-
-- **Lands (19):** 4 Sacred Foundry · 4 Plateau · 1 Hearthspire · 4 Plains · 6 Mountain
-- **Creatures (18):** 4 Soul Warden · 4 Young Pyromancer · 1 Flametongue Kavu · 1 Dawnwing Marshal · 3 Vigil Keeper · 4 Captain of the Watch · 1 Lumen, the Hearth Fire
-- **Other (23):** 1 Black Lotus · 1 Mox Ruby · 1 Mox Pearl · 4 Raise the Alarm · 4 Dragon Fodder · 4 Hordeling Outburst · 4 Glorious Anthem · 4 Lightning Bolt
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S66 seed (the planner's): Naya's Watch (RW Tokens) whole (Mardu-legal as it stands). Post-S66 (Chris, 2026-10-18): two Emeria Angels and a Dawnwing Marshal out for three Vigil Keepers (+4.8 ± 1.0 in matches, paired; +7.5 against the Usher decks, +3.2 against the rest). S73a (ADR-201, the High Grounds): 1 hearthspire for 1 plains.
-
 ## the Chancel (Mardu) — Orzhov Control (W B)
 
-`chancel` · midrange · game one 52 · matches 54.4
+`chancel` · midrange · game one 52 · matches 56.1
 
 - **Lands (19):** 4 Scrubland · 4 Godless Shrine · 1 Obsidian Observatory · 1 Hearthspire · 2 Plains · 1 Cairnbrand · 2 Swamp · 2 Plateau · 2 Badlands
 - **Creatures (27):** 4 Karmic Mentor · 3 Restoration Angel · 3 The Jet Witch · 2 Isaura, the Levy · 1 Emeria Angel · 4 Blood Artist · 4 Soul Warden · 4 Vampire Nighthawk · 2 The Usher
@@ -99,7 +99,7 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 
 ## the Pall — Usher Combo (B w r)
 
-`pall` · combo · game one 63 · matches 53.5
+`pall` · combo · game one 63 · matches 53.3
 
 - **Lands (21):** 1 Cairnbrand · 4 Badlands · 4 Scrubland · 4 Swamp · 4 Blood Crypt · 4 Godless Shrine
 - **Creatures (20):** 4 The Usher · 4 The Jet Witch · 4 Blood Artist · 4 Typhoid Rats · 4 Vampire Nighthawk
@@ -112,7 +112,7 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 
 ## the Witch — Witch Presence (B w r)
 
-`witch` · midrange · game one 48 · matches 47.7
+`witch` · midrange · game one 48 · matches 47.8
 
 - **Lands (22):** 1 Cairnbrand · 1 Obsidian Observatory · 1 Library of Alexandria · 4 Badlands · 4 Scrubland · 4 Blood Crypt · 4 Godless Shrine · 3 Swamp
 - **Creatures (19):** 4 Hypnotic Specter · 4 Dread Presence · 4 Vampire Nighthawk · 3 The Jet Witch · 3 Drana, Kalastria Bloodchief · 1 Nekrataal
@@ -129,7 +129,7 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 
 ## the Warband (Mardu) — Boros Goblins (R w)
 
-`warband` · aggro · game one 47 · matches 47.6
+`warband` · aggro · game one 47 · matches 47.3
 
 - **Lands (22):** 4 Plateau · 4 Sacred Foundry · 1 Hearthspire · 11 Mountain · 2 Plains
 - **Creatures (22):** 4 Skirk Prospector · 4 Goblin Piker · 4 Goblin Chieftain · 2 Boggart Brute · 3 Siege-Gang Commander · 3 Lumen, the Hearth Fire · 2 Flametongue Kavu
@@ -140,7 +140,7 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 
 ## the Muster (Mardu) — Boros Weenie (W R)
 
-`muster` · aggro · game one 47 · matches 45.5
+`muster` · aggro · game one 47 · matches 44.4
 
 - **Lands (22):** 4 Plateau · 4 Sacred Foundry · 1 Hearthspire · 7 Plains · 4 Mountain · 2 Secluded Steppe
 - **Creatures (21):** 4 Savannah Lions · 4 Soul Warden · 2 Suntail Hawk · 4 Fencing Ace · 3 Emeria Angel · 4 Flametongue Kavu
@@ -163,7 +163,7 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 
 ## the Roll (Mardu) — Orzhov Tokens (W B)
 
-`roll` · aggro · game one 47 · matches 41.7
+`roll` · aggro · game one 47 · matches 41.4
 
 - **Lands (21):** 4 Scrubland · 4 Godless Shrine · 1 Obsidian Observatory · 6 Plains · 6 Swamp
 - **Creatures (14):** 3 Captain of the Watch · 2 Isaura, the Levy · 3 Emeria Angel · 4 Soul Warden · 2 Karmic Mentor
@@ -174,7 +174,7 @@ The most played: Lightning Bolt 6 · Soul Warden 6 · Vampire Nighthawk 6 · Vin
 
 ## the Kindling — Mono-Red Spells (R)
 
-`burn` · aggro · game one 42 · matches 40.2
+`burn` · aggro · game one 42 · matches 39.4
 
 - **Lands (21):** 21 Mountain
 - **Creatures (16):** 4 Guttersnipe · 4 Young Pyromancer · 3 Seasoned Pyromancer · 4 Storm Shaman · 1 The Ruby Tyrant

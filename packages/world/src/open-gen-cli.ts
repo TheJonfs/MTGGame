@@ -74,7 +74,7 @@ for (const l of lists) {
 // S62 (ADR-176): the other formats with a field of their own — data/convocation/formats/<id>/lists.json, in the
 // contributed shape (lists, archived, guides, guidesOnly, outRules); each list checked against ITS format.
 type ExtraList = { key: string; name: string; title: string; archetype: "aggro" | "midrange" | "control" | "combo"; source?: string; decklist: { cardId: string; count: number }[]; sideboard?: { cardId: string; count: number }[]; archived?: true; plan?: Omit<ComboPlan, "key"> };
-type ExtraFile = { archived?: Record<string, string>; guides?: Record<string, { in: string; n: number; out?: string[]; when: string[]; unless?: string[] }[]>; guidesOnly?: string[]; outRules?: Record<string, string[]>; lists: ExtraList[] };
+type ExtraFile = { archived?: Record<string, string>; guides?: Record<string, { in: string; n: number; out?: string[]; when: string[]; unless?: string[] }[]>; guidesOnly?: string[]; outRules?: Record<string, string[]>; /** S80 (ADR-208): the cards a list never sides out */ protect?: Record<string, string[]>; lists: ExtraList[] };
 const extras: { id: string; name: string; file: ExtraFile; lists: ExtraList[] }[] = [];
 // S76: a gate's field is read as a door format's is, once its lists.json exists
 const ALL_FIELD_IDS: readonly string[] = [...FIELD_FORMAT_IDS, ...GATE_FIELD_IDS.filter((g) => existsSync(join(ROOT, `data/convocation/formats/${g}/lists.json`)))];
@@ -164,6 +164,12 @@ for (const x of extras) for (const [key, words] of Object.entries(x.file.outRule
   for (const w of words) if (!OUT_WORDS.includes(w)) throw new Error(`open:gen — ${x.id}:${key}'s out-rule: no word ${w}`);
   outRules.push({ key: `${x.id}:${key}`, sixty: l.decklist, out61: Object.fromEntries(words.map((w) => [w, true])) });
 }
+// S80 (ADR-208): `protect`, the cards a list never sides out — authored per list, each one in its sixty
+const protects = [{ id: "", file: contributedFile as unknown as ExtraFile, lists: lists as unknown as ExtraList[] }, ...extras].flatMap((x) => Object.entries(x.file.protect ?? {}).map(([key, cards]) => {
+  const name = x.id ? `${x.id}:${key}` : key, l = x.lists.find((y) => y.key === key); if (!l) throw new Error(`open:gen — protect names ${name}, which is no list`);
+  for (const c of cards) if (!l.decklist.some((e) => e.cardId === c)) throw new Error(`open:gen — ${name} protects ${c}, which is not in its sixty`);
+  return { format: x.id || "open", key, sixty: l.decklist, protect: cards };
+}));
 const shapeScales: Record<string, { small: number; large: number }> = { open: { small: 15, large: 8 } };
 for (const x of extras) {
   const field = x.lists.filter((l) => !l.archived), creatures = (l: ExtraList) => l.decklist.flatMap((e) => Array.from({ length: e.count }, () => pool.get(e.cardId)!)).filter((d) => d.types.includes("Creature"));
@@ -194,6 +200,9 @@ export const SHAPE_SCALES: Record<string, { small: number; large: number }> = ${
 
 /** S61 (Part 2): the out-rule adopted per list (matched by its sixty), where it measured a gain. */
 export const SIDEBOARD_OUT_RULES: readonly { key: string; sixty: { cardId: string; count: number }[]; out61: { small?: boolean; spells?: boolean; graveyard?: boolean } }[] = ${JSON.stringify(outRules, null, 1)};
+
+/** S80 (ADR-208): the cards a list never sides out (matched by its format and its sixty). */
+export const SIDEBOARD_PROTECT: readonly { format: string; key: string; sixty: { cardId: string; count: number }[]; protect: string[] }[] = ${JSON.stringify(protects, null, 1)};
 
 /** S67 (ADR-188): each format's list (\`<format>:<key>\`) → the guide its registered fifteen has — a guide belongs to its list. */
 export const LIST_GUIDES: Record<string, string> = ${JSON.stringify(listGuides, null, 1)};

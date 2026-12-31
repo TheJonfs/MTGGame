@@ -1,92 +1,116 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-29",
+ "when": "2026-12-31",
  "matchesAPairing": 60,
  "byList": {
   "abyssalume": {
-   "matches": 42.1,
-   "gameOne": 45.3,
-   "later": 43.9,
-   "n": 660
+   "matches": 44.9,
+   "gameOne": 45.2,
+   "later": 46.9,
+   "n": 900
   },
   "corona": {
-   "matches": 31.7,
-   "gameOne": 37.9,
-   "later": 36.7,
-   "n": 660
+   "matches": 29.4,
+   "gameOne": 36.2,
+   "later": 35.4,
+   "n": 900
   },
   "countersnake": {
-   "matches": 36.8,
-   "gameOne": 39.2,
-   "later": 41.1,
-   "n": 660
+   "matches": 38.1,
+   "gameOne": 40.6,
+   "later": 41.7,
+   "n": 900
   },
   "drakonyx": {
-   "matches": 67.3,
-   "gameOne": 62.7,
-   "later": 60.5,
-   "n": 660
+   "matches": 56.7,
+   "gameOne": 56.5,
+   "later": 54.4,
+   "n": 900
   },
   "hydrorock": {
-   "matches": 55.6,
-   "gameOne": 55.6,
-   "later": 54.3,
-   "n": 660
+   "matches": 55.1,
+   "gameOne": 54.4,
+   "later": 52.6,
+   "n": 900
   },
   "marducontrol": {
-   "matches": 58.1,
-   "gameOne": 50,
-   "later": 58.9,
-   "n": 660
+   "matches": 50.4,
+   "gameOne": 49.9,
+   "later": 49.8,
+   "n": 900
   },
   "mill": {
-   "matches": 32.1,
-   "gameOne": 42.1,
-   "later": 34.9,
-   "n": 660
+   "matches": 28.9,
+   "gameOne": 38.6,
+   "later": 34.5,
+   "n": 900
+  },
+  "monoblack": {
+   "matches": 66.3,
+   "gameOne": 61.3,
+   "later": 60.1,
+   "n": 900
+  },
+  "monoblue": {
+   "matches": 47.1,
+   "gameOne": 45.2,
+   "later": 49.5,
+   "n": 900
+  },
+  "monogreen": {
+   "matches": 71.8,
+   "gameOne": 66.6,
+   "later": 64.8,
+   "n": 900
+  },
+  "monowhite": {
+   "matches": 56.6,
+   "gameOne": 57.1,
+   "later": 53.2,
+   "n": 900
   },
   "muster": {
-   "matches": 57.1,
-   "gameOne": 55,
-   "later": 54.5,
-   "n": 660
+   "matches": 53.1,
+   "gameOne": 55.2,
+   "later": 50,
+   "n": 900
   },
   "pall": {
-   "matches": 56,
-   "gameOne": 57.9,
-   "later": 51.8,
-   "n": 660
+   "matches": 49,
+   "gameOne": 53.2,
+   "later": 47.4,
+   "n": 900
   },
   "rabble": {
-   "matches": 75.5,
-   "gameOne": 66.3,
-   "later": 70.1,
-   "n": 660
+   "matches": 68.2,
+   "gameOne": 60.7,
+   "later": 65,
+   "n": 900
   },
   "reeve": {
-   "matches": 59,
-   "gameOne": 62,
-   "later": 53.6,
-   "n": 660
+   "matches": 63.8,
+   "gameOne": 58.1,
+   "later": 60.3,
+   "n": 900
   },
   "silt": {
-   "matches": 28.6,
-   "gameOne": 26.1,
-   "later": 38.8,
-   "n": 660
+   "matches": 20.6,
+   "gameOne": 21.2,
+   "later": 32.8,
+   "n": 900
   }
  },
  "byPair": {
   "abyssalume|corona": {
-   "w": 21,
+   "w": 24,
    "n": 60
   },
   "abyssalume|countersnake": {
-   "w": 44,
+   "w": 47,
    "n": 60
   },
   "abyssalume|drakonyx": {
-   "w": 17,
+   "w": 19,
    "n": 60
   },
   "abyssalume|hydrorock": {
@@ -94,23 +118,39 @@
    "n": 60
   },
   "abyssalume|marducontrol": {
-   "w": 25,
+   "w": 21,
    "n": 60
   },
   "abyssalume|mill": {
-   "w": 36,
+   "w": 41,
    "n": 60
   },
-  "abyssalume|muster": {
-   "w": 26,
+  "abyssalume|monoblack": {
+   "w": 25,
    "n": 60
   },
-  "abyssalume|pall": {
+  "abyssalume|monoblue": {
+   "w": 27,
+   "n": 60
+  },
+  "abyssalume|monogreen": {
    "w": 14,
    "n": 60
   },
+  "abyssalume|monowhite": {
+   "w": 40,
+   "n": 60
+  },
+  "abyssalume|muster": {
+   "w": 28,
+   "n": 60
+  },
+  "abyssalume|pall": {
+   "w": 21,
+   "n": 60
+  },
   "abyssalume|rabble": {
-   "w": 18,
+   "w": 18.5,
    "n": 60
   },
   "abyssalume|reeve": {
@@ -118,19 +158,19 @@
    "n": 60
   },
   "abyssalume|silt": {
-   "w": 37,
-   "n": 60
-  },
-  "corona|abyssalume": {
    "w": 39,
    "n": 60
   },
+  "corona|abyssalume": {
+   "w": 36,
+   "n": 60
+  },
   "corona|countersnake": {
-   "w": 22,
+   "w": 15,
    "n": 60
   },
   "corona|drakonyx": {
-   "w": 18,
+   "w": 16,
    "n": 60
   },
   "corona|hydrorock": {
@@ -145,12 +185,28 @@
    "w": 21,
    "n": 60
   },
+  "corona|monoblack": {
+   "w": 10,
+   "n": 60
+  },
+  "corona|monoblue": {
+   "w": 25,
+   "n": 60
+  },
+  "corona|monogreen": {
+   "w": 10,
+   "n": 60
+  },
+  "corona|monowhite": {
+   "w": 19,
+   "n": 60
+  },
   "corona|muster": {
    "w": 23,
    "n": 60
   },
   "corona|pall": {
-   "w": 9,
+   "w": 12,
    "n": 60
   },
   "corona|rabble": {
@@ -158,7 +214,7 @@
    "n": 60
   },
   "corona|reeve": {
-   "w": 9,
+   "w": 10,
    "n": 60
   },
   "corona|silt": {
@@ -166,19 +222,19 @@
    "n": 60
   },
   "countersnake|abyssalume": {
-   "w": 16,
+   "w": 13,
    "n": 60
   },
   "countersnake|corona": {
-   "w": 38,
+   "w": 45,
    "n": 60
   },
   "countersnake|drakonyx": {
-   "w": 12,
+   "w": 20,
    "n": 60
   },
   "countersnake|hydrorock": {
-   "w": 13,
+   "w": 12,
    "n": 60
   },
   "countersnake|marducontrol": {
@@ -186,15 +242,31 @@
    "n": 60
   },
   "countersnake|mill": {
-   "w": 29,
-   "n": 60
-  },
-  "countersnake|muster": {
    "w": 30,
    "n": 60
   },
+  "countersnake|monoblack": {
+   "w": 19,
+   "n": 60
+  },
+  "countersnake|monoblue": {
+   "w": 26,
+   "n": 60
+  },
+  "countersnake|monogreen": {
+   "w": 26,
+   "n": 60
+  },
+  "countersnake|monowhite": {
+   "w": 27,
+   "n": 60
+  },
+  "countersnake|muster": {
+   "w": 22,
+   "n": 60
+  },
   "countersnake|pall": {
-   "w": 34,
+   "w": 31,
    "n": 60
   },
   "countersnake|rabble": {
@@ -202,55 +274,71 @@
    "n": 60
   },
   "countersnake|reeve": {
-   "w": 13,
+   "w": 9,
    "n": 60
   },
   "countersnake|silt": {
-   "w": 27,
-   "n": 60
-  },
-  "drakonyx|abyssalume": {
-   "w": 43,
-   "n": 60
-  },
-  "drakonyx|corona": {
-   "w": 42,
-   "n": 60
-  },
-  "drakonyx|countersnake": {
-   "w": 48,
-   "n": 60
-  },
-  "drakonyx|hydrorock": {
-   "w": 43,
-   "n": 60
-  },
-  "drakonyx|marducontrol": {
-   "w": 38,
-   "n": 60
-  },
-  "drakonyx|mill": {
-   "w": 47,
-   "n": 60
-  },
-  "drakonyx|muster": {
-   "w": 41,
-   "n": 60
-  },
-  "drakonyx|pall": {
-   "w": 39,
-   "n": 60
-  },
-  "drakonyx|rabble": {
-   "w": 18,
-   "n": 60
-  },
-  "drakonyx|reeve": {
    "w": 32,
    "n": 60
   },
+  "drakonyx|abyssalume": {
+   "w": 41,
+   "n": 60
+  },
+  "drakonyx|corona": {
+   "w": 44,
+   "n": 60
+  },
+  "drakonyx|countersnake": {
+   "w": 40,
+   "n": 60
+  },
+  "drakonyx|hydrorock": {
+   "w": 37,
+   "n": 60
+  },
+  "drakonyx|marducontrol": {
+   "w": 34,
+   "n": 60
+  },
+  "drakonyx|mill": {
+   "w": 49,
+   "n": 60
+  },
+  "drakonyx|monoblack": {
+   "w": 22,
+   "n": 60
+  },
+  "drakonyx|monoblue": {
+   "w": 31,
+   "n": 60
+  },
+  "drakonyx|monogreen": {
+   "w": 11,
+   "n": 60
+  },
+  "drakonyx|monowhite": {
+   "w": 25,
+   "n": 60
+  },
+  "drakonyx|muster": {
+   "w": 39,
+   "n": 60
+  },
+  "drakonyx|pall": {
+   "w": 40,
+   "n": 60
+  },
+  "drakonyx|rabble": {
+   "w": 13,
+   "n": 60
+  },
+  "drakonyx|reeve": {
+   "w": 30,
+   "n": 60
+  },
   "drakonyx|silt": {
-   "w": 53,
+   "w": 54,
    "n": 60
   },
   "hydrorock|abyssalume": {
@@ -262,43 +350,59 @@
    "n": 60
   },
   "hydrorock|countersnake": {
-   "w": 47,
+   "w": 48,
    "n": 60
   },
   "hydrorock|drakonyx": {
-   "w": 17,
+   "w": 23,
    "n": 60
   },
   "hydrorock|marducontrol": {
-   "w": 17,
+   "w": 28,
    "n": 60
   },
   "hydrorock|mill": {
-   "w": 47,
+   "w": 50,
    "n": 60
   },
-  "hydrorock|muster": {
-   "w": 35,
+  "hydrorock|monoblack": {
+   "w": 27,
    "n": 60
   },
-  "hydrorock|pall": {
-   "w": 17,
+  "hydrorock|monoblue": {
+   "w": 42,
    "n": 60
   },
-  "hydrorock|rabble": {
+  "hydrorock|monogreen": {
    "w": 16,
    "n": 60
   },
+  "hydrorock|monowhite": {
+   "w": 34,
+   "n": 60
+  },
+  "hydrorock|muster": {
+   "w": 24,
+   "n": 60
+  },
+  "hydrorock|pall": {
+   "w": 21,
+   "n": 60
+  },
+  "hydrorock|rabble": {
+   "w": 15,
+   "n": 60
+  },
   "hydrorock|reeve": {
-   "w": 31,
+   "w": 29,
    "n": 60
   },
   "hydrorock|silt": {
-   "w": 46,
+   "w": 45,
    "n": 60
   },
   "marducontrol|abyssalume": {
-   "w": 35,
+   "w": 39,
    "n": 60
   },
   "marducontrol|corona": {
@@ -310,23 +414,39 @@
    "n": 60
   },
   "marducontrol|drakonyx": {
-   "w": 22,
+   "w": 26,
    "n": 60
   },
   "marducontrol|hydrorock": {
-   "w": 43,
+   "w": 32,
    "n": 60
   },
   "marducontrol|mill": {
-   "w": 43,
+   "w": 39,
    "n": 60
   },
-  "marducontrol|muster": {
+  "marducontrol|monoblack": {
+   "w": 17,
+   "n": 60
+  },
+  "marducontrol|monoblue": {
+   "w": 35,
+   "n": 60
+  },
+  "marducontrol|monogreen": {
+   "w": 20,
+   "n": 60
+  },
+  "marducontrol|monowhite": {
    "w": 21,
    "n": 60
   },
+  "marducontrol|muster": {
+   "w": 19,
+   "n": 60
+  },
   "marducontrol|pall": {
-   "w": 32.5,
+   "w": 22,
    "n": 60
   },
   "marducontrol|rabble": {
@@ -334,15 +454,15 @@
    "n": 60
   },
   "marducontrol|reeve": {
-   "w": 37,
+   "w": 33,
    "n": 60
   },
   "marducontrol|silt": {
-   "w": 49,
+   "w": 50,
    "n": 60
   },
   "mill|abyssalume": {
-   "w": 24,
+   "w": 19,
    "n": 60
   },
   "mill|corona": {
@@ -350,23 +470,39 @@
    "n": 60
   },
   "mill|countersnake": {
-   "w": 31,
+   "w": 30,
    "n": 60
   },
   "mill|drakonyx": {
-   "w": 13,
+   "w": 11,
    "n": 60
   },
   "mill|hydrorock": {
-   "w": 13,
+   "w": 10,
    "n": 60
   },
   "mill|marducontrol": {
+   "w": 21,
+   "n": 60
+  },
+  "mill|monoblack": {
+   "w": 13,
+   "n": 60
+  },
+  "mill|monoblue": {
+   "w": 12,
+   "n": 60
+  },
+  "mill|monogreen": {
+   "w": 4,
+   "n": 60
+  },
+  "mill|monowhite": {
    "w": 17,
    "n": 60
   },
   "mill|muster": {
-   "w": 12,
+   "w": 13,
    "n": 60
   },
   "mill|pall": {
@@ -374,19 +510,259 @@
    "n": 60
   },
   "mill|rabble": {
-   "w": 4,
+   "w": 5,
    "n": 60
   },
   "mill|reeve": {
-   "w": 9,
+   "w": 8,
    "n": 60
   },
   "mill|silt": {
+   "w": 41,
+   "n": 60
+  },
+  "monoblack|abyssalume": {
+   "w": 35,
+   "n": 60
+  },
+  "monoblack|corona": {
+   "w": 50,
+   "n": 60
+  },
+  "monoblack|countersnake": {
+   "w": 41,
+   "n": 60
+  },
+  "monoblack|drakonyx": {
+   "w": 38,
+   "n": 60
+  },
+  "monoblack|hydrorock": {
    "w": 33,
    "n": 60
   },
-  "muster|abyssalume": {
+  "monoblack|marducontrol": {
+   "w": 43,
+   "n": 60
+  },
+  "monoblack|mill": {
+   "w": 47,
+   "n": 60
+  },
+  "monoblack|monoblue": {
+   "w": 47,
+   "n": 60
+  },
+  "monoblack|monogreen": {
+   "w": 32,
+   "n": 60
+  },
+  "monoblack|monowhite": {
+   "w": 40,
+   "n": 60
+  },
+  "monoblack|muster": {
+   "w": 48,
+   "n": 60
+  },
+  "monoblack|pall": {
+   "w": 30,
+   "n": 60
+  },
+  "monoblack|rabble": {
+   "w": 42,
+   "n": 60
+  },
+  "monoblack|reeve": {
+   "w": 22,
+   "n": 60
+  },
+  "monoblack|silt": {
+   "w": 49,
+   "n": 60
+  },
+  "monoblue|abyssalume": {
+   "w": 33,
+   "n": 60
+  },
+  "monoblue|corona": {
+   "w": 35,
+   "n": 60
+  },
+  "monoblue|countersnake": {
    "w": 34,
+   "n": 60
+  },
+  "monoblue|drakonyx": {
+   "w": 29,
+   "n": 60
+  },
+  "monoblue|hydrorock": {
+   "w": 18,
+   "n": 60
+  },
+  "monoblue|marducontrol": {
+   "w": 25,
+   "n": 60
+  },
+  "monoblue|mill": {
+   "w": 48,
+   "n": 60
+  },
+  "monoblue|monoblack": {
+   "w": 13,
+   "n": 60
+  },
+  "monoblue|monogreen": {
+   "w": 18,
+   "n": 60
+  },
+  "monoblue|monowhite": {
+   "w": 24,
+   "n": 60
+  },
+  "monoblue|muster": {
+   "w": 23,
+   "n": 60
+  },
+  "monoblue|pall": {
+   "w": 29,
+   "n": 60
+  },
+  "monoblue|rabble": {
+   "w": 18,
+   "n": 60
+  },
+  "monoblue|reeve": {
+   "w": 21,
+   "n": 60
+  },
+  "monoblue|silt": {
+   "w": 56,
+   "n": 60
+  },
+  "monogreen|abyssalume": {
+   "w": 46,
+   "n": 60
+  },
+  "monogreen|corona": {
+   "w": 50,
+   "n": 60
+  },
+  "monogreen|countersnake": {
+   "w": 34,
+   "n": 60
+  },
+  "monogreen|drakonyx": {
+   "w": 49,
+   "n": 60
+  },
+  "monogreen|hydrorock": {
+   "w": 44,
+   "n": 60
+  },
+  "monogreen|marducontrol": {
+   "w": 40,
+   "n": 60
+  },
+  "monogreen|mill": {
+   "w": 56,
+   "n": 60
+  },
+  "monogreen|monoblack": {
+   "w": 28,
+   "n": 60
+  },
+  "monogreen|monoblue": {
+   "w": 42,
+   "n": 60
+  },
+  "monogreen|monowhite": {
+   "w": 40,
+   "n": 60
+  },
+  "monogreen|muster": {
+   "w": 48,
+   "n": 60
+  },
+  "monogreen|pall": {
+   "w": 53,
+   "n": 60
+  },
+  "monogreen|rabble": {
+   "w": 35.5,
+   "n": 60
+  },
+  "monogreen|reeve": {
+   "w": 22,
+   "n": 60
+  },
+  "monogreen|silt": {
+   "w": 59,
+   "n": 60
+  },
+  "monowhite|abyssalume": {
+   "w": 20,
+   "n": 60
+  },
+  "monowhite|corona": {
+   "w": 41,
+   "n": 60
+  },
+  "monowhite|countersnake": {
+   "w": 33,
+   "n": 60
+  },
+  "monowhite|drakonyx": {
+   "w": 35,
+   "n": 60
+  },
+  "monowhite|hydrorock": {
+   "w": 26,
+   "n": 60
+  },
+  "monowhite|marducontrol": {
+   "w": 39,
+   "n": 60
+  },
+  "monowhite|mill": {
+   "w": 43,
+   "n": 60
+  },
+  "monowhite|monoblack": {
+   "w": 20,
+   "n": 60
+  },
+  "monowhite|monoblue": {
+   "w": 36,
+   "n": 60
+  },
+  "monowhite|monogreen": {
+   "w": 20,
+   "n": 60
+  },
+  "monowhite|muster": {
+   "w": 32,
+   "n": 60
+  },
+  "monowhite|pall": {
+   "w": 55,
+   "n": 60
+  },
+  "monowhite|rabble": {
+   "w": 41,
+   "n": 60
+  },
+  "monowhite|reeve": {
+   "w": 14,
+   "n": 60
+  },
+  "monowhite|silt": {
+   "w": 54,
+   "n": 60
+  },
+  "muster|abyssalume": {
+   "w": 32,
    "n": 60
   },
   "muster|corona": {
@@ -394,75 +770,107 @@
    "n": 60
   },
   "muster|countersnake": {
-   "w": 30,
+   "w": 38,
    "n": 60
   },
   "muster|drakonyx": {
-   "w": 19,
-   "n": 60
-  },
-  "muster|hydrorock": {
-   "w": 25,
-   "n": 60
-  },
-  "muster|marducontrol": {
-   "w": 39,
-   "n": 60
-  },
-  "muster|mill": {
-   "w": 48,
-   "n": 60
-  },
-  "muster|pall": {
-   "w": 49,
-   "n": 60
-  },
-  "muster|rabble": {
-   "w": 23,
-   "n": 60
-  },
-  "muster|reeve": {
-   "w": 22,
-   "n": 60
-  },
-  "muster|silt": {
-   "w": 51,
-   "n": 60
-  },
-  "pall|abyssalume": {
-   "w": 46,
-   "n": 60
-  },
-  "pall|corona": {
-   "w": 51,
-   "n": 60
-  },
-  "pall|countersnake": {
-   "w": 26,
-   "n": 60
-  },
-  "pall|drakonyx": {
    "w": 21,
    "n": 60
   },
+  "muster|hydrorock": {
+   "w": 36,
+   "n": 60
+  },
+  "muster|marducontrol": {
+   "w": 41,
+   "n": 60
+  },
+  "muster|mill": {
+   "w": 47,
+   "n": 60
+  },
+  "muster|monoblack": {
+   "w": 12,
+   "n": 60
+  },
+  "muster|monoblue": {
+   "w": 37,
+   "n": 60
+  },
+  "muster|monogreen": {
+   "w": 12,
+   "n": 60
+  },
+  "muster|monowhite": {
+   "w": 28,
+   "n": 60
+  },
+  "muster|pall": {
+   "w": 44,
+   "n": 60
+  },
+  "muster|rabble": {
+   "w": 18.5,
+   "n": 60
+  },
+  "muster|reeve": {
+   "w": 25,
+   "n": 60
+  },
+  "muster|silt": {
+   "w": 49,
+   "n": 60
+  },
+  "pall|abyssalume": {
+   "w": 39,
+   "n": 60
+  },
+  "pall|corona": {
+   "w": 48,
+   "n": 60
+  },
+  "pall|countersnake": {
+   "w": 29,
+   "n": 60
+  },
+  "pall|drakonyx": {
+   "w": 20,
+   "n": 60
+  },
   "pall|hydrorock": {
-   "w": 43,
+   "w": 39,
    "n": 60
   },
   "pall|marducontrol": {
-   "w": 27.5,
+   "w": 38,
    "n": 60
   },
   "pall|mill": {
    "w": 43,
    "n": 60
   },
+  "pall|monoblack": {
+   "w": 30,
+   "n": 60
+  },
+  "pall|monoblue": {
+   "w": 31,
+   "n": 60
+  },
+  "pall|monogreen": {
+   "w": 7,
+   "n": 60
+  },
+  "pall|monowhite": {
+   "w": 5,
+   "n": 60
+  },
   "pall|muster": {
-   "w": 11,
+   "w": 16,
    "n": 60
   },
   "pall|rabble": {
-   "w": 23,
+   "w": 15,
    "n": 60
   },
   "pall|reeve": {
@@ -470,11 +878,11 @@
    "n": 60
   },
   "pall|silt": {
-   "w": 50,
+   "w": 53,
    "n": 60
   },
   "rabble|abyssalume": {
-   "w": 42,
+   "w": 41.5,
    "n": 60
   },
   "rabble|corona": {
@@ -486,11 +894,11 @@
    "n": 60
   },
   "rabble|drakonyx": {
-   "w": 42,
+   "w": 47,
    "n": 60
   },
   "rabble|hydrorock": {
-   "w": 44,
+   "w": 45,
    "n": 60
   },
   "rabble|marducontrol": {
@@ -498,23 +906,39 @@
    "n": 60
   },
   "rabble|mill": {
-   "w": 56,
+   "w": 55,
+   "n": 60
+  },
+  "rabble|monoblack": {
+   "w": 18,
+   "n": 60
+  },
+  "rabble|monoblue": {
+   "w": 42,
+   "n": 60
+  },
+  "rabble|monogreen": {
+   "w": 24.5,
+   "n": 60
+  },
+  "rabble|monowhite": {
+   "w": 19,
    "n": 60
   },
   "rabble|muster": {
-   "w": 37,
+   "w": 41.5,
    "n": 60
   },
   "rabble|pall": {
-   "w": 37,
+   "w": 45,
    "n": 60
   },
   "rabble|reeve": {
-   "w": 51.5,
+   "w": 42,
    "n": 60
   },
   "rabble|silt": {
-   "w": 56,
+   "w": 60,
    "n": 60
   },
   "reeve|abyssalume": {
@@ -522,31 +946,47 @@
    "n": 60
   },
   "reeve|corona": {
-   "w": 51,
+   "w": 50,
    "n": 60
   },
   "reeve|countersnake": {
-   "w": 47,
-   "n": 60
-  },
-  "reeve|drakonyx": {
-   "w": 28,
-   "n": 60
-  },
-  "reeve|hydrorock": {
-   "w": 29,
-   "n": 60
-  },
-  "reeve|marducontrol": {
-   "w": 23,
-   "n": 60
-  },
-  "reeve|mill": {
    "w": 51,
    "n": 60
   },
-  "reeve|muster": {
+  "reeve|drakonyx": {
+   "w": 30,
+   "n": 60
+  },
+  "reeve|hydrorock": {
+   "w": 31,
+   "n": 60
+  },
+  "reeve|marducontrol": {
+   "w": 27,
+   "n": 60
+  },
+  "reeve|mill": {
+   "w": 52,
+   "n": 60
+  },
+  "reeve|monoblack": {
    "w": 38,
+   "n": 60
+  },
+  "reeve|monoblue": {
+   "w": 39,
+   "n": 60
+  },
+  "reeve|monogreen": {
+   "w": 38,
+   "n": 60
+  },
+  "reeve|monowhite": {
+   "w": 46,
+   "n": 60
+  },
+  "reeve|muster": {
+   "w": 35,
    "n": 60
   },
   "reeve|pall": {
@@ -554,15 +994,15 @@
    "n": 60
   },
   "reeve|rabble": {
-   "w": 8.5,
+   "w": 18,
    "n": 60
   },
   "reeve|silt": {
-   "w": 45,
+   "w": 50,
    "n": 60
   },
   "silt|abyssalume": {
-   "w": 23,
+   "w": 21,
    "n": 60
   },
   "silt|corona": {
@@ -570,39 +1010,55 @@
    "n": 60
   },
   "silt|countersnake": {
-   "w": 33,
+   "w": 28,
    "n": 60
   },
   "silt|drakonyx": {
-   "w": 7,
+   "w": 6,
    "n": 60
   },
   "silt|hydrorock": {
-   "w": 14,
+   "w": 15,
    "n": 60
   },
   "silt|marducontrol": {
-   "w": 11,
-   "n": 60
-  },
-  "silt|mill": {
-   "w": 27,
-   "n": 60
-  },
-  "silt|muster": {
-   "w": 9,
-   "n": 60
-  },
-  "silt|pall": {
    "w": 10,
    "n": 60
   },
-  "silt|rabble": {
+  "silt|mill": {
+   "w": 19,
+   "n": 60
+  },
+  "silt|monoblack": {
+   "w": 11,
+   "n": 60
+  },
+  "silt|monoblue": {
    "w": 4,
    "n": 60
   },
+  "silt|monogreen": {
+   "w": 1,
+   "n": 60
+  },
+  "silt|monowhite": {
+   "w": 6,
+   "n": 60
+  },
+  "silt|muster": {
+   "w": 11,
+   "n": 60
+  },
+  "silt|pall": {
+   "w": 7,
+   "n": 60
+  },
+  "silt|rabble": {
+   "w": 0,
+   "n": 60
+  },
   "silt|reeve": {
-   "w": 15,
+   "w": 10,
    "n": 60
   }
  }

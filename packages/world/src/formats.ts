@@ -83,7 +83,7 @@ export const ABZAN_FORMAT = constructed("abzan", "Abzan", "white, black and gree
 export const TEMUR_FORMAT = constructed("temur", "Temur", "green, blue and red. Great bodies, bounce and burn — the Unwinder sends it all home", { ...OPEN_BASE, colorsWithin: ["G", "U", "R"], manaWithin: true });
 export const BANT_FORMAT = constructed("bant", "Bant", "green, white and blue. Angels and auras, and the Sower plants a forest for every land", { ...OPEN_BASE, colorsWithin: ["G", "W", "U"], manaWithin: true });
 /** The formats that have a field of their own lists (data/convocation/formats/<id>/), a table of record and a door. */
-export const FIELD_FORMAT_IDS = ["open", "peasant", "naya", "esper", "mardu", "grixis", "jund", "jeskai", "sultai", "abzan", "temur", "bant", "bodies", "nothing-dear", "nothing-sudden", "nothing-weak", "hearthspire"] as const; // post-S76 (Chris): Nothing Sudden, the third gate with a field; post-S78 (Chris): Nothing Weak, Ranksmere's, and Hearthspire, the fifth gate
+export const FIELD_FORMAT_IDS = ["open", "peasant", "naya", "esper", "mardu", "grixis", "jund", "jeskai", "sultai", "abzan", "temur", "bant", "bodies", "nothing-dear", "nothing-sudden", "nothing-weak", "hearthspire", "burnfallow"] as const; // post-S76 (Chris): Nothing Sudden, the third gate with a field; post-S78 (Chris): Nothing Weak, Ranksmere's, and Hearthspire, the fifth gate; S80 (Chris): Burnfallow, the sixth
 export const PAUPER_FORMAT = constructed("pauper", "Pauper", "tier 1 only — honest creatures and spells", { minCards: 60, maxTier: 1, banned: OPEN_FORMAT.rule.banned! });
 /** Post-S71a (Chris): Bodies bans the Power (POWER_IDS); the High Grounds stay restricted to one. */
 /** The gates' base (Bodies and Nothing Dear first; post-S76, Chris: every gate): the Open's rule with the Power banned — the
@@ -96,6 +96,9 @@ export const HALF_GROUND_FORMAT = constructed("half-ground", "Half Ground", "Isa
 /** S72 Part 4 (Chris, 2026-11-14): Nothing Dear bans the Power as Bodies does (the Lotus and the Moxen are mana value
  * zero and would otherwise be the format); the High Grounds stay restricted to one. The door is the brief's line. */
 export const NOTHING_DEAR_FORMAT = constructed("nothing-dear", "Nothing Dear", "Meliyan's gate: nothing that costs more than four. The curve is the deck — and no Power, the High Grounds one each", { ...OPEN_BASE, banned: [...OPEN_BASE.banned, ...POWER_IDS], maxManaValue: 4 });
+/** Burnfallow's gate (the rule S75, ruled S76 and kept S80: the Rabble 60 against ten built lists). **On the door since
+ * 2026-12-30 (Chris)**, eleven lists of sixteen built for it, the basic-land cycle's own format. */
+export const BURNFALLOW_FORMAT = constructed("burnfallow", "Burnfallow", "Drakonyx's gate: basic lands and the High Grounds, and no other land. No Power", { ...NO_POWER, landsWithin: [...HIGH_GROUNDS] });
 /** Hearthspire's gate (the rule S75, ruled S76). **On the door since 2026-12-28 (Chris)**, its twelve lists built for it. */
 export const HEARTHSPIRE_FORMAT = constructed("hearthspire", "Hearthspire", "Corontzasol's gate: four of a tier-one card, three of a tier-two, two of a tier-three, one of the rest — lands included, basics free, and no Power", { ...NO_POWER, copiesByTier: { 1: 4, 2: 3, 3: 2, R: 1 } });
 /** S77 (Part 3): the survey for Ranksmere's second rule — "Nothing Weak": every creature's printed toughness three or
@@ -106,12 +109,12 @@ export const NOTHING_WEAK_FORMAT = constructed("nothing-weak", "Nothing Weak", "
 /** S75 (Part 3): the five still-pair High Grounds' gates — drafts then; **ruled by Chris, 2026-12-11 (S76)**: Hearthspire's
  * tier caps include lands; Volmaw is exactly forty (the Journey: forty at most over its own floor); Burnfallow is basics
  * and the High Grounds with no land exempted; Nightbower is one of each; Ranksmere is Nothing Weak (S79). Each has a field
- * (data/convocation/formats/<id>/) and Hearthspire and Nothing Weak are on the Convocation's door (the others are not in CONSTRUCTED_FORMATS, which
+ * (data/convocation/formats/<id>/) and Hearthspire, Nothing Weak and Burnfallow are on the Convocation's door (the others are not in CONSTRUCTED_FORMATS, which
  * the door and the builder's tests read; `fieldFormat` finds them for the tools). The Convocation's reading: the Open's
  * pool and restricted list, the Power banned as in Bodies and Nothing Dear (the High Grounds one each), and the gate's
  * own rule on top. The Journey's reading (the Power legal at the gate) is `phaseThreeJourneyRule`. */
 export const PHASE_THREE_DRAFTS: readonly (ConstructedFormat & { ground: string; guardian: string })[] = [
-  { ...constructed("burnfallow", "Burnfallow", "Drakonyx's gate: basic lands and the High Grounds, and no other land", { ...NO_POWER, landsWithin: [...HIGH_GROUNDS] }), ground: "burnfallow", guardian: "drakonyx" },
+  { ...BURNFALLOW_FORMAT, ground: "burnfallow", guardian: "drakonyx" },
   { ...NOTHING_WEAK_FORMAT, ground: "ranksmere", guardian: "whelkin" },
   { ...constructed("nightbower", "Nightbower", "Hydroilaur's gate: one copy of each card", { ...NO_POWER, copiesByTier: { 1: 1, 2: 1, 3: 1, R: 1 } }), ground: "nightbower", guardian: "hydroilaur" },
   { ...HEARTHSPIRE_FORMAT, ground: "hearthspire", guardian: "corontzasol" },
@@ -129,10 +132,10 @@ export const phaseThreeJourneyRule = (f: ConstructedFormat): DeckRule => {
 export const NO_POWER_CONTROL = constructed("open-no-power", "The Open without the Power", "a study format: the gates' control — the Open's rule with the Power banned", NO_POWER);
 /** S76: the gates that have a field of lists and no door yet, and their control. */
 export const NOTHING_WEAK_STAR_STUDY = constructed("nothing-weak-star", "Nothing Weak (a star is legal)", "Whelkin's gate (survey): every creature's printed toughness three or more — a star is legal", { ...NO_POWER, creatureShape: "toughnessAtLeast3StarLegal" });
-export const GATE_FIELD_IDS = ["volmaw", "burnfallow", "nightbower", "open-no-power"] as const;
+export const GATE_FIELD_IDS = ["volmaw", "nightbower", "open-no-power"] as const;
 
 /** Every Constructed format the builder passes its tests for (S52); the door offers the Open, the rest are data. */
-export const CONSTRUCTED_FORMATS: readonly ConstructedFormat[] = [OPEN_FORMAT, PEASANT_FORMAT, NAYA_FORMAT, ESPER_FORMAT, MARDU_FORMAT, GRIXIS_FORMAT, JUND_FORMAT, JESKAI_FORMAT, SULTAI_FORMAT, ABZAN_FORMAT, TEMUR_FORMAT, BANT_FORMAT, PAUPER_FORMAT, BODIES_FORMAT, NOTHING_SMALL_FORMAT, NOTHING_SUDDEN_FORMAT, HALF_GROUND_FORMAT, NOTHING_DEAR_FORMAT, NOTHING_WEAK_FORMAT, HEARTHSPIRE_FORMAT];
+export const CONSTRUCTED_FORMATS: readonly ConstructedFormat[] = [OPEN_FORMAT, PEASANT_FORMAT, NAYA_FORMAT, ESPER_FORMAT, MARDU_FORMAT, GRIXIS_FORMAT, JUND_FORMAT, JESKAI_FORMAT, SULTAI_FORMAT, ABZAN_FORMAT, TEMUR_FORMAT, BANT_FORMAT, PAUPER_FORMAT, BODIES_FORMAT, NOTHING_SMALL_FORMAT, NOTHING_SUDDEN_FORMAT, HALF_GROUND_FORMAT, NOTHING_DEAR_FORMAT, NOTHING_WEAK_FORMAT, HEARTHSPIRE_FORMAT, BURNFALLOW_FORMAT];
 
 /** S76: a format that has (or may have) a field — a door format or a gate. What the table tools look a format up by. */
 export const fieldFormat = (id: string): ConstructedFormat | undefined => CONSTRUCTED_FORMATS.find((f) => f.id === id) ?? PHASE_THREE_DRAFTS.find((f) => f.id === id) ?? [NO_POWER_CONTROL, NOTHING_WEAK_STAR_STUDY].find((f) => f.id === id);

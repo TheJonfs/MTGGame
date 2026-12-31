@@ -133,10 +133,10 @@ describe("S75 Part 2 — landsWithin, creatureShape, and forty cards", () => {
 });
 
 describe("S75 — the five draft gates", () => {
-  it("are on no door but Hearthspire's and Nothing Weak's, Ranksmere's (Chris, 2026-12-28); each bans the Power in the Convocation's reading and keeps the High Grounds at one; the Journey's reading lets the Power back", () => {
+  it("are on no door but Hearthspire's, Ranksmere's as Nothing Weak (Chris, 2026-12-28) and Burnfallow's (2026-12-30); each bans the Power in the Convocation's reading and keeps the High Grounds at one; the Journey's reading lets the Power back", () => {
     expect(PHASE_THREE_DRAFTS.map((f) => f.ground)).toEqual(["burnfallow", "ranksmere", "nightbower", "hearthspire", "volmaw"]);
     for (const f of PHASE_THREE_DRAFTS) {
-      expect(CONSTRUCTED_FORMATS.some((c) => c.id === f.id), f.id).toBe(f.ground === "hearthspire" || f.ground === "ranksmere");
+      expect(CONSTRUCTED_FORMATS.some((c) => c.id === f.id), f.id).toBe(["hearthspire", "ranksmere", "burnfallow"].includes(f.ground));
       expect(validateDeckRule(f.rule, f.id)).toEqual([]);
       for (const p of POWER_IDS) { expect(cardLegal(d(p), f.rule), `${f.id} ${p}`).toBe(false); if (p !== "library_of_alexandria" || f.ground !== "burnfallow") expect(cardLegal(d(p), phaseThreeJourneyRule(f)), `${f.id} journey ${p}`).toBe(true); }
       for (const g of HIGH_GROUNDS) expect(copyCap(d(g), f.rule)).toBe(1);

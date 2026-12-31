@@ -4,21 +4,21 @@
 
 ## The table of record
 
-11 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/abzan/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-28; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
+11 active lists, the AI in both seats. **Game one** is a list's mean win rate against the other active lists on the registered sixties (the round-robin of record, `formats/abzan/means.json`). **Matches** is its best-of-three win rate — the figure the field's seat draw reads since S59 (60 matches a pairing, measured 2026-12-31; ADR-171): game one on the registered sixties, games two and three sideboarded. **After sideboarding** is its games-two-and-three rate less its game-one rate inside those matches.
 
 | list | deck | pilot | matches | game one | after sideboarding | fifteen |
 |---|---|---|---|---|---|---|
-| the Chancel | Orzhov Control (W B) | midrange | 61.0 | 60 | +1.4 | registered |
-| Dungrove Auras | Mono-Green Auras (G) | midrange | 58.3 | 47 | +5.4 | built |
-| the Levy | Orzhov Landfall (W B) | midrange | 55.3 | 50 | +1.1 | registered |
-| the Roll | Orzhov Tokens (W B) | aggro | 54.5 | 57 | −7.4 | built |
-| Abzan Warden (working name) | Abzan Lifegain (W b g) | midrange | 54.0 | 55 | −7.1 | registered |
-| White Skies | Mono-White Lifegain Skies (W) | midrange | 51.5 | 56 | −1.9 | registered |
-| BW Massacrats | Orzhov Massacrats (W B) | midrange | 47.3 | 48 | +10.3 | registered, guided |
-| the Thicket | Selesnya Auras (G W) | aggro | 45.0 | 46 | −2.0 | built |
-| BW Aristocrats | Orzhov Aristocrats (W B) | midrange | 43.3 | 42 | +1.9 | registered |
-| Abzan Tokens (working name) | Abzan Tokens (W b g) | aggro | 43.2 | 50 | −4.8 | built |
-| Black Forest Ham | Golgari Auras (B G) | midrange | 36.5 | 38 | +2.9 | registered |
+| the Chancel | Orzhov Control (W B) | midrange | 60.8 | 61 | +1.2 | registered |
+| Dungrove Auras | Mono-Green Auras (G) | midrange | 58.0 | 47 | +4.7 | built |
+| the Levy | Orzhov Landfall (W B) | midrange | 55.0 | 50 | +1.2 | registered |
+| Abzan Warden (working name) | Abzan Lifegain (W b g) | midrange | 54.7 | 56 | −6.4 | registered |
+| the Roll | Orzhov Tokens (W B) | aggro | 54.5 | 57 | −6.8 | built |
+| White Skies | Mono-White Lifegain Skies (W) | midrange | 51.5 | 55 | −1.0 | registered |
+| Abzan Tokens (working name) | Abzan Tokens (W b g) | aggro | 47.3 | 50 | −0.1 | registered |
+| BW Massacrats | Orzhov Massacrats (W B) | midrange | 45.2 | 48 | +8.4 | registered, guided |
+| BW Aristocrats | Orzhov Aristocrats (W B) | midrange | 45.0 | 43 | +1.4 | registered |
+| the Thicket | Selesnya Auras (G W) | aggro | 43.5 | 45 | −4.2 | built |
+| Black Forest Ham | Golgari Auras (B G) | midrange | 34.5 | 38 | +1.7 | registered |
 
 Archived (kept in the data, out of the field): none.
 
@@ -28,23 +28,23 @@ The 6 lists above 50 in matches, counted against one another only. A list that g
 
 | | list | among them | the whole field | change |
 |---|---|---|---|---|
-| 1 | the Chancel | 65.3 ± 5.4 | 61.0 | +4.3 |
-| 2 | Abzan Warden (working name) | 52.3 ± 5.7 | 54.0 | −1.7 |
-| 3 | Dungrove Auras | 49.3 ± 5.7 | 58.3 | −9.0 |
-| 4 | the Roll | 49.0 ± 5.7 | 54.5 | −5.5 |
-| 5 | the Levy | 45.0 ± 5.6 | 55.3 | −10.3 |
+| 1 | the Chancel | 62.7 ± 5.5 | 60.8 | +1.9 |
+| 2 | Abzan Warden (working name) | 53.7 ± 5.6 | 54.7 | −1.0 |
+| 3 | Dungrove Auras | 51.0 ± 5.7 | 58.0 | −7.0 |
+| 4 | the Roll | 48.7 ± 5.7 | 54.5 | −5.8 |
+| 5 | the Levy | 45.0 ± 5.6 | 55.0 | −10.0 |
 | 6 | White Skies | 39.0 ± 5.5 | 51.5 | −12.5 |
 
 Head to head (the row list's matches won, %):
 
 | | chancel | warden | auras | roll | levy | wskies |
 |---|---|---|---|---|---|---|
-| **chancel** | — | 70 | 50 | 60 | 58 | 88 |
-| **warden** | 30 | — | 52 | 50 | 50 | 80 |
-| **auras** | 50 | 48 | — | 58 | 58 | 32 |
-| **roll** | 40 | 50 | 42 | — | 53 | 60 |
+| **chancel** | — | 72 | 40 | 60 | 58 | 83 |
+| **warden** | 28 | — | 60 | 50 | 50 | 80 |
+| **auras** | 60 | 40 | — | 60 | 58 | 37 |
+| **roll** | 40 | 50 | 40 | — | 53 | 60 |
 | **levy** | 42 | 50 | 42 | 47 | — | 45 |
-| **wskies** | 12 | 20 | 68 | 40 | 55 | — |
+| **wskies** | 17 | 20 | 63 | 40 | 55 | — |
 
 ## Staples (ADR-170)
 
@@ -54,7 +54,7 @@ The most played: Soul Warden 8 · Swords to Plowshares 7 · Vampire Nighthawk 6 
 
 ## the Chancel — Orzhov Control (W B)
 
-`chancel` · midrange · game one 60 · matches 61.0
+`chancel` · midrange · game one 61 · matches 60.8
 
 - **Lands (19):** 4 Scrubland · 4 Godless Shrine · 1 Obsidian Observatory · 5 Plains · 5 Swamp
 - **Creatures (27):** 4 Karmic Mentor · 3 Restoration Angel · 3 The Jet Witch · 2 Isaura, the Levy · 3 Emeria Angel · 4 Blood Artist · 4 Soul Warden · 4 Vampire Nighthawk
@@ -66,7 +66,7 @@ The most played: Soul Warden 8 · Swords to Plowshares 7 · Vampire Nighthawk 6 
 
 ## Dungrove Auras — Mono-Green Auras (G)
 
-`auras` · midrange · game one 47 · matches 58.3
+`auras` · midrange · game one 47 · matches 58.0
 
 - **Lands (22):** 22 Forest
 - **Creatures (27):** 4 Dungrove Elder · 2 Penumbra Wurm · 4 Llanowar Elves · 4 Gladecover Scout · 4 Wall of Blossoms · 4 Gaean Wurm · 2 Centaur Courser · 3 Reaper's Forerunner
@@ -77,7 +77,7 @@ The most played: Soul Warden 8 · Swords to Plowshares 7 · Vampire Nighthawk 6 
 
 ## the Levy — Orzhov Landfall (W B)
 
-`levy` · midrange · game one 50 · matches 55.3
+`levy` · midrange · game one 50 · matches 55.0
 
 - **Lands (24):** 4 Scrubland · 4 Godless Shrine · 5 Plains · 5 Swamp · 4 Evolving Wilds · 1 Thawing Glaciers · 1 Obsidian Observatory
 - **Creatures (15):** 4 Emeria Angel · 4 Dread Presence · 4 Soul Warden · 1 Vampire Nighthawk · 2 Isaura, the Levy
@@ -86,6 +86,18 @@ The most played: Soul Warden 8 · Swords to Plowshares 7 · Vampire Nighthawk 6 
 - **Its sideboard guide:** none — the general rules sideboard it.
 - **History:**
   - contributed — S69 seed (the planner's): the Open's Levy whole.
+
+## Abzan Warden (working name) — Abzan Lifegain (W b g)
+
+`warden` · midrange · game one 56 · matches 54.7
+
+- **Lands (22):** 4 Scrubland · 4 Savannah · 4 Bayou · 2 Godless Shrine · 2 Temple Garden · 2 Overgrown Tomb · 1 Obsidian Observatory · 2 Plains · 1 Nightbower
+- **Creatures (28):** 2 The Warden · 4 Soul Warden · 4 Vitalist · 4 Karmic Mentor · 4 Reaper's Forerunner · 4 Dazzling Angel · 2 Wall of Reverence · 4 Vampire Nighthawk
+- **Other (10):** 1 Black Lotus · 1 Mox Pearl · 1 Mox Jet · 1 Mox Emerald · 4 Swords to Plowshares · 2 Putrefy
+- **Its fifteen (registered):** 2 Wrath of God · 3 Tormod's Crypt · 2 Duress · 2 Disenchant · 3 Doom Blade · 3 Wave of Reckoning
+- **Its sideboard guide:** none — the general rules sideboard it.
+- **History:**
+  - contributed — S69 seed (the planner's): built by the implementer — the Warden (Abzan's lord) over Soul Warden, Dazzling Angel, Vitalist, Karmic Mentor and the Forerunner (the brief); Nighthawks, Swords and Putrefy. S73a (ADR-201, the High Grounds): 1 nightbower for 1 forest; 1 obsidian_observatory for 1 plains (its row cleared).
 
 ## the Roll — Orzhov Tokens (W B)
 
@@ -98,21 +110,9 @@ The most played: Soul Warden 8 · Swords to Plowshares 7 · Vampire Nighthawk 6 
 - **History:**
   - contributed — S69 seed (the planner's): Esper's Roll whole.
 
-## Abzan Warden (working name) — Abzan Lifegain (W b g)
-
-`warden` · midrange · game one 55 · matches 54.0
-
-- **Lands (22):** 4 Scrubland · 4 Savannah · 4 Bayou · 2 Godless Shrine · 2 Temple Garden · 2 Overgrown Tomb · 1 Obsidian Observatory · 2 Plains · 1 Nightbower
-- **Creatures (28):** 2 The Warden · 4 Soul Warden · 4 Vitalist · 4 Karmic Mentor · 4 Reaper's Forerunner · 4 Dazzling Angel · 2 Wall of Reverence · 4 Vampire Nighthawk
-- **Other (10):** 1 Black Lotus · 1 Mox Pearl · 1 Mox Jet · 1 Mox Emerald · 4 Swords to Plowshares · 2 Putrefy
-- **Its fifteen (registered):** 2 Wrath of God · 3 Tormod's Crypt · 2 Duress · 2 Disenchant · 3 Doom Blade · 3 Wave of Reckoning
-- **Its sideboard guide:** none — the general rules sideboard it.
-- **History:**
-  - contributed — S69 seed (the planner's): built by the implementer — the Warden (Abzan's lord) over Soul Warden, Dazzling Angel, Vitalist, Karmic Mentor and the Forerunner (the brief); Nighthawks, Swords and Putrefy. S73a (ADR-201, the High Grounds): 1 nightbower for 1 forest; 1 obsidian_observatory for 1 plains (its row cleared).
-
 ## White Skies — Mono-White Lifegain Skies (W)
 
-`wskies` · midrange · game one 56 · matches 51.5
+`wskies` · midrange · game one 55 · matches 51.5
 
 - **Lands (23):** 23 Plains
 - **Creatures (30):** 4 Dazzling Angel · 4 Youthful Valkyrie · 4 Inspiring Overseer · 4 Wall of Reverence · 4 Soul Warden · 4 Vitalist · 2 Karmic Mentor · 4 King of the Plains
@@ -122,9 +122,21 @@ The most played: Soul Warden 8 · Swords to Plowshares 7 · Vampire Nighthawk 6 
 - **History:**
   - contributed — S69 seed (the planner's): Peasant's White Skies, promoted whole. S78 (the basic-land cycle, two seeds): 4 King of the Plains for Restoration Angel.
 
+## Abzan Tokens (working name) — Abzan Tokens (W b g)
+
+`abzantokens` · aggro · game one 50 · matches 47.3
+
+- **Lands (21):** 4 Scrubland · 4 Godless Shrine · 1 Obsidian Observatory · 4 Plains · 2 Temple Garden · 1 Nightbower · 1 Swamp · 2 Bayou · 2 Savannah
+- **Creatures (16):** 3 Captain of the Watch · 2 Isaura, the Levy · 3 Emeria Angel · 2 Rampaging Baloths · 4 Soul Warden · 2 Karmic Mentor
+- **Other (23):** 1 Black Lotus · 1 Mox Pearl · 1 Mox Emerald · 4 Raise the Alarm · 4 Bitterblossom · 3 Shadow Summoning · 4 Glorious Anthem · 2 Harmonize · 3 Swords to Plowshares
+- **Its fifteen (registered):** 1 Domain Pouncer · 2 Faerie Macabre · 2 Poison-Tip Archer · 4 Putrefy · 1 Seraphina, the Initiative · 2 Tormod's Crypt · 2 Vindicate · 1 Swords to Plowshares
+- **Its sideboard guide:** none — the general rules sideboard it.
+- **History:**
+  - contributed — S69 seed (the planner's): built by the implementer from Esper's Roll — Abzan tokens (the brief: the Roll with Rampaging Baloths and Harmonize): its four Vindicates for two Baloths and two Harmonizes; four Swamps for two Savannahs and two Bayous, two Plains for two Temple Gardens, Mox Jet for Mox Emerald. S73a (ADR-201, the High Grounds): 1 nightbower for 1 swamp. S80 (Part 4, the sideboard worklist; two seeds): its own fifteen: no Wrath of God (it swept its own tokens), Soul Warden never leaves; -2.9 to +1.3 against not sideboarding.
+
 ## BW Massacrats — Orzhov Massacrats (W B)
 
-`bwmassacrats` · midrange · game one 48 · matches 47.3
+`bwmassacrats` · midrange · game one 48 · matches 45.2
 
 - **Lands (23):** 1 Shevelport · 1 Library of Alexandria · 1 Obsidian Observatory · 4 Scrubland · 4 Godless Shrine · 4 Bayou · 4 Savannah · 3 Swamp · 1 Plains
 - **Creatures (18):** 4 Soul Warden · 4 Blood Artist · 3 Dazzling Angel · 3 The Jet Witch · 4 Vampire Nighthawk
@@ -139,20 +151,9 @@ The most played: Soul Warden 8 · Swords to Plowshares 7 · Vampire Nighthawk 6 
 - **History:**
   - contributed — Post-S69 (Chris's, 2026-10-26): 8–0 in an Abzan Convocation (event 19887; 16–2 in games — Dungrove Auras, Abzan Warden, the Roll, Abzan Warden and Abzan Tokens in the Swiss; the Roll, the Thicket and the Levy in the bracket). Grixis's Massacrats in Orzhov colours: Soul Warden, Blood Artist and Bitterblossom into The Meathook Massacre; Nighthawks, Dazzling Angels and the Witch; Vindicate and Retribution of the Meek. The Massacre loops on Shevelport (the legend rule keeps the new one; round 5, game 2). The fifteen as Chris registered it; the guide read from his swaps.
 
-## the Thicket — Selesnya Auras (G W)
-
-`thicket` · aggro · game one 46 · matches 45.0
-
-- **Lands (22):** 4 Savannah · 4 Temple Garden · 8 Forest · 5 Plains · 1 Shevelport
-- **Creatures (18):** 4 Gladecover Scout · 4 Blurred Mongoose · 4 Ovna, the Enchantress · 4 Dungrove Elder · 2 The Emerald Keeper
-- **Other (20):** 1 Black Lotus · 1 Mox Emerald · 1 Mox Pearl · 4 Rancor · 4 Blanchwood Armor · 1 Spirit Link · 4 Pacifism · 4 Angelic Destiny
-- **Its fifteen:** built by the field's builder for each seat (none registered).
-- **History:**
-  - contributed — S69 seed (the planner's): Naya's Thicket whole.
-
 ## BW Aristocrats — Orzhov Aristocrats (W B)
 
-`bw` · midrange · game one 42 · matches 43.3
+`bw` · midrange · game one 43 · matches 45.0
 
 - **Lands (23):** 4 Godless Shrine · 9 Plains · 10 Swamp
 - **Creatures (29):** 4 Soul Warden · 4 Blood Artist · 4 Child of Night · 4 Vampire Nighthawk · 4 Nekrataal · 4 Restoration Angel · 3 Vitalist · 2 Captain of the Watch
@@ -162,20 +163,20 @@ The most played: Soul Warden 8 · Swords to Plowshares 7 · Vampire Nighthawk 6 
 - **History:**
   - contributed — S69 seed (the planner's): Peasant's BW Aristocrats, promoted whole.
 
-## Abzan Tokens (working name) — Abzan Tokens (W b g)
+## the Thicket — Selesnya Auras (G W)
 
-`abzantokens` · aggro · game one 50 · matches 43.2
+`thicket` · aggro · game one 45 · matches 43.5
 
-- **Lands (21):** 4 Scrubland · 4 Godless Shrine · 1 Obsidian Observatory · 4 Plains · 2 Temple Garden · 1 Nightbower · 1 Swamp · 2 Bayou · 2 Savannah
-- **Creatures (16):** 3 Captain of the Watch · 2 Isaura, the Levy · 3 Emeria Angel · 2 Rampaging Baloths · 4 Soul Warden · 2 Karmic Mentor
-- **Other (23):** 1 Black Lotus · 1 Mox Pearl · 1 Mox Emerald · 4 Raise the Alarm · 4 Bitterblossom · 3 Shadow Summoning · 4 Glorious Anthem · 2 Harmonize · 3 Swords to Plowshares
+- **Lands (22):** 4 Savannah · 4 Temple Garden · 8 Forest · 5 Plains · 1 Shevelport
+- **Creatures (18):** 4 Gladecover Scout · 4 Blurred Mongoose · 4 Ovna, the Enchantress · 4 Dungrove Elder · 2 The Emerald Keeper
+- **Other (20):** 1 Black Lotus · 1 Mox Emerald · 1 Mox Pearl · 4 Rancor · 4 Blanchwood Armor · 1 Spirit Link · 4 Pacifism · 4 Angelic Destiny
 - **Its fifteen:** built by the field's builder for each seat (none registered).
 - **History:**
-  - contributed — S69 seed (the planner's): built by the implementer from Esper's Roll — Abzan tokens (the brief: the Roll with Rampaging Baloths and Harmonize): its four Vindicates for two Baloths and two Harmonizes; four Swamps for two Savannahs and two Bayous, two Plains for two Temple Gardens, Mox Jet for Mox Emerald. S73a (ADR-201, the High Grounds): 1 nightbower for 1 swamp.
+  - contributed — S69 seed (the planner's): Naya's Thicket whole.
 
 ## Black Forest Ham — Golgari Auras (B G)
 
-`bfh` · midrange · game one 38 · matches 36.5
+`bfh` · midrange · game one 38 · matches 34.5
 
 - **Lands (22):** 4 Overgrown Tomb · 4 Evolving Wilds · 9 Forest · 5 Swamp
 - **Creatures (22):** 4 Dungrove Elder · 4 Vampire Nighthawk · 4 Reaper's Forerunner · 4 Gaean Wurm · 2 Deadly Recluse · 4 Elvish Visionary

@@ -1,84 +1,84 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-29",
+ "when": "2026-12-31",
  "matchesAPairing": 60,
  "byList": {
   "auras": {
-   "matches": 47.7,
+   "matches": 48.6,
    "gameOne": 51.1,
-   "later": 47.2,
+   "later": 47.4,
    "n": 660
   },
   "bfh": {
-   "matches": 24.8,
-   "gameOne": 35.9,
-   "later": 30.2,
+   "matches": 25.5,
+   "gameOne": 35.5,
+   "later": 31.4,
    "n": 660
   },
   "depths": {
-   "matches": 51.4,
-   "gameOne": 50.8,
-   "later": 51.6,
+   "matches": 50.9,
+   "gameOne": 48.9,
+   "later": 51.4,
    "n": 660
   },
   "hydrorock": {
-   "matches": 71.7,
-   "gameOne": 69.6,
-   "later": 62.9,
+   "matches": 72,
+   "gameOne": 68.6,
+   "later": 63.9,
    "n": 660
   },
   "massocrafts": {
-   "matches": 51.2,
-   "gameOne": 49.8,
-   "later": 51,
+   "matches": 50,
+   "gameOne": 51,
+   "later": 49.4,
    "n": 660
   },
   "mbc": {
-   "matches": 44.5,
+   "matches": 42.6,
    "gameOne": 42.3,
-   "later": 47.9,
+   "later": 46,
    "n": 660
   },
   "mill": {
-   "matches": 53.6,
-   "gameOne": 49.7,
-   "later": 53,
+   "matches": 52.1,
+   "gameOne": 49.4,
+   "later": 52.1,
    "n": 660
   },
   "reeve": {
-   "matches": 73.6,
-   "gameOne": 67.1,
-   "later": 66.5,
+   "matches": 74.3,
+   "gameOne": 67.7,
+   "later": 66.7,
    "n": 660
   },
   "tempo": {
-   "matches": 54.4,
-   "gameOne": 50.5,
-   "later": 54.7,
+   "matches": 55.5,
+   "gameOne": 52,
+   "later": 54.6,
    "n": 660
   },
   "undertow": {
-   "matches": 43.6,
-   "gameOne": 40,
-   "later": 49.5,
+   "matches": 45,
+   "gameOne": 39.7,
+   "later": 51,
    "n": 660
   },
   "writ": {
-   "matches": 52.9,
-   "gameOne": 48.3,
-   "later": 54.2,
+   "matches": 53.8,
+   "gameOne": 50.6,
+   "later": 54.1,
    "n": 660
   },
   "wurmspeaker": {
-   "matches": 30.5,
-   "gameOne": 45,
-   "later": 31.4,
+   "matches": 29.7,
+   "gameOne": 43.3,
+   "later": 32.3,
    "n": 660
   }
  },
  "byPair": {
   "auras|bfh": {
-   "w": 48,
+   "w": 42,
    "n": 60
   },
   "auras|depths": {
@@ -86,11 +86,11 @@
    "n": 60
   },
   "auras|hydrorock": {
-   "w": 21,
+   "w": 25,
    "n": 60
   },
   "auras|massocrafts": {
-   "w": 18,
+   "w": 26,
    "n": 60
   },
   "auras|mbc": {
@@ -98,31 +98,31 @@
    "n": 60
   },
   "auras|mill": {
-   "w": 37,
+   "w": 39,
    "n": 60
   },
   "auras|reeve": {
-   "w": 21,
+   "w": 22,
    "n": 60
   },
   "auras|tempo": {
-   "w": 36,
+   "w": 32,
    "n": 60
   },
   "auras|undertow": {
-   "w": 31,
+   "w": 29,
    "n": 60
   },
   "auras|writ": {
-   "w": 26,
+   "w": 28,
    "n": 60
   },
   "auras|wurmspeaker": {
-   "w": 21,
+   "w": 22,
    "n": 60
   },
   "bfh|auras": {
-   "w": 12,
+   "w": 18,
    "n": 60
   },
   "bfh|depths": {
@@ -130,11 +130,11 @@
    "n": 60
   },
   "bfh|hydrorock": {
-   "w": 16,
+   "w": 15,
    "n": 60
   },
   "bfh|massocrafts": {
-   "w": 13,
+   "w": 12,
    "n": 60
   },
   "bfh|mbc": {
@@ -150,11 +150,11 @@
    "n": 60
   },
   "bfh|tempo": {
-   "w": 14,
+   "w": 16,
    "n": 60
   },
   "bfh|undertow": {
-   "w": 33,
+   "w": 30,
    "n": 60
   },
   "bfh|writ": {
@@ -162,7 +162,7 @@
    "n": 60
   },
   "bfh|wurmspeaker": {
-   "w": 20,
+   "w": 21,
    "n": 60
   },
   "depths|auras": {
@@ -182,27 +182,27 @@
    "n": 60
   },
   "depths|mbc": {
-   "w": 42,
+   "w": 40,
    "n": 60
   },
   "depths|mill": {
-   "w": 12.5,
+   "w": 16,
    "n": 60
   },
   "depths|reeve": {
-   "w": 10,
+   "w": 8,
    "n": 60
   },
   "depths|tempo": {
-   "w": 30,
+   "w": 22,
    "n": 60
   },
   "depths|undertow": {
-   "w": 25,
+   "w": 28,
    "n": 60
   },
   "depths|writ": {
-   "w": 33,
+   "w": 35,
    "n": 60
   },
   "depths|wurmspeaker": {
@@ -210,11 +210,11 @@
    "n": 60
   },
   "hydrorock|auras": {
-   "w": 39,
+   "w": 35,
    "n": 60
   },
   "hydrorock|bfh": {
-   "w": 44,
+   "w": 45,
    "n": 60
   },
   "hydrorock|depths": {
@@ -226,15 +226,15 @@
    "n": 60
   },
   "hydrorock|mbc": {
-   "w": 37,
+   "w": 47,
    "n": 60
   },
   "hydrorock|mill": {
-   "w": 57,
+   "w": 54,
    "n": 60
   },
   "hydrorock|reeve": {
-   "w": 37.5,
+   "w": 38.5,
    "n": 60
   },
   "hydrorock|tempo": {
@@ -246,19 +246,19 @@
    "n": 60
   },
   "hydrorock|writ": {
-   "w": 48,
+   "w": 46,
    "n": 60
   },
   "hydrorock|wurmspeaker": {
-   "w": 50,
+   "w": 49,
    "n": 60
   },
   "massocrafts|auras": {
-   "w": 42,
+   "w": 34,
    "n": 60
   },
   "massocrafts|bfh": {
-   "w": 47,
+   "w": 48,
    "n": 60
   },
   "massocrafts|depths": {
@@ -270,31 +270,31 @@
    "n": 60
   },
   "massocrafts|mbc": {
-   "w": 41,
+   "w": 39,
    "n": 60
   },
   "massocrafts|mill": {
-   "w": 14,
+   "w": 18,
    "n": 60
   },
   "massocrafts|reeve": {
-   "w": 17,
+   "w": 16,
    "n": 60
   },
   "massocrafts|tempo": {
-   "w": 17,
+   "w": 20,
    "n": 60
   },
   "massocrafts|undertow": {
-   "w": 23,
+   "w": 18,
    "n": 60
   },
   "massocrafts|writ": {
-   "w": 24,
+   "w": 23,
    "n": 60
   },
   "massocrafts|wurmspeaker": {
-   "w": 53,
+   "w": 54,
    "n": 60
   },
   "mbc|auras": {
@@ -306,15 +306,15 @@
    "n": 60
   },
   "mbc|depths": {
-   "w": 18,
+   "w": 20,
    "n": 60
   },
   "mbc|hydrorock": {
-   "w": 23,
+   "w": 13,
    "n": 60
   },
   "mbc|massocrafts": {
-   "w": 19,
+   "w": 21,
    "n": 60
   },
   "mbc|mill": {
@@ -322,7 +322,7 @@
    "n": 60
   },
   "mbc|reeve": {
-   "w": 6,
+   "w": 3,
    "n": 60
   },
   "mbc|tempo": {
@@ -330,19 +330,19 @@
    "n": 60
   },
   "mbc|undertow": {
-   "w": 41,
+   "w": 35,
    "n": 60
   },
   "mbc|writ": {
-   "w": 21,
+   "w": 22,
    "n": 60
   },
   "mbc|wurmspeaker": {
-   "w": 25,
+   "w": 26,
    "n": 60
   },
   "mill|auras": {
-   "w": 23,
+   "w": 21,
    "n": 60
   },
   "mill|bfh": {
@@ -350,15 +350,15 @@
    "n": 60
   },
   "mill|depths": {
-   "w": 47.5,
+   "w": 44,
    "n": 60
   },
   "mill|hydrorock": {
-   "w": 3,
+   "w": 6,
    "n": 60
   },
   "mill|massocrafts": {
-   "w": 46,
+   "w": 42,
    "n": 60
   },
   "mill|mbc": {
@@ -366,7 +366,7 @@
    "n": 60
   },
   "mill|reeve": {
-   "w": 22,
+   "w": 19,
    "n": 60
   },
   "mill|tempo": {
@@ -378,15 +378,15 @@
    "n": 60
   },
   "mill|writ": {
-   "w": 29,
+   "w": 27,
    "n": 60
   },
   "mill|wurmspeaker": {
-   "w": 43,
+   "w": 45,
    "n": 60
   },
   "reeve|auras": {
-   "w": 39,
+   "w": 38,
    "n": 60
   },
   "reeve|bfh": {
@@ -394,35 +394,35 @@
    "n": 60
   },
   "reeve|depths": {
-   "w": 50,
+   "w": 52,
    "n": 60
   },
   "reeve|hydrorock": {
-   "w": 22.5,
+   "w": 21.5,
    "n": 60
   },
   "reeve|massocrafts": {
-   "w": 43,
+   "w": 44,
    "n": 60
   },
   "reeve|mbc": {
-   "w": 54,
+   "w": 57,
    "n": 60
   },
   "reeve|mill": {
-   "w": 38,
+   "w": 41,
    "n": 60
   },
   "reeve|tempo": {
-   "w": 38,
+   "w": 42,
    "n": 60
   },
   "reeve|undertow": {
-   "w": 43,
+   "w": 40,
    "n": 60
   },
   "reeve|writ": {
-   "w": 50,
+   "w": 47,
    "n": 60
   },
   "reeve|wurmspeaker": {
@@ -430,15 +430,15 @@
    "n": 60
   },
   "tempo|auras": {
-   "w": 24,
+   "w": 28,
    "n": 60
   },
   "tempo|bfh": {
-   "w": 46,
+   "w": 44,
    "n": 60
   },
   "tempo|depths": {
-   "w": 30,
+   "w": 38,
    "n": 60
   },
   "tempo|hydrorock": {
@@ -446,7 +446,7 @@
    "n": 60
   },
   "tempo|massocrafts": {
-   "w": 43,
+   "w": 40,
    "n": 60
   },
   "tempo|mbc": {
@@ -458,31 +458,31 @@
    "n": 60
   },
   "tempo|reeve": {
-   "w": 22,
+   "w": 18,
    "n": 60
   },
   "tempo|undertow": {
-   "w": 29,
+   "w": 32,
    "n": 60
   },
   "tempo|writ": {
-   "w": 31,
+   "w": 33,
    "n": 60
   },
   "tempo|wurmspeaker": {
-   "w": 49,
+   "w": 48,
    "n": 60
   },
   "undertow|auras": {
-   "w": 29,
+   "w": 31,
    "n": 60
   },
   "undertow|bfh": {
-   "w": 27,
+   "w": 30,
    "n": 60
   },
   "undertow|depths": {
-   "w": 35,
+   "w": 32,
    "n": 60
   },
   "undertow|hydrorock": {
@@ -490,11 +490,11 @@
    "n": 60
   },
   "undertow|massocrafts": {
-   "w": 37,
+   "w": 42,
    "n": 60
   },
   "undertow|mbc": {
-   "w": 19,
+   "w": 25,
    "n": 60
   },
   "undertow|mill": {
@@ -502,23 +502,23 @@
    "n": 60
   },
   "undertow|reeve": {
-   "w": 17,
+   "w": 20,
    "n": 60
   },
   "undertow|tempo": {
-   "w": 31,
+   "w": 28,
    "n": 60
   },
   "undertow|writ": {
-   "w": 34,
+   "w": 31,
    "n": 60
   },
   "undertow|wurmspeaker": {
-   "w": 35,
+   "w": 34,
    "n": 60
   },
   "writ|auras": {
-   "w": 34,
+   "w": 32,
    "n": 60
   },
   "writ|bfh": {
@@ -526,47 +526,47 @@
    "n": 60
   },
   "writ|depths": {
-   "w": 27,
+   "w": 25,
    "n": 60
   },
   "writ|hydrorock": {
-   "w": 12,
+   "w": 14,
    "n": 60
   },
   "writ|massocrafts": {
-   "w": 36,
+   "w": 37,
    "n": 60
   },
   "writ|mbc": {
-   "w": 39,
+   "w": 38,
    "n": 60
   },
   "writ|mill": {
-   "w": 31,
+   "w": 33,
    "n": 60
   },
   "writ|reeve": {
-   "w": 10,
+   "w": 13,
    "n": 60
   },
   "writ|tempo": {
-   "w": 29,
+   "w": 27,
    "n": 60
   },
   "writ|undertow": {
-   "w": 26,
+   "w": 29,
    "n": 60
   },
   "writ|wurmspeaker": {
-   "w": 51,
+   "w": 53,
    "n": 60
   },
   "wurmspeaker|auras": {
-   "w": 39,
+   "w": 38,
    "n": 60
   },
   "wurmspeaker|bfh": {
-   "w": 40,
+   "w": 39,
    "n": 60
   },
   "wurmspeaker|depths": {
@@ -574,19 +574,19 @@
    "n": 60
   },
   "wurmspeaker|hydrorock": {
-   "w": 10,
+   "w": 11,
    "n": 60
   },
   "wurmspeaker|massocrafts": {
-   "w": 7,
+   "w": 6,
    "n": 60
   },
   "wurmspeaker|mbc": {
-   "w": 35,
+   "w": 34,
    "n": 60
   },
   "wurmspeaker|mill": {
-   "w": 17,
+   "w": 15,
    "n": 60
   },
   "wurmspeaker|reeve": {
@@ -594,15 +594,15 @@
    "n": 60
   },
   "wurmspeaker|tempo": {
-   "w": 11,
+   "w": 12,
    "n": 60
   },
   "wurmspeaker|undertow": {
-   "w": 25,
+   "w": 26,
    "n": 60
   },
   "wurmspeaker|writ": {
-   "w": 9,
+   "w": 7,
    "n": 60
   }
  }

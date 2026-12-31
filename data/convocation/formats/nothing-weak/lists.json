@@ -595,8 +595,8 @@
    "name": "Hydro Rock",
    "title": "Hydro Rock (B G u)",
    "archetype": "midrange",
-   "source": "S77 seed: sultai's Hydro Rock, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Mystic Snake, 1 Time Walk, 3 Reaper's Forerunner, 3 The Jet Witch, 4 Order Druid; +1 The Reeve, 2 Seraphina, the Initiative, 3 Putrefy, 4 Clio, Lady of the Depths, 4 Drana, Kalastria Bloodchief, 5 Swamp. The fifteen: −1 Nekrataal, 4 Dungrove Elder; +1 Essence Scatter, 2 Airship Crash, 2 Control Magic. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds). S78: the fifteen broke the copy cap over the seventy-five; −2 Putrefy, 1 Drana, Kalastria Bloodchief, 1 Seraphina, the Initiative; +2 Abyssalume, 2 Control Magic.",
-   "poolAt": 326,
+   "source": "S80 (rebuilt for the gate, 2026-12-30): four Wall of Blossoms and two Control Magic for four Unearth and two Seraphina. 57.9 to 60.3 in matches against the seeded field (+2.3 ± 1.9, two seeds). The fifteen is the field builder's. Before it: S77 seed: sultai's Hydro Rock, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Earthrise, 1 Library of Alexandria, 1 Mox Emerald, 1 Mox Jet, 1 Mox Sapphire, 1 Mystic Snake, 1 Time Walk, 3 Reaper's Forerunner, 3 The Jet Witch, 4 Order Druid; +1 The Reeve, 2 Seraphina, the Initiative, 3 Putrefy, 4 Clio, Lady of the Depths, 4 Drana, Kalastria Bloodchief, 5 Swamp. The fifteen: −1 Nekrataal, 4 Dungrove Elder; +1 Essence Scatter, 2 Airship Crash, 2 Control Magic. Its plan is not carried (a piece, the setup or the start left, or the setup asks more copies than the deck holds). S78: the fifteen broke the copy cap over the seventy-five; −2 Putrefy, 1 Drana, Kalastria Bloodchief, 1 Seraphina, the Initiative; +2 Abyssalume, 2 Control Magic.",
+   "poolAt": 340,
    "portOf": "sultai:hydrorock",
    "decklist": [
     {
@@ -661,7 +661,7 @@
     },
     {
      "cardId": "seraphina_the_initiative",
-     "count": 4
+     "count": 2
     },
     {
      "cardId": "the_reeve",
@@ -680,30 +680,18 @@
      "count": 2
     },
     {
-     "cardId": "unearth",
+     "cardId": "wall_of_blossoms",
      "count": 4
+    },
+    {
+     "cardId": "control_magic",
+     "count": 2
     }
    ],
    "sideboard": [
     {
-     "cardId": "the_meathook_massacre",
+     "cardId": "abyssalume",
      "count": 2
-    },
-    {
-     "cardId": "the_reeve",
-     "count": 1
-    },
-    {
-     "cardId": "tendrils_of_corruption",
-     "count": 1
-    },
-    {
-     "cardId": "poison_tip_archer",
-     "count": 1
-    },
-    {
-     "cardId": "vampire_nighthawk",
-     "count": 1
     },
     {
      "cardId": "airship_crash",
@@ -711,14 +699,26 @@
     },
     {
      "cardId": "control_magic",
-     "count": 4
+     "count": 2
     },
     {
      "cardId": "essence_scatter",
+     "count": 2
+    },
+    {
+     "cardId": "poison_tip_archer",
      "count": 1
     },
     {
-     "cardId": "abyssalume",
+     "cardId": "tendrils_of_corruption",
+     "count": 3
+    },
+    {
+     "cardId": "tidewall",
+     "count": 1
+    },
+    {
+     "cardId": "tormods_crypt",
      "count": 2
     }
    ]
@@ -841,36 +841,28 @@
    "name": "Gr Drakonyx",
    "title": "Gr Drakonyx (G R)",
    "archetype": "midrange",
-   "source": "S77 seed: temur's Gr Drakonyx, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby, 3 The Emerald Keeper, 4 Birds of Paradise, 4 Burnfallow Exuberant, 4 Flametongue Kavu, 4 Manaba, 4 Order Druid, 4 Reaper's Forerunner; +1 Baru, Wurmspeaker, 1 Savage Twister, 3 Forest, 3 Pelakka Wurm, 3 Rampaging Baloths, 4 Daunting Terror, 4 Drakuseth, Maw of Flames, 4 The Ruby Tyrant, 4 Titania, Protector of Argoth, 4 Yuloke, the Animus. The fifteen: −4 Seasoned Pyromancer, 4 Voracious Cobra; +1 Intuitive Mastery, 2 Airship Crash, 2 Correspondence, 3 Foxglove Dose. S78: the fifteen broke the copy cap over the seventy-five; −3 The Ruby Tyrant; +3 Savage Twister.",
-   "poolAt": 326,
+   "source": "S80 (rebuilt for the gate, 2026-12-30): red first: Daunting Terror, The Ruby Tyrant, Sharpshooter, Rumbling Baloth, Drakonyx, Bolt, Char and Outburst, four each; the seven-drops, Yuloke and Valakut out. 23.3 to 56.5 in matches against the seeded field (+33.2 ± 2.2, two seeds). The fifteen is the field builder's. Before it: S77 seed: temur's Gr Drakonyx, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Earthrise, 1 Mox Emerald, 1 Mox Ruby, 3 The Emerald Keeper, 4 Birds of Paradise, 4 Burnfallow Exuberant, 4 Flametongue Kavu, 4 Manaba, 4 Order Druid, 4 Reaper's Forerunner; +1 Baru, Wurmspeaker, 1 Savage Twister, 3 Forest, 3 Pelakka Wurm, 3 Rampaging Baloths, 4 Daunting Terror, 4 Drakuseth, Maw of Flames, 4 The Ruby Tyrant, 4 Titania, Protector of Argoth, 4 Yuloke, the Animus. The fifteen: −4 Seasoned Pyromancer, 4 Voracious Cobra; +1 Intuitive Mastery, 2 Airship Crash, 2 Correspondence, 3 Foxglove Dose. S78: the fifteen broke the copy cap over the seventy-five; −3 The Ruby Tyrant; +3 Savage Twister.",
+   "poolAt": 340,
    "portOf": "temur:drakonyx",
    "decklist": [
     {
-     "cardId": "burnfallow",
-     "count": 1
-    },
-    {
-     "cardId": "forest",
-     "count": 7
-    },
-    {
-     "cardId": "mountain",
-     "count": 6
+     "cardId": "taiga",
+     "count": 4
     },
     {
      "cardId": "stomping_ground",
      "count": 4
     },
     {
-     "cardId": "taiga",
-     "count": 4
+     "cardId": "forest",
+     "count": 6
     },
     {
-     "cardId": "valakut_the_molten_pinnacle",
-     "count": 4
+     "cardId": "mountain",
+     "count": 9
     },
     {
-     "cardId": "baru_wurmspeaker",
+     "cardId": "burnfallow",
      "count": 1
     },
     {
@@ -878,43 +870,39 @@
      "count": 4
     },
     {
-     "cardId": "drakonyx",
-     "count": 4
-    },
-    {
-     "cardId": "drakuseth_maw_of_flames",
-     "count": 4
-    },
-    {
-     "cardId": "pelakka_wurm",
-     "count": 4
-    },
-    {
-     "cardId": "rampaging_baloths",
-     "count": 4
-    },
-    {
      "cardId": "the_ruby_tyrant",
      "count": 4
     },
     {
-     "cardId": "titania_protector_of_argoth",
+     "cardId": "rumbling_baloth",
      "count": 4
     },
     {
-     "cardId": "yuloke_the_animus",
+     "cardId": "drakonyx",
      "count": 4
     },
     {
-     "cardId": "savage_twister",
-     "count": 1
+     "cardId": "lightning_bolt",
+     "count": 4
+    },
+    {
+     "cardId": "char",
+     "count": 4
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 4
+    },
+    {
+     "cardId": "hordeling_outburst",
+     "count": 4
+    },
+    {
+     "cardId": "shocking_sharpshooter",
+     "count": 4
     }
    ],
    "sideboard": [
-    {
-     "cardId": "pyroclasm",
-     "count": 4
-    },
     {
      "cardId": "airship_crash",
      "count": 2
@@ -924,16 +912,24 @@
      "count": 2
     },
     {
+     "cardId": "drakuseth_maw_of_flames",
+     "count": 1
+    },
+    {
      "cardId": "foxglove_dose",
      "count": 3
     },
     {
-     "cardId": "intuitive_mastery",
-     "count": 1
+     "cardId": "savage_twister",
+     "count": 4
     },
     {
-     "cardId": "savage_twister",
-     "count": 3
+     "cardId": "tormods_crypt",
+     "count": 2
+    },
+    {
+     "cardId": "treetop_snarespinner",
+     "count": 1
     }
    ]
   },
@@ -1063,44 +1059,24 @@
    "name": "the Rabble",
    "title": "Mono-Red Goblins (R)",
    "archetype": "aggro",
-   "source": "S77 seed: open's the Rabble, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 2 Siege-Gang Commander, 4 Flametongue Kavu, 4 Goblin Chieftain, 4 Raging Goblin, 4 Seasoned Pyromancer; +2 Dragon Mage, 4 Artisan of Kozilek, 4 Daunting Terror, 4 Drakuseth, Maw of Flames, 4 Mountain, 4 The Ruby Tyrant. The fifteen: −4 Faerie Macabre; +2 Correspondence, 2 Foxglove Dose. S78: the fifteen broke the copy cap over the seventy-five; −4 The Ruby Tyrant; +2 Correspondence, 2 Terrain Collapse.",
-   "poolAt": 326,
+   "source": "S80 (rebuilt for the gate, 2026-12-30): mono-red: four each of Daunting Terror, The Ruby Tyrant, Primal of the Mountains and Shocking Sharpshooter over the burn, the tokens and Goblin Grenade, on twenty-two Mountains; the Artisans, Dragons and duals out. 51.9 to 80.8 in matches against the seeded field (+29.0 ± 2.2, two seeds). The fifteen is the field builder's. Before it: S77 seed: open's the Rabble, the builder's repair under Nothing Weak's rule. The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 2 Siege-Gang Commander, 4 Flametongue Kavu, 4 Goblin Chieftain, 4 Raging Goblin, 4 Seasoned Pyromancer; +2 Dragon Mage, 4 Artisan of Kozilek, 4 Daunting Terror, 4 Drakuseth, Maw of Flames, 4 Mountain, 4 The Ruby Tyrant. The fifteen: −4 Faerie Macabre; +2 Correspondence, 2 Foxglove Dose. S78: the fifteen broke the copy cap over the seventy-five; −4 The Ruby Tyrant; +2 Correspondence, 2 Terrain Collapse.",
+   "poolAt": 340,
    "portOf": "open:rabble",
    "decklist": [
     {
-     "cardId": "badlands",
-     "count": 4
-    },
-    {
-     "cardId": "cairnbrand",
-     "count": 1
-    },
-    {
      "cardId": "mountain",
-     "count": 12
+     "count": 22
+    },
+    {
+     "cardId": "burnfallow",
+     "count": 1
     },
     {
      "cardId": "tallyflame_court",
      "count": 1
     },
     {
-     "cardId": "volcanic_island",
-     "count": 4
-    },
-    {
-     "cardId": "artisan_of_kozilek",
-     "count": 4
-    },
-    {
      "cardId": "daunting_terror",
-     "count": 4
-    },
-    {
-     "cardId": "dragon_mage",
-     "count": 2
-    },
-    {
-     "cardId": "drakuseth_maw_of_flames",
      "count": 4
     },
     {
@@ -1108,7 +1084,23 @@
      "count": 4
     },
     {
+     "cardId": "primal_of_the_mountains",
+     "count": 4
+    },
+    {
+     "cardId": "shocking_sharpshooter",
+     "count": 4
+    },
+    {
+     "cardId": "lightning_bolt",
+     "count": 4
+    },
+    {
      "cardId": "char",
+     "count": 4
+    },
+    {
+     "cardId": "hordeling_outburst",
      "count": 4
     },
     {
@@ -1118,35 +1110,35 @@
     {
      "cardId": "goblin_grenade",
      "count": 4
-    },
-    {
-     "cardId": "hordeling_outburst",
-     "count": 4
-    },
-    {
-     "cardId": "lightning_bolt",
-     "count": 4
     }
    ],
    "sideboard": [
     {
-     "cardId": "abrade",
-     "count": 3
-    },
-    {
-     "cardId": "tormods_crypt",
-     "count": 4
-    },
-    {
      "cardId": "correspondence",
-     "count": 4
+     "count": 2
+    },
+    {
+     "cardId": "drakuseth_maw_of_flames",
+     "count": 2
     },
     {
      "cardId": "foxglove_dose",
+     "count": 3
+    },
+    {
+     "cardId": "intuitive_mastery",
+     "count": 2
+    },
+    {
+     "cardId": "pyroclasm",
      "count": 2
     },
     {
      "cardId": "terrain_collapse",
+     "count": 2
+    },
+    {
+     "cardId": "tormods_crypt",
      "count": 2
     }
    ]

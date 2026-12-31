@@ -148,7 +148,8 @@ export function computeLimitedRating(runs: RatingGameLike[][], rated: CardDef[],
 
 /**
  * S73 Part 2 (handoff concern 54 — the Limited rating's blind spot). The Sealed builder and the drafters pick by the
- * current table, so a card rated low goes unplayed and is never re-measured. `underSeen` names those cards; a
+ * current table, so a card rated low goes unplayed and is never re-measured. `underSeen` names those cards (seen under
+ * FORCED_MIN_SEEN times, the line since S80; it was 100, and the cards between the two swung every rebuild); a
  * FORCED-INCLUSION run (`sealed-sim --force`, `draft-cards --force`) seeds each into built decks until it has been seen
  * enough; `computeForcedLimited` gives each its Limited row from the forced runs ALONE (never pooled with an older
  * pilot's sightings, ADR-150, nor with the few the normal runs gave it), read on the FRAME of the normal runs — their
@@ -156,7 +157,7 @@ export function computeLimitedRating(runs: RatingGameLike[][], rated: CardDef[],
  * deck's own mean, so a forced card that drags its deck down is not charged for the deck.
  */
 export const FORCED_MIN_SEEN = 500;
-export function underSeen(rows: Readonly<Record<string, { limitedSeen?: number | undefined; limitedCarried?: number | undefined }>>, packCards: readonly string[], min = 100): string[] {
+export function underSeen(rows: Readonly<Record<string, { limitedSeen?: number | undefined; limitedCarried?: number | undefined }>>, packCards: readonly string[], min = FORCED_MIN_SEEN): string[] {
   return packCards.filter((id) => rows[id] && ((rows[id]!.limitedSeen ?? 0) < min || rows[id]!.limitedCarried !== undefined)).sort();
 }
 export function computeForcedLimited(baseRuns: RatingGameLike[][], forcedRuns: RatingGameLike[][], ids: readonly string[], rated: CardDef[], scaleOver: readonly string[], minSeen = 100): Record<string, LimitedRow> {

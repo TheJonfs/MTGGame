@@ -44,6 +44,11 @@
   "sourworms"
  ],
  "outRules": {},
+ "protect": {
+  "thicket": [
+   "pacifism"
+  ]
+ },
  "lists": [
   {
    "key": "skies",
@@ -249,7 +254,7 @@
      "count": 4
     }
    ],
-   "source": "S69 seed (the planner's): Naya's Thicket whole.",
+   "source": "S69 seed (the planner's): Naya's Thicket whole. S80 (Part 5): Pacifism never leaves (rating v1.9 had begun to side it out; two seeds, +4.1 ± 2.1).",
    "poolAt": 287,
    "portOf": "naya:auras"
   },

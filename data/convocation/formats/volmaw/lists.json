@@ -7,132 +7,6 @@
  },
  "archived": {},
  "guides": {
-  "abyssalume": [
-   {
-    "in": "lightning_bolt",
-    "n": 3,
-    "out": [
-     "command_of_the_depths"
-    ],
-    "when": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "flametongue_kavu",
-    "n": 2,
-    "out": [
-     "command_of_the_depths",
-     "the_jet_witch"
-    ],
-    "when": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "nekrataal",
-    "n": 2,
-    "out": [
-     "the_jet_witch"
-    ],
-    "when": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "foxglove_dose",
-    "n": 2,
-    "out": [
-     "the_jet_witch",
-     "correspondence"
-    ],
-    "when": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "flametongue_kavu",
-    "n": 2,
-    "out": [
-     "pyroclasm"
-    ],
-    "when": [
-     "shrinks"
-    ],
-    "unless": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "protocol",
-    "n": 2,
-    "out": [
-     "pyroclasm",
-     "the_meathook_massacre"
-    ],
-    "when": [
-     "shrinks"
-    ],
-    "unless": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "control_magic",
-    "n": 2,
-    "out": [
-     "the_meathook_massacre"
-    ],
-    "when": [
-     "shrinks"
-    ]
-   },
-   {
-    "in": "foxglove_dose",
-    "n": 2,
-    "out": [
-     "tidewall"
-    ],
-    "when": [
-     "shrinks"
-    ],
-    "unless": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "nyxathid",
-    "n": 2,
-    "out": [
-     "tidewall",
-     "command_of_the_depths"
-    ],
-    "when": [
-     "shrinks"
-    ]
-   },
-   {
-    "in": "lightning_bolt",
-    "n": 3,
-    "out": [
-     "command_of_the_depths"
-    ],
-    "when": [
-     "shrinks"
-    ],
-    "unless": [
-     "small",
-     "wide"
-    ]
-   }
-  ],
   "drakonyx": [
    {
     "in": "pyroclasm",
@@ -198,75 +72,65 @@
  "lists": [
   {
    "key": "mill",
-   "name": "Sultai Mill (working name)",
-   "title": "Sultai Mill (U B g)",
+   "name": "Forty-Card Mill (working name)",
+   "title": "Dimir Mill (U B)",
    "archetype": "control",
-   "source": "S77 seed: sultai's Sultai Mill (working name), the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +3 Island. The fifteen: none registered (the field builds one).",
-   "poolAt": 326,
+   "source": "S80 (rebuilt for the gate, 2026-12-30): four each of the Crab, Glimpse, Silt Spirit and Clio on sixteen lands with four Evolving Wilds; green out. 59.3 to 68.1 in matches against the seeded field (+8.8 ± 3.6, two seeds). The fifteen is the field builder's. Before it: S77 seed: sultai's Sultai Mill (working name), the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +3 Island. The fifteen: none registered (the field builds one).",
+   "poolAt": 340,
    "portOf": "sultai:mill",
    "decklist": [
     {
-     "cardId": "bayou",
-     "count": 1
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 4
+    },
+    {
+     "cardId": "evolving_wilds",
+     "count": 4
     },
     {
      "cardId": "island",
-     "count": 5
-    },
-    {
-     "cardId": "nightbower",
-     "count": 1
-    },
-    {
-     "cardId": "swamp",
-     "count": 1
-    },
-    {
-     "cardId": "thawing_glaciers",
-     "count": 1
-    },
-    {
-     "cardId": "tropical_island",
-     "count": 1
-    },
-    {
-     "cardId": "underground_sea",
-     "count": 2
+     "count": 3
     },
     {
      "cardId": "volmaw",
      "count": 1
     },
     {
-     "cardId": "watery_grave",
-     "count": 3
-    },
-    {
-     "cardId": "wrackroot",
-     "count": 1
-    },
-    {
-     "cardId": "clio_lady_of_the_depths",
-     "count": 3
-    },
-    {
      "cardId": "hedron_crab",
-     "count": 3
+     "count": 4
+    },
+    {
+     "cardId": "glimpse_the_unthinkable",
+     "count": 4
     },
     {
      "cardId": "silt_spirit",
-     "count": 3
+     "count": 4
     },
     {
-     "cardId": "tidewall",
-     "count": 2
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
     },
     {
      "cardId": "traumatizer",
-     "count": 2
+     "count": 3
     },
     {
-     "cardId": "zinnia_the_undertow",
+     "cardId": "counterspell",
+     "count": 3
+    },
+    {
+     "cardId": "control_magic",
+     "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "abyssalume",
      "count": 2
     },
     {
@@ -274,16 +138,28 @@
      "count": 2
     },
     {
-     "cardId": "counterspell",
+     "cardId": "essence_scatter",
      "count": 2
     },
     {
-     "cardId": "essence_scatter",
+     "cardId": "faerie_macabre",
+     "count": 2
+    },
+    {
+     "cardId": "tendrils_of_corruption",
+     "count": 3
+    },
+    {
+     "cardId": "tidewall",
      "count": 1
     },
     {
-     "cardId": "glimpse_the_unthinkable",
-     "count": 3
+     "cardId": "tormods_crypt",
+     "count": 2
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 1
     }
    ]
   },
@@ -292,52 +168,62 @@
    "name": "the Undertow",
    "title": "Dimir Mill (U B)",
    "archetype": "control",
-   "source": "S77 seed: esper's the Undertow, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +3 Island. The fifteen: none registered (the field builds one).",
-   "poolAt": 326,
+   "source": "S80 (rebuilt for the gate, 2026-12-30): four each of the Crab, Glimpse, Tome Scour, Clio, Traumatizer and Command of the Depths on fifteen lands. 55.7 to 72.4 in matches against the seeded field (+16.7 ± 3.7, two seeds). The fifteen is the field builder's. Before it: S77 seed: esper's the Undertow, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Jet, 1 Mox Sapphire; +3 Island. The fifteen: none registered (the field builds one).",
+   "poolAt": 340,
    "portOf": "esper:undertow",
    "decklist": [
     {
-     "cardId": "evolving_wilds",
-     "count": 3
-    },
-    {
-     "cardId": "island",
-     "count": 6
-    },
-    {
-     "cardId": "swamp",
-     "count": 2
-    },
-    {
-     "cardId": "thawing_glaciers",
-     "count": 1
-    },
-    {
      "cardId": "underground_sea",
-     "count": 2
+     "count": 4
     },
     {
      "cardId": "watery_grave",
-     "count": 3
+     "count": 4
     },
     {
-     "cardId": "clio_lady_of_the_depths",
-     "count": 3
+     "cardId": "evolving_wilds",
+     "count": 4
     },
     {
-     "cardId": "hedron_crab",
-     "count": 3
-    },
-    {
-     "cardId": "tidewall",
-     "count": 3
-    },
-    {
-     "cardId": "traumatizer",
+     "cardId": "island",
      "count": 2
     },
     {
-     "cardId": "vampire_nighthawk",
+     "cardId": "volmaw",
+     "count": 1
+    },
+    {
+     "cardId": "hedron_crab",
+     "count": 4
+    },
+    {
+     "cardId": "glimpse_the_unthinkable",
+     "count": 4
+    },
+    {
+     "cardId": "tome_scour",
+     "count": 4
+    },
+    {
+     "cardId": "clio_lady_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 4
+    },
+    {
+     "cardId": "command_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "control_magic",
+     "count": 1
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "abyssalume",
      "count": 2
     },
     {
@@ -345,20 +231,28 @@
      "count": 2
     },
     {
-     "cardId": "counterspell",
+     "cardId": "essence_scatter",
      "count": 2
     },
     {
-     "cardId": "essence_scatter",
-     "count": 1
+     "cardId": "faerie_macabre",
+     "count": 2
     },
     {
-     "cardId": "glimpse_the_unthinkable",
+     "cardId": "tendrils_of_corruption",
      "count": 3
     },
     {
-     "cardId": "tome_scour",
+     "cardId": "tidewall",
+     "count": 1
+    },
+    {
+     "cardId": "tormods_crypt",
      "count": 2
+    },
+    {
+     "cardId": "wall_of_air",
+     "count": 1
     }
    ]
   },
@@ -505,16 +399,28 @@
    "name": "Grixis Abyss",
    "title": "Grixis Abyss (U B r)",
    "archetype": "midrange",
-   "source": "S77 seed: grixis's Grixis Abyss, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 Time Walk; +2 Undermine, 5 Swamp. The fifteen: carried whole.",
-   "poolAt": 326,
+   "source": "S80 (rebuilt for the gate, 2026-12-30): four each of Clio, Nighthawk, Command, Flametongue Kavu and Bolt, three Nekrataal, on seventeen lands, all duals; the one-ofs out. The guardian’s list, a first draft for Chris. 44.6 to 64.5 in matches against the seeded field (+19.9 ± 3.6, two seeds). The fifteen is the field builder's. Before it: S77 seed: grixis's Grixis Abyss, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Demonic Tutor, 1 Library of Alexandria, 1 Mox Jet, 1 Mox Ruby, 1 Mox Sapphire, 1 Time Walk; +2 Undermine, 5 Swamp. The fifteen: carried whole.",
+   "poolAt": 340,
    "portOf": "grixis:abyssalume",
    "decklist": [
     {
-     "cardId": "badlands",
+     "cardId": "underground_sea",
+     "count": 4
+    },
+    {
+     "cardId": "watery_grave",
+     "count": 4
+    },
+    {
+     "cardId": "volcanic_island",
      "count": 3
     },
     {
-     "cardId": "barren_moor",
+     "cardId": "badlands",
+     "count": 4
+    },
+    {
+     "cardId": "volmaw",
      "count": 1
     },
     {
@@ -522,106 +428,62 @@
      "count": 1
     },
     {
-     "cardId": "lonely_sandbar",
-     "count": 1
-    },
-    {
-     "cardId": "swamp",
-     "count": 3
-    },
-    {
-     "cardId": "tallyflame_court",
-     "count": 1
-    },
-    {
-     "cardId": "underground_sea",
-     "count": 3
-    },
-    {
-     "cardId": "volcanic_island",
-     "count": 3
-    },
-    {
-     "cardId": "watery_grave",
-     "count": 3
-    },
-    {
-     "cardId": "abyssalume",
-     "count": 1
-    },
-    {
      "cardId": "clio_lady_of_the_depths",
-     "count": 3
-    },
-    {
-     "cardId": "drana_kalastria_bloodchief",
-     "count": 1
-    },
-    {
-     "cardId": "flametongue_kavu",
-     "count": 1
-    },
-    {
-     "cardId": "the_jet_witch",
-     "count": 2
-    },
-    {
-     "cardId": "tidewall",
-     "count": 2
+     "count": 4
     },
     {
      "cardId": "vampire_nighthawk",
-     "count": 2
+     "count": 4
     },
     {
      "cardId": "command_of_the_depths",
+     "count": 4
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 4
+    },
+    {
+     "cardId": "nekrataal",
      "count": 3
     },
     {
-     "cardId": "correspondence",
-     "count": 1
+     "cardId": "lightning_bolt",
+     "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "control_magic",
+     "count": 2
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 2
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 2
+    },
+    {
+     "cardId": "phyrexian_purge",
+     "count": 3
     },
     {
      "cardId": "pyroclasm",
      "count": 2
     },
     {
-     "cardId": "the_meathook_massacre",
-     "count": 2
-    },
-    {
-     "cardId": "undermine",
+     "cardId": "tidewall",
      "count": 1
-    }
-   ],
-   "sideboard": [
+    },
     {
-     "cardId": "foxglove_dose",
+     "cardId": "tormods_crypt",
      "count": 2
     },
     {
-     "cardId": "protocol",
-     "count": 2
-    },
-    {
-     "cardId": "nyxathid",
-     "count": 2
-    },
-    {
-     "cardId": "control_magic",
-     "count": 2
-    },
-    {
-     "cardId": "nekrataal",
-     "count": 2
-    },
-    {
-     "cardId": "flametongue_kavu",
-     "count": 2
-    },
-    {
-     "cardId": "lightning_bolt",
-     "count": 3
+     "cardId": "traumatizer",
+     "count": 1
     }
    ]
   },
@@ -715,69 +577,83 @@
    "name": "the Stampede",
    "title": "Gruul Stompy (R G)",
    "archetype": "aggro",
-   "source": "S77 seed: jund's the Stampede, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Emerald, 1 Mox Ruby; +3 Forest. The fifteen: none registered (the field builds one).",
-   "poolAt": 326,
+   "source": "S80 (rebuilt for the gate, 2026-12-30): four of each threat on fourteen lands: Llanowar Elves, Dungrove Elder, Gaean Wurm, Rancor, Lightning Bolt, Flametongue Kavu. 61.6 to 72.5 in matches against the seeded field (+10.8 ± 3.5, two seeds). The fifteen is the field builder's. Before it: S77 seed: jund's the Stampede, the builder's repair under Volmaw's rule, then scaled to 40 (lands in proportion). The sixty: −1 Black Lotus, 1 Mox Emerald, 1 Mox Ruby; +3 Forest. The fifteen: none registered (the field builds one).",
+   "poolAt": 340,
    "portOf": "jund:stompy",
    "decklist": [
     {
-     "cardId": "forest",
-     "count": 8
-    },
-    {
-     "cardId": "mountain",
-     "count": 1
-    },
-    {
      "cardId": "stomping_ground",
-     "count": 3
+     "count": 4
     },
     {
      "cardId": "taiga",
-     "count": 3
+     "count": 4
     },
     {
-     "cardId": "baru_wurmspeaker",
-     "count": 1
-    },
-    {
-     "cardId": "birds_of_paradise",
-     "count": 1
-    },
-    {
-     "cardId": "centaur_courser",
-     "count": 3
-    },
-    {
-     "cardId": "dungrove_elder",
-     "count": 3
-    },
-    {
-     "cardId": "flametongue_kavu",
-     "count": 3
-    },
-    {
-     "cardId": "gaean_wurm",
-     "count": 2
+     "cardId": "forest",
+     "count": 6
     },
     {
      "cardId": "llanowar_elves",
-     "count": 3
+     "count": 4
     },
     {
-     "cardId": "reapers_forerunner",
-     "count": 2
+     "cardId": "dungrove_elder",
+     "count": 4
+    },
+    {
+     "cardId": "gaean_wurm",
+     "count": 4
+    },
+    {
+     "cardId": "rancor",
+     "count": 4
+    },
+    {
+     "cardId": "lightning_bolt",
+     "count": 4
+    },
+    {
+     "cardId": "flametongue_kavu",
+     "count": 4
     },
     {
      "cardId": "rumbling_baloth",
      "count": 2
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "airship_crash",
+     "count": 2
     },
     {
-     "cardId": "lightning_bolt",
+     "cardId": "clutch_guard",
+     "count": 2
+    },
+    {
+     "cardId": "domain_pouncer",
+     "count": 1
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 2
+    },
+    {
+     "cardId": "foxglove_dose",
      "count": 3
     },
     {
-     "cardId": "rancor",
+     "cardId": "savage_twister",
      "count": 2
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 2
+    },
+    {
+     "cardId": "wall_of_blossoms",
+     "count": 1
     }
    ]
   },

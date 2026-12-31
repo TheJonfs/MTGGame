@@ -872,6 +872,60 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
   ]
  },
  {
+  "key": "naya:warband",
+  "fifteen": [
+   {
+    "cardId": "corontzasol",
+    "count": 2
+   },
+   {
+    "cardId": "disenchant",
+    "count": 2
+   },
+   {
+    "cardId": "domain_pouncer",
+    "count": 1
+   },
+   {
+    "cardId": "lumen_the_hearth_fire",
+    "count": 1
+   },
+   {
+    "cardId": "mox_emerald",
+    "count": 1
+   },
+   {
+    "cardId": "tormods_crypt",
+    "count": 2
+   },
+   {
+    "cardId": "wall_of_reverence",
+    "count": 1
+   },
+   {
+    "cardId": "flametongue_kavu",
+    "count": 2
+   },
+   {
+    "cardId": "swords_to_plowshares",
+    "count": 3
+   }
+  ],
+  "rows": [
+   {
+    "in": "flametongue_kavu",
+    "n": 2,
+    "out": [
+     "goblin_piker"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
   "key": "esper:locks",
   "fifteen": [
    {
@@ -1685,6 +1739,66 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
     ],
     "unless": [
      "wide"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "jund:ashen",
+  "fifteen": [
+   {
+    "cardId": "daunting_terror",
+    "count": 2
+   },
+   {
+    "cardId": "drana_kalastria_bloodchief",
+    "count": 2
+   },
+   {
+    "cardId": "faerie_macabre",
+    "count": 2
+   },
+   {
+    "cardId": "phyrexian_purge",
+    "count": 3
+   },
+   {
+    "cardId": "pyroclasm",
+    "count": 2
+   },
+   {
+    "cardId": "shocking_sharpshooter",
+    "count": 1
+   },
+   {
+    "cardId": "tormods_crypt",
+    "count": 2
+   },
+   {
+    "cardId": "wall_of_razors",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "drana_kalastria_bloodchief",
+    "n": 2,
+    "out": [
+     "typhoid_rats"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   },
+   {
+    "in": "daunting_terror",
+    "n": 2,
+    "out": [
+     "typhoid_rats"
+    ],
+    "when": [
+     "creatureDeck"
     ]
    }
   ],
@@ -3658,293 +3772,6 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
   "only": true
  },
  {
-  "key": "volmaw:abyssalume",
-  "fifteen": [
-   {
-    "cardId": "foxglove_dose",
-    "count": 2
-   },
-   {
-    "cardId": "protocol",
-    "count": 2
-   },
-   {
-    "cardId": "nyxathid",
-    "count": 2
-   },
-   {
-    "cardId": "control_magic",
-    "count": 2
-   },
-   {
-    "cardId": "nekrataal",
-    "count": 2
-   },
-   {
-    "cardId": "flametongue_kavu",
-    "count": 2
-   },
-   {
-    "cardId": "lightning_bolt",
-    "count": 3
-   }
-  ],
-  "rows": [
-   {
-    "in": "lightning_bolt",
-    "n": 3,
-    "out": [
-     "command_of_the_depths"
-    ],
-    "when": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "flametongue_kavu",
-    "n": 2,
-    "out": [
-     "command_of_the_depths",
-     "the_jet_witch"
-    ],
-    "when": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "nekrataal",
-    "n": 2,
-    "out": [
-     "the_jet_witch"
-    ],
-    "when": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "foxglove_dose",
-    "n": 2,
-    "out": [
-     "the_jet_witch",
-     "correspondence"
-    ],
-    "when": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "flametongue_kavu",
-    "n": 2,
-    "out": [
-     "pyroclasm"
-    ],
-    "when": [
-     "shrinks"
-    ],
-    "unless": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "protocol",
-    "n": 2,
-    "out": [
-     "pyroclasm",
-     "the_meathook_massacre"
-    ],
-    "when": [
-     "shrinks"
-    ],
-    "unless": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "control_magic",
-    "n": 2,
-    "out": [
-     "the_meathook_massacre"
-    ],
-    "when": [
-     "shrinks"
-    ]
-   },
-   {
-    "in": "foxglove_dose",
-    "n": 2,
-    "out": [
-     "tidewall"
-    ],
-    "when": [
-     "shrinks"
-    ],
-    "unless": [
-     "small",
-     "wide"
-    ]
-   },
-   {
-    "in": "nyxathid",
-    "n": 2,
-    "out": [
-     "tidewall",
-     "command_of_the_depths"
-    ],
-    "when": [
-     "shrinks"
-    ]
-   },
-   {
-    "in": "lightning_bolt",
-    "n": 3,
-    "out": [
-     "command_of_the_depths"
-    ],
-    "when": [
-     "shrinks"
-    ],
-    "unless": [
-     "small",
-     "wide"
-    ]
-   }
-  ]
- },
- {
-  "key": "volmaw:drakonyx",
-  "fifteen": [
-   {
-    "cardId": "voracious_cobra",
-    "count": 4
-   },
-   {
-    "cardId": "pyroclasm",
-    "count": 4
-   },
-   {
-    "cardId": "seasoned_pyromancer",
-    "count": 4
-   },
-   {
-    "cardId": "the_ruby_tyrant",
-    "count": 3
-   }
-  ],
-  "rows": [
-   {
-    "in": "pyroclasm",
-    "n": 4,
-    "out": [
-     "birds_of_paradise"
-    ],
-    "when": [
-     "wide"
-    ]
-   },
-   {
-    "in": "voracious_cobra",
-    "n": 4,
-    "out": [
-     "manaba"
-    ],
-    "when": [
-     "wide"
-    ]
-   },
-   {
-    "in": "the_ruby_tyrant",
-    "n": 3,
-    "out": [
-     "the_emerald_keeper"
-    ],
-    "when": [
-     "wide"
-    ]
-   }
-  ],
-  "only": true
- },
- {
-  "key": "volmaw:hydrorock",
-  "fifteen": [
-   {
-    "cardId": "dungrove_elder",
-    "count": 4
-   },
-   {
-    "cardId": "putrefy",
-    "count": 1
-   },
-   {
-    "cardId": "the_meathook_massacre",
-    "count": 2
-   },
-   {
-    "cardId": "the_reeve",
-    "count": 1
-   },
-   {
-    "cardId": "drana_kalastria_bloodchief",
-    "count": 1
-   },
-   {
-    "cardId": "tendrils_of_corruption",
-    "count": 1
-   },
-   {
-    "cardId": "poison_tip_archer",
-    "count": 1
-   },
-   {
-    "cardId": "nekrataal",
-    "count": 1
-   },
-   {
-    "cardId": "seraphina_the_initiative",
-    "count": 1
-   },
-   {
-    "cardId": "vampire_nighthawk",
-    "count": 1
-   },
-   {
-    "cardId": "control_magic",
-    "count": 1
-   }
-  ],
-  "rows": [
-   {
-    "in": "putrefy",
-    "n": 2,
-    "out": [
-     "seedborn_muse",
-     "mystic_snake"
-    ],
-    "when": [
-     "creatureDeck",
-     "relics"
-    ]
-   },
-   {
-    "in": "tendrils_of_corruption",
-    "n": 1,
-    "out": [
-     "unearth"
-    ],
-    "when": [
-     "creatureDeck"
-    ]
-   }
-  ],
-  "only": true
- },
- {
   "key": "burnfallow:drakonyx",
   "fifteen": [
    {
@@ -4410,67 +4237,142 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
   "only": true
  },
  {
-  "key": "nightbower:drakonyx",
+  "key": "burnfallow:monoblue",
   "fifteen": [
    {
+    "cardId": "wall_of_air",
+    "count": 4
+   },
+   {
+    "cardId": "traumatizer",
+    "count": 3
+   },
+   {
+    "cardId": "gravitational_shift",
+    "count": 3
+   },
+   {
+    "cardId": "protocol",
+    "count": 2
+   },
+   {
+    "cardId": "tidewall",
+    "count": 2
+   },
+   {
+    "cardId": "faerie_formation",
+    "count": 1
+   }
+  ],
+  "rows": [
+   {
+    "in": "gravitational_shift",
+    "n": 3,
+    "out": [
+     "clique_caller"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "traumatizer",
+    "n": 3,
+    "out": [
+     "protocol",
+     "correspondence"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "wall_of_air",
+    "n": 4,
+    "out": [
+     "control_magic",
+     "correspondence",
+     "silt_spirit"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "faerie_formation",
+    "n": 1,
+    "out": [
+     "silt_spirit"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "protocol",
+    "n": 2,
+    "out": [
+     "tidewall",
+     "snap"
+    ],
+    "when": [
+     "creatureDeck",
+     "large",
+     "small",
+     "counters",
+     "killers",
+     "shrinks"
+    ],
+    "unless": [
+     "wide"
+    ]
+   },
+   {
+    "in": "wall_of_air",
+    "n": 4,
+    "out": [
+     "the_sapphire_sage",
+     "snap",
+     "clique_caller"
+    ],
+    "when": [
+     "small"
+    ],
+    "unless": [
+     "wide"
+    ]
+   },
+   {
+    "in": "tidewall",
+    "n": 2,
+    "out": [
+     "silt_spirit"
+    ],
+    "when": [
+     "wide"
+    ]
+   }
+  ],
+  "only": true
+ },
+ {
+  "key": "volmaw:drakonyx",
+  "fifteen": [
+   {
+    "cardId": "voracious_cobra",
+    "count": 4
+   },
+   {
     "cardId": "pyroclasm",
-    "count": 1
+    "count": 4
    },
    {
-    "cardId": "airship_crash",
-    "count": 1
+    "cardId": "seasoned_pyromancer",
+    "count": 4
    },
    {
-    "cardId": "correspondence",
-    "count": 1
-   },
-   {
-    "cardId": "faerie_macabre",
-    "count": 1
-   },
-   {
-    "cardId": "foxglove_dose",
-    "count": 1
-   },
-   {
-    "cardId": "goblin_grenade",
-    "count": 1
-   },
-   {
-    "cardId": "harmonize",
-    "count": 1
-   },
-   {
-    "cardId": "intuitive_mastery",
-    "count": 1
-   },
-   {
-    "cardId": "lightning_bolt",
-    "count": 1
-   },
-   {
-    "cardId": "molten_rain",
-    "count": 1
-   },
-   {
-    "cardId": "rancor",
-    "count": 1
-   },
-   {
-    "cardId": "shocking_sharpshooter",
-    "count": 1
-   },
-   {
-    "cardId": "terrain_collapse",
-    "count": 1
-   },
-   {
-    "cardId": "char",
-    "count": 1
-   },
-   {
-    "cardId": "tormods_crypt",
-    "count": 1
+    "cardId": "the_ruby_tyrant",
+    "count": 3
    }
   ],
   "rows": [
@@ -4483,15 +4385,51 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
     "when": [
      "wide"
     ]
+   },
+   {
+    "in": "voracious_cobra",
+    "n": 4,
+    "out": [
+     "manaba"
+    ],
+    "when": [
+     "wide"
+    ]
+   },
+   {
+    "in": "the_ruby_tyrant",
+    "n": 3,
+    "out": [
+     "the_emerald_keeper"
+    ],
+    "when": [
+     "wide"
+    ]
    }
   ],
   "only": true
  },
  {
-  "key": "nightbower:hydrorock",
+  "key": "volmaw:hydrorock",
   "fifteen": [
    {
     "cardId": "dungrove_elder",
+    "count": 4
+   },
+   {
+    "cardId": "putrefy",
+    "count": 1
+   },
+   {
+    "cardId": "the_meathook_massacre",
+    "count": 2
+   },
+   {
+    "cardId": "the_reeve",
+    "count": 1
+   },
+   {
+    "cardId": "drana_kalastria_bloodchief",
     "count": 1
    },
    {
@@ -4499,59 +4437,39 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
     "count": 1
    },
    {
+    "cardId": "poison_tip_archer",
+    "count": 1
+   },
+   {
     "cardId": "nekrataal",
     "count": 1
    },
    {
-    "cardId": "aether_mutation",
+    "cardId": "seraphina_the_initiative",
     "count": 1
    },
    {
-    "cardId": "airship_crash",
+    "cardId": "vampire_nighthawk",
     "count": 1
    },
    {
-    "cardId": "doom_blade",
-    "count": 1
-   },
-   {
-    "cardId": "essence_scatter",
-    "count": 1
-   },
-   {
-    "cardId": "faerie_formation",
-    "count": 1
-   },
-   {
-    "cardId": "glory_hound",
-    "count": 1
-   },
-   {
-    "cardId": "terrain_collapse",
-    "count": 1
-   },
-   {
-    "cardId": "arcanis_the_omnipotent",
-    "count": 1
-   },
-   {
-    "cardId": "undead_gargantuan",
-    "count": 1
-   },
-   {
-    "cardId": "bitterblossom",
-    "count": 1
-   },
-   {
-    "cardId": "tidewall",
-    "count": 1
-   },
-   {
-    "cardId": "protocol",
+    "cardId": "control_magic",
     "count": 1
    }
   ],
   "rows": [
+   {
+    "in": "putrefy",
+    "n": 2,
+    "out": [
+     "seedborn_muse",
+     "mystic_snake"
+    ],
+    "when": [
+     "creatureDeck",
+     "relics"
+    ]
+   },
    {
     "in": "tendrils_of_corruption",
     "n": 1,
@@ -4719,131 +4637,6 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
     ]
    }
   ]
- },
- {
-  "key": "nightbower:marducontrol",
-  "fifteen": [
-   {
-    "cardId": "tormods_crypt",
-    "count": 1
-   },
-   {
-    "cardId": "faerie_macabre",
-    "count": 1
-   },
-   {
-    "cardId": "pyroclasm",
-    "count": 1
-   },
-   {
-    "cardId": "correspondence",
-    "count": 1
-   },
-   {
-    "cardId": "daunting_terror",
-    "count": 1
-   },
-   {
-    "cardId": "discontinuous_flash",
-    "count": 1
-   },
-   {
-    "cardId": "disenchant",
-    "count": 1
-   },
-   {
-    "cardId": "domain_pouncer",
-    "count": 1
-   },
-   {
-    "cardId": "drakuseth_maw_of_flames",
-    "count": 1
-   },
-   {
-    "cardId": "foxglove_dose",
-    "count": 1
-   },
-   {
-    "cardId": "intuitive_mastery",
-    "count": 1
-   },
-   {
-    "cardId": "terrain_collapse",
-    "count": 1
-   },
-   {
-    "cardId": "lightning_bolt",
-    "count": 1
-   },
-   {
-    "cardId": "wall_of_reverence",
-    "count": 1
-   },
-   {
-    "cardId": "tendrils_of_corruption",
-    "count": 1
-   }
-  ],
-  "rows": [
-   {
-    "in": "tormods_crypt",
-    "n": 3,
-    "out": [
-     "swords_to_plowshares",
-     "vindicate"
-    ],
-    "when": [
-     "graveyard"
-    ]
-   },
-   {
-    "in": "faerie_macabre",
-    "n": 2,
-    "out": [
-     "the_usher"
-    ],
-    "when": [
-     "graveyard"
-    ]
-   },
-   {
-    "in": "faerie_macabre",
-    "n": 1,
-    "out": [
-     "vindicate"
-    ],
-    "when": [
-     "graveyard"
-    ]
-   },
-   {
-    "in": "pyroclasm",
-    "n": 3,
-    "out": [
-     "swords_to_plowshares",
-     "vindicate",
-     "phyrexian_purge"
-    ],
-    "when": [
-     "small"
-    ],
-    "unless": [
-     "large"
-    ]
-   },
-   {
-    "in": "pyroclasm",
-    "n": 3,
-    "out": [
-     "soul_warden",
-     "blood_artist"
-    ],
-    "when": [
-     "small"
-    ]
-   }
-  ],
-  "only": true
  },
  {
   "key": "open-no-power:hydrorock",
@@ -5333,7 +5126,7 @@ export const SIDEBOARD_GUIDES: readonly SideboardGuide[] = [
 
 /** S62 (ADR-176): the `small` and `large` shapes' thresholds by format — the Open's as measured since S59; another
  * format's the counts at the same ranks of its own field (sideboard-ai.SHAPE_RANKS). */
-export const SHAPE_SCALES: Record<string, { small: number; large: number }> = {"open":{"small":15,"large":8},"peasant":{"small":20,"large":4},"naya":{"small":18,"large":3},"esper":{"small":10,"large":8},"mardu":{"small":18,"large":3},"grixis":{"small":15,"large":3},"jund":{"small":20,"large":3},"jeskai":{"small":12,"large":3},"sultai":{"small":14,"large":8},"abzan":{"small":18,"large":8},"temur":{"small":18,"large":2},"bant":{"small":16,"large":7},"bodies":{"small":22,"large":6},"nothing-dear":{"small":18,"large":2},"nothing-sudden":{"small":22,"large":4},"nothing-weak":{"small":2,"large":15},"hearthspire":{"small":14,"large":10},"volmaw":{"small":8,"large":5},"burnfallow":{"small":14,"large":8},"nightbower":{"small":10,"large":12},"open-no-power":{"small":14,"large":8}};
+export const SHAPE_SCALES: Record<string, { small: number; large: number }> = {"open":{"small":15,"large":8},"peasant":{"small":20,"large":4},"naya":{"small":18,"large":3},"esper":{"small":10,"large":8},"mardu":{"small":18,"large":3},"grixis":{"small":15,"large":3},"jund":{"small":20,"large":3},"jeskai":{"small":12,"large":3},"sultai":{"small":14,"large":8},"abzan":{"small":18,"large":8},"temur":{"small":18,"large":2},"bant":{"small":16,"large":7},"bodies":{"small":22,"large":6},"nothing-dear":{"small":18,"large":2},"nothing-sudden":{"small":22,"large":4},"nothing-weak":{"small":2,"large":15},"hearthspire":{"small":14,"large":10},"burnfallow":{"small":14,"large":8},"volmaw":{"small":8,"large":5},"nightbower":{"small":10,"large":12},"open-no-power":{"small":14,"large":8}};
 
 /** S61 (Part 2): the out-rule adopted per list (matched by its sixty), where it measured a gain. */
 export const SIDEBOARD_OUT_RULES: readonly { key: string; sixty: { cardId: string; count: number }[]; out61: { small?: boolean; spells?: boolean; graveyard?: boolean } }[] = [
@@ -5654,6 +5447,269 @@ export const SIDEBOARD_OUT_RULES: readonly { key: string; sixty: { cardId: strin
  }
 ];
 
+/** S80 (ADR-208): the cards a list never sides out (matched by its format and its sixty). */
+export const SIDEBOARD_PROTECT: readonly { format: string; key: string; sixty: { cardId: string; count: number }[]; protect: string[] }[] = [
+ {
+  "format": "abzan",
+  "key": "abzantokens",
+  "sixty": [
+   {
+    "cardId": "scrubland",
+    "count": 4
+   },
+   {
+    "cardId": "godless_shrine",
+    "count": 4
+   },
+   {
+    "cardId": "obsidian_observatory",
+    "count": 1
+   },
+   {
+    "cardId": "plains",
+    "count": 4
+   },
+   {
+    "cardId": "temple_garden",
+    "count": 2
+   },
+   {
+    "cardId": "nightbower",
+    "count": 1
+   },
+   {
+    "cardId": "swamp",
+    "count": 1
+   },
+   {
+    "cardId": "bayou",
+    "count": 2
+   },
+   {
+    "cardId": "savannah",
+    "count": 2
+   },
+   {
+    "cardId": "black_lotus",
+    "count": 1
+   },
+   {
+    "cardId": "mox_pearl",
+    "count": 1
+   },
+   {
+    "cardId": "mox_emerald",
+    "count": 1
+   },
+   {
+    "cardId": "raise_the_alarm",
+    "count": 4
+   },
+   {
+    "cardId": "bitterblossom",
+    "count": 4
+   },
+   {
+    "cardId": "shadow_summoning",
+    "count": 3
+   },
+   {
+    "cardId": "captain_of_the_watch",
+    "count": 3
+   },
+   {
+    "cardId": "isaura_the_levy",
+    "count": 2
+   },
+   {
+    "cardId": "emeria_angel",
+    "count": 3
+   },
+   {
+    "cardId": "glorious_anthem",
+    "count": 4
+   },
+   {
+    "cardId": "harmonize",
+    "count": 2
+   },
+   {
+    "cardId": "rampaging_baloths",
+    "count": 2
+   },
+   {
+    "cardId": "soul_warden",
+    "count": 4
+   },
+   {
+    "cardId": "karmic_mentor",
+    "count": 2
+   },
+   {
+    "cardId": "swords_to_plowshares",
+    "count": 3
+   }
+  ],
+  "protect": [
+   "soul_warden"
+  ]
+ },
+ {
+  "format": "bant",
+  "key": "thicket",
+  "sixty": [
+   {
+    "cardId": "savannah",
+    "count": 4
+   },
+   {
+    "cardId": "temple_garden",
+    "count": 4
+   },
+   {
+    "cardId": "forest",
+    "count": 8
+   },
+   {
+    "cardId": "plains",
+    "count": 5
+   },
+   {
+    "cardId": "shevelport",
+    "count": 1
+   },
+   {
+    "cardId": "black_lotus",
+    "count": 1
+   },
+   {
+    "cardId": "mox_emerald",
+    "count": 1
+   },
+   {
+    "cardId": "mox_pearl",
+    "count": 1
+   },
+   {
+    "cardId": "gladecover_scout",
+    "count": 4
+   },
+   {
+    "cardId": "blurred_mongoose",
+    "count": 4
+   },
+   {
+    "cardId": "ovna_the_enchantress",
+    "count": 4
+   },
+   {
+    "cardId": "dungrove_elder",
+    "count": 4
+   },
+   {
+    "cardId": "the_emerald_keeper",
+    "count": 2
+   },
+   {
+    "cardId": "rancor",
+    "count": 4
+   },
+   {
+    "cardId": "blanchwood_armor",
+    "count": 4
+   },
+   {
+    "cardId": "spirit_link",
+    "count": 1
+   },
+   {
+    "cardId": "pacifism",
+    "count": 4
+   },
+   {
+    "cardId": "angelic_destiny",
+    "count": 4
+   }
+  ],
+  "protect": [
+   "pacifism"
+  ]
+ },
+ {
+  "format": "nothing-dear",
+  "key": "tally",
+  "sixty": [
+   {
+    "cardId": "volcanic_island",
+    "count": 4
+   },
+   {
+    "cardId": "steam_vents",
+    "count": 4
+   },
+   {
+    "cardId": "mountain",
+    "count": 9
+   },
+   {
+    "cardId": "island",
+    "count": 4
+   },
+   {
+    "cardId": "tallyflame_court",
+    "count": 1
+   },
+   {
+    "cardId": "forgotten_cave",
+    "count": 1
+   },
+   {
+    "cardId": "young_pyromancer",
+    "count": 4
+   },
+   {
+    "cardId": "guttersnipe",
+    "count": 4
+   },
+   {
+    "cardId": "lightning_bolt",
+    "count": 4
+   },
+   {
+    "cardId": "shock",
+    "count": 4
+   },
+   {
+    "cardId": "char",
+    "count": 4
+   },
+   {
+    "cardId": "brainstorm",
+    "count": 4
+   },
+   {
+    "cardId": "counterspell",
+    "count": 3
+   },
+   {
+    "cardId": "flametongue_kavu",
+    "count": 4
+   },
+   {
+    "cardId": "control_magic",
+    "count": 2
+   },
+   {
+    "cardId": "storm_shaman",
+    "count": 4
+   }
+  ],
+  "protect": [
+   "counterspell"
+  ]
+ }
+];
+
 /** S67 (ADR-188): each format's list (`<format>:<key>`) → the guide its registered fifteen has — a guide belongs to its list. */
 export const LIST_GUIDES: Record<string, string> = {
  "open:locks": "locks",
@@ -5666,6 +5722,7 @@ export const LIST_GUIDES: Record<string, string> = {
  "peasant:bw": "peasant:bw",
  "peasant:wskies": "peasant:wskies",
  "naya:snakes": "naya:snakes",
+ "naya:warband": "naya:warband",
  "esper:levy": "levy",
  "esper:locks": "esper:locks",
  "esper:wbcontrol": "esper:wbcontrol",
@@ -5677,6 +5734,7 @@ export const LIST_GUIDES: Record<string, string> = {
  "grixis:massacrats": "grixis:massacrats",
  "grixis:abyssalume": "grixis:abyssalume",
  "grixis:monoblue": "grixis:monoblue",
+ "jund:ashen": "jund:ashen",
  "jund:dragons": "jund:dragons",
  "jeskai:skies": "jeskai:skies",
  "jeskai:minefield": "jeskai:minefield",
@@ -5708,17 +5766,14 @@ export const LIST_GUIDES: Record<string, string> = {
  "hearthspire:hydrorock": "hearthspire:hydrorock",
  "hearthspire:abyssalume": "hearthspire:abyssalume",
  "hearthspire:ordersnakes": "hearthspire:ordersnakes",
- "volmaw:abyssalume": "grixis:abyssalume",
- "volmaw:drakonyx": "temur:drakonyx",
- "volmaw:hydrorock": "volmaw:hydrorock",
  "burnfallow:drakonyx": "temur:drakonyx",
  "burnfallow:hydrorock": "burnfallow:hydrorock",
  "burnfallow:abyssalume": "grixis:abyssalume",
  "burnfallow:marducontrol": "marducontrol",
- "nightbower:drakonyx": "nightbower:drakonyx",
- "nightbower:hydrorock": "nightbower:hydrorock",
+ "burnfallow:monoblue": "grixis:monoblue",
+ "volmaw:drakonyx": "temur:drakonyx",
+ "volmaw:hydrorock": "volmaw:hydrorock",
  "nightbower:abyssalume": "nightbower:abyssalume",
- "nightbower:marducontrol": "nightbower:marducontrol",
  "open-no-power:hydrorock": "open-no-power:hydrorock",
  "open-no-power:marducontrol": "open-no-power:marducontrol",
  "open-no-power:massocrafts": "sultai:massocrafts",

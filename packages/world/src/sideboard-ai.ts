@@ -30,13 +30,13 @@ import type { Decklist } from "./state.js";
 import { isBasic } from "./legality.js";
 import { cardRating, type CardRatingTable } from "./rating.js";
 import { PLANS, matchPlan, planPieces } from "@shandalar/agents";
-import { LIST_GUIDES, SHAPE_SCALES, SIDEBOARD_GUIDES, SIDEBOARD_OUT_RULES } from "./sideboard-guides.generated.js";
+import { LIST_GUIDES, SHAPE_SCALES, SIDEBOARD_GUIDES, SIDEBOARD_OUT_RULES, SIDEBOARD_PROTECT } from "./sideboard-guides.generated.js";
 
 export const AI_SIDEBOARD = { relicsSeen: 3, creaturesSeen: 15, perRule: 2 } as const;
 /** `betterOnly`: an answer comes in only for a card it out-rates. A Limited deck's last cards are filler, and any
  * answer beats them; a tuned sixty's lowest-rated card is often what the deck runs on (measured: without it the
  * Levy, the Sweep, the Wurmspeaker and the Warband each lost about three points by sideboarding). */
-export type AiSideboardTerms = { relicsSeen: number; creaturesSeen: number; perRule: number; betterOnly?: boolean; /** S55, rule 4: the opponent's copies of graveyard cards that bring it on, and how many answers come in */ graveyardSeen?: number; graveyardIn?: number; /** S56: rule 3 off, and rules 1–2 never take a counterspell out (measured for Constructed) */ countersStay?: boolean; /** S56, rules 5–8: each present only where the rule runs */ shapes?: SideboardShapes; /** S57 (Part 4): WHAT LEAVES */ outRule?: SideboardOutRule; /** S58: sideboard by the rules even where the fifteen has a guide (the measure beside it) */ noGuide?: boolean; /** S58 (measuring): the guide without the rows that bring these cards in */ guideDrop?: string[]; /** post-S59 (measuring): a whole-plan guide followed by the rules after all */ guideRulesToo?: boolean; /** S59 (a build under test with its own guide): the guides to match a fifteen against, in place of the generated ones */ guides?: readonly SideboardGuide[]; /** S67 (ADR-188): THE guide, named by the caller (by list, not by fifteen); null — none */ guide?: SideboardGuide | null; /** S61 (Part 2): what leaves, by the opponent's shape — `small`: against fifteen or more creatures of toughness two or less, a defensive card (a creature with more toughness than power; anything that makes tokens) never leaves, and a spell leaves before a creature; `graveyard`: against a graveyard deck, rule 4's answers come in for spot removal before anything else */ /** S62 (ADR-176): the `small` and `large` shapes' thresholds, a format's own (sideboardTermsFor); absent: the Open's */ scale?: { small: number; large: number }; /** S61 (measuring): the adopted out-rules off */ noOutRules?: boolean; /** S76 (measuring ADR-209): opponent-facing plans are not read */ noFairPlans?: boolean; out61?: { small?: boolean; /** with `small`: a spell leaves before a creature (the brief's second half; measured apart) */ spells?: boolean; graveyard?: boolean }; };
+export type AiSideboardTerms = { /** S80 (ADR-208): cards that never leave the sixty, whatever the rule; set (even empty), it stands in for the list's own entry */ protect?: readonly string[]; /** S80: the format whose `protect` entries are read (one sixty may be registered in several) */ formatId?: string; relicsSeen: number; creaturesSeen: number; perRule: number; betterOnly?: boolean; /** S55, rule 4: the opponent's copies of graveyard cards that bring it on, and how many answers come in */ graveyardSeen?: number; graveyardIn?: number; /** S56: rule 3 off, and rules 1–2 never take a counterspell out (measured for Constructed) */ countersStay?: boolean; /** S56, rules 5–8: each present only where the rule runs */ shapes?: SideboardShapes; /** S57 (Part 4): WHAT LEAVES */ outRule?: SideboardOutRule; /** S58: sideboard by the rules even where the fifteen has a guide (the measure beside it) */ noGuide?: boolean; /** S58 (measuring): the guide without the rows that bring these cards in */ guideDrop?: string[]; /** post-S59 (measuring): a whole-plan guide followed by the rules after all */ guideRulesToo?: boolean; /** S59 (a build under test with its own guide): the guides to match a fifteen against, in place of the generated ones */ guides?: readonly SideboardGuide[]; /** S67 (ADR-188): THE guide, named by the caller (by list, not by fifteen); null — none */ guide?: SideboardGuide | null; /** S61 (Part 2): what leaves, by the opponent's shape — `small`: against fifteen or more creatures of toughness two or less, a defensive card (a creature with more toughness than power; anything that makes tokens) never leaves, and a spell leaves before a creature; `graveyard`: against a graveyard deck, rule 4's answers come in for spot removal before anything else */ /** S62 (ADR-176): the `small` and `large` shapes' thresholds, a format's own (sideboardTermsFor); absent: the Open's */ scale?: { small: number; large: number }; /** S61 (measuring): the adopted out-rules off */ noOutRules?: boolean; /** S76 (measuring ADR-209): opponent-facing plans are not read */ noFairPlans?: boolean; out61?: { small?: boolean; /** with `small`: a spell leaves before a creature (the brief's second half; measured apart) */ spells?: boolean; graveyard?: boolean }; };
 /** S57 (Part 4 — "what moved a matchup seventeen points was which card left"): `deadFirst` — a card that is dead
  * against this opponent leaves before the lowest-rated one (removal that hits only creatures, sweepers, creature
  * counters, a steal and walls against a list with fewer than `fewCreatures` creatures; walls against any plan);
@@ -65,7 +65,7 @@ export const SIDEBOARD_SHAPES: SideboardShapes = { sweepers: { wide: 15, power: 
 export const OPEN_SHAPE_SCALE = { small: 15, large: 8 } as const;
 export const SHAPE_RANKS = { small: 0.36, large: 0.79 } as const;
 /** A Constructed format's sideboarding terms: the Open's rules at that format's scale. */
-export const sideboardTermsFor = (formatId: string): AiSideboardTerms => ({ ...AI_SIDEBOARD_CONSTRUCTED, scale: SHAPE_SCALES[formatId] ?? OPEN_SHAPE_SCALE });
+export const sideboardTermsFor = (formatId: string): AiSideboardTerms => ({ ...AI_SIDEBOARD_CONSTRUCTED, formatId, scale: SHAPE_SCALES[formatId] ?? OPEN_SHAPE_SCALE });
 export const AI_SIDEBOARD_CONSTRUCTED: AiSideboardTerms = { relicsSeen: 4, creaturesSeen: 16, perRule: 3, betterOnly: true, graveyardSeen: 8, graveyardIn: 4, shapes: SIDEBOARD_SHAPES };
 type Spec = { predicate?: string; anyOf?: { predicate?: string }[] };
 /** What a spell may target: a slot's `anyOf` kinds when it has them (Disenchant: artifact or enchantment), else its predicate. */
@@ -154,6 +154,8 @@ export function aiSideboard(deck: Decklist, sideboard: Decklist, opponentDeck: D
   const rate = (id: string) => cardRating(def(id), rating);
   // S61 (Part 2): a list that adopted the out-rule brings it by its sixty (`noOutRules`: the measure beside it)
   if (!terms.out61 && !terms.noOutRules) { const adopted = SIDEBOARD_OUT_RULES.find((r) => sameCards(r.sixty, deck)); if (adopted) terms = { ...terms, out61: adopted.out61 }; }
+  // S80 (ADR-208): the cards this list never sides out, by its format and its sixty; authored in lists.json, no rule derives it
+  const protect = new Set(terms.protect ?? (terms.formatId === undefined ? undefined : SIDEBOARD_PROTECT.find((r) => r.format === terms.formatId && sameCards(r.sixty, deck))?.protect) ?? []);
   const expand = (l: Decklist) => l.flatMap((e) => Array.from({ length: e.count }, () => e.cardId));
   const main = expand(deck), side = expand(sideboard).filter((id) => !isBasic(id));
   // S73 (concern 59): the colours the sixty casts with — a hybrid card in it does not make its other colour castable
@@ -191,7 +193,7 @@ export function aiSideboard(deck: Decklist, sideboard: Decklist, opponentDeck: D
   // (S58: what a guide brought in does not leave again, and what it took out sits on the bench, out of the rules' reach)
   const guideIn = new Set<string>(), bench: string[] = [];
   const pickOut = (mayLeave: (d: CardDef) => boolean, opts: { own?: boolean; wallsFirst?: boolean } = {}): string | undefined =>
-    main.filter((id) => !def(id).types.includes("Land") && !planCards.has(id) && !guideIn.has(id) && !manaOnly(def(id)) && !answersGraveyards(def(id)) && (dead(def(id)) || (mayLeave(def(id)) && (opts.own || !kept(id)) && !(smallOpp && defensive(def(id))))))
+    main.filter((id) => !def(id).types.includes("Land") && !protect.has(id) && !planCards.has(id) && !guideIn.has(id) && !manaOnly(def(id)) && !answersGraveyards(def(id)) && (dead(def(id)) || (mayLeave(def(id)) && (opts.own || !kept(id)) && !(smallOpp && defensive(def(id))))))
       .sort((a, b) => Number(dead(def(b))) - Number(dead(def(a))) || (smallOpp && terms.out61?.spells ? Number(def(a).types.includes("Creature")) - Number(def(b).types.includes("Creature")) : 0) || (opts.wallsFirst ? Number(isWall(def(b))) - Number(isWall(def(a))) : 0) || rate(a) - rate(b) || b.localeCompare(a))[0];
   // S58 (Part 1): an authored fifteen is sideboarded by its author's guide, not by the rules
   const guide = terms.noGuide ? undefined : terms.guide !== undefined ? terms.guide ?? undefined : guideFor(sideboard, terms.guides ?? SIDEBOARD_GUIDES);
@@ -220,8 +222,8 @@ export function aiSideboard(deck: Decklist, sideboard: Decklist, opponentDeck: D
       if (!row.when.some((w) => shapes[w]) || (row.unless ?? []).some((w) => shapes[w])) continue;
       for (let n = 0; n < row.n; n++) {
         if (!side.includes(row.in)) break;
-        const named = (row.out ?? []).find((id) => main.includes(id));
-        const outId = named ?? main.filter((id) => !def(id).types.includes("Land") && !planCards.has(id) && !manaOnly(def(id)) && !answersGraveyards(def(id)) && !isCounter(def(id)) && !answersCreatures(def(id)) && !answersRelics(def(id)) && !isSweeper(def(id)) && !stealsCreatures(def(id)) && id !== row.in && !guide.rows.some((r) => r.in === id)).sort((a, b) => rate(a) - rate(b) || b.localeCompare(a))[0];
+        const named = (row.out ?? []).find((id) => main.includes(id)); // (a row's own named out is the author's word, over `protect`)
+        const outId = named ?? main.filter((id) => !def(id).types.includes("Land") && !protect.has(id) && !planCards.has(id) && !manaOnly(def(id)) && !answersGraveyards(def(id)) && !isCounter(def(id)) && !answersCreatures(def(id)) && !answersRelics(def(id)) && !isSweeper(def(id)) && !stealsCreatures(def(id)) && id !== row.in && !guide.rows.some((r) => r.in === id)).sort((a, b) => rate(a) - rate(b) || b.localeCompare(a))[0];
         if (!outId) break;
         main.splice(main.indexOf(outId), 1, row.in); side.splice(side.indexOf(row.in), 1); bench.push(outId); guideIn.add(row.in);
         swaps.push({ out: outId, in: row.in, rule: "guide" });
@@ -245,7 +247,7 @@ export function aiSideboard(deck: Decklist, sideboard: Decklist, opponentDeck: D
       const ins = side.filter((id) => answersGraveyards(def(id)) && (usableByAnyDeck(def(id)) || castable(id))).sort((a, b) => a.localeCompare(b));
       const inId = n % 2 === 0 ? ins[0] : ins[ins.length - 1]; // one of each kind in turn (the Crypt on the board, the Macabre in hand)
       // S61 (Part 2, `graveyard`): spot removal first — a combination is not answered one creature at a time
-      const spot = terms.out61?.graveyard && theirPlan?.for !== "opponents" ? main.filter((id) => !planCards.has(id) && !def(id).types.includes("Creature") && answersCreatures(def(id)) && !isSweeper(def(id)) && !answersGraveyards(def(id))).sort((a, b) => rate(a) - rate(b) || b.localeCompare(a))[0] : undefined;
+      const spot = terms.out61?.graveyard && theirPlan?.for !== "opponents" ? main.filter((id) => !protect.has(id) && !planCards.has(id) && !def(id).types.includes("Creature") && answersCreatures(def(id)) && !isSweeper(def(id)) && !answersGraveyards(def(id))).sort((a, b) => rate(a) - rate(b) || b.localeCompare(a))[0] : undefined;
       const outId = spot ?? pickOut((d) => !answersCreatures(d) && !answersRelics(d) && !isCounter(d), { wallsFirst: vsPlan });
       if (spot && outId === spot) gyOut.add(spot); // (what left for the hate is not what the creature rule brings back)
       if (!inId || !outId) break;
@@ -303,7 +305,7 @@ export function aiSideboard(deck: Decklist, sideboard: Decklist, opponentDeck: D
   }
   // S57 (rule 9): what is still dead leaves for the best of what the fifteen has left
   for (let n = 0; n < (o?.deadOut ?? 0); n++) {
-    const outId = main.filter((id) => !def(id).types.includes("Land") && !planCards.has(id) && dead(def(id))).sort((a, b) => rate(a) - rate(b) || b.localeCompare(a))[0];
+    const outId = main.filter((id) => !def(id).types.includes("Land") && !protect.has(id) && !planCards.has(id) && dead(def(id))).sort((a, b) => rate(a) - rate(b) || b.localeCompare(a))[0];
     const inId = side.filter((id) => castable(id) && !dead(def(id)) && !answersGraveyards(def(id))).sort((a, b) => rate(b) - rate(a) || a.localeCompare(b))[0];
     if (!inId || !outId) break;
     main.splice(main.indexOf(outId), 1, inId); side.splice(side.indexOf(inId), 1, outId);

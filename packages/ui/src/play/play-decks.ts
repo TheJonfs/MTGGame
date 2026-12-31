@@ -32,6 +32,7 @@ export const PLAY_CATEGORIES: { group: string; title: string }[] = [
   { group: "nothing-sudden", title: "Nothing Sudden's lists" }, // post-S76 (the third)
   { group: "nothing-weak", title: "Nothing Weak's lists" }, // post-S78 (the fourth)
   { group: "hearthspire", title: "Hearthspire's lists" }, // post-S78 (the fifth)
+  { group: "burnfallow", title: "Burnfallow's lists" }, // S80 (the sixth)
   { group: "saved", title: "Your journey's decks" },
   { group: "mages", title: "The mages" },
   { group: "beasts", title: "The beasts" },

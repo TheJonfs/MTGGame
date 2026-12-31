@@ -1,160 +1,160 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-29",
+ "when": "2026-12-31",
  "matchesAPairing": 60,
  "byList": {
   "abyssalume": {
-   "matches": 47.3,
-   "gameOne": 42.9,
-   "later": 50.8,
+   "matches": 59,
+   "gameOne": 60.4,
+   "later": 55.2,
    "n": 780
   },
   "corona": {
-   "matches": 39.4,
-   "gameOne": 44.4,
-   "later": 42.7,
+   "matches": 33.5,
+   "gameOne": 38.1,
+   "later": 39,
    "n": 780
   },
   "countersnake": {
-   "matches": 42.7,
-   "gameOne": 43.6,
-   "later": 45.6,
+   "matches": 40.3,
+   "gameOne": 40.1,
+   "later": 44.3,
    "n": 780
   },
   "drakonyx": {
-   "matches": 63.6,
-   "gameOne": 59.4,
-   "later": 57.7,
+   "matches": 59.8,
+   "gameOne": 56.5,
+   "later": 55,
    "n": 780
   },
   "hydrorock": {
-   "matches": 42.4,
-   "gameOne": 49.4,
-   "later": 43,
+   "matches": 41.5,
+   "gameOne": 46.5,
+   "later": 43.6,
    "n": 780
   },
   "kindling": {
-   "matches": 42.8,
-   "gameOne": 43.7,
-   "later": 46.4,
+   "matches": 38.8,
+   "gameOne": 40.5,
+   "later": 43,
    "n": 780
   },
   "mill": {
-   "matches": 61.3,
-   "gameOne": 61.5,
-   "later": 56.2,
+   "matches": 65.4,
+   "gameOne": 66.5,
+   "later": 57.9,
    "n": 780
   },
   "rabble": {
-   "matches": 69.2,
-   "gameOne": 63.6,
-   "later": 63.8,
+   "matches": 63.7,
+   "gameOne": 59.1,
+   "later": 60.5,
    "n": 780
   },
   "reeve": {
-   "matches": 64.5,
-   "gameOne": 59.1,
-   "later": 60.1,
+   "matches": 58.1,
+   "gameOne": 56.3,
+   "later": 55.5,
    "n": 780
   },
   "stompy": {
-   "matches": 63.8,
-   "gameOne": 61.1,
-   "later": 57.3,
+   "matches": 73.5,
+   "gameOne": 64.5,
+   "later": 65.8,
    "n": 780
   },
   "ubmill": {
-   "matches": 18.8,
-   "gameOne": 21.4,
-   "later": 31.3,
+   "matches": 10.5,
+   "gameOne": 17.8,
+   "later": 22,
    "n": 780
   },
   "undertow": {
-   "matches": 54.1,
-   "gameOne": 57.8,
-   "later": 50.3,
+   "matches": 71.4,
+   "gameOne": 67.4,
+   "later": 63.5,
    "n": 780
   },
   "undertowg": {
-   "matches": 54,
-   "gameOne": 54.7,
-   "later": 51.3,
+   "matches": 50.9,
+   "gameOne": 49.9,
+   "later": 51.1,
    "n": 780
   },
   "writ": {
-   "matches": 36.1,
-   "gameOne": 37.4,
-   "later": 42.5,
+   "matches": 33.7,
+   "gameOne": 36.3,
+   "later": 39.5,
    "n": 780
   }
  },
  "byPair": {
   "abyssalume|corona": {
-   "w": 17,
+   "w": 42,
    "n": 60
   },
   "abyssalume|countersnake": {
-   "w": 27,
+   "w": 49,
    "n": 60
   },
   "abyssalume|drakonyx": {
-   "w": 22,
+   "w": 29,
    "n": 60
   },
   "abyssalume|hydrorock": {
-   "w": 24,
+   "w": 33,
    "n": 60
   },
   "abyssalume|kindling": {
-   "w": 50,
+   "w": 58,
    "n": 60
   },
   "abyssalume|mill": {
-   "w": 21,
+   "w": 19,
    "n": 60
   },
   "abyssalume|rabble": {
-   "w": 30,
-   "n": 60
-  },
-  "abyssalume|reeve": {
-   "w": 9,
-   "n": 60
-  },
-  "abyssalume|stompy": {
-   "w": 29,
-   "n": 60
-  },
-  "abyssalume|ubmill": {
-   "w": 45,
-   "n": 60
-  },
-  "abyssalume|undertow": {
-   "w": 26,
-   "n": 60
-  },
-  "abyssalume|undertowg": {
-   "w": 29,
-   "n": 60
-  },
-  "abyssalume|writ": {
-   "w": 40,
-   "n": 60
-  },
-  "corona|abyssalume": {
    "w": 43,
    "n": 60
   },
-  "corona|countersnake": {
+  "abyssalume|reeve": {
+   "w": 24,
+   "n": 60
+  },
+  "abyssalume|stompy": {
+   "w": 13,
+   "n": 60
+  },
+  "abyssalume|ubmill": {
+   "w": 60,
+   "n": 60
+  },
+  "abyssalume|undertow": {
+   "w": 20,
+   "n": 60
+  },
+  "abyssalume|undertowg": {
+   "w": 28,
+   "n": 60
+  },
+  "abyssalume|writ": {
+   "w": 42,
+   "n": 60
+  },
+  "corona|abyssalume": {
    "w": 18,
    "n": 60
   },
+  "corona|countersnake": {
+   "w": 19,
+   "n": 60
+  },
   "corona|drakonyx": {
-   "w": 23,
+   "w": 22,
    "n": 60
   },
   "corona|hydrorock": {
-   "w": 16,
+   "w": 15,
    "n": 60
   },
   "corona|kindling": {
@@ -162,7 +162,7 @@
    "n": 60
   },
   "corona|mill": {
-   "w": 8,
+   "w": 3,
    "n": 60
   },
   "corona|rabble": {
@@ -170,43 +170,43 @@
    "n": 60
   },
   "corona|reeve": {
-   "w": 15,
+   "w": 12,
    "n": 60
   },
   "corona|stompy": {
-   "w": 16,
+   "w": 7,
    "n": 60
   },
   "corona|ubmill": {
-   "w": 35,
+   "w": 45,
    "n": 60
   },
   "corona|undertow": {
-   "w": 11,
+   "w": 4,
    "n": 60
   },
   "corona|undertowg": {
-   "w": 10,
+   "w": 7,
    "n": 60
   },
   "corona|writ": {
-   "w": 24,
+   "w": 21,
    "n": 60
   },
   "countersnake|abyssalume": {
-   "w": 33,
+   "w": 11,
    "n": 60
   },
   "countersnake|corona": {
-   "w": 42,
+   "w": 41,
    "n": 60
   },
   "countersnake|drakonyx": {
-   "w": 18,
+   "w": 25,
    "n": 60
   },
   "countersnake|hydrorock": {
-   "w": 31,
+   "w": 29,
    "n": 60
   },
   "countersnake|kindling": {
@@ -214,7 +214,7 @@
    "n": 60
   },
   "countersnake|mill": {
-   "w": 17,
+   "w": 14,
    "n": 60
   },
   "countersnake|rabble": {
@@ -222,39 +222,39 @@
    "n": 60
   },
   "countersnake|reeve": {
-   "w": 8,
+   "w": 11,
    "n": 60
   },
   "countersnake|stompy": {
-   "w": 17,
+   "w": 15,
    "n": 60
   },
   "countersnake|ubmill": {
-   "w": 38,
+   "w": 45,
    "n": 60
   },
   "countersnake|undertow": {
-   "w": 24,
+   "w": 13,
    "n": 60
   },
   "countersnake|undertowg": {
-   "w": 18,
+   "w": 22,
    "n": 60
   },
   "countersnake|writ": {
-   "w": 35,
+   "w": 36,
    "n": 60
   },
   "drakonyx|abyssalume": {
-   "w": 38,
+   "w": 31,
    "n": 60
   },
   "drakonyx|corona": {
-   "w": 37,
+   "w": 38,
    "n": 60
   },
   "drakonyx|countersnake": {
-   "w": 42,
+   "w": 35,
    "n": 60
   },
   "drakonyx|hydrorock": {
@@ -262,11 +262,11 @@
    "n": 60
   },
   "drakonyx|kindling": {
-   "w": 42,
+   "w": 42.5,
    "n": 60
   },
   "drakonyx|mill": {
-   "w": 40,
+   "w": 34,
    "n": 60
   },
   "drakonyx|rabble": {
@@ -274,39 +274,39 @@
    "n": 60
   },
   "drakonyx|reeve": {
-   "w": 29,
+   "w": 32,
    "n": 60
   },
   "drakonyx|stompy": {
-   "w": 26,
+   "w": 24,
    "n": 60
   },
   "drakonyx|ubmill": {
-   "w": 47,
+   "w": 54,
    "n": 60
   },
   "drakonyx|undertow": {
-   "w": 40,
+   "w": 23,
    "n": 60
   },
   "drakonyx|undertowg": {
-   "w": 43,
-   "n": 60
-  },
-  "drakonyx|writ": {
-   "w": 33,
-   "n": 60
-  },
-  "hydrorock|abyssalume": {
-   "w": 36,
-   "n": 60
-  },
-  "hydrorock|corona": {
    "w": 44,
    "n": 60
   },
+  "drakonyx|writ": {
+   "w": 30,
+   "n": 60
+  },
+  "hydrorock|abyssalume": {
+   "w": 27,
+   "n": 60
+  },
+  "hydrorock|corona": {
+   "w": 45,
+   "n": 60
+  },
   "hydrorock|countersnake": {
-   "w": 29,
+   "w": 31,
    "n": 60
   },
   "hydrorock|drakonyx": {
@@ -314,11 +314,11 @@
    "n": 60
   },
   "hydrorock|kindling": {
-   "w": 22,
+   "w": 21,
    "n": 60
   },
   "hydrorock|mill": {
-   "w": 14,
+   "w": 10,
    "n": 60
   },
   "hydrorock|rabble": {
@@ -326,31 +326,31 @@
    "n": 60
   },
   "hydrorock|reeve": {
-   "w": 20,
+   "w": 23,
    "n": 60
   },
   "hydrorock|stompy": {
-   "w": 12,
+   "w": 13,
    "n": 60
   },
   "hydrorock|ubmill": {
-   "w": 54,
+   "w": 56,
    "n": 60
   },
   "hydrorock|undertow": {
-   "w": 17,
+   "w": 11,
    "n": 60
   },
   "hydrorock|undertowg": {
-   "w": 18,
+   "w": 17,
    "n": 60
   },
   "hydrorock|writ": {
-   "w": 35,
+   "w": 40,
    "n": 60
   },
   "kindling|abyssalume": {
-   "w": 10,
+   "w": 2,
    "n": 60
   },
   "kindling|corona": {
@@ -362,27 +362,27 @@
    "n": 60
   },
   "kindling|drakonyx": {
-   "w": 18,
+   "w": 17.5,
    "n": 60
   },
   "kindling|hydrorock": {
-   "w": 38,
+   "w": 39,
    "n": 60
   },
   "kindling|mill": {
-   "w": 31,
+   "w": 35,
    "n": 60
   },
   "kindling|rabble": {
-   "w": 11,
+   "w": 10,
    "n": 60
   },
   "kindling|reeve": {
-   "w": 15,
+   "w": 16,
    "n": 60
   },
   "kindling|stompy": {
-   "w": 20.5,
+   "w": 12,
    "n": 60
   },
   "kindling|ubmill": {
@@ -390,7 +390,7 @@
    "n": 60
   },
   "kindling|undertow": {
-   "w": 33,
+   "w": 13,
    "n": 60
   },
   "kindling|undertowg": {
@@ -398,63 +398,63 @@
    "n": 60
   },
   "kindling|writ": {
-   "w": 31.5,
+   "w": 32.5,
    "n": 60
   },
   "mill|abyssalume": {
-   "w": 39,
+   "w": 41,
    "n": 60
   },
   "mill|corona": {
-   "w": 52,
+   "w": 57,
    "n": 60
   },
   "mill|countersnake": {
-   "w": 43,
-   "n": 60
-  },
-  "mill|drakonyx": {
-   "w": 20,
-   "n": 60
-  },
-  "mill|hydrorock": {
    "w": 46,
    "n": 60
   },
+  "mill|drakonyx": {
+   "w": 26,
+   "n": 60
+  },
+  "mill|hydrorock": {
+   "w": 50,
+   "n": 60
+  },
   "mill|kindling": {
-   "w": 29,
+   "w": 25,
    "n": 60
   },
   "mill|rabble": {
-   "w": 17,
+   "w": 19,
    "n": 60
   },
   "mill|reeve": {
-   "w": 43,
+   "w": 44,
    "n": 60
   },
   "mill|stompy": {
-   "w": 13,
+   "w": 21,
    "n": 60
   },
   "mill|ubmill": {
-   "w": 56,
+   "w": 58,
    "n": 60
   },
   "mill|undertow": {
-   "w": 38,
+   "w": 34,
    "n": 60
   },
   "mill|undertowg": {
-   "w": 37,
-   "n": 60
-  },
-  "mill|writ": {
    "w": 45,
    "n": 60
   },
+  "mill|writ": {
+   "w": 44,
+   "n": 60
+  },
   "rabble|abyssalume": {
-   "w": 30,
+   "w": 17,
    "n": 60
   },
   "rabble|corona": {
@@ -474,11 +474,11 @@
    "n": 60
   },
   "rabble|kindling": {
-   "w": 49,
+   "w": 50,
    "n": 60
   },
   "rabble|mill": {
-   "w": 43,
+   "w": 41,
    "n": 60
   },
   "rabble|reeve": {
@@ -486,7 +486,7 @@
    "n": 60
   },
   "rabble|stompy": {
-   "w": 29.5,
+   "w": 19.5,
    "n": 60
   },
   "rabble|ubmill": {
@@ -494,7 +494,7 @@
    "n": 60
   },
   "rabble|undertow": {
-   "w": 48,
+   "w": 29,
    "n": 60
   },
   "rabble|undertowg": {
@@ -506,31 +506,31 @@
    "n": 60
   },
   "reeve|abyssalume": {
-   "w": 51,
+   "w": 36,
    "n": 60
   },
   "reeve|corona": {
-   "w": 45,
+   "w": 48,
    "n": 60
   },
   "reeve|countersnake": {
-   "w": 52,
+   "w": 49,
    "n": 60
   },
   "reeve|drakonyx": {
-   "w": 31,
+   "w": 28,
    "n": 60
   },
   "reeve|hydrorock": {
-   "w": 40,
+   "w": 37,
    "n": 60
   },
   "reeve|kindling": {
-   "w": 45,
+   "w": 44,
    "n": 60
   },
   "reeve|mill": {
-   "w": 17,
+   "w": 16,
    "n": 60
   },
   "reeve|rabble": {
@@ -538,95 +538,95 @@
    "n": 60
   },
   "reeve|stompy": {
-   "w": 37,
+   "w": 26,
    "n": 60
   },
   "reeve|ubmill": {
-   "w": 48,
+   "w": 53,
    "n": 60
   },
   "reeve|undertow": {
-   "w": 31,
+   "w": 12,
    "n": 60
   },
   "reeve|undertowg": {
-   "w": 31,
-   "n": 60
-  },
-  "reeve|writ": {
-   "w": 54,
-   "n": 60
-  },
-  "stompy|abyssalume": {
-   "w": 31,
-   "n": 60
-  },
-  "stompy|corona": {
-   "w": 44,
-   "n": 60
-  },
-  "stompy|countersnake": {
-   "w": 43,
-   "n": 60
-  },
-  "stompy|drakonyx": {
-   "w": 34,
-   "n": 60
-  },
-  "stompy|hydrorock": {
-   "w": 48,
-   "n": 60
-  },
-  "stompy|kindling": {
-   "w": 39.5,
-   "n": 60
-  },
-  "stompy|mill": {
-   "w": 47,
-   "n": 60
-  },
-  "stompy|rabble": {
-   "w": 30.5,
-   "n": 60
-  },
-  "stompy|reeve": {
-   "w": 23,
-   "n": 60
-  },
-  "stompy|ubmill": {
-   "w": 46,
-   "n": 60
-  },
-  "stompy|undertow": {
-   "w": 43,
-   "n": 60
-  },
-  "stompy|undertowg": {
-   "w": 38,
-   "n": 60
-  },
-  "stompy|writ": {
-   "w": 31,
-   "n": 60
-  },
-  "ubmill|abyssalume": {
-   "w": 15,
-   "n": 60
-  },
-  "ubmill|corona": {
    "w": 25,
    "n": 60
   },
+  "reeve|writ": {
+   "w": 58,
+   "n": 60
+  },
+  "stompy|abyssalume": {
+   "w": 47,
+   "n": 60
+  },
+  "stompy|corona": {
+   "w": 53,
+   "n": 60
+  },
+  "stompy|countersnake": {
+   "w": 45,
+   "n": 60
+  },
+  "stompy|drakonyx": {
+   "w": 36,
+   "n": 60
+  },
+  "stompy|hydrorock": {
+   "w": 47,
+   "n": 60
+  },
+  "stompy|kindling": {
+   "w": 48,
+   "n": 60
+  },
+  "stompy|mill": {
+   "w": 39,
+   "n": 60
+  },
+  "stompy|rabble": {
+   "w": 40.5,
+   "n": 60
+  },
+  "stompy|reeve": {
+   "w": 34,
+   "n": 60
+  },
+  "stompy|ubmill": {
+   "w": 52,
+   "n": 60
+  },
+  "stompy|undertow": {
+   "w": 37,
+   "n": 60
+  },
+  "stompy|undertowg": {
+   "w": 49,
+   "n": 60
+  },
+  "stompy|writ": {
+   "w": 46,
+   "n": 60
+  },
+  "ubmill|abyssalume": {
+   "w": 0,
+   "n": 60
+  },
+  "ubmill|corona": {
+   "w": 15,
+   "n": 60
+  },
   "ubmill|countersnake": {
-   "w": 22,
+   "w": 15,
    "n": 60
   },
   "ubmill|drakonyx": {
-   "w": 13,
+   "w": 6,
    "n": 60
   },
   "ubmill|hydrorock": {
-   "w": 6,
+   "w": 4,
    "n": 60
   },
   "ubmill|kindling": {
@@ -634,7 +634,7 @@
    "n": 60
   },
   "ubmill|mill": {
-   "w": 4,
+   "w": 2,
    "n": 60
   },
   "ubmill|rabble": {
@@ -642,43 +642,43 @@
    "n": 60
   },
   "ubmill|reeve": {
-   "w": 12,
+   "w": 7,
    "n": 60
   },
   "ubmill|stompy": {
-   "w": 14,
-   "n": 60
-  },
-  "ubmill|undertow": {
-   "w": 6,
-   "n": 60
-  },
-  "ubmill|undertowg": {
    "w": 8,
    "n": 60
   },
+  "ubmill|undertow": {
+   "w": 3,
+   "n": 60
+  },
+  "ubmill|undertowg": {
+   "w": 5,
+   "n": 60
+  },
   "ubmill|writ": {
-   "w": 21,
+   "w": 16,
    "n": 60
   },
   "undertowg|abyssalume": {
-   "w": 31,
+   "w": 32,
    "n": 60
   },
   "undertowg|corona": {
-   "w": 50,
+   "w": 53,
    "n": 60
   },
   "undertowg|countersnake": {
-   "w": 42,
+   "w": 38,
    "n": 60
   },
   "undertowg|drakonyx": {
-   "w": 17,
+   "w": 16,
    "n": 60
   },
   "undertowg|hydrorock": {
-   "w": 42,
+   "w": 43,
    "n": 60
   },
   "undertowg|kindling": {
@@ -686,7 +686,7 @@
    "n": 60
   },
   "undertowg|mill": {
-   "w": 23,
+   "w": 15,
    "n": 60
   },
   "undertowg|rabble": {
@@ -694,103 +694,103 @@
    "n": 60
   },
   "undertowg|reeve": {
-   "w": 29,
+   "w": 35,
    "n": 60
   },
   "undertowg|stompy": {
-   "w": 22,
+   "w": 11,
    "n": 60
   },
   "undertowg|ubmill": {
-   "w": 52,
+   "w": 55,
    "n": 60
   },
   "undertowg|undertow": {
-   "w": 26,
+   "w": 16,
    "n": 60
   },
   "undertowg|writ": {
-   "w": 51,
+   "w": 47,
    "n": 60
   },
   "undertow|abyssalume": {
-   "w": 34,
+   "w": 40,
    "n": 60
   },
   "undertow|corona": {
-   "w": 49,
+   "w": 56,
    "n": 60
   },
   "undertow|countersnake": {
-   "w": 36,
+   "w": 47,
    "n": 60
   },
   "undertow|drakonyx": {
-   "w": 20,
+   "w": 37,
    "n": 60
   },
   "undertow|hydrorock": {
-   "w": 43,
+   "w": 49,
    "n": 60
   },
   "undertow|kindling": {
-   "w": 27,
+   "w": 47,
    "n": 60
   },
   "undertow|mill": {
-   "w": 22,
+   "w": 26,
    "n": 60
   },
   "undertow|rabble": {
-   "w": 12,
+   "w": 31,
    "n": 60
   },
   "undertow|reeve": {
-   "w": 29,
+   "w": 48,
    "n": 60
   },
   "undertow|stompy": {
-   "w": 17,
+   "w": 23,
    "n": 60
   },
   "undertow|ubmill": {
-   "w": 54,
+   "w": 57,
    "n": 60
   },
   "undertow|undertowg": {
-   "w": 34,
+   "w": 44,
    "n": 60
   },
   "undertow|writ": {
-   "w": 45,
+   "w": 52,
    "n": 60
   },
   "writ|abyssalume": {
-   "w": 20,
+   "w": 18,
    "n": 60
   },
   "writ|corona": {
-   "w": 36,
+   "w": 39,
    "n": 60
   },
   "writ|countersnake": {
-   "w": 25,
+   "w": 24,
    "n": 60
   },
   "writ|drakonyx": {
-   "w": 27,
+   "w": 30,
    "n": 60
   },
   "writ|hydrorock": {
-   "w": 25,
+   "w": 20,
    "n": 60
   },
   "writ|kindling": {
-   "w": 28.5,
+   "w": 27.5,
    "n": 60
   },
   "writ|mill": {
-   "w": 15,
+   "w": 16,
    "n": 60
   },
   "writ|rabble": {
@@ -798,23 +798,23 @@
    "n": 60
   },
   "writ|reeve": {
-   "w": 6,
+   "w": 2,
    "n": 60
   },
   "writ|stompy": {
-   "w": 29,
+   "w": 14,
    "n": 60
   },
   "writ|ubmill": {
-   "w": 39,
+   "w": 44,
    "n": 60
   },
   "writ|undertow": {
-   "w": 15,
+   "w": 8,
    "n": 60
   },
   "writ|undertowg": {
-   "w": 9,
+   "w": 13,
    "n": 60
   }
  }

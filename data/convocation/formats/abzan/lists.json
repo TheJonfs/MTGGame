@@ -73,6 +73,11 @@
   "bwmassacrats"
  ],
  "outRules": {},
+ "protect": {
+  "abzantokens": [
+   "soul_warden"
+  ]
+ },
  "lists": [
   {
    "key": "levy",
@@ -1091,8 +1096,42 @@
      "count": 3
     }
    ],
-   "source": "S69 seed (the planner's): built by the implementer from Esper's Roll — Abzan tokens (the brief: the Roll with Rampaging Baloths and Harmonize): its four Vindicates for two Baloths and two Harmonizes; four Swamps for two Savannahs and two Bayous, two Plains for two Temple Gardens, Mox Jet for Mox Emerald. S73a (ADR-201, the High Grounds): 1 nightbower for 1 swamp.",
-   "poolAt": 287
+   "source": "S69 seed (the planner's): built by the implementer from Esper's Roll — Abzan tokens (the brief: the Roll with Rampaging Baloths and Harmonize): its four Vindicates for two Baloths and two Harmonizes; four Swamps for two Savannahs and two Bayous, two Plains for two Temple Gardens, Mox Jet for Mox Emerald. S73a (ADR-201, the High Grounds): 1 nightbower for 1 swamp. S80 (Part 4, the sideboard worklist; two seeds): its own fifteen: no Wrath of God (it swept its own tokens), Soul Warden never leaves; -2.9 to +1.3 against not sideboarding.",
+   "poolAt": 287,
+   "sideboard": [
+    {
+     "cardId": "domain_pouncer",
+     "count": 1
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 2
+    },
+    {
+     "cardId": "poison_tip_archer",
+     "count": 2
+    },
+    {
+     "cardId": "putrefy",
+     "count": 4
+    },
+    {
+     "cardId": "seraphina_the_initiative",
+     "count": 1
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 2
+    },
+    {
+     "cardId": "vindicate",
+     "count": 2
+    },
+    {
+     "cardId": "swords_to_plowshares",
+     "count": 1
+    }
+   ]
   },
   {
    "key": "bwmassacrats",

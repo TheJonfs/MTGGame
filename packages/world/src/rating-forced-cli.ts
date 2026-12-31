@@ -4,7 +4,7 @@
  *
  * S73 Part 2 (handoff concern 54; ADR-150, ADR-151): the Limited rating's blind spot. The Limited runs build and draft
  * by the current table, so a card rated low goes unplayed and is never re-measured. This is the pipeline's step for it:
- *  1. `--list` names every pack card seen under 100 times in the live table's Limited runs, or carrying an older
+ *  1. `--list` names every pack card seen under FORCED_MIN_SEEN (500; S80, was 100) times in the live table's Limited runs, or carrying an older
  *     pilot's number (`limitedCarried`);
  *  2. `pnpm sealed-sim --force <those> …` and `pnpm draft-cards --force <those> …` on the current pilot seed each into
  *     built decks (shards analysis/runs/<prefix>_shardN.json);
@@ -33,7 +33,7 @@ const packCards = [...new Set(sets.sets.flatMap((st) => Object.values(resolveSet
 const owed = underSeen(table.cards, packCards);
 
 if (process.argv.includes("--list")) {
-  console.log(`rating:forced — ${owed.length} pack cards are owed a forced run (seen under 100 times in ${table.run.limited?.runs.join(", ")}, or carried):`);
+  console.log(`rating:forced — ${owed.length} pack cards are owed a forced run (seen under ${FORCED_MIN_SEEN} times in ${table.run.limited?.runs.join(", ")}, or carried):`);
   for (const id of owed) console.log(`  ${pool.get(id)!.name}: seen ${table.cards[id]!.limitedSeen ?? 0}${table.cards[id]!.limitedCarried !== undefined ? ` (carried from pilot ${table.cards[id]!.limitedCarried})` : ""}, limited ${table.cards[id]!.limited}`);
   console.log(`\n--force ${owed.join(",")}`);
 } else {

@@ -1,5 +1,5 @@
 /**
- * pnpm sideboard:show [--format peasant] [--list kiln] [--vs k1,k2] [--shapes none] [--rating file] — S56: what a list's AI brings in and takes out
+ * pnpm sideboard:show [--format peasant] [--list kiln] [--vs k1,k2] [--shapes none] [--rating file] [--protect c1,c2] — S56: what a list's AI brings in and takes out
  * against each other list of the field (its registered fifteen, or the one the field's builder gives it).
  */
 import { readFileSync } from "node:fs";
@@ -22,7 +22,7 @@ const FORMAT_ID = arg("format", "open"), rating = formatView(rating0, arg("forma
 if (!OPEN_DECKS) throw new Error(`sideboard:show --format: no format ${FORMAT_ID}`);
 const FORMAT_TERMS = sideboardTermsFor(FORMAT_ID), { shapes: _s, ...s55 } = FORMAT_TERMS, terms0: AiSideboardTerms = arg("shapes", "all") === "none" ? s55 : FORMAT_TERMS;
 // S61: `--out61 small,graveyard` — the out-rule on trial
-const out61 = arg("out61", "").split(",").filter(Boolean), terms: AiSideboardTerms = out61.length ? { ...terms0, out61: { small: out61.includes("small"), spells: out61.includes("spells"), graveyard: out61.includes("graveyard") } } : terms0;
+const out61 = arg("out61", "").split(",").filter(Boolean), terms: AiSideboardTerms = out61.length ? { ...terms0, out61: { small: out61.includes("small"), spells: out61.includes("spells"), graveyard: out61.includes("graveyard") } } : process.argv.includes("--protect") ? { ...terms0, protect: arg("protect", "").split(",").filter(Boolean) } : terms0;
 const vs = arg("vs", "").split(",").filter(Boolean);
 for (const key of arg("list", Object.keys(OPEN_FIELD).join(",")).split(",")) {
   const me = OPEN_DECKS[key]; if (!me) throw new Error(`sideboard:show: no list ${key}`);

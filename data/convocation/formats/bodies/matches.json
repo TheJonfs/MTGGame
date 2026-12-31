@@ -1,12 +1,12 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-30",
+ "when": "2026-12-31",
  "matchesAPairing": 60,
  "byList": {
   "aerie": {
-   "matches": 39.4,
+   "matches": 39.2,
    "gameOne": 43.3,
-   "later": 43,
+   "later": 42.9,
    "n": 660
   },
   "bantsnake": {
@@ -22,9 +22,9 @@
    "n": 660
   },
   "emeraldsnakes": {
-   "matches": 72.4,
+   "matches": 72.3,
    "gameOne": 63,
-   "later": 65.5,
+   "later": 65.4,
    "n": 660
   },
   "marducontrol": {
@@ -34,45 +34,45 @@
    "n": 660
   },
   "mbclio": {
-   "matches": 57.3,
+   "matches": 57.5,
    "gameOne": 55.6,
-   "later": 54.6,
+   "later": 54.7,
    "n": 660
   },
   "mbmid": {
-   "matches": 34.2,
+   "matches": 34.1,
    "gameOne": 40.5,
-   "later": 38.6,
+   "later": 38.4,
    "n": 660
   },
   "muster": {
-   "matches": 47,
+   "matches": 46.7,
    "gameOne": 48.2,
-   "later": 47.6,
+   "later": 47.2,
    "n": 660
   },
   "rabble": {
-   "matches": 42.3,
-   "gameOne": 45.2,
-   "later": 44.3,
+   "matches": 42.6,
+   "gameOne": 44.8,
+   "later": 44.8,
    "n": 660
   },
   "reaperclio": {
-   "matches": 68.3,
-   "gameOne": 68.2,
-   "later": 61.1,
+   "matches": 68.2,
+   "gameOne": 68.3,
+   "later": 60.9,
    "n": 660
   },
   "stampede": {
-   "matches": 50,
+   "matches": 50.3,
    "gameOne": 46.2,
-   "later": 51.5,
+   "later": 51.9,
    "n": 660
   },
   "wurmspeaker": {
-   "matches": 30.9,
-   "gameOne": 38,
-   "later": 37.9,
+   "matches": 31.1,
+   "gameOne": 38.2,
+   "later": 38,
    "n": 660
   }
  },
@@ -106,7 +106,7 @@
    "n": 60
   },
   "aerie|rabble": {
-   "w": 27,
+   "w": 26,
    "n": 60
   },
   "aerie|reaperclio": {
@@ -238,7 +238,7 @@
    "n": 60
   },
   "emeraldsnakes|rabble": {
-   "w": 42.5,
+   "w": 42,
    "n": 60
   },
   "emeraldsnakes|reaperclio": {
@@ -318,7 +318,7 @@
    "n": 60
   },
   "mbclio|mbmid": {
-   "w": 47,
+   "w": 48,
    "n": 60
   },
   "mbclio|muster": {
@@ -362,7 +362,7 @@
    "n": 60
   },
   "mbmid|mbclio": {
-   "w": 13,
+   "w": 12,
    "n": 60
   },
   "mbmid|muster": {
@@ -414,7 +414,7 @@
    "n": 60
   },
   "muster|rabble": {
-   "w": 37,
+   "w": 36,
    "n": 60
   },
   "muster|reaperclio": {
@@ -422,7 +422,7 @@
    "n": 60
   },
   "muster|stampede": {
-   "w": 27,
+   "w": 26,
    "n": 60
   },
   "muster|wurmspeaker": {
@@ -430,7 +430,7 @@
    "n": 60
   },
   "rabble|aerie": {
-   "w": 33,
+   "w": 34,
    "n": 60
   },
   "rabble|bantsnake": {
@@ -442,7 +442,7 @@
    "n": 60
   },
   "rabble|emeraldsnakes": {
-   "w": 17.5,
+   "w": 18,
    "n": 60
   },
   "rabble|marducontrol": {
@@ -458,19 +458,19 @@
    "n": 60
   },
   "rabble|muster": {
-   "w": 23,
+   "w": 24,
    "n": 60
   },
   "rabble|reaperclio": {
-   "w": 15,
+   "w": 16,
    "n": 60
   },
   "rabble|stampede": {
-   "w": 31,
+   "w": 30,
    "n": 60
   },
   "rabble|wurmspeaker": {
-   "w": 33,
+   "w": 32,
    "n": 60
   },
   "reaperclio|aerie": {
@@ -506,7 +506,7 @@
    "n": 60
   },
   "reaperclio|rabble": {
-   "w": 45,
+   "w": 44,
    "n": 60
   },
   "reaperclio|stampede": {
@@ -546,11 +546,11 @@
    "n": 60
   },
   "stampede|muster": {
-   "w": 33,
+   "w": 34,
    "n": 60
   },
   "stampede|rabble": {
-   "w": 29,
+   "w": 30,
    "n": 60
   },
   "stampede|reaperclio": {
@@ -594,7 +594,7 @@
    "n": 60
   },
   "wurmspeaker|rabble": {
-   "w": 27,
+   "w": 28,
    "n": 60
   },
   "wurmspeaker|reaperclio": {

@@ -22,6 +22,7 @@
  *   --built-fifteen k1,k2   S58: those lists sideboard from the field builder's fifteen instead of their registered one.
  *   --out-rule none|dead,four,rule9   S57 (Part 4): which of the out-rule's parts run (sideboard-ai SideboardOutRule).
  *   --unboarded k1,k2 / --keep-fours k1,k2   S74 (ADR-205): those lists never sideboard / never side out a four-of.
+ *   --protect key:card[,card][|key2:…]   S80 (ADR-208): cards those lists never side out, in place of their own entry (`key:` alone: none).
  *   --matches N   S59 (ADR-171): N best-of-three MATCHES a pairing instead of games — game one on the registered sixties,
  *                games two and three sideboarded (each seat's fifteen, the event's own sideboarding), the coin and
  *                the loser's choice of the play as the event plays a series (`MatchSeries`). Each game records its
@@ -55,6 +56,8 @@ import { fieldFormat } from "./formats.js";
 const FORMAT_ID = process.argv.includes("--format") ? process.argv[process.argv.indexOf("--format") + 1]! : "open";
 if (!FORMAT_DECKS[FORMAT_ID]) throw new Error(`open:rr --format: no format ${FORMAT_ID} (${Object.keys(FORMAT_DECKS).join(", ")})`);
 const OPEN_FORMAT = fieldFormat(FORMAT_ID)!, OPEN_DECKS = FORMAT_DECKS[FORMAT_ID]!, OPEN_FIELD = FORMAT_FIELD[FORMAT_ID]!;
+/** S80: the size a deck under trial must have — the format's ceiling where it has one (Volmaw's forty), else sixty. */
+const DECK_SIZE = OPEN_FORMAT.rule.maxCards ?? 60;
 import { variantDef } from "./card-variants.js";
 import { MatchSeries } from "./series.js";
 import { mostPlayed, staples } from "./open-reference.js";
@@ -164,13 +167,14 @@ async function run(): Promise<void> {
     const dead = (g?.rows ?? []).filter((r) => !side.some((e) => e.cardId === r.in)).map((r) => r.in);
     if (g) console.error(`open:rr — ${deckKey}'s guide (${g.key}) sideboards the fifteen under test${dead.length ? `; it holds none of ${[...new Set(dead)].join(", ")}, so those rows do nothing (pass --deck-guide to change the rows)` : ""}`);
   }
+  const protectFor = new Map(arg("protect", "").split("|").filter(Boolean).map((x) => { const [key, cs] = x.split(":") as [string, string | undefined]; if (!OPEN_DECKS[key]) throw new Error(`open:rr --protect: no list ${key}`); const ids = (cs ?? "").split(",").filter(Boolean); for (const id of ids) if (!pool.has(id)) throw new Error(`open:rr --protect: no card ${id}`); return [key, ids] as const; }));
   const boarded = (me: (typeof OPEN_DECKS)[string], them: (typeof OPEN_DECKS)[string]): Decklist => {
     if (!rating || (boardedOnly.size > 0 && !boardedOnly.has(me.key)) || unboarded.has(me.key)) return me.decklist;
     // (S56: a list's own registered fifteen where it has one — the Pall's, the Kiln's — as the event plays it)
     if (!fifteen.has(me.key)) fifteen.set(me.key, me.sideboard && !builtFor.has(me.key) ? [...me.sideboard] : buildSideboard(me.decklist, OPEN_FORMAT, rating, pool, answersRelics, answersCreatures, !!terms.shapes));
     return aiSideboard(me.decklist, fifteen.get(me.key)!, them.decklist, pool, rating, (() => { const { outRule: keptOut, ...rest0 } = terms;
       const out = keepFours.has(me.key) ? { outRule: { ...(keptOut ?? {}), keepFourOfs: true } } : outArg === null ? (keptOut ? { outRule: keptOut } : {}) : outArg === "none" ? {} : { outRule: { deadFirst: outArg.includes("dead"), keepFourOfs: outArg.includes("four"), deadOut: outArg.includes("rule9") ? 3 : 0 } };
-      return { ...rest0, ...out, ...(process.argv.includes("--counters-stay") ? { countersStay: true } : {}), ...(process.argv.includes("--no-guide") ? { noGuide: true } : {}), ...(process.argv.includes("--no-fair-plans") ? { noFairPlans: true } : {}), ...(process.argv.includes("--no-out-rules") ? { noOutRules: true } : {}), ...(process.argv.includes("--guide-rules-too") ? { guideRulesToo: true } : {}), ...({ guide: guideOf(me.key) }), ...(arg("guide-drop", "") ? { guideDrop: arg("guide-drop", "").split(",") } : {}), ...(out61.length && (out61For.size === 0 || out61For.has(me.key)) ? { out61: { small: out61.includes("small"), spells: out61.includes("spells"), graveyard: out61.includes("graveyard") } } : {}) }; })()).deck;
+      return { ...rest0, ...out, ...(protectFor.has(me.key) ? { protect: protectFor.get(me.key)! } : {}), ...(process.argv.includes("--counters-stay") ? { countersStay: true } : {}), ...(process.argv.includes("--no-guide") ? { noGuide: true } : {}), ...(process.argv.includes("--no-fair-plans") ? { noFairPlans: true } : {}), ...(process.argv.includes("--no-out-rules") ? { noOutRules: true } : {}), ...(process.argv.includes("--guide-rules-too") ? { guideRulesToo: true } : {}), ...({ guide: guideOf(me.key) }), ...(arg("guide-drop", "") ? { guideDrop: arg("guide-drop", "").split(",") } : {}), ...(out61.length && (out61For.size === 0 || out61For.has(me.key)) ? { out61: { small: out61.includes("small"), spells: out61.includes("spells"), graveyard: out61.includes("graveyard") } } : {}) }; })()).deck;
   };
   const swapArg = arg("swap", "");
   // S58 (a new build tried in a list's seat): `--deck key:file.json[:archetype]` — the file is a decklist ([{cardId, count}], sixty)
@@ -180,7 +184,7 @@ async function run(): Promise<void> {
     const base = OPEN_DECKS[key]; if (!base) throw new Error(`open:rr --deck: no list ${key}`);
     const list = JSON.parse(readFileSync(file, "utf8")) as Decklist;
     for (const e of list) if (!pool.has(e.cardId)) throw new Error(`open:rr --deck: no card ${e.cardId}`);
-    if (list.reduce((a, e) => a + e.count, 0) !== 60) throw new Error(`open:rr --deck: ${file} is ${list.reduce((a, e) => a + e.count, 0)} cards`);
+    if (list.reduce((a, e) => a + e.count, 0) !== DECK_SIZE) throw new Error(`open:rr --deck: ${file} is ${list.reduce((a, e) => a + e.count, 0)} cards`);
     const { sideboard: _s, ...rest } = base;
     // S59 (a build with its own fifteen, for --matches): `--deck-side file.json` — else the field builder's fifteen
     const sideFile = arg("deck-side", ""), side = sideFile ? (JSON.parse(readFileSync(sideFile, "utf8")) as Decklist) : null;
@@ -199,7 +203,7 @@ async function run(): Promise<void> {
       const i = list.findIndex((e) => e.cardId === from); if (i < 0 || list[i]!.count < Number(n)) throw new Error(`open:rr --swap: ${key} does not hold ${n} ${from}`);
       list = [...list.slice(0, i), ...[{ cardId: from, count: list[i]!.count - Number(n) }, { cardId: to, count: Number(n) }].filter((e) => e.count > 0), ...list.slice(i + 1)];
     }
-    if (list.reduce((a, e) => a + e.count, 0) !== 60) throw new Error(`open:rr --swap: ${key} is no longer sixty`);
+    if (list.reduce((a, e) => a + e.count, 0) !== DECK_SIZE) throw new Error(`open:rr --swap: ${key} is no longer ${DECK_SIZE}`);
     out[key!] = { ...base, decklist: list };
     }
     return out;

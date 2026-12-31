@@ -296,6 +296,11 @@
   "massocrafts"
  ],
  "outRules": {},
+ "protect": {
+  "tally": [
+   "counterspell"
+  ]
+ },
  "lists": [
   {
    "key": "muster",
@@ -646,7 +651,7 @@
    "name": "the Tally",
    "title": "Izzet Sparks (U R)",
    "archetype": "aggro",
-   "source": "S72 (the Nothing Dear seeds): the Tally from Grixis, without the Power — the Power for a Mountain, a fourth Ponder and a third Counterspell. S77 (ADR-168 in its one wording, the brief's Part 0): −4 Ponder, +4 Storm Shaman — +2.6 ± 1.2 pooled over seeds 91 and 173 (S73).",
+   "source": "S72 (the Nothing Dear seeds): the Tally from Grixis, without the Power — the Power for a Mountain, a fourth Ponder and a third Counterspell. S77 (ADR-168 in its one wording, the brief's Part 0): −4 Ponder, +4 Storm Shaman — +2.6 ± 1.2 pooled over seeds 91 and 173 (S73). S80 (Part 4, the sideboard worklist; two seeds): its own fifteen: no Aetherbolt, Counterspell never leaves; -2.8 to -0.2.",
    "poolAt": 315,
    "portOf": "grixis:tally",
    "decklist": [
@@ -713,6 +718,36 @@
     {
      "cardId": "storm_shaman",
      "count": 4
+    }
+   ],
+   "sideboard": [
+    {
+     "cardId": "control_magic",
+     "count": 2
+    },
+    {
+     "cardId": "essence_scatter",
+     "count": 2
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 2
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 2
+    },
+    {
+     "cardId": "tidewall",
+     "count": 3
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 2
+    },
+    {
+     "cardId": "traumatizer",
+     "count": 2
     }
    ]
   },

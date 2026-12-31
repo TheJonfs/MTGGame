@@ -62,10 +62,33 @@
      "wide"
     ]
    }
+  ],
+  "ashen": [
+   {
+    "in": "drana_kalastria_bloodchief",
+    "n": 2,
+    "out": [
+     "typhoid_rats"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   },
+   {
+    "in": "daunting_terror",
+    "n": 2,
+    "out": [
+     "typhoid_rats"
+    ],
+    "when": [
+     "creatureDeck"
+    ]
+   }
   ]
  },
  "guidesOnly": [
-  "dragons"
+  "dragons",
+  "ashen"
  ],
  "outRules": {},
  "lists": [
@@ -271,9 +294,43 @@
      "count": 2
     }
    ],
-   "source": "S67 seed (the planner's): Mardu's Ashen whole.",
+   "source": "S67 seed (the planner's): Mardu's Ashen whole. S80 (Part 4, the sideboard worklist; two seeds): its own fifteen: two Drana and two Daunting Terror for the Typhoid Rats against creature decks and nothing else; -4.8 to +1.2.",
    "poolAt": 286,
-   "portOf": "mardu:brremoval"
+   "portOf": "mardu:brremoval",
+   "sideboard": [
+    {
+     "cardId": "daunting_terror",
+     "count": 2
+    },
+    {
+     "cardId": "drana_kalastria_bloodchief",
+     "count": 2
+    },
+    {
+     "cardId": "faerie_macabre",
+     "count": 2
+    },
+    {
+     "cardId": "phyrexian_purge",
+     "count": 3
+    },
+    {
+     "cardId": "pyroclasm",
+     "count": 2
+    },
+    {
+     "cardId": "shocking_sharpshooter",
+     "count": 1
+    },
+    {
+     "cardId": "tormods_crypt",
+     "count": 2
+    },
+    {
+     "cardId": "wall_of_razors",
+     "count": 1
+    }
+   ]
   },
   {
    "key": "rabble",

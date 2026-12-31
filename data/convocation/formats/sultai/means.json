@@ -1,19 +1,19 @@
 {
  "_comment": "A format's game-one means (S46): each list's win rate against the other active lists on the registered sixties. Written by `pnpm open:rr --format <id> --merge <shards> --record` — do not edit by hand. `pnpm open:gen` reads it with matches.json into the field's strength table (S63 Part 2).",
- "when": "2026-12-29",
+ "when": "2026-12-31",
  "source": "6600 games, 100 a pairing",
  "byList": {
-  "auras": 49,
-  "bfh": 35,
+  "auras": 48,
+  "bfh": 34,
   "depths": 49,
   "hydrorock": 69,
   "massocrafts": 50,
-  "mbc": 44,
-  "mill": 49,
-  "reeve": 68,
+  "mbc": 45,
+  "mill": 48,
+  "reeve": 69,
   "tempo": 54,
-  "undertow": 40,
-  "writ": 51,
+  "undertow": 42,
+  "writ": 49,
   "wurmspeaker": 42
  }
 }

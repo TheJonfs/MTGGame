@@ -112,8 +112,8 @@ describe("the rating pipeline (ADR-151)", () => {
   });
 
   it("S73 — the blind spot: a pack card seen under the floor, or carrying an older pilot's number, is owed a forced run", () => {
-    const rows = { a: { limitedSeen: 4000 }, b: { limitedSeen: 99 }, c: { limitedSeen: 12626, limitedCarried: 94 }, d: {}, e: { limitedSeen: 100 }, notInPacks: { limitedSeen: 0 } };
-    expect(underSeen(rows, ["a", "b", "c", "d", "e", "ghost"])).toEqual(["b", "c", "d"]);
+    const rows = { a: { limitedSeen: 4000 }, b: { limitedSeen: 99 }, c: { limitedSeen: 12626, limitedCarried: 94 }, d: {}, e: { limitedSeen: 499 }, f: { limitedSeen: 500 }, notInPacks: { limitedSeen: 0 } };
+    expect(underSeen(rows, ["a", "b", "c", "d", "e", "f", "ghost"])).toEqual(["b", "c", "d", "e"]); // the line is 500 since S80
     expect(FORCED_MIN_SEEN).toBe(500);
   });
 
