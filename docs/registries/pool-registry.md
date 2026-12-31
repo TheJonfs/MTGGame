@@ -913,7 +913,7 @@ The `shopTier` column (`1 | 2 | 3 | R`) is repo-canonical **on the card defs the
 |---|---|---|---|---|
 | phyrexian_reclamation | Phyrexian Reclamation | tested | Enchantment {B}, T2 (mine — Chris named no tier); activated {1}{B} and `life` 2, target `creatureCardInYourGraveyard`: `returnFromGraveyard` to hand | Real (Urza's Legacy #63; Scryfall-verified 2026-12-17). Black's thirty-ninth card — every colour is at thirty-nine — and its fourth enchantment; another use for creatures that die. No new vocabulary. Book 207: the pilot pays the life only when it can afford it and wants the card. |
 
-## Post-Session 77 addition — the basic-land cycle (Chris, 2026-12-26)
+## Session 78 additions — the basic-land cycle (Chris, 2026-12-26; ratified in Session 78, whose batch it is by his word)
 
 | id | name | status | vocabulary | notes |
 |---|---|---|---|---|

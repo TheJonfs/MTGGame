@@ -1,0 +1,29 @@
+## casts: order (openmana+openmana:order)
+nothing-sudden:flashsnakes 72.1 -> 71.9 (-0.18 ± 0.61) n 1120 changed 12 | worst [(-2.5, 'thicket'), (-1.2, 'drakonyx')] best [(1.2, 'massocrafts'), (1.2, 'stampede')]
+bodies:bantsnake 53.1 -> 53.3 (+0.23 ± 1.48) n 880 changed 44 | worst [(-3.8, 'marducontrol'), (-2.5, 'emeraldsnakes')] best [(3.8, 'muster'), (3.8, 'reaperclio')]
+open:writ 45.2 -> 44.7 (-0.46 ± 0.88) n 1520 changed 47 | worst [(-5.0, 'minefield'), (-3.8, 'earthrise')] best [(1.2, 'reaperclio'), (5.0, 'lumenclio')]
+open:countersnake 45.0 -> 44.4 (-0.59 ± 0.82) n 1520 changed 42 | worst [(-8.1, 'minefield'), (-2.5, 'depths')] best [(1.2, 'sweep'), (2.5, 'muster')]
+sultai:reeve 74.1 -> 73.8 (-0.34 ± 0.74) n 880 changed 11 | worst [(-2.5, 'writ'), (-1.2, 'auras')] best [(1.2, 'bfh'), (1.2, 'undertow')]
+ALL -0.32 ± 0.41 n 5920 {'91': '-0.6 ± 0.6', '173': '+0.0 ± 0.6'}
+## casts: bait (openmana+openmana:bait)
+nothing-sudden:flashsnakes 72.1 -> 71.9 (-0.22 ± 0.64) n 1120 changed 14 | worst [(-2.5, 'dragons'), (-2.5, 'reaperclio')] best [(1.2, 'marducontrol'), (1.2, 'wurmspeaker')]
+bodies:bantsnake 53.1 -> 53.8 (+0.68 ± 2.16) n 880 changed 94 | worst [(-5.0, 'emeraldsnakes'), (-5.0, 'marducontrol')] best [(5.0, 'reaperclio'), (6.2, 'stampede')]
+open:writ 45.2 -> 44.2 (-0.92 ± 1.25) n 1520 changed 94 | worst [(-10.0, 'funpolice'), (-5.0, 'marducontrol')] best [(2.5, 'levy'), (5.0, 'lumenclio')]
+open:countersnake 45.0 -> 45.2 (+0.20 ± 0.92) n 1520 changed 51 | worst [(-2.5, 'depths'), (-2.5, 'marducontrol')] best [(2.5, 'warband'), (5.0, 'minefield')]
+sultai:reeve 74.1 -> 74.8 (+0.68 ± 1.04) n 880 changed 22 | worst [(-1.2, 'depths'), (-1.2, 'massocrafts')] best [(2.5, 'mill'), (2.5, 'undertow')]
+ALL -0.03 ± 0.55 n 5920 {'91': '+0.4 ± 0.8', '173': '-0.5 ± 0.8'}
+## casts: wait (openmana+openmana:wait)
+nothing-sudden:flashsnakes 72.1 -> 71.7 (-0.36 ± 0.99) n 1120 changed 32 | worst [(-2.5, 'dragons'), (-2.5, 'massocrafts')] best [(1.2, 'marducontrol'), (1.2, 'wurmspeaker')]
+bodies:bantsnake 53.1 -> 52.5 (-0.57 ± 2.05) n 880 changed 85 | worst [(-5.0, 'aerie'), (-3.8, 'dragons')] best [(2.5, 'reaperclio'), (3.8, 'marducontrol')]
+open:writ 45.2 -> 43.8 (-1.35 ± 1.60) n 1520 changed 155 | worst [(-7.5, 'countersnake'), (-7.5, 'funpolice')] best [(2.5, 'levy'), (7.5, 'kiln')]
+open:countersnake 45.0 -> 44.9 (-0.07 ± 0.78) n 1520 changed 37 | worst [(-3.8, 'depths'), (-2.5, 'kiln')] best [(1.2, 'writ'), (2.5, 'levy')]
+sultai:reeve 74.1 -> 73.9 (-0.23 ± 1.41) n 880 changed 40 | worst [(-2.5, 'undertow'), (-1.2, 'auras')] best [(1.2, 'depths'), (1.2, 'hydrorock')]
+ALL -0.55 ± 0.62 n 5920 {'91': '-0.9 ± 0.9', '173': '-0.2 ± 0.9'}
+## casts: all (openmana)
+nothing-sudden:flashsnakes 72.1 -> 71.5 (-0.58 ± 1.18) n 1120 changed 46 | worst [(-3.8, 'emeraldsnakes'), (-2.5, 'countersnake')] best [(1.2, 'stampede'), (2.5, 'wurmspeaker')]
+bodies:bantsnake 53.1 -> 52.5 (-0.57 ± 2.72) n 880 changed 149 | worst [(-11.2, 'aerie'), (-7.5, 'dragons')] best [(5.0, 'stampede'), (7.5, 'muster')]
+open:writ 45.2 -> 44.5 (-0.62 ± 1.94) n 1520 changed 228 | worst [(-6.2, 'funpolice'), (-5.0, 'countersnake')] best [(2.5, 'lumenclio'), (7.5, 'kiln')]
+open:countersnake 45.0 -> 44.6 (-0.39 ± 1.25) n 1520 changed 95 | worst [(-7.5, 'depths'), (-2.5, 'kiln')] best [(3.8, 'earthrise'), (3.8, 'levy')]
+sultai:reeve 74.1 -> 74.7 (+0.57 ± 1.65) n 880 changed 55 | worst [(-1.2, 'massocrafts'), (-1.2, 'mbc')] best [(2.5, 'undertow'), (6.2, 'hydrorock')]
+ALL -0.37 ± 0.79 n 5920 {'91': '-0.7 ± 1.1', '173': '+0.0 ± 1.1'}
+2996 s

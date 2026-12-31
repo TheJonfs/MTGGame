@@ -1,0 +1,34 @@
+own-turn casts 14800 into counter mana 6182
+bantsnake                n  1919 said  39  held  44  came  35  came of held  79 | flash said 43 held 40
+countersnake             n  1347 said  19  held  25  came  21  came of held  83 | flash said 27 held 29
+flashsnakes              n   560 said  22  held  33  came  30  came of held  90 | flash said 46 held 60
+reeve                    n  1241 said  20  held  24  came  21  came of held  86 | flash said 16 held 11
+writ                     n  1115 said  36  held  47  came  36  came of held  76 | flash said 0 held 0
+ALL                      n  6182 said  29  held  36  came  29  came of held  81 | flash said 26 held 26
+by what it said
+0-10                     n  1633 said   1  held   2  came   1  came of held  88 | flash said 7 held 6
+10-20                    n   836 said  15  held  22  came  19  came of held  87 | flash said 20 held 22
+20-30                    n   902 said  25  held  30  came  25  came of held  83 | flash said 27 held 27
+30-40                    n   862 said  35  held  45  came  36  came of held  79 | flash said 32 held 32
+40-50                    n   677 said  45  held  57  came  44  came of held  79 | flash said 38 held 36
+50-60                    n   554 said  55  held  65  came  52  came of held  80 | flash said 42 held 40
+60-70                    n   389 said  65  held  77  came  62  came of held  80 | flash said 45 held 42
+70-80                    n   280 said  75  held  87  came  71  came of held  82 | flash said 52 held 51
+80-90                    n    49 said  82  held  92  came  76  came of held  82 | flash said 71 held 76
+by hand
+hand 0                   n   947 said   0  held   0  came   0  came of held   0 | flash said 0 held 0
+hand 1                   n  1036 said  16  held  24  came  21  came of held  86 | flash said 21 held 25
+hand 2                   n  1098 said  30  held  37  came  30  came of held  81 | flash said 34 held 32
+hand 3                   n   949 said  37  held  46  came  37  came of held  82 | flash said 38 held 40
+hand 4                   n   805 said  42  held  49  came  39  came of held  79 | flash said 37 held 37
+hand 5                   n   653 said  45  held  51  came  40  came of held  80 | flash said 34 held 30
+hand 6                   n   429 said  45  held  53  came  42  came of held  79 | flash said 27 held 25
+hand 7                   n   264 said  46  held  59  came  48  came of held  81 | flash said 18 held 11
+creature / not
+creature                 n  4332 said  33  held  39  came  33  came of held  85 | flash said 27 held 27
+other                    n  1850 said  20  held  28  came  19  came of held  68 | flash said 25 held 25
+by turn
+turns 1-6                n   650 said  36  held  38  came  31  came of held  83 | flash said 17 held 14
+turns 7-10               n  1027 said  38  held  44  came  34  came of held  79 | flash said 34 held 34
+turns 11-16              n  1762 said  30  held  40  came  32  came of held  80 | flash said 31 held 34
+turns 17-99              n  2743 said  23  held  30  came  24  came of held  82 | flash said 23 held 22

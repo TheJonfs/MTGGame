@@ -102,7 +102,7 @@ describe("S75 Part 2 — landsWithin, creatureShape, and forty cards", () => {
   });
 
   it("creatureShape: a square creature, a wall and a star are legal; power above toughness is not; a noncreature is not read", () => {
-    const rule = draft("ranksmere").rule;
+    const rule: DeckRule = { ...draft("nightbower").rule, label: "Ranksmere", creatureShape: "powerAtMostToughness" }; delete rule.copiesByTier; // the first rule (archived, S79)
     expect(checkDeck(sixty({ grizzly_bears: 4, wall_of_blossoms: 4, [T2]: 4, lightning_bolt: 4 }), null, rule, cards).ok).toBe(true);
     expect([d("grizzly_bears").power, d("grizzly_bears").toughness, d(T2).power, d(T2).toughness]).toEqual([2, 2, 0, 0]); // the star is encoded 0/0
     const c = checkDeck(sixty({ savannah_lions: 4, thundersnake: 2, grizzly_bears: 4 }), null, rule, cards);
@@ -133,14 +133,14 @@ describe("S75 Part 2 — landsWithin, creatureShape, and forty cards", () => {
 });
 
 describe("S75 — the five draft gates", () => {
-  it("are on no door but Hearthspire's (Chris, 2026-12-28); each bans the Power in the Convocation's reading and keeps the High Grounds at one; the Journey's reading lets the Power back", () => {
+  it("are on no door but Hearthspire's and Nothing Weak's, Ranksmere's (Chris, 2026-12-28); each bans the Power in the Convocation's reading and keeps the High Grounds at one; the Journey's reading lets the Power back", () => {
     expect(PHASE_THREE_DRAFTS.map((f) => f.ground)).toEqual(["burnfallow", "ranksmere", "nightbower", "hearthspire", "volmaw"]);
     for (const f of PHASE_THREE_DRAFTS) {
-      expect(CONSTRUCTED_FORMATS.some((c) => c.id === f.id), f.id).toBe(f.ground === "hearthspire");
+      expect(CONSTRUCTED_FORMATS.some((c) => c.id === f.id), f.id).toBe(f.ground === "hearthspire" || f.ground === "ranksmere");
       expect(validateDeckRule(f.rule, f.id)).toEqual([]);
       for (const p of POWER_IDS) { expect(cardLegal(d(p), f.rule), `${f.id} ${p}`).toBe(false); if (p !== "library_of_alexandria" || f.ground !== "burnfallow") expect(cardLegal(d(p), phaseThreeJourneyRule(f)), `${f.id} journey ${p}`).toBe(true); }
       for (const g of HIGH_GROUNDS) expect(copyCap(d(g), f.rule)).toBe(1);
-      expect(cardLegal(d(f.guardian), f.rule)).toBe(true); // the legends stay legal
+      expect(cardLegal(d(f.guardian), f.rule), f.guardian).toBe(f.ground !== "ranksmere" || (d(f.guardian).toughness ?? 0) >= 3); // the legends stay legal; Nothing Weak may refuse its own (ruled, 2026-12-28)
     }
     // the Library is neither a basic nor a High Ground: Burnfallow's rule as written keeps it out of the Journey's reading too
     expect(cardLegal(d("library_of_alexandria"), phaseThreeJourneyRule(draft("burnfallow")))).toBe(false);

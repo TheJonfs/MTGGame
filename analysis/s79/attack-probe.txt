@@ -1,0 +1,18 @@
+## f212
+  bodies-bantsnake             attacks 168 had it 53 took 14 lost in those 10 to the new body 9 | casts into counter mana 1881 countered 679
+  nothing-sudden-flashsnakes   attacks 113 had it 31 took 10 lost in those 12 to the new body 10 | casts into counter mana 469 countered 149
+  open-countersnake            attacks 146 had it 24 took 5 lost in those 2 to the new body 2 | casts into counter mana 1337 countered 285
+  open-writ                    attacks 2 had it 2 took 0 lost in those 0 to the new body 0 | casts into counter mana 1197 countered 396
+  sultai-reeve                 attacks 55 had it 9 took 3 lost in those 1 to the new body 1 | casts into counter mana 1266 countered 240
+  ALL attacks, had, took, lost, to the body [484, 119, 32, 25, 22]
+  bantsnake 37.5 -> 37.5;  flashsnakes 72.5 -> 72.5;  countersnake 31.7 -> 31.7;  writ 34.2 -> 34.2;  reeve 65.0 -> 65.0;
+  matches +0.0 ± 0.0 over 600
+## attack
+  bodies-bantsnake             attacks 163 had it 55 took 14 lost in those 9 to the new body 8 | casts into counter mana 1899 countered 681
+  nothing-sudden-flashsnakes   attacks 112 had it 31 took 11 lost in those 13 to the new body 10 | casts into counter mana 469 countered 148
+  open-countersnake            attacks 148 had it 23 took 5 lost in those 2 to the new body 2 | casts into counter mana 1338 countered 284
+  open-writ                    attacks 2 had it 2 took 0 lost in those 0 to the new body 0 | casts into counter mana 1197 countered 396
+  sultai-reeve                 attacks 60 had it 9 took 2 lost in those 0 to the new body 0 | casts into counter mana 1275 countered 241
+  ALL attacks, had, took, lost, to the body [485, 120, 32, 24, 20]
+  bantsnake 37.5 -> 37.5;  flashsnakes 72.5 -> 72.5;  countersnake 31.7 -> 30.8;  writ 34.2 -> 34.2;  reeve 65.0 -> 64.2;
+  matches -0.3 ± 0.5 over 600

@@ -3685,3 +3685,24 @@ describe("book of shame 195 (heldanswer — concern 123: 169 of 599 Order Druids
     expect(old.selfPumpBonus(v(5), pump)).toBe(0);
   });
 });
+
+describe("book of shame 212 (S79 Part 2 — the open mana's holder; more in open-threat.test.ts)", () => {
+  it("book of shame 212 (ambush — 6 flash plays in the 130 attacks the pilot had one for): Restoration Angel is flashed in to eat an attacking Bears; the old pilot waits for the end step", () => {
+    const land = [0, 1, 2, 3].map((i) => ({ id: `p${i}`, cardId: "plains", controller: 0 as const }));
+    const v = mkView({ activePlayer: 1, step: "DECLARE_ATTACKERS", hand: [{ objectId: "ra", cardId: "restoration_angel" }], battlefield: [...land, { id: "gb", cardId: "grizzly_bears", controller: 1, tapped: true }], combat: { attackers: ["gb"], blocks: [] } });
+    const cast = { type: "castSpell" as const, objectId: "ra", targets: [] }, a = agent(), old = new HeuristicAgent(1, pool, { archetype: "midrange", opponentDecklist: [{ cardId: "swamp", count: 17 }], temperature: 0.35, off: ["ambush"] });
+    expect(a.scorePriorityAction(v, cast)).toBeGreaterThan(a.scorePriorityAction(v, { type: "pass" }) + 1);
+    expect(old.scorePriorityAction(v, cast)).toBe(-Infinity);
+  });
+});
+
+describe("book of shame 213 (S79 Part 3 — our casts into open counter mana; more in open-threat.test.ts)", () => {
+  it("book of shame 213 (openmana — 28% of the field's casts into counter mana were countered, the dearest castable in five of six): with both payable the Bears go before the Baloths into two open Islands, and the Baloths' mana is kept; the old pilot leads with the Baloths", () => {
+    const land = Array.from({ length: 8 }, (_, i) => ({ id: `f${i}`, cardId: "forest", controller: 0 as const })), blue = [0, 1].map((i) => ({ id: `i${i}`, cardId: "island", controller: 1 as const }));
+    const v = mkView({ step: "MAIN1", hand: [{ objectId: "gb", cardId: "grizzly_bears" }, { objectId: "rb", cardId: "rampaging_baloths" }], battlefield: [...land, ...blue], opponentHandCount: 6 });
+    const acts = ["gb", "rb"].map((objectId) => ({ type: "castSpell" as const, objectId, targets: [] })), all = [...acts, { type: "pass" as const }];
+    const mk = (off: string[]) => new HeuristicAgent(1, pool, { archetype: "midrange", opponentDecklist: [{ cardId: "island", count: 24 }, { cardId: "counterspell", count: 8 }], temperature: 0.12, ...(off.length ? { off } : {}) });
+    const read = (a: HeuristicAgent) => { const s = a.openManaRead(v, all, all.map((x) => a.scorePriorityAction(v, x))).scores; return s.indexOf(Math.max(...s)); };
+    expect(read(mk([]))).toBe(0); expect(read(mk(["openmana"]))).toBe(1);
+  });
+});

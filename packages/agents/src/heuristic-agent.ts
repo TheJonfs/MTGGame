@@ -6,10 +6,17 @@ import { DEFAULT_CONSTANTS, deterrence, evaluate, legendLoopWorth, legendLoopWor
 import { predictAction, exchangeStaticsGain, setSimLibrary, bounceColorChoice } from "./view-sim.js";
 import { viewAbilityAt } from "./granted-view.js";
 import { PlanPlay } from "./plan-play.js";
+import { countersWhat, holdChance, isFast, isFlashBody, openThreat, type OpenThreat } from "./open-threat.js";
 import { payableBy, reserveTaps, type ManaSource, type Tap } from "./reserve.js";
 /** S56 (book 108): what a held counter is worth on OUR turn, as a multiple of the S9 hold bonus — a control deck's
  * plan is the counter (measured: the Locks +2 to +3 points and the Undertow +3 to +6 at 2–8, nothing for the Depths;
  * a midrange list holding four gains nothing at any multiple, so it keeps the old weight). */
+/** S79 Part 2: the least an ambush must add to the block plan; what it must add when the body is a held counter (or would strand one); what the Forerunner's two tokens weigh beside its fight. */
+/** S79 Part 3: the least chance of a counter worth reading; what a turn's delay costs a spell; the least step between two scores (the softmax). */
+const OPEN_MANA = { least: 0.15, delay: 0.3, margin: 0.6 } as const;
+/** S79 Part 4: how often a flash body that is held and pays is put in front of an attack it is good against. */
+const FLASH_BLOCKS = 0.7;
+const AMBUSH_FLOOR = 0.5, AMBUSH_OVER_COUNTER = 3, AMBUSH_TOKENS = 1.5;
 const HOLD_ON_OUR_TURN = { control: 3, other: 1 } as const;
 /** S58 (book 112): the life at which an aggro deck's burn goes at the face. */
 const AGGRO_REACH = 12;
@@ -451,7 +458,7 @@ export class HeuristicAgent implements Agent {
     }
     if (this.misfireGated(view, action, pred.view)) return -Infinity; // post-S65 (book 137): a spell that leaves its target of theirs alive and no worse is not cast
     const hosted = this.equipOnHost(view, action, pred.view);
-    return evaluate(pred.view, this.profile, this.defs) + pred.adjustment - (hosted ? 0.25 : 0) - misaim + this.wheelSpendBonus(view, action) + this.harvestSwingBonus(view, action) + this.lifegainPayoffBonus(view, action) + this.hallowAnswerBonus(view, action) + this.entersKillBonus(view, action) + this.entersModesBonus(view, action) + this.lockStealBonus(view, action) + this.planBonus(view, action) + this.againstPlanBonus(view, action) + this.loopCastBonus(view, action) + this.untapSpellBonus(view, action) + this.holdKeptBonus(view, action) + this.landHitBonus(view, action) + this.endStepTapBonus(view, action, pred.view, pred.adjustment) + this.deckClockBonus(view, action, pred.view) + this.selfPumpBonus(view, action);
+    return evaluate(pred.view, this.profile, this.defs) + pred.adjustment - (hosted ? 0.25 : 0) - misaim + this.wheelSpendBonus(view, action) + this.harvestSwingBonus(view, action) + this.lifegainPayoffBonus(view, action) + this.hallowAnswerBonus(view, action) + this.ambushTaken(view, action) + this.entersKillBonus(view, action) + this.entersModesBonus(view, action) + this.lockStealBonus(view, action) + this.planBonus(view, action) + this.againstPlanBonus(view, action) + this.loopCastBonus(view, action) + this.untapSpellBonus(view, action) + this.holdKeptBonus(view, action) + this.landHitBonus(view, action) + this.endStepTapBonus(view, action, pred.view, pred.adjustment) + this.deckClockBonus(view, action, pred.view) + this.selfPumpBonus(view, action);
   }
 
   /** S46 (Vitalist — the brief's "a term, not a rule"): while we control a LIFE_GAINED payoff (the shape: a trigger on
@@ -611,7 +618,7 @@ export class HeuristicAgent implements Agent {
       const touches = effects.some((e) => (e as { target?: number }).target !== undefined || (e as { targetSpec?: number }).targetSpec !== undefined || (e as { targets?: number[] }).targets !== undefined || ["target", "controllerOfTarget"].includes((e as { who?: string }).who ?? "") || (e as { to?: string }).to === "controllerOfTarget");
       if (d && !(d.subtypes ?? []).includes("Aura") && !touches) return 0;
     }
-    if (this.plans.ownYardAnswer(view, action)) return 0; // on trial ("ownyard")
+    if (this.plans.ownYardAnswer(view, action)) return 0; // S79: a Crypt on our own yard, in answer ("ownyard")
     const cls = classifyEffects(effects);
     if (cls === "neutral") return 0;
     const me = view.you;
@@ -1313,6 +1320,12 @@ export class HeuristicAgent implements Agent {
       const r = this.entersModesRead(view, request.source?.cardId);
       // one order for a mode and for a pair of them ("choose two" in the card's matrix): the graveyard when it is
       // worth taking, then a fight worth having, then the tokens; a fight not worth having is the last resort
+      // S79 Part 2: in an ambush the body blocks — the fight (which spends it) only when it is worth more than the block and the tokens
+      const src = !this.profile.off?.includes("ambush") && view.activePlayer !== me && view.step === "DECLARE_ATTACKERS" && view.combat.attackers.length > 0 && view.combat.blocks.length === 0 ? view.battlefield.find((o) => o.controller === me && o.cardId === request.source?.cardId && o.summoningSick !== false && !o.tapped) : undefined;
+      if (src && r.fight > 0 && r.yard === 0) {
+        const block = this.blockPlanWorth(view, view.combat.attackers) - this.blockPlanWorth({ ...view, battlefield: view.battlefield.filter((o) => o.id !== src.id) }, view.combat.attackers);
+        if (block + AMBUSH_TOKENS > r.fight - objectValue(this.defs, src, this.C)) r.fight = 0;
+      }
       const worth = (m: (typeof modes)[number]) => { const l = labelOf(m); return (l.includes("graveyard") && r.yard > 0 ? 100 : 0) + (l.includes("fights") ? (r.fight > 0 ? 50 : -1) : 0) + (l.includes("token") ? 10 : 0); };
       return [...modes].sort((x, y) => worth(y) - worth(x) || x.mode - y.mode)[0]!;
     }
@@ -1841,7 +1854,10 @@ export class HeuristicAgent implements Agent {
     this.offered = candidates; // S55: the plan reads what the engine actually offers (colours and timing included)
     const scores = pool.map((a) => this.scorePriorityAction(view, a));
     this.offered = null;
-    const pick = pool[this.softmaxPick(scores)]!;
+    this.orderHold = null;
+    const lead = this.openManaRead(view, pool, scores); // book 213: the casts read against their open counter mana
+    const pick = pool[this.softmaxPick(lead.scores)]!;
+    if (lead.orderHold && pick === lead.lead) this.orderHold = lead.orderHold; // the lesser goes first and is paid so that the better can follow
     const reserve = this.reservePayment(view, request, pick);
     if (reserve) return reserve;
     // S27 r2: the Witch's per-turn budget — count each life-for-cards activation taken.
@@ -1868,6 +1884,68 @@ export class HeuristicAgent implements Agent {
     return selfFight ? keeps[keeps.length - 1]! : request.actions[0]!;
   }
 
+  /**
+   * Book 213 (S79 Part 3, `openmana`; order and the wait on Chris's word, −0.85 ± 0.70 for the five counter lists they face; concern 139 — of the field's casts into open counter mana 28% were countered, and in 62% of
+   * those another line kept the card): our own main phase, an empty stack, a chance p that the better spell is
+   * countered. What each line is worth against casting the better spell now, its gain over passing vB, a lesser vL:
+   *   order  both can be paid for: the lesser first, when it would draw the counter too — pL × (vB − vL);
+   *   bait   (on trial, "openmana:bait": worth nothing measured) only one can: the same, less a turn's delay of the difference — (0.75 pL − 0.3)(vB − vL): their second
+   *          counter is a quarter as likely, and a delayed spell loses three tenths. Not when we are losing the race;
+   *   wait   nothing lesser: pass, when they are likely to tap low before our next turn (their own spells at their
+   *          mana) and the delay costs less than the counter. Never for an aggressive list (concern 109: walking in is
+   *          its gamble), never in a losing race.
+   * Rewrites scores only; every gate and every other play stands. Exposed for the tests.
+   */
+  openManaRead(view: GameView, pool: readonly Action[], scores: readonly number[]): { scores: number[]; lead: Action | null; orderHold: string | null } {
+    const none = { scores: [...scores], lead: null, orderHold: null };
+    if (this.profile.off?.includes("openmana") || this.profile.holdTricks === false || this.profile.plan || view.activePlayer !== view.you || view.stack.length > 0 || (view.step !== "MAIN1" && view.step !== "MAIN2")) return none;
+    const passAt = pool.findIndex((a) => a.type === "pass"); if (passAt < 0) return none;
+    const threat = this.openThreat(view); if (!threat.items.some((x) => x.kind === "counter")) return none;
+    const runs = (r: "order" | "bait" | "wait") => (r === "bait" ? !!this.profile.trial?.includes("openmana:bait") : !this.profile.off?.includes(`openmana:${r}`)); // bait stays on trial (Chris, 2026-12-29)
+    const base = scores[passAt]!;
+    // each spell once, at its best variant (targets, X)
+    const best = new Map<string, { i: number; d: CardDef; v: number; p: number }>();
+    pool.forEach((a, i) => {
+      if (a.type !== "castSpell" || !Number.isFinite(scores[i]!)) return;
+      const d = this.def(view.hand.find((c) => c.objectId === a.objectId)?.cardId ?? ""); if (!d) return;
+      const v = scores[i]! - base, had = best.get(a.objectId);
+      if (v > 0 && (!had || v > had.v)) best.set(a.objectId, { i, d, v, p: threat.counter(d) });
+    });
+    const spells = [...best.values()].sort((x, y) => y.v - x.v), B = spells[0];
+    if (!B || B.p < OPEN_MANA.least) return none;
+    const out = [...scores], racing = this.losingRace(view, view.you), sources = this.manaSources(view), pool0 = Object.values(view.manaPool).every((n) => n === 0);
+    const setBelow = (cap: number) => pool.forEach((a, i) => { if (a.type === "castSpell" && a.objectId === (pool[B.i] as { objectId: string }).objectId && Number.isFinite(out[i]!)) out[i] = Math.min(out[i]!, cap); });
+    let win: { gain: number; L: (typeof spells)[number]; both: boolean } | null = null;
+    for (const L of spells.slice(1)) {
+      if (L.p < B.p / 2 || L.d.id === B.d.id) continue; // a spell they would let by, or cannot counter, draws nothing
+      const both = pool0 && !!reserveTaps(sources, L.d.manaCost, (pool[L.i] as { x?: number }).x ?? 0, B.d.manaCost);
+      if (both ? !runs("order") : !runs("bait") || racing) continue;
+      const gain = (both ? L.p : 0.75 * L.p - OPEN_MANA.delay) * (B.v - L.v);
+      if (gain > 0 && (!win || gain > win.gain)) win = { gain, L, both };
+    }
+    if (win) { setBelow(scores[win.L.i]! - Math.max(win.gain, OPEN_MANA.margin)); return { scores: out, lead: pool[win.L.i]!, orderHold: win.both ? B.d.manaCost : null }; }
+    if (spells.length === 1 && runs("wait") && !racing && this.profile.archetype !== "aggro") {
+      const low = this.tapsLowChance(view, threat), now = 1 - B.p, later = (1 - OPEN_MANA.delay) * (1 - B.p * (1 - low));
+      if (later > now) { setBelow(base - Math.max((later - now) * B.v, OPEN_MANA.margin)); return { scores: out, lead: pool[passAt]!, orderHold: null }; }
+    }
+    return none;
+  }
+  private orderHold: string | null = null;
+  /** The chance they spend their next turn's mana below their cheapest counter: a spell of their list, cast at sorcery
+   * speed, that their lands pay for and that leaves less than the counter costs — held, and drawn into by one card. */
+  private tapsLowChance(view: GameView, threat: OpenThreat): number {
+    const opp = (1 - view.you) as 0 | 1, lands = view.battlefield.filter((o) => o.controller === opp && this.def(o.cardId)?.types.includes("Land")).length;
+    const cheapest = Math.min(...threat.items.filter((x) => x.kind === "counter").map((x) => this.mv(x.cardId)));
+    if (!threat.known || !Number.isFinite(cheapest)) return 0;
+    const seen = [...view.graveyards[opp], ...view.battlefield.filter((o) => (o.owner ?? o.controller) === opp && !o.token).map((o) => o.cardId)];
+    let copies = 0;
+    for (const e of this.profile.opponentDecklist) {
+      const d = this.def(e.cardId); if (!d || d.types.includes("Land") || isFast(d)) continue;
+      const mv = this.mv(e.cardId); if (mv <= lands + 1 && lands + 1 - mv < cheapest) copies += Math.max(0, e.count - seen.filter((id) => id === e.cardId).length);
+    }
+    return holdChance(copies, view.opponentHandCount + 1, threat.unseen);
+  }
+
   private pendingPay: { taps: Tap[]; then: string } | null = null;
   private tapAction(request: ActionRequest, t: Tap): Action | undefined {
     const offers = request.actions.filter((a) => a.type === "tapForMana" && a.objectId === t.id) as { type: "tapForMana"; objectId: string; color?: string }[];
@@ -1889,6 +1967,12 @@ export class HeuristicAgent implements Agent {
       if (colors.size > 0) out.push({ id: o.id, colors: [...colors], creature });
     }
     return out;
+  }
+  /** S79 Part 1: what the opponent's open mana can do before our next untap — priced once a view (open-threat.ts). */
+  private threatMemo: { view: GameView; threat: OpenThreat } | null = null;
+  openThreat(view: GameView): OpenThreat {
+    if (this.threatMemo?.view !== view) this.threatMemo = { view, threat: openThreat(view, this.defs, this.profile.opponentDecklist) };
+    return this.threatMemo.threat;
   }
   /** S56 (book 108, the counter rule): the counterspell this hand would hold — the cheapest, not the card being cast. */
   private heldCounter(view: GameView, notId?: string): string | null {
@@ -1942,7 +2026,7 @@ export class HeuristicAgent implements Agent {
     const paying = this.actionManaCost(view, pick);
     if (!paying || Object.values(view.manaPool).some((n) => n > 0)) return null;
     const counter = this.profile.holdTricks === false || this.profile.off?.includes("counter") ? null : this.heldCounter(view, pick.type === "castSpell" ? pick.objectId : undefined);
-    const hold = counter ?? this.burstHold(view, pick) ?? this.sacSearchHold(view, pick);
+    const hold = counter ?? this.orderHold ?? this.burstHold(view, pick) ?? this.sacSearchHold(view, pick);
     if (!hold) return null;
     // Book 192 (`selftap` — Chris's Hydro Rock run, round 8: the Reeve list tapped Nightbower for {B} toward Nightbower's
     // own {X}{B}{G},{T} with a Counterspell held, four turns running, and the mana emptied unspent): a permanent whose
@@ -2256,15 +2340,51 @@ export class HeuristicAgent implements Agent {
     attackers: string[],
   ): Promise<number> {
     if (this.relianceTurn !== view.turn) { this.grantReliance.clear(); this.relianceTurn = view.turn; }
-    const plain = await this.scoreAttackSetCore(view, creatures, me, attackers, "");
+    const foe = attackers.length > 0 && me === view.you ? this.flashBlocker(view) : null;
+    if (foe) {
+      const bare = await this.scoreAttackSetSeen(view, creatures, me, attackers, ""), met = await this.scoreAttackSetSeen(foe.view, [...creatures, foe.body], me, attackers, `|${foe.body.id}`);
+      return bare + foe.chance * Math.min(0, met - bare); // a blocker they may hold never makes an attack better
+    }
+    return this.scoreAttackSetSeen(view, creatures, me, attackers, "");
+  }
+  /** S79 Part 4 (`openattack`; concern 139 — 482 attacks into open flash mana in the probe's games, priced as if it were
+   * not there): the body their untapped mana can put in front of us — a flash creature of their list, or a token an
+   * ability on their table makes — the one that costs an attack most at a glance (its power, deathtouch, its size), and
+   * the chance we meet it: held, and used. A removal spell is not priced: it is there whether we attack or not. Exposed. */
+  flashBlocker(view: GameView): { body: SimObject; chance: number; view: GameView } | null {
+    if (this.flashMemo?.view !== view) this.flashMemo = { view, foe: this.readFlashBlocker(view) };
+    return this.flashMemo.foe;
+  }
+  private flashMemo: { view: GameView; foe: { body: SimObject; chance: number; view: GameView } | null } | null = null;
+  private readFlashBlocker(view: GameView): { body: SimObject; chance: number; view: GameView } | null {
+    if (!this.profile.trial?.includes("openattack") || this.profile.holdTricks === false) return null;
+    if (view.combat.blocks.length > 0) return null;
+    const t = this.openThreat(view), opp = (1 - view.you) as PlayerId;
+    const bodies = t.items.flatMap((x) => {
+      const tok = x.kind === "ability" && x.objectId ? (this.def(x.cardId)?.abilities?.[x.abilityIndex!] as { effects?: Effect[] } | undefined)?.effects?.find((e) => e.type === "createToken") as { tokenId?: string } | undefined : undefined;
+      const d = x.kind === "flash" ? this.def(x.cardId) : tok?.tokenId ? this.defs.get(tok.tokenId) : undefined;
+      if (!d || !d.types.includes("Creature")) return [];
+      const power = d.power ?? 0, toughness = d.toughness ?? 0, keywords = [...(d.keywords ?? [])] as string[];
+      return [{ cardId: d.id, chance: x.chance, menace: (keywords.includes("deathtouch") && power > 0 ? 6 : power) + toughness / 2, body: { id: `foe_${d.id}`, controller: opp, power, toughness, keywords, tapped: false, damage: 0 } as SimObject }];
+    });
+    if (bodies.length === 0) return null;
+    const best = bodies.sort((a, b) => b.chance * b.menace - a.chance * a.menace || a.body.id.localeCompare(b.body.id))[0]!;
+    if (best.chance * FLASH_BLOCKS < 0.1) return null;
+    // the block search and its prices look a blocker up on the board: it stands there in this reading (a blocker only — it adds nothing to their swing back)
+    const { id, controller, power, toughness, keywords } = best.body;
+    const met: GameView = { ...view, battlefield: [...view.battlefield, { id, cardId: best.cardId, controller, tapped: false, damage: 0, attachedTo: null, power, toughness, keywords, cantAttack: true }] };
+    return { body: best.body, chance: best.chance * FLASH_BLOCKS, view: met };
+  }
+  private async scoreAttackSetSeen(view: GameView, creatures: SimObject[], me: PlayerId, attackers: string[], seen: string): Promise<number> {
+    const plain = await this.scoreAttackSetCore(view, creatures, me, attackers, seen);
     // concern 45 (book 169): with Glory Hound's grant affordable, the set is read again as it would stand with the team at
     // +1/+1 and menace — less a card (the discard) — and the better reading kept; the reliance is remembered for the gate.
     const grant = attackers.length > 0 && !this.profile.off?.includes("teamgrant") ? this.teamGrantReady(view) : null;
     if (!grant) return plain;
     const boosted = creatures.map((c) => (c.controller === me ? { ...c, power: c.power + grant.dp, toughness: c.toughness + grant.dt, keywords: c.keywords.includes(grant.keyword) ? c.keywords : [...c.keywords, grant.keyword] } : c));
-    const withGrant = (await this.scoreAttackSetCore(view, boosted, me, attackers, "|grant")) - 1.5;
+    const withGrant = (await this.scoreAttackSetCore(view, boosted, me, attackers, `|grant${seen}`)) - 1.5;
     const key = `${[...attackers].sort().join(",")}|${view.life[0]},${view.life[1]}`;
-    this.grantReliance.set(key, withGrant > plain);
+    if (!seen) this.grantReliance.set(key, withGrant > plain);
     return Math.max(plain, withGrant);
   }
 
@@ -3231,6 +3351,7 @@ export class HeuristicAgent implements Agent {
     if (view.stack.length === 0 && (d.abilities ?? []).some((a) => a.kind === "triggered" && a.event === "ENTERS_BATTLEFIELD" && (a.modes ?? []).some((m) => m.effects.some((e) => e.type === "fight" && e.self))) && view.battlefield.some((o) => this.windowClosing(view, o) && !o.keywords.includes("indestructible") && ((d.keywords ?? []).includes("deathtouch") ? (d.power ?? 0) > 0 : (d.power ?? 0) >= (o.toughness ?? 0) - o.damage))) return false;
     if (view.stack.some((it) => it.controller !== view.you)) return this.protectionHeld(view, card!.cardId) && !view.battlefield.some((o) => o.controller === view.you && o.power !== null && this.creatureIsDoomed(view, o.id)); // in response to THEIRS: fine (S34, as the cantrip gate); book 130: a held protector answers only a threat to one of ours
     if (this.entersModesRead(view, card!.cardId).yard > 0) return false; // book 114: their graveyard is worth exiling now
+    if (this.ambushTaken(view, action) > 0) return false; // S79 Part 2: a blocker in their combat
     if (view.activePlayer !== view.you) return view.step !== "END" || this.protectionHeld(view, card!.cardId);
     // Book 115 (Chris's Countersnake games: 18 of his 26 Forerunners and every Angel at the opponent's end step or in
     // response): a flash creature is not cast on our own turn at all — idle mana or not. `off: ["flashend"]` is the
@@ -3394,7 +3515,55 @@ export class HeuristicAgent implements Agent {
     const d = card ? this.def(card.cardId) : undefined;
     const etbCounter = (d?.abilities ?? []).some((a) => a.kind === "triggered" && a.event === "ENTERS_BATTLEFIELD" && a.condition?.source === "self" && !a.optional && a.effects.some((e) => e.type === "counter"));
     if (!etbCounter) return false;
+    if (view.stack.length === 0 && (this.ambushTaken(view, action) > 0 || this.counterAsBody(view, action))) return false; // S79 Part 2 (no spell on the stack: its trigger finds no target and is gone)
     return !view.stack.some((it) => it.kind === "spell" && it.controller !== view.you);
+  }
+
+  /** S79 Part 2: the block plan's worth against these attackers — each block's gain (a pair's as a pair), and the floor
+   * when what is left unblocked kills us. */
+  private blockPlanWorth(view: GameView, attackers: string[]): number {
+    const cs = viewCreatures(view), at = (id: string) => cs.find((c) => c.id === id);
+    const plan = this.greedyBlocks(view, cs, attackers, view.you as PlayerId, true), by = new Map<string, SimObject[]>();
+    for (const b of plan) { const o = at(b.blocker); if (o) by.set(b.attacker, [...(by.get(b.attacker) ?? []), o]); }
+    let worth = 0, through = 0;
+    for (const id of attackers) {
+      const a = at(id), bs = by.get(id) ?? []; if (!a) continue;
+      if (bs.length === 0) through += Math.max(0, a.power);
+      else worth += bs.length > 1 ? this.pairBlockGain(view, bs[0]!, bs[1]!, a) : this.blockGain(view, bs[0]!, a);
+    }
+    return worth - (through >= view.life[view.you] ? 50 : 0);
+  }
+  /**
+   * Book 212 (S79 Part 2, `ambush`; +0.7 ± 0.3 in matches over four flash lists, none losing; concern 139 — the pilot took a flash play in 6 of the 130 attacks it had one for; Chris does it
+   * every game): in the opponent's turn, their attackers declared and the stack empty, what casting this flash creature
+   * as a BLOCKER adds to our block plan — the plan with its body on our side less the plan without it. Its enters trigger
+   * and its body come either way at the end step (book 115), so only the block counts. Zero outside that window. Exposed.
+   */
+  ambushWorth(view: GameView, action: Action): number {
+    if (action.type !== "castSpell" || view.activePlayer === view.you || view.step !== "DECLARE_ATTACKERS" || view.stack.length > 0 || view.combat.attackers.length === 0 || view.combat.blocks.length > 0) return 0;
+    const d = this.def(view.hand.find((c) => c.objectId === action.objectId)?.cardId ?? "");
+    if (!d || !isFlashBody(d)) return 0;
+    const memo = this.ambushMemo; if (memo?.view === view && memo.id === action.objectId) return memo.worth;
+    const after = predictAction(view, action, this.defs, this.C).view;
+    const worth = this.blockPlanWorth(after, view.combat.attackers) - this.blockPlanWorth(view, view.combat.attackers);
+    this.ambushMemo = { view, id: action.objectId, worth };
+    return worth;
+  }
+  private ambushMemo: { view: GameView; id: string; worth: number } | null = null;
+  /** The ambush's worth when it is taken, else 0: any real gain for a plain body; AMBUSH_OVER_COUNTER when the body is
+   * itself a counter, or its cost would leave a held counterspell unpayable, or it is held to protect one of ours. */
+  ambushTaken(view: GameView, action: Action): number {
+    if (this.profile.off?.includes("ambush") || action.type !== "castSpell") return 0;
+    const worth = this.ambushWorth(view, action); if (worth < AMBUSH_FLOOR) return 0;
+    const id = view.hand.find((c) => c.objectId === action.objectId)!.cardId, hold = this.heldCounter(view, action.objectId);
+    const dear = countersWhat(this.def(id)!) !== null || this.protectionHeld(view, id) || (hold !== null && !reserveTaps(this.manaSources(view), this.def(id)!.manaCost, 0, hold));
+    return dear && worth < AMBUSH_OVER_COUNTER ? 0 : worth;
+  }
+  /** On trial and off (S79 Part 2, `snakebody`; concern 47 — measured, worth nothing beside the ambush): a flash counter cast as a body at the opponent's end step, its mana about to
+   * go unspent — when another counter stays in hand, or we are behind and holding is a luxury (`holdActive`). Exposed. */
+  counterAsBody(view: GameView, action: Action): boolean {
+    if (!this.profile.trial?.includes("snakebody") || action.type !== "castSpell" || view.activePlayer === view.you || view.step !== "END" || view.stack.length > 0) return false;
+    return !this.holdActive(view) || view.hand.some((c) => { const d = this.def(c.cardId); return c.objectId !== action.objectId && !!d && countersWhat(d) !== null; });
   }
 
   /** S45 (the Guttersnipe — 69 of 90 spells cast while it waited in hand): a creature whose trigger pays on OUR

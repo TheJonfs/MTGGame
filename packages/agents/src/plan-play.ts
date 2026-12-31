@@ -282,10 +282,10 @@ export class PlanPlay {
     if (aimed && view.graveyardObjects[opp].some((g) => g.objectId === aimed.targetId)) return LOOP_WORTH;
     return op && view.graveyards[opp].some((c) => planPieces(op).includes(c)) ? 6 : 0;
   }
-  /** On trial ("ownyard"; S78, Chris's Crypts against the Usher): an opposing stack item is aimed at a card in OUR
+  /** S79 (shipped with book 212 as a correctness fix, ADR-213; S78, Chris's Crypts against the Usher; off: "ownyard"): an opposing stack item is aimed at a card in OUR
    * graveyard, and our list has no plan that wants it there — exiling our own graveyard answers it. */
   private ownYardAimed(view: GameView): boolean {
-    if (!this.h.profile.trial?.includes("ownyard") || this.h.profile.plan) return false;
+    if (this.h.profile.off?.includes("ownyard") || this.h.profile.plan) return false;
     const aimed = this.graveyardAimed(view);
     return !!aimed && view.graveyardObjects[view.you].some((g) => g.objectId === aimed.targetId);
   }

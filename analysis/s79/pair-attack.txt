@@ -1,0 +1,7 @@
+## attack: attack (openattack)
+nothing-sudden:flashsnakes 72.1 -> 72.5 (+0.45 ± 0.39) n 1120 changed 5 | worst [(0.0, 'elder'), (0.0, 'emeraldsnakes')] best [(1.2, 'rabble'), (1.2, 'stampede')]
+bodies:bantsnake 53.1 -> 52.8 (-0.23 ± 0.70) n 880 changed 10 | worst [(-2.5, 'aerie'), (-1.2, 'mbmid')] best [(1.2, 'dragons'), (1.2, 'muster')]
+open:countersnake 45.0 -> 44.9 (-0.07 ± 0.39) n 1520 changed 9 | worst [(-1.2, 'depths'), (-1.2, 'lumenclio')] best [(1.2, 'pall'), (1.2, 'wurmspeaker')]
+sultai:reeve 74.1 -> 74.0 (-0.11 ± 0.59) n 880 changed 7 | worst [(-1.2, 'mbc'), (-1.2, 'tempo')] best [(1.2, 'auras'), (1.2, 'depths')]
+ALL +0.02 ± 0.25 n 4400 {'91': '-0.1 ± 0.4', '173': '+0.2 ± 0.3'}
+377 s

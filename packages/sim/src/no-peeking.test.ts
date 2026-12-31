@@ -12,7 +12,7 @@ import {
   type GameState,
   type PlayerId,
 } from "@shandalar/engine";
-import { HumanAgent, HeuristicAgent, difficultyProfile } from "@shandalar/agents";
+import { HumanAgent, HeuristicAgent, difficultyProfile, openThreat } from "@shandalar/agents";
 import { runMatch } from "@shandalar/engine";
 import { matchSpec, runPairingMatch } from "./fuzz.js";
 import { DECKS, DECK_ARCHETYPES } from "./slice-decks.js";
@@ -88,6 +88,27 @@ describe("no-peeking (permanent; ADR-048)", () => {
       }
     }
     expect(decisionsChecked).toBeGreaterThan(60);
+  });
+
+  it("S79: the open-mana reading is the same for two opposing hands of one size — the hand swapped for cards of the library, in real games", async () => {
+    const pool = loadCardPool(CARDS_DIR);
+    const result = await runPairingMatch(pool.cards, 21, "D", "B", ["sane", "sane"]);
+    const decklists: [string[], string[]] = [expandDecklist(DECKS.D.decklist as never), expandDecklist(DECKS.B.decklist as never)];
+    const total = result.log.filter((e) => e.t === "ACTION").length;
+    let swapped = 0, read = 0;
+    for (let i = 1; i <= 10; i++) {
+      const at = async () => (await replayToDecision(pool.cards, decklists, result.log, Math.floor((i * total) / 11), { startingLife: 20, handSize: 7, maxTurns: 100, ante: 0 }, [])).state;
+      const a = await at(), b = await at();
+      for (const seat of [0, 1] as PlayerId[]) {
+        const foe = b.players[seat === 0 ? 1 : 0], n = Math.min(foe.hand.length, foe.library.length);
+        const h = foe.hand.slice(0, n), l = foe.library.slice(-n);
+        if (n > 0) { foe.hand = [...l, ...foe.hand.slice(n)]; foe.library = [...foe.library.slice(0, -n), ...h]; swapped++; }
+        const list = DECKS[seat === 0 ? "B" : "D"].decklist as never;
+        const x = openThreat(buildView(viewCtx(a, pool.cards), seat), pool.cards, list), y = openThreat(buildView(viewCtx(b, pool.cards), seat), pool.cards, list);
+        expect(y.items).toEqual(x.items); expect([y.mana, y.hand, y.unseen]).toEqual([x.mana, x.hand, x.unseen]); read += x.items.length;
+      }
+    }
+    expect(swapped).toBeGreaterThan(10); expect(read).toBeGreaterThan(0);
   });
 
   it("the live human seam: every view a HumanAgent receives is redacted (S10 Part 0.1)", async () => {

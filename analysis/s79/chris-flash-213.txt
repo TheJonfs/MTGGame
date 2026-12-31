@@ -1,0 +1,13 @@
+944990 {"games":40,"casts":85,"countered":30,"order":4,"bait":0,"wait":8,"changedCountered":6,"attacks":29,"held":1,"smaller":0}
+r3 g1 nothing-sudden:emeraldsnakes T9: Clutch Guard -> Manaba (said 50%)
+r5 g3 nothing-sudden:marducontrol T8: Powerstone Minefield -> holds (said 39%)
+r7 g1 nothing-sudden:reaperclio T8: The Reaper -> holds (said 50%)
+r9 g2 nothing-sudden:massocrafts T11: Blood Artist -> holds (said 50%)
+r10 g2 nothing-sudden:elder T9: Harmonize -> holds (said 40%)
+r13 g2 nothing-sudden:marducontrol T5: Vampire Nighthawk -> holds (said 48%)
+r14 g1 nothing-sudden:marducontrol T8: Vindicate -> holds (said 35%)
+r14 g1 nothing-sudden:marducontrol T10: Soul Warden -> holds (said 36%)
+r16 g1 nothing-sudden:emeraldsnakes T14: Rage Cobra -> Savage Twister (said 30%)
+r16 g2 nothing-sudden:emeraldsnakes T13: Clutch Guard -> holds (said 43%)
+r16 g2 nothing-sudden:reaperclio T23: Zinnia, the Undertow -> Rage Cobra (said 45%)
+r16 g2 nothing-sudden:reaperclio T29: Flametongue Kavu -> Savage Twister (said 20%)

@@ -23,7 +23,7 @@ import { fileURLToPath } from "node:url";
 import { loadCardPool } from "@shandalar/cards/loader";
 import { manaValue, parseManaCost, type CardDef } from "@shandalar/cards";
 import { expandDecklist, replayThenPlay, type Action, type GameView, type ActionRequest } from "@shandalar/engine";
-import { RandomAgent } from "@shandalar/agents";
+import { RandomAgent, openMana } from "@shandalar/agents";
 
 const arg = (k: string, d: string) => { const i = process.argv.indexOf(`--${k}`); return i >= 0 ? process.argv[i + 1]! : d; };
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../../..");
@@ -36,26 +36,9 @@ const mvOf = (d: CardDef) => manaValue(parseManaCost(d.manaCost));
 const fx = (d: CardDef) => JSON.stringify([d.spellEffect ?? [], (d.abilities ?? []).filter((a) => a.kind === "triggered" && a.event === "ENTERS_BATTLEFIELD")]);
 const isCounter = (d: CardDef) => (d.types.includes("Instant") || (d.keywords ?? []).includes("flash" as never)) && /"type":"counter"/.test(fx(d));
 const isFlashBody = (d: CardDef) => d.types.includes("Creature") && (d.keywords ?? []).includes("flash" as never);
-type Bf = GameView["battlefield"][number];
 
-/** A seat's untapped mana, each source with the colours it makes: lands and mana permanents (a sick creature makes
- * none), the floating pool is not read (it is the caster's view), and each untapped creature a tap-a-creature mana
- * ability of that seat could tap (the Manaba's Snakes) as a source of any colour. */
-function openSources(v: GameView, seat: number): string[][] {
-  const out: string[][] = [], mine = v.battlefield.filter((o) => o.controller === seat);
-  const tapKinds: string[] = [];
-  for (const o of mine) for (const ab of pool.get(o.cardId)?.abilities ?? []) if (ab.kind === "activated" && ab.cost.tapCreature && ab.effects.some((e) => e.type === "addMana")) tapKinds.push(/^creature\.subtype:(.+)$/.exec(ab.cost.tapCreature.predicate)?.[1] ?? "*");
-  for (const o of mine) {
-    if (o.tapped) continue;
-    const d = pool.get(o.cardId); if (!d) continue;
-    if (o.power !== null && tapKinds.some((k) => k === "*" || (d.subtypes ?? []).includes(k))) { out.push(["W", "U", "B", "R", "G"]); continue; }
-    if (d.types.includes("Creature") && o.summoningSick) continue;
-    const cols = new Set<string>();
-    for (const ab of d.abilities ?? []) if (ab.kind === "activated" && ab.cost.tap && !ab.cost.sacrifice && !ab.cost.mana && ab.effects.length > 0 && ab.effects.every((e) => e.type === "addMana")) for (const e of ab.effects) if (e.type === "addMana") { for (const c of (e.mana ?? "").match(/[WUBRGC]/g) ?? []) cols.add(c); if (e.choice) for (const c of "WUBRG") cols.add(c); }
-    if (cols.size > 0) out.push([...cols]);
-  }
-  return out;
-}
+/** A seat's untapped mana, as the colours each source makes (S79: the pilot's own reading, `openMana`). */
+const openSources = (v: GameView, seat: number): string[][] => openMana(v, pool, seat as 0 | 1).map((x) => x.colors);
 /** Can `costText` be paid from `sources` (each once, in a colour it makes)? A hybrid pip takes either half; X is zero. */
 function pays(sources: string[][], costText: string): boolean {
   const symbols = (costText.match(/\{[^}]+\}/g) ?? []).map((x) => x.slice(1, -1));

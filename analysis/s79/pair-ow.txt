@@ -1,0 +1,8 @@
+## casts: ow (openmana+openmana:order+openmana:wait)
+nothing-sudden:flashsnakes 72.1 -> 71.2 (-0.89 ± 1.16) n 1120 changed 44 | worst [(-3.8, 'dragons'), (-2.5, 'massocrafts')] best [(1.2, 'stampede'), (1.2, 'wurmspeaker')]
+bodies:bantsnake 53.1 -> 53.2 (+0.11 ± 2.28) n 880 changed 105 | worst [(-7.5, 'aerie'), (-5.0, 'dragons')] best [(3.8, 'reaperclio'), (3.8, 'wurmspeaker')]
+open:writ 45.2 -> 43.1 (-2.07 ± 1.73) n 1520 changed 182 | worst [(-7.5, 'countersnake'), (-6.2, 'earthrise')] best [(0.0, 'reaperclio'), (6.2, 'kiln')]
+open:countersnake 45.0 -> 44.5 (-0.53 ± 1.07) n 1520 changed 71 | worst [(-6.2, 'depths'), (-4.4, 'minefield')] best [(2.5, 'sweep'), (2.5, 'tollgate')]
+sultai:reeve 74.1 -> 73.9 (-0.23 ± 1.57) n 880 changed 50 | worst [(-2.5, 'auras'), (-1.2, 'mbc')] best [(1.2, 'bfh'), (3.8, 'hydrorock')]
+ALL -0.85 ± 0.70 n 5920 {'91': '-1.4 ± 1.0', '173': '-0.3 ± 1.0'}
+626 s

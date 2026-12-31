@@ -11,3 +11,4 @@ export * from "./plans.js";
 export * from "./plans.generated.js";
 export { planPieces } from "./plans.js";
 export { payableBy, reserveTaps, type ManaSource, type Tap } from "./reserve.js";
+export * from "./open-threat.js"; // S79: what the opponent's open mana can do

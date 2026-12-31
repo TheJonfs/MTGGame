@@ -25,6 +25,10 @@ describe("the Card Gallery's session batches", () => {
     expect(rows.get("tidal_shackle")?.batch).toBe("S65+");
     expect(rows.get("whelkin")?.batch).toBe("S73+");
     expect(rows.get("silt_spirit")?.batch).toBe("S72+");
+    // Chris, 2026-12-30: the basic-land cycle is Session 78's, the nine cards before it Session 77's
+    const of = (b: string) => [...rows].filter(([, r]) => r.batch === b).map(([id]) => id).sort();
+    expect(of("S78")).toEqual(["alpha_of_the_forests", "king_of_the_plains", "lord_of_the_swamps", "master_of_the_islands", "primal_of_the_mountains"]);
+    expect(of("S77+")).toEqual(["brainsurge", "cloudshift", "clique_caller", "frontier_outpost", "merfolk_looter", "phyrexian_reclamation", "snap", "undead_gargantuan", "wash_out"].sort());
   });
 
   it("orders batches by session, a post-session batch after its session", () => {

@@ -98,16 +98,21 @@ export const HALF_GROUND_FORMAT = constructed("half-ground", "Half Ground", "Isa
 export const NOTHING_DEAR_FORMAT = constructed("nothing-dear", "Nothing Dear", "Meliyan's gate: nothing that costs more than four. The curve is the deck — and no Power, the High Grounds one each", { ...OPEN_BASE, banned: [...OPEN_BASE.banned, ...POWER_IDS], maxManaValue: 4 });
 /** Hearthspire's gate (the rule S75, ruled S76). **On the door since 2026-12-28 (Chris)**, its twelve lists built for it. */
 export const HEARTHSPIRE_FORMAT = constructed("hearthspire", "Hearthspire", "Corontzasol's gate: four of a tier-one card, three of a tier-two, two of a tier-three, one of the rest — lands included, basics free, and no Power", { ...NO_POWER, copiesByTier: { 1: 4, 2: 3, 3: 2, R: 1 } });
+/** S77 (Part 3): the survey for Ranksmere's second rule — "Nothing Weak": every creature's printed toughness three or
+ * more. Two readings of a star, for the census. **On the door since 2026-12-28 (Chris), the star illegal; kept that day, after he
+ * played it** (the fourth High Ground with a field). The other reading stays a study format. **S79: it is Ranksmere's draft** (PHASE_THREE_DRAFTS); the
+ * first rule ("no creature whose power is greater than its toughness"), its seeds and table are in data/convocation/archive. */
+export const NOTHING_WEAK_FORMAT = constructed("nothing-weak", "Nothing Weak", "Whelkin's gate: every creature's printed toughness three or more (a star is not a number), and no Power — the High Grounds one each", { ...NO_POWER, creatureShape: "toughnessAtLeast3" });
 /** S75 (Part 3): the five still-pair High Grounds' gates — drafts then; **ruled by Chris, 2026-12-11 (S76)**: Hearthspire's
  * tier caps include lands; Volmaw is exactly forty (the Journey: forty at most over its own floor); Burnfallow is basics
- * and the High Grounds with no land exempted; Nightbower is one of each; Ranksmere as drafted. Each has a field
- * (data/convocation/formats/<id>/) and only Hearthspire is on the Convocation's door (the others are not in CONSTRUCTED_FORMATS, which
+ * and the High Grounds with no land exempted; Nightbower is one of each; Ranksmere is Nothing Weak (S79). Each has a field
+ * (data/convocation/formats/<id>/) and Hearthspire and Nothing Weak are on the Convocation's door (the others are not in CONSTRUCTED_FORMATS, which
  * the door and the builder's tests read; `fieldFormat` finds them for the tools). The Convocation's reading: the Open's
  * pool and restricted list, the Power banned as in Bodies and Nothing Dear (the High Grounds one each), and the gate's
  * own rule on top. The Journey's reading (the Power legal at the gate) is `phaseThreeJourneyRule`. */
 export const PHASE_THREE_DRAFTS: readonly (ConstructedFormat & { ground: string; guardian: string })[] = [
   { ...constructed("burnfallow", "Burnfallow", "Drakonyx's gate: basic lands and the High Grounds, and no other land", { ...NO_POWER, landsWithin: [...HIGH_GROUNDS] }), ground: "burnfallow", guardian: "drakonyx" },
-  { ...constructed("ranksmere", "Ranksmere", "Whelkin's gate: no creature whose power is greater than its toughness", { ...NO_POWER, creatureShape: "powerAtMostToughness" }), ground: "ranksmere", guardian: "whelkin" },
+  { ...NOTHING_WEAK_FORMAT, ground: "ranksmere", guardian: "whelkin" },
   { ...constructed("nightbower", "Nightbower", "Hydroilaur's gate: one copy of each card", { ...NO_POWER, copiesByTier: { 1: 1, 2: 1, 3: 1, R: 1 } }), ground: "nightbower", guardian: "hydroilaur" },
   { ...HEARTHSPIRE_FORMAT, ground: "hearthspire", guardian: "corontzasol" },
   { ...constructed("volmaw", "Volmaw", "Abyssalume's gate: exactly forty cards", { ...NO_POWER, minCards: 40, maxCards: 40 }), ground: "volmaw", guardian: "abyssalume" },
@@ -123,12 +128,8 @@ export const phaseThreeJourneyRule = (f: ConstructedFormat): DeckRule => {
  * seeds repaired under this rule (what the gate's own rule does, apart from the ban). A study format: no door, ever. */
 export const NO_POWER_CONTROL = constructed("open-no-power", "The Open without the Power", "a study format: the gates' control — the Open's rule with the Power banned", NO_POWER);
 /** S76: the gates that have a field of lists and no door yet, and their control. */
-/** S77 (Part 3): the survey for Ranksmere's second rule — "Nothing Weak": every creature's printed toughness three or
- * more. Two readings of a star, for the census. **On the door since 2026-12-28 (Chris), the star illegal; kept that day, after he
- * played it** (the fourth High Ground with a field). The other reading stays a study format. The first Ranksmere rule stays above. */
-export const NOTHING_WEAK_FORMAT = constructed("nothing-weak", "Nothing Weak", "Whelkin's gate: every creature's printed toughness three or more (a star is not a number), and no Power — the High Grounds one each", { ...NO_POWER, creatureShape: "toughnessAtLeast3" });
 export const NOTHING_WEAK_STAR_STUDY = constructed("nothing-weak-star", "Nothing Weak (a star is legal)", "Whelkin's gate (survey): every creature's printed toughness three or more — a star is legal", { ...NO_POWER, creatureShape: "toughnessAtLeast3StarLegal" });
-export const GATE_FIELD_IDS = ["ranksmere", "volmaw", "burnfallow", "nightbower", "open-no-power"] as const;
+export const GATE_FIELD_IDS = ["volmaw", "burnfallow", "nightbower", "open-no-power"] as const;
 
 /** Every Constructed format the builder passes its tests for (S52); the door offers the Open, the rest are data. */
 export const CONSTRUCTED_FORMATS: readonly ConstructedFormat[] = [OPEN_FORMAT, PEASANT_FORMAT, NAYA_FORMAT, ESPER_FORMAT, MARDU_FORMAT, GRIXIS_FORMAT, JUND_FORMAT, JESKAI_FORMAT, SULTAI_FORMAT, ABZAN_FORMAT, TEMUR_FORMAT, BANT_FORMAT, PAUPER_FORMAT, BODIES_FORMAT, NOTHING_SMALL_FORMAT, NOTHING_SUDDEN_FORMAT, HALF_GROUND_FORMAT, NOTHING_DEAR_FORMAT, NOTHING_WEAK_FORMAT, HEARTHSPIRE_FORMAT];

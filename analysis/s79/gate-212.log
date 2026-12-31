@@ -1,0 +1,42 @@
+LADDER exit 0 0
+9c9
+<   A-E seat1 (heuristic plays E): 754/1000 (75.4%), mean turns 18.9
+---
+>   A-E seat1 (heuristic plays E): 755/1000 (75.5%), mean turns 19.0
+15c15
+<   B-E seat1 (heuristic plays E): 770/1000 (77.0%), mean turns 23.2
+---
+>   B-E seat1 (heuristic plays E): 771/1000 (77.1%), mean turns 23.2
+21c21
+<   D-E seat1 (heuristic plays E): 220/1000 (22.0%), mean turns 20.8
+---
+>   D-E seat1 (heuristic plays E): 220/1000 (22.0%), mean turns 20.9
+31,32c31,32
+<     E-E seat0: 872/1000 (87.2%), mean turns 21.6
+<     E-E seat1: 839/1000 (83.9%), mean turns 23.0
+---
+>     E-E seat0: 875/1000 (87.5%), mean turns 21.6
+>     E-E seat1: 844/1000 (84.4%), mean turns 23.1
+38c38
+<     E: 2474/4000 (61.9%)
+---
+>     E: 2476/4000 (61.9%)
+LADDER-DIFF-END
+  info/per-deck (majority in every deck's hands over pairings — deck-imbalance measure, NOT a gate; ADR-061): yes
+  gate/mirror (majority in every mirror, both seatings): PASS
+  lists (ADR-204 — a ramp list and a counted-size list, each against itself; REPORT ONLY in S74, not a gate): heuristic vs sane
+  info/per-deck (majority in every deck's hands over pairings — deck-imbalance measure, NOT a gate; ADR-061): yes
+  gate/mirror (majority in every mirror, both seatings): PASS
+  lists (ADR-204 — a ramp list and a counted-size list, each against itself; REPORT ONLY in S74, not a gate): heuristic vs random
+# The cast census — /Users/christopherjones/MTGGame/packages/agents/src (3040 games) against /Users/christopherjones/MTGGame/packages/agents/src (3040 games)
+
+A rate is uses per game in which the engine offered the use at least once. Flagged: a rate that fell by 33% or more, with 30 offered games or more in both runs and 10 uses or more before.
+
+## Flags: 0
+
+None.
+
+## Rises of half or more (for reading, not flags): 0
+
+
+GATE-DONE

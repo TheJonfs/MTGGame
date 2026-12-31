@@ -1,0 +1,36 @@
+## held
+writ          n  1035 own w 2.60 | w from the others 2.21: said 47 held 51
+bantsnake     n  1856 own w 1.92 | w from the others 2.51: said 52 held 46
+countersnake  n  1280 own w 2.46 | w from the others 2.25: said 25 held 27
+flashsnakes   n   560 own w 3.14 | w from the others 2.22: said 26 held 33
+reeve         n  1037 own w 2.19 | w from the others 2.31: said 30 held 29
+all w 2.29
+  said 0-10: n 1121 said 2 held 1 came 1
+  said 10-20: n 631 said 16 held 17 came 16
+  said 20-30: n 643 said 25 held 27 came 21
+  said 30-40: n 752 said 35 held 35 came 30
+  said 40-50: n 671 said 45 held 45 came 37
+  said 50-60: n 564 said 55 held 57 came 46
+  said 60-70: n 477 said 65 held 61 came 50
+  said 70-80: n 430 said 75 held 73 came 56
+  said 80-90: n 332 said 85 held 83 came 67
+  said 90-100: n 145 said 93 held 92 came 72
+  w by turn [((1, 4), 1.37), ((5, 8), 2.01), ((9, 12), 2.2), ((13, 20), 2.68), ((21, 60), 2.34)]  by hand [(1, 2.96), (2, 2.37), (3, 2.3), (4, 2.07), (5, 1.93), (6, 2.09), (7, 2.55)]
+## flash
+bantsnake     n  1701 own w 1.56 | w from the others 1.95: said 50 held 45
+countersnake  n  1125 own w 2.02 | w from the others 1.69: said 31 held 34
+flashsnakes   n   560 own w 3.73 | w from the others 1.59: said 44 held 60
+reeve         n   827 own w 1.11 | w from the others 1.93: said 25 held 17
+all w 1.77
+  said 0-10: n 893 said 1 held 0
+  said 10-20: n 317 said 15 held 9
+  said 20-30: n 497 said 26 held 23
+  said 30-40: n 607 said 35 held 36
+  said 40-50: n 403 said 45 held 39
+  said 50-60: n 433 said 56 held 56
+  said 60-70: n 328 said 65 held 70
+  said 70-80: n 362 said 75 held 77
+  said 80-90: n 266 said 85 held 90
+  said 90-100: n 107 said 93 held 97
+  w by turn [((1, 4), 1.54), ((5, 8), 1.67), ((9, 12), 1.9), ((13, 20), 2.02), ((21, 60), 1.46)]  by hand [(1, 2.34), (2, 1.65), (3, 1.92), (4, 1.79), (5, 1.35), (6, 1.58), (7, 0.83)]
+used when held: creature 0.85 other 0.68 {'writ': 0.76, 'bantsnake': 0.79, 'countersnake': 0.83, 'flashsnakes': 0.9, 'reeve': 0.86}

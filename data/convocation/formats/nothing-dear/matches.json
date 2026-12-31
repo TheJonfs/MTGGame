@@ -1,84 +1,84 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-25",
+ "when": "2026-12-30",
  "matchesAPairing": 60,
  "byList": {
   "br": {
-   "matches": 44.1,
+   "matches": 44.4,
    "gameOne": 49.3,
-   "later": 45.1,
+   "later": 45.6,
    "n": 720
   },
   "emeraldsnakes": {
-   "matches": 70.1,
-   "gameOne": 63.8,
+   "matches": 69.7,
+   "gameOne": 64.4,
    "later": 63.9,
    "n": 720
   },
   "hexaura": {
-   "matches": 54.9,
-   "gameOne": 50.6,
-   "later": 55,
+   "matches": 56.2,
+   "gameOne": 50.4,
+   "later": 55.3,
    "n": 720
   },
   "levy": {
-   "matches": 34.4,
+   "matches": 34.7,
    "gameOne": 42.2,
-   "later": 38.4,
+   "later": 38.7,
    "n": 720
   },
   "marducontrol": {
-   "matches": 53.2,
-   "gameOne": 48.9,
-   "later": 53.3,
+   "matches": 53.9,
+   "gameOne": 50.7,
+   "later": 52.5,
    "n": 720
   },
   "massocrafts": {
-   "matches": 46.7,
-   "gameOne": 52.1,
-   "later": 46,
+   "matches": 46.3,
+   "gameOne": 52.8,
+   "later": 45.2,
    "n": 720
   },
   "mbclio": {
-   "matches": 51.5,
+   "matches": 51.8,
    "gameOne": 48.5,
-   "later": 51.6,
-   "n": 720
-  },
-  "minefield": {
-   "matches": 64,
-   "gameOne": 60.4,
-   "later": 59.3,
-   "n": 720
-  },
-  "muster": {
-   "matches": 53.5,
-   "gameOne": 52,
-   "later": 52.2,
-   "n": 720
-  },
-  "rabble": {
-   "matches": 52.8,
-   "gameOne": 51.5,
    "later": 52.3,
    "n": 720
   },
+  "minefield": {
+   "matches": 63.6,
+   "gameOne": 60,
+   "later": 59.4,
+   "n": 720
+  },
+  "muster": {
+   "matches": 53.9,
+   "gameOne": 52,
+   "later": 52.4,
+   "n": 720
+  },
+  "rabble": {
+   "matches": 53,
+   "gameOne": 51.2,
+   "later": 52.4,
+   "n": 720
+  },
   "tally": {
-   "matches": 41.7,
-   "gameOne": 46.6,
-   "later": 43.2,
+   "matches": 40.7,
+   "gameOne": 45.8,
+   "later": 42.8,
    "n": 720
   },
   "thicket": {
-   "matches": 51.5,
-   "gameOne": 45.8,
-   "later": 53.2,
+   "matches": 49,
+   "gameOne": 45.3,
+   "later": 51.7,
    "n": 720
   },
   "undertow": {
-   "matches": 31.7,
-   "gameOne": 38.3,
-   "later": 36.6,
+   "matches": 32.9,
+   "gameOne": 37.5,
+   "later": 38.1,
    "n": 720
   }
  },
@@ -88,7 +88,7 @@
    "n": 60
   },
   "br|hexaura": {
-   "w": 20,
+   "w": 16,
    "n": 60
   },
   "br|levy": {
@@ -96,7 +96,7 @@
    "n": 60
   },
   "br|marducontrol": {
-   "w": 21,
+   "w": 23,
    "n": 60
   },
   "br|massocrafts": {
@@ -104,7 +104,7 @@
    "n": 60
   },
   "br|mbclio": {
-   "w": 20,
+   "w": 21,
    "n": 60
   },
   "br|minefield": {
@@ -112,23 +112,23 @@
    "n": 60
   },
   "br|muster": {
-   "w": 24,
+   "w": 25,
    "n": 60
   },
   "br|rabble": {
-   "w": 40,
+   "w": 37,
    "n": 60
   },
   "br|tally": {
-   "w": 31.5,
+   "w": 31,
    "n": 60
   },
   "br|thicket": {
-   "w": 19,
+   "w": 21,
    "n": 60
   },
   "br|undertow": {
-   "w": 41,
+   "w": 45,
    "n": 60
   },
   "emeraldsnakes|br": {
@@ -136,7 +136,7 @@
    "n": 60
   },
   "emeraldsnakes|hexaura": {
-   "w": 41,
+   "w": 40,
    "n": 60
   },
   "emeraldsnakes|levy": {
@@ -144,47 +144,47 @@
    "n": 60
   },
   "emeraldsnakes|marducontrol": {
-   "w": 40,
+   "w": 39,
    "n": 60
   },
   "emeraldsnakes|massocrafts": {
-   "w": 34,
-   "n": 60
-  },
-  "emeraldsnakes|mbclio": {
-   "w": 41,
-   "n": 60
-  },
-  "emeraldsnakes|minefield": {
-   "w": 44,
-   "n": 60
-  },
-  "emeraldsnakes|muster": {
-   "w": 41,
-   "n": 60
-  },
-  "emeraldsnakes|rabble": {
-   "w": 37.5,
-   "n": 60
-  },
-  "emeraldsnakes|tally": {
-   "w": 50,
-   "n": 60
-  },
-  "emeraldsnakes|thicket": {
    "w": 33,
    "n": 60
   },
+  "emeraldsnakes|mbclio": {
+   "w": 39,
+   "n": 60
+  },
+  "emeraldsnakes|minefield": {
+   "w": 42,
+   "n": 60
+  },
+  "emeraldsnakes|muster": {
+   "w": 42,
+   "n": 60
+  },
+  "emeraldsnakes|rabble": {
+   "w": 38.5,
+   "n": 60
+  },
+  "emeraldsnakes|tally": {
+   "w": 52,
+   "n": 60
+  },
+  "emeraldsnakes|thicket": {
+   "w": 34,
+   "n": 60
+  },
   "emeraldsnakes|undertow": {
-   "w": 58,
+   "w": 57,
    "n": 60
   },
   "hexaura|br": {
-   "w": 40,
+   "w": 44,
    "n": 60
   },
   "hexaura|emeraldsnakes": {
-   "w": 19,
+   "w": 20,
    "n": 60
   },
   "hexaura|levy": {
@@ -192,11 +192,11 @@
    "n": 60
   },
   "hexaura|marducontrol": {
-   "w": 37,
+   "w": 36,
    "n": 60
   },
   "hexaura|massocrafts": {
-   "w": 30,
+   "w": 28,
    "n": 60
   },
   "hexaura|mbclio": {
@@ -204,7 +204,7 @@
    "n": 60
   },
   "hexaura|minefield": {
-   "w": 24,
+   "w": 27,
    "n": 60
   },
   "hexaura|muster": {
@@ -216,15 +216,15 @@
    "n": 60
   },
   "hexaura|tally": {
-   "w": 42.5,
+   "w": 41.5,
    "n": 60
   },
   "hexaura|thicket": {
-   "w": 34,
+   "w": 38,
    "n": 60
   },
   "hexaura|undertow": {
-   "w": 53,
+   "w": 54,
    "n": 60
   },
   "levy|br": {
@@ -240,7 +240,7 @@
    "n": 60
   },
   "levy|marducontrol": {
-   "w": 14,
+   "w": 13,
    "n": 60
   },
   "levy|massocrafts": {
@@ -260,7 +260,7 @@
    "n": 60
   },
   "levy|rabble": {
-   "w": 15,
+   "w": 16,
    "n": 60
   },
   "levy|tally": {
@@ -268,27 +268,27 @@
    "n": 60
   },
   "levy|thicket": {
-   "w": 36,
+   "w": 34,
    "n": 60
   },
   "levy|undertow": {
-   "w": 22,
+   "w": 26,
    "n": 60
   },
   "marducontrol|br": {
-   "w": 39,
+   "w": 37,
    "n": 60
   },
   "marducontrol|emeraldsnakes": {
-   "w": 20,
+   "w": 21,
    "n": 60
   },
   "marducontrol|hexaura": {
-   "w": 23,
+   "w": 24,
    "n": 60
   },
   "marducontrol|levy": {
-   "w": 46,
+   "w": 47,
    "n": 60
   },
   "marducontrol|massocrafts": {
@@ -296,7 +296,7 @@
    "n": 60
   },
   "marducontrol|mbclio": {
-   "w": 27,
+   "w": 28,
    "n": 60
   },
   "marducontrol|minefield": {
@@ -304,23 +304,23 @@
    "n": 60
   },
   "marducontrol|muster": {
-   "w": 25,
+   "w": 27,
    "n": 60
   },
   "marducontrol|rabble": {
-   "w": 34,
+   "w": 36,
    "n": 60
   },
   "marducontrol|tally": {
-   "w": 30,
+   "w": 32,
    "n": 60
   },
   "marducontrol|thicket": {
-   "w": 34,
+   "w": 37,
    "n": 60
   },
   "marducontrol|undertow": {
-   "w": 36,
+   "w": 30,
    "n": 60
   },
   "massocrafts|br": {
@@ -328,11 +328,11 @@
    "n": 60
   },
   "massocrafts|emeraldsnakes": {
-   "w": 26,
+   "w": 27,
    "n": 60
   },
   "massocrafts|hexaura": {
-   "w": 30,
+   "w": 32,
    "n": 60
   },
   "massocrafts|levy": {
@@ -348,11 +348,11 @@
    "n": 60
   },
   "massocrafts|minefield": {
-   "w": 16,
+   "w": 17,
    "n": 60
   },
   "massocrafts|muster": {
-   "w": 31,
+   "w": 26,
    "n": 60
   },
   "massocrafts|rabble": {
@@ -364,19 +364,19 @@
    "n": 60
   },
   "massocrafts|thicket": {
-   "w": 37,
+   "w": 38,
    "n": 60
   },
   "massocrafts|undertow": {
-   "w": 31,
+   "w": 28,
    "n": 60
   },
   "mbclio|br": {
-   "w": 40,
+   "w": 39,
    "n": 60
   },
   "mbclio|emeraldsnakes": {
-   "w": 19,
+   "w": 21,
    "n": 60
   },
   "mbclio|hexaura": {
@@ -388,7 +388,7 @@
    "n": 60
   },
   "mbclio|marducontrol": {
-   "w": 33,
+   "w": 32,
    "n": 60
   },
   "mbclio|massocrafts": {
@@ -396,15 +396,15 @@
    "n": 60
   },
   "mbclio|minefield": {
-   "w": 11,
+   "w": 9,
    "n": 60
   },
   "mbclio|muster": {
-   "w": 31,
+   "w": 35,
    "n": 60
   },
   "mbclio|rabble": {
-   "w": 40,
+   "w": 38,
    "n": 60
   },
   "mbclio|tally": {
@@ -412,11 +412,11 @@
    "n": 60
   },
   "mbclio|thicket": {
-   "w": 35,
+   "w": 38,
    "n": 60
   },
   "mbclio|undertow": {
-   "w": 38,
+   "w": 37,
    "n": 60
   },
   "minefield|br": {
@@ -424,11 +424,11 @@
    "n": 60
   },
   "minefield|emeraldsnakes": {
-   "w": 16,
+   "w": 18,
    "n": 60
   },
   "minefield|hexaura": {
-   "w": 36,
+   "w": 33,
    "n": 60
   },
   "minefield|levy": {
@@ -440,19 +440,19 @@
    "n": 60
   },
   "minefield|massocrafts": {
-   "w": 44,
+   "w": 43,
    "n": 60
   },
   "minefield|mbclio": {
-   "w": 49,
+   "w": 51,
    "n": 60
   },
   "minefield|muster": {
-   "w": 53,
+   "w": 51,
    "n": 60
   },
   "minefield|rabble": {
-   "w": 42,
+   "w": 43,
    "n": 60
   },
   "minefield|tally": {
@@ -460,19 +460,19 @@
    "n": 60
   },
   "minefield|thicket": {
-   "w": 31,
+   "w": 27,
    "n": 60
   },
   "minefield|undertow": {
-   "w": 15,
+   "w": 17,
    "n": 60
   },
   "muster|br": {
-   "w": 36,
+   "w": 35,
    "n": 60
   },
   "muster|emeraldsnakes": {
-   "w": 19,
+   "w": 18,
    "n": 60
   },
   "muster|hexaura": {
@@ -484,19 +484,19 @@
    "n": 60
   },
   "muster|marducontrol": {
-   "w": 35,
+   "w": 33,
    "n": 60
   },
   "muster|massocrafts": {
-   "w": 29,
+   "w": 34,
    "n": 60
   },
   "muster|mbclio": {
-   "w": 29,
+   "w": 25,
    "n": 60
   },
   "muster|minefield": {
-   "w": 7,
+   "w": 9,
    "n": 60
   },
   "muster|rabble": {
@@ -508,19 +508,19 @@
    "n": 60
   },
   "muster|thicket": {
-   "w": 39,
+   "w": 41,
    "n": 60
   },
   "muster|undertow": {
-   "w": 38,
+   "w": 40,
    "n": 60
   },
   "rabble|br": {
-   "w": 20,
+   "w": 23,
    "n": 60
   },
   "rabble|emeraldsnakes": {
-   "w": 22.5,
+   "w": 21.5,
    "n": 60
   },
   "rabble|hexaura": {
@@ -528,11 +528,11 @@
    "n": 60
   },
   "rabble|levy": {
-   "w": 45,
+   "w": 44,
    "n": 60
   },
   "rabble|marducontrol": {
-   "w": 26,
+   "w": 24,
    "n": 60
   },
   "rabble|massocrafts": {
@@ -540,11 +540,11 @@
    "n": 60
   },
   "rabble|mbclio": {
-   "w": 20,
+   "w": 22,
    "n": 60
   },
   "rabble|minefield": {
-   "w": 18,
+   "w": 17,
    "n": 60
   },
   "rabble|muster": {
@@ -552,7 +552,7 @@
    "n": 60
   },
   "rabble|tally": {
-   "w": 48.5,
+   "w": 47,
    "n": 60
   },
   "rabble|thicket": {
@@ -560,19 +560,19 @@
    "n": 60
   },
   "rabble|undertow": {
-   "w": 51,
+   "w": 54,
    "n": 60
   },
   "tally|br": {
-   "w": 28.5,
+   "w": 29,
    "n": 60
   },
   "tally|emeraldsnakes": {
-   "w": 10,
+   "w": 8,
    "n": 60
   },
   "tally|hexaura": {
-   "w": 17.5,
+   "w": 18.5,
    "n": 60
   },
   "tally|levy": {
@@ -580,7 +580,7 @@
    "n": 60
   },
   "tally|marducontrol": {
-   "w": 30,
+   "w": 28,
    "n": 60
   },
   "tally|massocrafts": {
@@ -600,7 +600,7 @@
    "n": 60
   },
   "tally|rabble": {
-   "w": 11.5,
+   "w": 13,
    "n": 60
   },
   "tally|thicket": {
@@ -608,43 +608,43 @@
    "n": 60
   },
   "tally|undertow": {
-   "w": 57,
+   "w": 51,
    "n": 60
   },
   "thicket|br": {
-   "w": 41,
+   "w": 39,
    "n": 60
   },
   "thicket|emeraldsnakes": {
-   "w": 27,
+   "w": 26,
    "n": 60
   },
   "thicket|hexaura": {
-   "w": 26,
+   "w": 22,
    "n": 60
   },
   "thicket|levy": {
-   "w": 24,
-   "n": 60
-  },
-  "thicket|marducontrol": {
    "w": 26,
    "n": 60
   },
-  "thicket|massocrafts": {
+  "thicket|marducontrol": {
    "w": 23,
    "n": 60
   },
+  "thicket|massocrafts": {
+   "w": 22,
+   "n": 60
+  },
   "thicket|mbclio": {
-   "w": 25,
+   "w": 22,
    "n": 60
   },
   "thicket|minefield": {
-   "w": 29,
+   "w": 33,
    "n": 60
   },
   "thicket|muster": {
-   "w": 21,
+   "w": 19,
    "n": 60
   },
   "thicket|rabble": {
@@ -656,55 +656,55 @@
    "n": 60
   },
   "thicket|undertow": {
-   "w": 52,
+   "w": 44,
    "n": 60
   },
   "undertow|br": {
-   "w": 19,
+   "w": 15,
    "n": 60
   },
   "undertow|emeraldsnakes": {
-   "w": 2,
-   "n": 60
-  },
-  "undertow|hexaura": {
-   "w": 7,
-   "n": 60
-  },
-  "undertow|levy": {
-   "w": 38,
-   "n": 60
-  },
-  "undertow|marducontrol": {
-   "w": 24,
-   "n": 60
-  },
-  "undertow|massocrafts": {
-   "w": 29,
-   "n": 60
-  },
-  "undertow|mbclio": {
-   "w": 22,
-   "n": 60
-  },
-  "undertow|minefield": {
-   "w": 45,
-   "n": 60
-  },
-  "undertow|muster": {
-   "w": 22,
-   "n": 60
-  },
-  "undertow|rabble": {
-   "w": 9,
-   "n": 60
-  },
-  "undertow|tally": {
    "w": 3,
    "n": 60
   },
+  "undertow|hexaura": {
+   "w": 6,
+   "n": 60
+  },
+  "undertow|levy": {
+   "w": 34,
+   "n": 60
+  },
+  "undertow|marducontrol": {
+   "w": 30,
+   "n": 60
+  },
+  "undertow|massocrafts": {
+   "w": 32,
+   "n": 60
+  },
+  "undertow|mbclio": {
+   "w": 23,
+   "n": 60
+  },
+  "undertow|minefield": {
+   "w": 43,
+   "n": 60
+  },
+  "undertow|muster": {
+   "w": 20,
+   "n": 60
+  },
+  "undertow|rabble": {
+   "w": 6,
+   "n": 60
+  },
+  "undertow|tally": {
+   "w": 9,
+   "n": 60
+  },
   "undertow|thicket": {
-   "w": 8,
+   "w": 16,
    "n": 60
   }
  }

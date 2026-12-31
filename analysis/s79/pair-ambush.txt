@@ -1,0 +1,13 @@
+## ambush: ambush (ambush)
+nothing-sudden:flashsnakes 71.8 -> 72.5 (+0.67 ± 0.60) n 2240 changed 47 | worst [(-0.6, 'drakonyx'), (0.0, 'countersnake')] best [(2.5, 'rabble'), (3.1, 'elder')]
+bodies:bantsnake 51.3 -> 53.6 (+2.27 ± 0.93) n 1760 changed 70 | worst [(-0.6, 'reaperclio'), (0.0, 'aerie')] best [(4.4, 'mbmid'), (6.9, 'stampede')]
+open:countersnake 44.1 -> 44.4 (+0.35 ± 0.32) n 3040 changed 25 | worst [(-0.6, 'pall'), (-0.6, 'wurmspeaker')] best [(1.2, 'muster'), (1.2, 'writ')]
+hearthspire:countersnake 54.5 -> 54.6 (+0.05 ± 0.31) n 1920 changed 9 | worst [(-1.2, 'abyssalume'), (-0.6, 'corona')] best [(0.6, 'reeve'), (1.2, 'pall')]
+ALL +0.74 ± 0.27 n 8960 {'91': '+0.8 ± 0.4', '173': '+0.7 ± 0.4'}
+## ambush: both (ambush+snakebody)
+nothing-sudden:flashsnakes 71.8 -> 72.3 (+0.54 ± 0.65) n 2240 changed 56 | worst [(-1.2, 'countersnake'), (-0.6, 'drakonyx')] best [(2.5, 'rabble'), (3.1, 'elder')]
+bodies:bantsnake 51.3 -> 53.5 (+2.22 ± 1.13) n 1760 changed 103 | worst [(-2.5, 'reaperclio'), (0.0, 'rabble')] best [(3.8, 'muster'), (6.9, 'stampede')]
+open:countersnake 44.1 -> 44.3 (+0.21 ± 0.40) n 3040 changed 39 | worst [(-0.6, 'earthrise'), (-0.6, 'levy')] best [(1.2, 'writ'), (1.9, 'muster')]
+hearthspire:countersnake 54.5 -> 54.6 (+0.10 ± 0.46) n 1920 changed 20 | worst [(-1.2, 'corona'), (-0.6, 'abyssalume')] best [(0.6, 'silt'), (1.2, 'mill')]
+ALL +0.66 ± 0.32 n 8960 {'91': '+0.5 ± 0.5', '173': '+0.8 ± 0.4'}
+1931 s

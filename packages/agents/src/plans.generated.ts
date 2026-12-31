@@ -269,49 +269,6 @@ export const PLANS: readonly ComboPlan[] = [
     }
   },
   {
-    "key": "ranksmere:pall",
-    "piece": "the_usher",
-    "setup": [
-      {
-        "card": "buried_alive",
-        "bury": [
-          {
-            "card": "the_usher",
-            "count": 3
-          }
-        ]
-      }
-    ],
-    "start": [
-      {
-        "card": "zombify",
-        "on": "the_usher"
-      },
-      {
-        "card": "the_usher",
-        "on": "the_usher"
-      },
-      {
-        "card": "cairnbrand",
-        "on": "the_usher"
-      }
-    ],
-    "dig": [
-      "the_jet_witch"
-    ],
-    "fuel": [
-      "dark_ritual"
-    ],
-    "answers": {
-      "counter": [
-        "buried_alive",
-        "zombify"
-      ],
-      "graveyardExile": true,
-      "discardBeforeTurn": 3
-    }
-  },
-  {
     "key": "burnfallow:pall",
     "piece": "the_usher",
     "setup": [
