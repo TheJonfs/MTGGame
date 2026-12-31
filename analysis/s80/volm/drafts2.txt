@@ -1,0 +1,10 @@
+stom3 | 4 stomping_ground, 4 taiga, 6 forest, 4 llanowar_elves, 4 dungrove_elder, 4 gaean_wurm, 4 rancor, 4 lightning_bolt, 4 flametongue_kavu, 2 rumbling_baloth
+stom4 | 4 stomping_ground, 4 taiga, 7 forest, 4 llanowar_elves, 4 dungrove_elder, 4 gaean_wurm, 4 rancor, 4 lightning_bolt, 3 burnfallow_exuberant, 2 baru_wurmspeaker
+drak3 | 4 taiga, 4 stomping_ground, 1 burnfallow, 6 forest, 1 mountain, 4 birds_of_paradise, 4 llanowar_elves, 4 drakonyx, 4 flametongue_kavu, 4 reapers_forerunner, 4 lightning_bolt
+drak4 | 4 taiga, 4 stomping_ground, 1 burnfallow, 6 forest, 1 mountain, 4 birds_of_paradise, 4 order_druid, 4 drakonyx, 4 flametongue_kavu, 2 rampaging_baloths, 4 lightning_bolt, 2 gaean_wurm
+reev3 | 4 underground_sea, 4 watery_grave, 3 bayou, 2 tropical_island, 1 overgrown_tomb, 1 nightbower, 1 volmaw, 1 wrackroot, 4 clio_lady_of_the_depths, 4 counterspell, 4 protocol, 4 putrefy, 4 vampire_nighthawk, 3 drana_kalastria_bloodchief
+reev4 | 4 underground_sea, 4 watery_grave, 3 bayou, 2 tropical_island, 1 overgrown_tomb, 1 nightbower, 1 volmaw, 1 wrackroot, 4 clio_lady_of_the_depths, 4 birds_of_paradise, 3 the_reeve, 4 putrefy, 4 vampire_nighthawk, 2 hydroilaur, 2 control_magic
+mill3 | 4 underground_sea, 4 watery_grave, 4 evolving_wilds, 3 island, 1 volmaw, 4 hedron_crab, 4 glimpse_the_unthinkable, 4 silt_spirit, 4 clio_lady_of_the_depths, 4 traumatizer, 2 protocol, 2 control_magic
+mill4 | 4 underground_sea, 4 watery_grave, 4 evolving_wilds, 3 island, 1 volmaw, 4 hedron_crab, 4 glimpse_the_unthinkable, 4 silt_spirit, 4 clio_lady_of_the_depths, 4 traumatizer, 4 command_of_the_depths
+undt3 | 4 underground_sea, 4 watery_grave, 4 evolving_wilds, 2 island, 1 volmaw, 4 hedron_crab, 4 glimpse_the_unthinkable, 4 tome_scour, 4 clio_lady_of_the_depths, 4 traumatizer, 3 tidewall, 2 control_magic
+abys3 | 4 underground_sea, 4 watery_grave, 3 volcanic_island, 4 badlands, 1 volmaw, 1 cairnbrand, 4 clio_lady_of_the_depths, 4 vampire_nighthawk, 4 command_of_the_depths, 4 flametongue_kavu, 3 drana_kalastria_bloodchief, 4 lightning_bolt

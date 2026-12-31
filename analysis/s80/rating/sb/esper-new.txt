@@ -1,0 +1,90 @@
+
+mbc — its fifteen: 2 command_of_the_depths, 2 drana_kalastria_bloodchief, 2 faerie_macabre, 1 moaning_wall, 1 mox_pearl, 1 mox_sapphire, 2 tendrils_of_corruption, 1 terror, 1 the_meathook_massacre, 2 tormods_crypt
+  vs writ: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood
+  vs levy: nothing
+  vs locks: nothing
+  vs undertow: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood
+  vs wbcontrol: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood
+  vs skies: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood
+  vs bwtokens: nothing
+  vs tempo: [creatures] tendrils_of_corruption for sign_in_blood; tendrils_of_corruption for sign_in_blood
+
+writ — its fifteen (registered): 4 tormods_crypt, 4 doom_blade, 4 faerie_macabre, 3 control_magic
+  vs mbc: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs levy: [steal] control_magic for gravitational_shift; control_magic for arcane_collector
+  vs locks: [steal] control_magic for gravitational_shift; control_magic for arcane_collector
+  vs undertow: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs wbcontrol: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs skies: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs bwtokens: nothing
+  vs tempo: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+
+levy — its fifteen (registered): 1 swords_to_plowshares, 2 doom_blade, 2 drana_kalastria_bloodchief, 2 faerie_macabre, 2 disenchant, 2 tormods_crypt, 2 wrath_of_god, 1 youthful_valkyrie, 1 shadow_summoning
+  vs mbc: nothing
+  vs writ: nothing
+  vs locks: nothing
+  vs undertow: nothing
+  vs wbcontrol: [guide] swords_to_plowshares for shadow_summoning
+  vs skies: [guide] swords_to_plowshares for shadow_summoning
+  vs bwtokens: nothing
+  vs tempo: [guide] swords_to_plowshares for shadow_summoning
+
+locks — its fifteen (registered): 3 essence_scatter, 2 protocol, 2 serra_angel, 2 duress, 2 tormods_crypt, 1 disenchant, 1 wrath_of_god, 1 wave_of_reckoning, 1 retribution_of_the_meek
+  vs mbc: [counters] wrath_of_god for counterspell; serra_angel for counterspell; serra_angel for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb  [steal] protocol for karmic_mentor; protocol for karmic_mentor
+  vs writ: [guide] serra_angel for undermine; serra_angel for undermine; duress for wrath_of_god; duress for wrath_of_god  [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for karmic_mentor
+  vs levy: [guide] wrath_of_god for vindicate; wave_of_reckoning for swords_to_plowshares  [steal] protocol for karmic_mentor; protocol for karmic_mentor
+  vs undertow: [counters] wrath_of_god for counterspell; serra_angel for counterspell; serra_angel for counterspell  [sweepers] wave_of_reckoning for karmic_mentor  [steal] protocol for karmic_mentor; protocol for serra_angel
+  vs wbcontrol: [counters] wrath_of_god for counterspell; serra_angel for counterspell; serra_angel for counterspell  [sweepers] wave_of_reckoning for karmic_mentor  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb  [steal] protocol for karmic_mentor; protocol for serra_angel
+  vs skies: [counters] wrath_of_god for counterspell; serra_angel for counterspell; serra_angel for counterspell  [sweepers] wave_of_reckoning for karmic_mentor  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs bwtokens: [guide] wrath_of_god for vindicate; wave_of_reckoning for swords_to_plowshares
+  vs tempo: [guide] serra_angel for undermine; serra_angel for undermine; duress for wrath_of_god; duress for wrath_of_god  [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for karmic_mentor  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+
+undertow — its fifteen: 1 control_magic, 1 drana_kalastria_bloodchief, 2 essence_scatter, 2 faerie_macabre, 1 moaning_wall, 1 protocol, 3 tendrils_of_corruption, 1 time_walk, 2 tormods_crypt, 1 wall_of_air
+  vs mbc: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for hedron_crab
+  vs writ: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for hedron_crab
+  vs levy: [steal] control_magic for tome_scour; protocol for tome_scour
+  vs locks: [steal] control_magic for tome_scour; protocol for tome_scour  [blockers] wall_of_air for tome_scour
+  vs wbcontrol: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for hedron_crab
+  vs skies: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [blockers] wall_of_air for tome_scour
+  vs bwtokens: nothing
+  vs tempo: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for hedron_crab
+
+wbcontrol — its fifteen (registered): 2 disenchant, 2 doom_blade, 2 faerie_macabre, 2 tormods_crypt, 1 swords_to_plowshares, 1 wall_of_reverence, 1 youthful_valkyrie, 1 wrath_of_god, 2 wave_of_reckoning, 1 retribution_of_the_meek
+  vs mbc: [creatures] swords_to_plowshares for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden  [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for blood_artist
+  vs writ: [creatures] swords_to_plowshares for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden  [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for blood_artist
+  vs levy: [guide] wrath_of_god for vindicate
+  vs locks: [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for soul_warden
+  vs undertow: [creatures] swords_to_plowshares for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden  [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for blood_artist
+  vs skies: [creatures] swords_to_plowshares for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden  [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for blood_artist
+  vs bwtokens: [guide] wrath_of_god for vindicate
+  vs tempo: [creatures] swords_to_plowshares for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden  [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for blood_artist
+
+skies — its fifteen (registered): 2 control_magic, 2 disenchant, 2 essence_scatter, 1 faerie_macabre, 1 swords_to_plowshares, 2 tormods_crypt, 2 wrath_of_god, 2 wave_of_reckoning, 1 retribution_of_the_meek
+  vs mbc: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [creatureCounters] essence_scatter for counterspell  [blockers] youthful_valkyrie for plumecreed_escort
+  vs writ: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [blockers] youthful_valkyrie for plumecreed_escort
+  vs levy: [guide] wrath_of_god for swords_to_plowshares; wrath_of_god for swords_to_plowshares  [steal] control_magic for youthful_valkyrie; control_magic for youthful_valkyrie
+  vs locks: [steal] control_magic for youthful_valkyrie; control_magic for youthful_valkyrie  [blockers] youthful_valkyrie for plumecreed_escort; youthful_valkyrie for plumecreed_escort
+  vs undertow: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [blockers] youthful_valkyrie for plumecreed_escort
+  vs wbcontrol: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [sweepers] wrath_of_god for youthful_valkyrie; wave_of_reckoning for youthful_valkyrie  [creatureCounters] essence_scatter for counterspell  [blockers] youthful_valkyrie for plumecreed_escort; youthful_valkyrie for plumecreed_escort
+  vs bwtokens: [guide] wrath_of_god for swords_to_plowshares; wrath_of_god for swords_to_plowshares
+  vs tempo: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [sweepers] wrath_of_god for youthful_valkyrie; wave_of_reckoning for youthful_valkyrie  [creatureCounters] essence_scatter for counterspell  [blockers] youthful_valkyrie for plumecreed_escort; youthful_valkyrie for plumecreed_escort
+
+bwtokens — its fifteen: 2 disenchant, 2 drana_kalastria_bloodchief, 2 faerie_macabre, 1 swords_to_plowshares, 2 tendrils_of_corruption, 2 tormods_crypt, 1 wall_of_reverence, 2 wrath_of_god, 1 youthful_valkyrie
+  vs mbc: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [blockers] wall_of_reverence for raise_the_alarm; youthful_valkyrie for soul_warden
+  vs writ: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for soul_warden
+  vs levy: nothing
+  vs locks: [blockers] wall_of_reverence for raise_the_alarm; youthful_valkyrie for raise_the_alarm
+  vs undertow: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for soul_warden
+  vs wbcontrol: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for soul_warden
+  vs skies: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for soul_warden
+  vs tempo: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for soul_warden
+
+tempo — its fifteen: 1 clio_lady_of_the_depths, 1 control_magic, 2 essence_scatter, 2 faerie_macabre, 1 protocol, 3 tendrils_of_corruption, 1 tidewall, 1 time_walk, 2 tormods_crypt, 1 wall_of_air
+  vs mbc: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for man_o_war  [blockers] tidewall for man_o_war; wall_of_air for man_o_war
+  vs writ: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [steal] protocol for man_o_war  [blockers] tidewall for man_o_war; wall_of_air for man_o_war
+  vs levy: [steal] control_magic for boomerang; protocol for boomerang
+  vs locks: [steal] control_magic for boomerang; protocol for boomerang  [blockers] tidewall for boomerang; wall_of_air for man_o_war
+  vs undertow: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [steal] protocol for man_o_war  [blockers] tidewall for man_o_war; wall_of_air for man_o_war
+  vs wbcontrol: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for man_o_war  [blockers] tidewall for man_o_war; wall_of_air for man_o_war
+  vs skies: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell  [blockers] tidewall for man_o_war; wall_of_air for man_o_war
+  vs bwtokens: nothing

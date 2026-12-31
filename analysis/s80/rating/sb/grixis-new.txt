@@ -1,0 +1,240 @@
+
+kiln — its fifteen (registered): 4 tormods_crypt, 3 faerie_macabre, 4 essence_scatter, 2 blaze, 1 flametongue_kavu, 1 the_ruby_tyrant
+  vs rabble: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; blaze for counterspell
+  vs writ: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; blaze for counterspell
+  vs tempo: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; blaze for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs undertow: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; blaze for counterspell
+  vs mbc: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; blaze for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs tally: nothing
+  vs ashen: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; blaze for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs kindling: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; blaze for counterspell
+  vs br: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; blaze for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs clio: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; blaze for counterspell
+  vs mbclio: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; blaze for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs massacrats: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; blaze for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs abyssalume: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; blaze for counterspell
+  vs monoblue: nothing
+
+rabble — its fifteen (registered): 4 the_ruby_tyrant, 3 abrade, 4 tormods_crypt, 4 faerie_macabre
+  vs kiln: nothing
+  vs writ: nothing
+  vs tempo: nothing
+  vs undertow: nothing
+  vs mbc: nothing
+  vs tally: nothing
+  vs ashen: nothing
+  vs kindling: nothing
+  vs br: nothing
+  vs clio: nothing
+  vs mbclio: nothing
+  vs massacrats: nothing
+  vs abyssalume: nothing
+  vs monoblue: nothing
+
+writ — its fifteen (registered): 4 tormods_crypt, 4 doom_blade, 4 faerie_macabre, 3 control_magic
+  vs kiln: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs rabble: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs tempo: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs undertow: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs mbc: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs tally: nothing
+  vs ashen: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs kindling: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs br: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs clio: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs mbclio: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs massacrats: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for undermine
+  vs abyssalume: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs monoblue: nothing
+
+tempo — its fifteen: 1 clio_lady_of_the_depths, 1 control_magic, 2 essence_scatter, 2 faerie_macabre, 1 protocol, 3 tendrils_of_corruption, 1 tidewall, 1 time_walk, 2 tormods_crypt, 1 wall_of_air
+  vs kiln: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for man_o_war
+  vs rabble: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell
+  vs writ: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [steal] protocol for man_o_war  [blockers] tidewall for man_o_war; wall_of_air for man_o_war
+  vs undertow: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [steal] protocol for man_o_war  [blockers] tidewall for man_o_war; wall_of_air for man_o_war
+  vs mbc: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for man_o_war  [blockers] tidewall for man_o_war; wall_of_air for man_o_war
+  vs tally: nothing
+  vs ashen: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for man_o_war  [blockers] tidewall for man_o_war; wall_of_air for man_o_war
+  vs kindling: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell
+  vs br: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for man_o_war  [blockers] tidewall for man_o_war; wall_of_air for man_o_war
+  vs clio: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [steal] protocol for man_o_war  [blockers] tidewall for man_o_war; wall_of_air for man_o_war
+  vs mbclio: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for man_o_war  [blockers] tidewall for man_o_war; wall_of_air for man_o_war
+  vs massacrats: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] protocol for man_o_war
+  vs abyssalume: [creatures] tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang; tendrils_of_corruption for boomerang  [counters] clio_lady_of_the_depths for counterspell; time_walk for counterspell; control_magic for counterspell  [steal] protocol for man_o_war
+  vs monoblue: nothing
+
+undertow — its fifteen: 1 control_magic, 1 drana_kalastria_bloodchief, 2 essence_scatter, 2 faerie_macabre, 1 moaning_wall, 1 protocol, 3 tendrils_of_corruption, 1 time_walk, 2 tormods_crypt, 1 wall_of_air
+  vs kiln: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour
+  vs rabble: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell
+  vs writ: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for hedron_crab
+  vs tempo: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for hedron_crab
+  vs mbc: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for hedron_crab
+  vs tally: nothing
+  vs ashen: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for hedron_crab
+  vs kindling: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell
+  vs br: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for hedron_crab; moaning_wall for hedron_crab
+  vs clio: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for hedron_crab
+  vs mbclio: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour  [blockers] wall_of_air for hedron_crab
+  vs massacrats: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour
+  vs abyssalume: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [counters] time_walk for counterspell; drana_kalastria_bloodchief for counterspell; control_magic for counterspell  [steal] protocol for tome_scour
+  vs monoblue: nothing
+
+mbc — its fifteen: 2 command_of_the_depths, 2 daunting_terror, 2 drana_kalastria_bloodchief, 2 faerie_macabre, 1 moaning_wall, 1 mox_sapphire, 2 tendrils_of_corruption, 1 terror, 2 tormods_crypt
+  vs kiln: [creatures] tendrils_of_corruption for gravedigger; tendrils_of_corruption for gravedigger; terror for sign_in_blood
+  vs rabble: [creatures] tendrils_of_corruption for gravedigger; tendrils_of_corruption for gravedigger; terror for sign_in_blood
+  vs writ: [creatures] tendrils_of_corruption for gravedigger; tendrils_of_corruption for gravedigger; terror for sign_in_blood
+  vs tempo: [creatures] tendrils_of_corruption for gravedigger; tendrils_of_corruption for gravedigger; terror for sign_in_blood
+  vs undertow: [creatures] tendrils_of_corruption for gravedigger; tendrils_of_corruption for gravedigger; terror for sign_in_blood
+  vs tally: nothing
+  vs ashen: [creatures] tendrils_of_corruption for gravedigger; tendrils_of_corruption for gravedigger; terror for sign_in_blood
+  vs kindling: [creatures] tendrils_of_corruption for gravedigger; tendrils_of_corruption for gravedigger; terror for sign_in_blood
+  vs br: [creatures] tendrils_of_corruption for gravedigger; tendrils_of_corruption for gravedigger; terror for sign_in_blood  [blockers] moaning_wall for sign_in_blood
+  vs clio: [creatures] tendrils_of_corruption for gravedigger; tendrils_of_corruption for gravedigger; terror for sign_in_blood
+  vs mbclio: [creatures] tendrils_of_corruption for gravedigger; tendrils_of_corruption for gravedigger; terror for sign_in_blood
+  vs massacrats: [creatures] tendrils_of_corruption for gravedigger; tendrils_of_corruption for gravedigger; terror for sign_in_blood
+  vs abyssalume: [creatures] tendrils_of_corruption for gravedigger; tendrils_of_corruption for gravedigger; terror for sign_in_blood
+  vs monoblue: nothing
+
+tally — its fifteen: 3 aetherbolt, 2 control_magic, 2 essence_scatter, 2 faerie_macabre, 2 pyroclasm, 1 tidewall, 2 tormods_crypt, 1 traumatizer
+  vs kiln: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] control_magic for counterspell; control_magic for counterspell
+  vs rabble: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] control_magic for counterspell; control_magic for counterspell
+  vs writ: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] control_magic for counterspell; control_magic for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for brainstorm  [blockers] tidewall for brainstorm; traumatizer for brainstorm
+  vs tempo: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] control_magic for counterspell; control_magic for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for brainstorm  [blockers] tidewall for brainstorm; traumatizer for brainstorm
+  vs undertow: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] control_magic for counterspell; control_magic for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for brainstorm  [blockers] tidewall for brainstorm; traumatizer for brainstorm
+  vs mbc: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] control_magic for counterspell; control_magic for counterspell  [blockers] tidewall for brainstorm; traumatizer for brainstorm
+  vs ashen: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] control_magic for counterspell; control_magic for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for brainstorm  [blockers] tidewall for brainstorm; traumatizer for brainstorm
+  vs kindling: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] control_magic for counterspell; control_magic for counterspell
+  vs br: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] control_magic for counterspell; control_magic for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for brainstorm  [blockers] tidewall for brainstorm
+  vs clio: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] control_magic for counterspell; control_magic for counterspell  [blockers] tidewall for brainstorm; traumatizer for brainstorm
+  vs mbclio: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] control_magic for counterspell; control_magic for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for brainstorm  [blockers] tidewall for brainstorm; traumatizer for brainstorm
+  vs massacrats: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] control_magic for counterspell; control_magic for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for brainstorm
+  vs abyssalume: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] control_magic for counterspell; control_magic for counterspell
+  vs monoblue: nothing
+
+ashen — its fifteen: 1 command_of_the_depths, 2 drana_kalastria_bloodchief, 2 faerie_macabre, 1 mox_sapphire, 3 phyrexian_purge, 2 pyroclasm, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors
+  vs kiln: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs rabble: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs writ: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] shocking_sharpshooter for typhoid_rats
+  vs tempo: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] shocking_sharpshooter for typhoid_rats
+  vs undertow: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] shocking_sharpshooter for typhoid_rats
+  vs mbc: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] shocking_sharpshooter for typhoid_rats
+  vs tally: nothing
+  vs kindling: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs br: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] wall_of_razors for typhoid_rats
+  vs clio: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] shocking_sharpshooter for typhoid_rats
+  vs mbclio: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] shocking_sharpshooter for typhoid_rats
+  vs massacrats: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs abyssalume: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs monoblue: nothing
+
+kindling — its fifteen: 2 daunting_terror, 2 faerie_macabre, 3 foxglove_dose, 1 mox_jet, 1 mox_sapphire, 2 pyroclasm, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors
+  vs kiln: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs rabble: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs writ: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] shocking_sharpshooter for hordeling_outburst
+  vs tempo: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [sweepers] pyroclasm for hordeling_outburst; pyroclasm for young_pyromancer  [blockers] shocking_sharpshooter for young_pyromancer
+  vs undertow: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] shocking_sharpshooter for hordeling_outburst
+  vs mbc: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] shocking_sharpshooter for hordeling_outburst
+  vs tally: nothing
+  vs ashen: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] shocking_sharpshooter for hordeling_outburst
+  vs br: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+  vs clio: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] shocking_sharpshooter for hordeling_outburst
+  vs mbclio: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] shocking_sharpshooter for hordeling_outburst
+  vs massacrats: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [sweepers] pyroclasm for hordeling_outburst; pyroclasm for young_pyromancer
+  vs abyssalume: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs monoblue: nothing
+
+br — its fifteen: 2 drana_kalastria_bloodchief, 2 faerie_macabre, 1 mox_jet, 1 mox_sapphire, 3 phyrexian_purge, 2 pyroclasm, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors
+  vs kiln: [creatures] phyrexian_purge for reassembling_skeleton; phyrexian_purge for reassembling_skeleton; phyrexian_purge for gravedigger
+  vs rabble: [creatures] phyrexian_purge for reassembling_skeleton; phyrexian_purge for reassembling_skeleton; phyrexian_purge for gravedigger
+  vs writ: [creatures] phyrexian_purge for reassembling_skeleton; phyrexian_purge for reassembling_skeleton; phyrexian_purge for gravedigger  [blockers] shocking_sharpshooter for gravedigger
+  vs tempo: [creatures] phyrexian_purge for reassembling_skeleton; phyrexian_purge for reassembling_skeleton; phyrexian_purge for gravedigger  [blockers] shocking_sharpshooter for gravedigger
+  vs undertow: [creatures] phyrexian_purge for reassembling_skeleton; phyrexian_purge for reassembling_skeleton; phyrexian_purge for gravedigger  [blockers] shocking_sharpshooter for gravedigger
+  vs mbc: [creatures] phyrexian_purge for reassembling_skeleton; phyrexian_purge for reassembling_skeleton; phyrexian_purge for gravedigger  [blockers] shocking_sharpshooter for gravedigger
+  vs tally: nothing
+  vs ashen: [creatures] phyrexian_purge for reassembling_skeleton; phyrexian_purge for reassembling_skeleton; phyrexian_purge for gravedigger  [blockers] shocking_sharpshooter for gravedigger
+  vs kindling: [creatures] phyrexian_purge for reassembling_skeleton; phyrexian_purge for reassembling_skeleton; phyrexian_purge for gravedigger
+  vs clio: [creatures] phyrexian_purge for reassembling_skeleton; phyrexian_purge for reassembling_skeleton; phyrexian_purge for gravedigger  [blockers] shocking_sharpshooter for gravedigger
+  vs mbclio: [creatures] phyrexian_purge for reassembling_skeleton; phyrexian_purge for reassembling_skeleton; phyrexian_purge for gravedigger  [blockers] shocking_sharpshooter for gravedigger
+  vs massacrats: [creatures] phyrexian_purge for reassembling_skeleton; phyrexian_purge for reassembling_skeleton; phyrexian_purge for gravedigger
+  vs abyssalume: [creatures] phyrexian_purge for reassembling_skeleton; phyrexian_purge for reassembling_skeleton; phyrexian_purge for gravedigger
+  vs monoblue: nothing
+
+clio — its fifteen (registered): 4 tormods_crypt, 4 doom_blade, 4 faerie_macabre, 3 control_magic
+  vs kiln: [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs rabble: [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs writ: [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs tempo: [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs undertow: [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs mbc: [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs tally: nothing
+  vs ashen: [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs kindling: [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs br: [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs mbclio: [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs massacrats: [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs abyssalume: [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs monoblue: nothing
+
+mbclio — its fifteen (registered): 3 pyroclasm, 3 flametongue_kavu, 3 control_magic, 3 protocol, 3 unearth
+  vs kiln: [guide] flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; protocol for hypnotic_specter; protocol for dark_ritual; protocol for dark_ritual
+  vs rabble: [guide] pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hypnotic_specter; flametongue_kavu for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for dark_ritual
+  vs writ: [guide] flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; protocol for hypnotic_specter; protocol for dark_ritual; protocol for dark_ritual
+  vs tempo: [guide] flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; protocol for hypnotic_specter; protocol for dark_ritual; protocol for dark_ritual
+  vs undertow: [guide] flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; protocol for hypnotic_specter; protocol for dark_ritual; protocol for dark_ritual
+  vs mbc: nothing
+  vs tally: nothing
+  vs ashen: [guide] pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hypnotic_specter; flametongue_kavu for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for dark_ritual
+  vs kindling: nothing
+  vs br: [guide] pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; pyroclasm for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hypnotic_specter; flametongue_kavu for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for dark_ritual
+  vs clio: [guide] flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; protocol for hypnotic_specter; protocol for dark_ritual; protocol for dark_ritual
+  vs massacrats: [guide] protocol for hypnotic_specter; protocol for hypnotic_specter; protocol for hypnotic_specter
+  vs abyssalume: [guide] protocol for hypnotic_specter; protocol for hypnotic_specter; protocol for hypnotic_specter
+  vs monoblue: [guide] flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; flametongue_kavu for hymn_to_tourach; control_magic for hypnotic_specter; control_magic for hypnotic_specter; control_magic for hypnotic_specter; protocol for hypnotic_specter; protocol for dark_ritual; protocol for dark_ritual
+
+massacrats — its fifteen (registered): 4 flametongue_kavu, 4 protocol, 4 pyroclasm, 3 faerie_formation
+  vs kiln: [guide] flametongue_kavu for child_of_night; flametongue_kavu for child_of_night; flametongue_kavu for unearth; flametongue_kavu for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for the_jet_witch
+  vs rabble: [guide] pyroclasm for indulgent_aristocrat; pyroclasm for indulgent_aristocrat; pyroclasm for indulgent_aristocrat; pyroclasm for indulgent_aristocrat; flametongue_kavu for child_of_night; flametongue_kavu for child_of_night; flametongue_kavu for unearth; flametongue_kavu for meliyan_the_torment; protocol for the_jet_witch; protocol for the_jet_witch; protocol for the_jet_witch; protocol for blood_artist
+  vs writ: [guide] flametongue_kavu for child_of_night; flametongue_kavu for child_of_night; flametongue_kavu for unearth; flametongue_kavu for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for the_jet_witch
+  vs tempo: [guide] flametongue_kavu for child_of_night; flametongue_kavu for child_of_night; flametongue_kavu for unearth; flametongue_kavu for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for the_jet_witch
+  vs undertow: [guide] flametongue_kavu for child_of_night; flametongue_kavu for child_of_night; flametongue_kavu for unearth; flametongue_kavu for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for the_jet_witch
+  vs mbc: [guide] flametongue_kavu for child_of_night; flametongue_kavu for child_of_night; flametongue_kavu for unearth; flametongue_kavu for indulgent_aristocrat
+  vs tally: nothing
+  vs ashen: [guide] flametongue_kavu for child_of_night; flametongue_kavu for child_of_night; flametongue_kavu for unearth; flametongue_kavu for indulgent_aristocrat
+  vs kindling: [guide] pyroclasm for indulgent_aristocrat; pyroclasm for indulgent_aristocrat; pyroclasm for indulgent_aristocrat; pyroclasm for indulgent_aristocrat; flametongue_kavu for child_of_night; flametongue_kavu for child_of_night; flametongue_kavu for unearth; flametongue_kavu for meliyan_the_torment; protocol for the_jet_witch; protocol for the_jet_witch; protocol for the_jet_witch; protocol for blood_artist
+  vs br: [guide] flametongue_kavu for child_of_night; flametongue_kavu for child_of_night; flametongue_kavu for unearth; flametongue_kavu for indulgent_aristocrat
+  vs clio: [guide] flametongue_kavu for child_of_night; flametongue_kavu for child_of_night; flametongue_kavu for unearth; flametongue_kavu for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for the_jet_witch
+  vs mbclio: [guide] flametongue_kavu for child_of_night; flametongue_kavu for child_of_night; flametongue_kavu for unearth; flametongue_kavu for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for the_jet_witch
+  vs abyssalume: [guide] flametongue_kavu for child_of_night; flametongue_kavu for child_of_night; flametongue_kavu for unearth; flametongue_kavu for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for the_jet_witch
+  vs monoblue: [guide] flametongue_kavu for child_of_night; flametongue_kavu for child_of_night; flametongue_kavu for unearth; flametongue_kavu for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for indulgent_aristocrat; protocol for the_jet_witch
+
+abyssalume — its fifteen (registered): 2 foxglove_dose, 2 protocol, 2 nyxathid, 2 control_magic, 2 nekrataal, 2 flametongue_kavu, 3 lightning_bolt
+  vs kiln: [creatures] foxglove_dose for vampire_nighthawk; foxglove_dose for vampire_nighthawk  [steal] control_magic for vampire_nighthawk; control_magic for tidewall
+  vs rabble: [guide] lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; flametongue_kavu for command_of_the_depths; flametongue_kavu for the_jet_witch; nekrataal for the_jet_witch; nekrataal for the_jet_witch; foxglove_dose for correspondence; foxglove_dose for correspondence
+  vs writ: [guide] flametongue_kavu for pyroclasm; flametongue_kavu for pyroclasm; protocol for pyroclasm; protocol for the_meathook_massacre; control_magic for the_meathook_massacre; control_magic for the_meathook_massacre; foxglove_dose for tidewall; foxglove_dose for tidewall; nyxathid for tidewall; nyxathid for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths
+  vs tempo: [guide] flametongue_kavu for pyroclasm; flametongue_kavu for pyroclasm; protocol for pyroclasm; protocol for the_meathook_massacre; control_magic for the_meathook_massacre; control_magic for the_meathook_massacre; foxglove_dose for tidewall; foxglove_dose for tidewall; nyxathid for tidewall; nyxathid for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths
+  vs undertow: [guide] flametongue_kavu for pyroclasm; flametongue_kavu for pyroclasm; protocol for pyroclasm; protocol for the_meathook_massacre; control_magic for the_meathook_massacre; control_magic for the_meathook_massacre; foxglove_dose for tidewall; foxglove_dose for tidewall; nyxathid for tidewall; nyxathid for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths
+  vs mbc: [creatures] foxglove_dose for vampire_nighthawk; foxglove_dose for vampire_nighthawk  [steal] control_magic for vampire_nighthawk; control_magic for tidewall  [blockers] tidewall for flametongue_kavu
+  vs tally: nothing
+  vs ashen: [guide] lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; flametongue_kavu for command_of_the_depths; flametongue_kavu for the_jet_witch; nekrataal for the_jet_witch; nekrataal for the_jet_witch; foxglove_dose for correspondence; foxglove_dose for correspondence  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs kindling: [guide] lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; flametongue_kavu for command_of_the_depths; flametongue_kavu for the_jet_witch; nekrataal for the_jet_witch; nekrataal for the_jet_witch; foxglove_dose for correspondence; foxglove_dose for correspondence
+  vs br: [guide] lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; flametongue_kavu for command_of_the_depths; flametongue_kavu for the_jet_witch; nekrataal for the_jet_witch; nekrataal for the_jet_witch; foxglove_dose for correspondence; foxglove_dose for correspondence  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs clio: [guide] flametongue_kavu for pyroclasm; flametongue_kavu for pyroclasm; protocol for pyroclasm; protocol for the_meathook_massacre; control_magic for the_meathook_massacre; control_magic for the_meathook_massacre; foxglove_dose for tidewall; foxglove_dose for tidewall; nyxathid for tidewall; nyxathid for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths
+  vs mbclio: [guide] flametongue_kavu for pyroclasm; flametongue_kavu for pyroclasm; protocol for pyroclasm; protocol for the_meathook_massacre; control_magic for the_meathook_massacre; control_magic for the_meathook_massacre; foxglove_dose for tidewall; foxglove_dose for tidewall; nyxathid for tidewall; nyxathid for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths
+  vs massacrats: [guide] flametongue_kavu for pyroclasm; flametongue_kavu for pyroclasm; protocol for pyroclasm; protocol for the_meathook_massacre; control_magic for the_meathook_massacre; control_magic for the_meathook_massacre; foxglove_dose for tidewall; foxglove_dose for tidewall; nyxathid for tidewall; nyxathid for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths; lightning_bolt for command_of_the_depths
+  vs monoblue: nothing
+
+monoblue — its fifteen (registered): 4 wall_of_air, 3 traumatizer, 3 gravitational_shift, 2 protocol, 2 tidewall, 1 faerie_formation
+  vs kiln: [guide] protocol for tidewall; protocol for snap
+  vs rabble: [guide] gravitational_shift for clique_caller; gravitational_shift for clique_caller; gravitational_shift for clique_caller; traumatizer for protocol; traumatizer for protocol; traumatizer for correspondence; wall_of_air for control_magic; wall_of_air for control_magic; wall_of_air for correspondence; wall_of_air for silt_spirit; faerie_formation for silt_spirit; tidewall for silt_spirit; tidewall for silt_spirit
+  vs writ: [guide] protocol for tidewall; protocol for snap
+  vs tempo: [guide] protocol for tidewall; protocol for snap
+  vs undertow: [guide] protocol for tidewall; protocol for snap
+  vs mbc: [guide] protocol for tidewall; protocol for snap
+  vs tally: nothing
+  vs ashen: [guide] protocol for tidewall; protocol for snap; wall_of_air for the_sapphire_sage; wall_of_air for snap; wall_of_air for clique_caller; wall_of_air for clique_caller
+  vs kindling: [guide] gravitational_shift for clique_caller; gravitational_shift for clique_caller; gravitational_shift for clique_caller; traumatizer for protocol; traumatizer for protocol; traumatizer for correspondence; wall_of_air for control_magic; wall_of_air for control_magic; wall_of_air for correspondence; wall_of_air for silt_spirit; faerie_formation for silt_spirit; tidewall for silt_spirit; tidewall for silt_spirit
+  vs br: [guide] protocol for tidewall; protocol for snap; wall_of_air for the_sapphire_sage; wall_of_air for snap; wall_of_air for clique_caller; wall_of_air for clique_caller
+  vs clio: [guide] protocol for tidewall; protocol for snap
+  vs mbclio: [guide] protocol for tidewall; protocol for snap
+  vs massacrats: [guide] protocol for tidewall; protocol for snap
+  vs abyssalume: [guide] protocol for tidewall; protocol for snap

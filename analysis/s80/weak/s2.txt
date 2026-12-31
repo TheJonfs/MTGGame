@@ -1,0 +1,12 @@
+lum3 | lumenclio | 4 confession | 4 vampire_nighthawk
+lum4 | lumenclio | 4 confession | 4 swords_to_plowshares
+lum5 | lumenclio | 4 confession, drana_kalastria_bloodchief, plains, ranksmere | 4 vampire_nighthawk, the_meathook_massacre, badlands, watery_grave
+ree3 | reeve | 3 undermine, harmonize | 4 vampire_nighthawk
+ree4 | reeve | 2 seraphina_the_initiative, harmonize | 2 hydroilaur, control_magic
+ree5 | reeve | 2 seraphina_the_initiative, harmonize, 3 undermine | 4 vampire_nighthawk, 2 hydroilaur
+hyd3 | hydrorock | 4 unearth | 4 protocol
+hyd4 | hydrorock | 4 unearth, 2 seraphina_the_initiative | 4 wall_of_blossoms, 2 control_magic
+hyd5 | hydrorock | 4 unearth, 4 seraphina_the_initiative | 4 protocol, 4 counterspell
+lev3 | levy | 4 plains, swamp | 4 godless_shrine, obsidian_observatory
+lev4 | levy | 4 raise_the_alarm, 4 plains | 4 daunting_terror, 4 godless_shrine
+lev5 | levy | 4 shadow_summoning | 4 vigil_keeper

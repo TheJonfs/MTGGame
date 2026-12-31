@@ -1,0 +1,18 @@
+muster-base    all  60.6 ± 2.3 | built  55.2 ± 3.5 | seeds  65.1 ± 3.2 | corona 48 drakon 60 hydror 50 silt 78 abyssa 62 rabble 59 reeve 55 marduc 52 pall 66 counte 74 mill 63
+must3          all  75.7 ± 2.3 | built  73.0 ± 3.5 | seeds  78.0 ± 3.2 | corona 57 drakon 72 hydror 70 silt 82 abyssa 85 rabble 80 reeve 76 marduc 67 pall 69 counte 86 mill 89
+175 s
+marducontrol-base all  59.0 ± 2.3 | built  53.4 ± 3.5 | seeds  63.6 ± 3.2 | corona 40 drakon 51 hydror 51 silt 71 abyssa 58 rabble 55 muster 48 reeve 62 pall 60 counte 76 mill 76
+mard2          all  74.5 ± 2.3 | built  69.6 ± 3.5 | seeds  78.5 ± 3.2 | corona 62 drakon 69 hydror 72 silt 81 abyssa 79 rabble 71 muster 60 reeve 75 pall 71 counte 92 mill 86
+160 s
+drakonyx-base  all  54.7 ± 2.3 | built  47.6 ± 3.5 | seeds  60.7 ± 3.2 | corona 49 hydror 42 silt 70 abyssa 63 rabble 54 muster 40 reeve 52 marduc 49 pall 62 counte 65 mill 55
+drak1          all  69.7 ± 2.3 | built  62.8 ± 3.5 | seeds  75.4 ± 3.2 | corona 62 hydror 60 silt 81 abyssa 79 rabble 63 muster 60 reeve 67 marduc 64 pall 76 counte 80 mill 76
+164 s
+rabble-base    all  55.2 ± 2.3 | built  47.0 ± 3.5 | seeds  62.0 ± 3.2 | corona 29 drakon 46 hydror 50 silt 68 abyssa 62 muster 41 reeve 52 marduc 45 pall 57 counte 80 mill 76
+rabb1          all  71.4 ± 2.3 | built  65.3 ± 3.5 | seeds  76.4 ± 3.2 | corona 45 drakon 61 hydror 72 silt 79 abyssa 82 muster 55 reeve 74 marduc 64 pall 76 counte 83 mill 93
+132 s
+reeve-base     all  54.5 ± 2.3 | built  44.9 ± 3.5 | seeds  62.6 ± 3.2 | corona 46 drakon 48 hydror 47 silt 71 abyssa 58 rabble 48 muster 45 marduc 38 pall 47 counte 80 mill 74
+reev4          all  71.0 ± 2.3 | built  66.2 ± 3.5 | seeds  74.9 ± 3.2 | corona 64 drakon 81 hydror 63 silt 85 abyssa 66 rabble 64 muster 67 marduc 57 pall 64 counte 89 mill 81
+205 s
+hydrorock-base all  59.7 ± 2.3 | built  51.9 ± 3.5 | seeds  66.3 ± 3.2 | corona 40 drakon 58 silt 80 abyssa 63 rabble 50 muster 50 reeve 53 marduc 49 pall 60 counte 82 mill 72
+hydr4          all  74.5 ± 2.3 | built  70.9 ± 3.5 | seeds  77.6 ± 3.2 | corona 68 drakon 79 silt 84 abyssa 78 rabble 78 muster 68 reeve 64 marduc 65 pall 74 counte 85 mill 76
+198 s

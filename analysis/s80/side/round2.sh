@@ -1,0 +1,5 @@
+cd /Users/christopherjones/MTGGame
+zsh analysis/s80/side/arm.sh "91 173" jund:ashen:dose:dose:- abzan:abzantokens:nwpw:nowrath:soul_warden naya:warband:ppiker:-:goblin_piker naya:warband:pboth:-:goblin_piker,hordeling_outburst naya:warband:pgob:-:goblin_piker,hordeling_outburst,skirk_prospector,boggart_brute nothing-dear:tally:pcp:-:counterspell,young_pyromancer nothing-dear:tally:pcnb:nobolt:counterspell
+for s in 91 173; do for i in 0 1 2 3 4; do pnpm -s open:rr --format jund --only ashen --matches 80 --seed $s --shard $i/5 --deck ashen:analysis/s80/side/f/jund-ashen.json --deck-side analysis/s80/side/f/jund-ashen-same.side.json --deck-guide analysis/s80/side/f/ashen-guide.json --out analysis/s80/side/rr/jund-ashen-guide-${s}_$i.json > analysis/s80/side/rr/jund-ashen-guide-${s}_$i.log 2>&1 & done; done; wait
+r(){ OPP=1 python3 analysis/s80/side/read.py $@ }
+for t in dose guide; do r jund:ashen $t; done; r abzan:abzantokens nwpw; for t in ppiker pboth pgob; do r naya:warband $t; done; for t in pcp pcnb; do r nothing-dear:tally $t; done

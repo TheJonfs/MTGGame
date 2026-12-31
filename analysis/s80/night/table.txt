@@ -1,0 +1,13 @@
+muster          69.2  was 61.7  | marduc 60 hydror 43 reeve 55 rabble 60 drakon 53 corona 70 pall 70 abyssa 83 mill 93 silt 87 counte 87
+marducontrol    65.7  was 57.3  | muster 40 hydror 52 reeve 63 rabble 55 drakon 50 corona 59 pall 73 abyssa 72 mill 80 silt 88 counte 90
+hydrorock       65.4  was 57  | muster 57 marduc 48 reeve 48 rabble 55 drakon 56 corona 65 pall 65 abyssa 80 mill 80 silt 80 counte 85
+reeve           63.3  was 54.6  | muster 45 marduc 37 hydror 52 rabble 52 drakon 63 corona 67 pall 63 abyssa 62 mill 83 silt 85 counte 88
+rabble          62.0  was 55.5  | muster 40 marduc 45 hydror 45 reeve 48 drakon 54 corona 47 pall 75 abyssa 83 mill 90 silt 73 counte 82
+drakonyx        59.5  was 56.2  | muster 47 marduc 50 hydror 44 reeve 37 rabble 46 corona 61 pall 72 abyssa 78 mill 67 silt 73 counte 81
+corona          57.0  was 68.6  | muster 30 marduc 41 hydror 35 reeve 33 rabble 53 drakon 39 pall 72 abyssa 78 mill 82 silt 90 counte 73
+pall            39.6  was 48.1  | muster 30 marduc 27 hydror 35 reeve 37 rabble 25 drakon 28 corona 28 abyssa 62 mill 58 silt 42 counte 63
+abyssalume      35.7  was 43.1  | muster 17 marduc 28 hydror 20 reeve 38 rabble 17 drakon 22 corona 22 pall 38 mill 65 silt 67 counte 60
+mill            30.0  was 36.8  | muster 7 marduc 20 hydror 20 reeve 17 rabble 10 drakon 33 corona 18 pall 42 abyssa 35 silt 62 counte 67
+silt            27.9  was 32.5  | muster 13 marduc 12 hydror 20 reeve 15 rabble 27 drakon 27 corona 10 pall 58 abyssa 33 mill 38 counte 53
+countersnake    24.6  was 28.6  | muster 13 marduc 10 hydror 15 reeve 12 rabble 18 drakon 19 corona 27 pall 37 abyssa 40 mill 33 silt 47
+430 s

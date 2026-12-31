@@ -1,0 +1,10 @@
+must3 | must2 | intuitive_mastery, vitalist, rage_cobra, mentor_of_the_meek, plains | wrath_of_god, the_ruby_tyrant, youthful_valkyrie, abrade, mountain
+mard3 | mard2 | blood_artist, tainted_phoenix, bitterblossom, shadow_summoning, meliyan_the_torment | hymn_to_tourach, lord_of_the_swamps, undead_gargantuan, abrade, faerie_macabre
+mard4 | mard2 | blood_artist, bitterblossom, shadow_summoning, phyrexian_purge | typhoid_rats, lord_of_the_swamps, abrade, storm_shaman
+drak3 | drak1 | siege_gang_commander, daunting_terror, valakut_the_molten_pinnacle, burnfallow_exuberant | deadly_recluse, little_bear, treetop_snarespinner, forest
+drak4 | drak1 | penumbra_wurm, titania_protector_of_argoth, daunting_terror | rancor, primal_of_the_mountains, prey_upon
+rabb2 | rabb1 | hill_giant, gray_ogre, goblin_piker, loxodon_warhammer | wall_of_razors, terrain_collapse, brute_force, pyroclasm
+reev3 | reev1 | order_druid, rampaging_baloths, hydroilaur, 2 forest | silt_spirit, lord_of_the_swamps, hypnotic_specter, swamp, island
+reev4 | reev1 | clutch_guard, gravedigger, diabolic_edict | seedborn_muse, birds_of_paradise, nyxathid
+hydr3 | hydr1 | daunting_terror, temporal_spring, control_magic, 2 island | alpha_of_the_forests, sign_in_blood, treetop_snarespinner, forest, swamp
+hydr4 | hydr1 | hypnotic_specter, gravedigger, the_jet_witch | titania_protector_of_argoth, llanowar_elves, wood_elves

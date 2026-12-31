@@ -1,0 +1,11 @@
+w_noking | 21 plains, 4 savannah_lions, 4 soul_warden, 4 dawnwing_marshal, 4 banishing_cleric, 4 restoration_angel, 4 emeria_angel, 2 captain_of_the_watch, 4 glorious_anthem, 4 raise_the_alarm, 4 swords_to_plowshares, 1 inspiring_overseer
+w_resto | 23 plains, 4 savannah_lions, 4 soul_warden, 4 dawnwing_marshal, 4 banishing_cleric, 4 king_of_the_plains, 4 emeria_angel, 2 captain_of_the_watch, 4 glorious_anthem, 3 restoration_angel, 4 swords_to_plowshares
+w_keeper | 22 plains, 4 savannah_lions, 4 soul_warden, 4 dawnwing_marshal, 4 banishing_cleric, 4 king_of_the_plains, 4 emeria_angel, 2 captain_of_the_watch, 4 glorious_anthem, 4 vigil_keeper, 4 swords_to_plowshares
+w_mentor | 23 plains, 4 savannah_lions, 4 mentor_of_the_meek, 4 dawnwing_marshal, 4 banishing_cleric, 4 king_of_the_plains, 4 emeria_angel, 3 captain_of_the_watch, 4 glorious_anthem, 2 raise_the_alarm, 4 swords_to_plowshares
+b_nolord | 24 swamp, 4 vampire_nighthawk, 4 hypnotic_specter, 4 gallows_djinn, 4 dread_presence, 4 nekrataal, 2 drana_kalastria_bloodchief, 4 tendrils_of_corruption, 4 doom_blade, 2 the_meathook_massacre, 4 typhoid_rats
+b_nyx | 24 swamp, 4 vampire_nighthawk, 4 hypnotic_specter, 4 lord_of_the_swamps, 4 dread_presence, 4 nyxathid, 2 drana_kalastria_bloodchief, 4 tendrils_of_corruption, 4 doom_blade, 2 the_meathook_massacre, 4 hymn_to_tourach
+b_witch | 24 swamp, 4 vampire_nighthawk, 4 the_jet_witch, 4 lord_of_the_swamps, 4 dread_presence, 4 nekrataal, 4 drana_kalastria_bloodchief, 4 tendrils_of_corruption, 4 doom_blade, 4 hypnotic_specter
+b_drana | 25 swamp, 4 vampire_nighthawk, 4 hypnotic_specter, 4 lord_of_the_swamps, 4 dread_presence, 4 nekrataal, 4 drana_kalastria_bloodchief, 3 tendrils_of_corruption, 4 the_meathook_massacre, 4 typhoid_rats
+g_druidalpha | 24 forest, 4 birds_of_paradise, 4 llanowar_elves, 4 order_druid, 4 dungrove_elder, 4 gaean_wurm, 4 reapers_forerunner, 4 alpha_of_the_forests, 4 rampaging_baloths, 2 pelakka_wurm, 2 the_emerald_keeper
+g_beef | 22 forest, 4 alpha_of_the_forests, 4 dungrove_elder, 4 gaean_wurm, 4 rumbling_baloth, 4 llanowar_elves, 4 reapers_forerunner, 4 gladecover_scout, 4 blanchwood_armor, 2 harmonize, 4 rancor
+g_blend | 23 forest, 4 alpha_of_the_forests, 4 dungrove_elder, 4 gaean_wurm, 4 order_druid, 4 llanowar_elves, 4 reapers_forerunner, 3 wall_of_blossoms, 4 blanchwood_armor, 2 rampaging_baloths, 4 rancor

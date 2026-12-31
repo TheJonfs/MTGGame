@@ -1,0 +1,156 @@
+
+kiln — its fifteen (registered): 4 tormods_crypt, 3 pyroclasm, 4 essence_scatter, 2 blaze, 1 flametongue_kavu, 1 the_ruby_tyrant
+  vs tally: nothing
+  vs skies: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell  [sweepers] pyroclasm for young_pyromancer; pyroclasm for young_pyromancer  [creatureCounters] essence_scatter for counterspell
+  vs watch: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell
+  vs muster: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs warband: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs rabble: [counters] the_ruby_tyrant for counterspell; flametongue_kavu for counterspell; pyroclasm for counterspell
+  vs urcontrol: nothing
+  vs sweepers: nothing
+  vs theft: nothing
+  vs locks: nothing
+  vs minefield: nothing
+
+tally — its fifteen: 3 aetherbolt, 2 control_magic, 2 essence_scatter, 1 mox_pearl, 2 pyroclasm, 1 tidewall, 1 time_walk, 2 tormods_crypt, 1 traumatizer
+  vs kiln: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_pearl for counterspell
+  vs skies: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_pearl for counterspell  [sweepers] pyroclasm for brainstorm; pyroclasm for brainstorm  [blockers] tidewall for brainstorm; traumatizer for brainstorm
+  vs watch: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_pearl for counterspell
+  vs muster: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_pearl for counterspell
+  vs warband: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_pearl for counterspell  [steal] control_magic for brainstorm; control_magic for brainstorm
+  vs rabble: [creatures] aetherbolt for ponder; aetherbolt for ponder; aetherbolt for ponder  [counters] time_walk for counterspell; mox_pearl for counterspell
+  vs urcontrol: [blockers] tidewall for ponder; traumatizer for ponder
+  vs sweepers: nothing
+  vs theft: [steal] control_magic for ponder; control_magic for ponder
+  vs locks: [blockers] tidewall for ponder; traumatizer for ponder
+  vs minefield: nothing
+
+skies — its fifteen (registered): 2 control_magic, 2 disenchant, 2 essence_scatter, 3 tormods_crypt, 1 swords_to_plowshares, 2 wrath_of_god, 2 wave_of_reckoning, 1 retribution_of_the_meek
+  vs kiln: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs tally: nothing
+  vs watch: [guide] wrath_of_god for swords_to_plowshares; wrath_of_god for swords_to_plowshares  [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wave_of_reckoning for counterspell
+  vs muster: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs warband: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs rabble: [guide] wrath_of_god for swords_to_plowshares; wrath_of_god for swords_to_plowshares  [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wave_of_reckoning for counterspell
+  vs urcontrol: nothing
+  vs sweepers: nothing
+  vs theft: [steal] control_magic for youthful_valkyrie; control_magic for youthful_valkyrie
+  vs locks: nothing
+  vs minefield: nothing
+
+watch — its fifteen: 2 corontzasol, 2 disenchant, 2 lumen_the_hearth_fire, 3 sacred_helix, 2 tormods_crypt, 1 wall_of_razors, 1 wall_of_reverence, 2 wrath_of_god
+  vs kiln: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+  vs tally: nothing
+  vs skies: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm  [blockers] wall_of_reverence for raise_the_alarm
+  vs muster: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+  vs warband: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+  vs rabble: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+  vs urcontrol: [blockers] wall_of_reverence for raise_the_alarm
+  vs sweepers: nothing
+  vs theft: nothing
+  vs locks: [blockers] wall_of_reverence for raise_the_alarm
+  vs minefield: nothing
+
+muster — its fifteen: 2 corontzasol, 2 disenchant, 2 lumen_the_hearth_fire, 3 sacred_helix, 2 tormods_crypt, 1 wall_of_razors, 1 wall_of_reverence, 2 wrath_of_god
+  vs kiln: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs tally: nothing
+  vs skies: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for raise_the_alarm  [blockers] wall_of_reverence for raise_the_alarm
+  vs watch: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs warband: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs rabble: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs urcontrol: [blockers] wall_of_reverence for suntail_hawk
+  vs sweepers: nothing
+  vs theft: nothing
+  vs locks: [blockers] wall_of_reverence for suntail_hawk
+  vs minefield: nothing
+
+warband — its fifteen: 2 corontzasol, 2 disenchant, 1 lumen_the_hearth_fire, 1 mox_sapphire, 3 sacred_helix, 2 tormods_crypt, 1 wall_of_razors, 1 wall_of_reverence, 2 wrath_of_god
+  vs kiln: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs tally: nothing
+  vs skies: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker  [blockers] wall_of_reverence for goblin_piker
+  vs watch: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs muster: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs rabble: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs urcontrol: [blockers] wall_of_reverence for goblin_piker
+  vs sweepers: nothing
+  vs theft: nothing
+  vs locks: [blockers] wall_of_reverence for goblin_piker
+  vs minefield: nothing
+
+rabble — its fifteen: 2 correspondence, 1 drakuseth_maw_of_flames, 3 foxglove_dose, 1 mox_pearl, 1 mox_sapphire, 2 pyroclasm, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors, 1 wheel_of_fortune
+  vs kiln: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs tally: nothing
+  vs skies: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin  [blockers] shocking_sharpshooter for raging_goblin
+  vs watch: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs muster: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs warband: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs urcontrol: [blockers] shocking_sharpshooter for raging_goblin
+  vs sweepers: nothing
+  vs theft: nothing
+  vs locks: [blockers] shocking_sharpshooter for raging_goblin
+  vs minefield: nothing
+
+urcontrol — its fifteen: 3 aetherbolt, 2 control_magic, 2 essence_scatter, 1 mox_pearl, 1 mox_sapphire, 1 tidewall, 1 time_walk, 2 tormods_crypt, 1 wall_of_razors, 1 wheel_of_fortune
+  vs kiln: [creatures] aetherbolt for wall_of_air; aetherbolt for wall_of_air; aetherbolt for wall_of_air  [counters] time_walk for counterspell; mox_sapphire for counterspell; mox_pearl for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs tally: nothing
+  vs skies: [creatures] aetherbolt for wall_of_air; aetherbolt for wall_of_air; aetherbolt for wall_of_air  [counters] time_walk for counterspell; mox_sapphire for counterspell; mox_pearl for counterspell  [creatureCounters] essence_scatter for counterspell  [blockers] tidewall for air_elemental; wall_of_air for air_elemental
+  vs watch: [creatures] aetherbolt for wall_of_air; aetherbolt for wall_of_air; aetherbolt for wall_of_air  [counters] time_walk for counterspell; mox_sapphire for counterspell; mox_pearl for counterspell
+  vs muster: [creatures] aetherbolt for wall_of_air; aetherbolt for wall_of_air; aetherbolt for wall_of_air  [counters] time_walk for counterspell; mox_sapphire for counterspell; mox_pearl for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs warband: [creatures] aetherbolt for wall_of_air; aetherbolt for wall_of_air; aetherbolt for wall_of_air  [counters] time_walk for counterspell; mox_sapphire for counterspell; mox_pearl for counterspell  [creatureCounters] essence_scatter for counterspell  [steal] control_magic for wall_of_air; control_magic for air_elemental
+  vs rabble: [creatures] aetherbolt for wall_of_air; aetherbolt for wall_of_air; aetherbolt for wall_of_air  [counters] time_walk for counterspell; mox_sapphire for counterspell; mox_pearl for counterspell
+  vs sweepers: nothing
+  vs theft: [steal] control_magic for wall_of_air; control_magic for wall_of_air
+  vs locks: [blockers] tidewall for air_elemental
+  vs minefield: nothing
+
+sweepers — its fifteen (registered): 3 tormods_crypt, 2 disenchant, 3 essence_scatter, 3 vigil_keeper, 2 wall_of_reverence, 1 sacred_helix, 1 pyroclasm
+  vs kiln: [creatures] sacred_helix for divination  [counters] vigil_keeper for counterspell; vigil_keeper for counterspell; vigil_keeper for counterspell  [sweepers] pyroclasm for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs tally: nothing
+  vs skies: [creatures] sacred_helix for divination  [counters] vigil_keeper for counterspell; vigil_keeper for counterspell; vigil_keeper for counterspell  [sweepers] pyroclasm for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb  [blockers] wall_of_reverence for vigil_keeper; wall_of_reverence for vigil_keeper
+  vs watch: [creatures] sacred_helix for divination  [counters] vigil_keeper for counterspell; vigil_keeper for counterspell; vigil_keeper for counterspell
+  vs muster: [creatures] sacred_helix for divination  [counters] vigil_keeper for counterspell; vigil_keeper for counterspell; vigil_keeper for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs warband: [creatures] sacred_helix for divination  [counters] vigil_keeper for counterspell; vigil_keeper for counterspell; vigil_keeper for counterspell  [sweepers] pyroclasm for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs rabble: [creatures] sacred_helix for divination  [counters] vigil_keeper for counterspell; vigil_keeper for counterspell; vigil_keeper for counterspell
+  vs urcontrol: [blockers] wall_of_reverence for divination; wall_of_reverence for divination
+  vs theft: nothing
+  vs locks: [blockers] wall_of_reverence for divination; wall_of_reverence for divination
+  vs minefield: nothing
+
+theft — its fifteen (registered): 3 pyroclasm, 3 tormods_crypt, 3 vigil_keeper, 2 essence_scatter, 2 disenchant, 2 wrath_of_god
+  vs kiln: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell  [sweepers] pyroclasm for altar_of_dementia; pyroclasm for altar_of_dementia
+  vs tally: nothing
+  vs skies: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell  [sweepers] pyroclasm for altar_of_dementia; pyroclasm for altar_of_dementia
+  vs watch: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell
+  vs muster: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell
+  vs warband: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell  [sweepers] pyroclasm for altar_of_dementia; pyroclasm for altar_of_dementia
+  vs rabble: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell
+  vs urcontrol: nothing
+  vs sweepers: nothing
+  vs locks: nothing
+  vs minefield: nothing
+
+locks — its fifteen (registered): 2 essence_scatter, 2 protocol, 3 tormods_crypt, 3 vigil_keeper, 2 disenchant, 1 wrath_of_god, 1 wave_of_reckoning, 1 retribution_of_the_meek
+  vs kiln: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs tally: nothing
+  vs skies: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs watch: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell
+  vs muster: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs warband: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs rabble: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell
+  vs urcontrol: nothing
+  vs sweepers: nothing
+  vs theft: [steal] protocol for divination; protocol for brainstorm
+  vs minefield: nothing
+
+minefield — its fifteen (registered): 1 pyroclasm, 2 counterspell, 3 wall_of_reverence, 2 wrath_of_god, 1 wave_of_reckoning, 3 absorb, 3 disenchant
+  vs kiln: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wave_of_reckoning for mind_stone
+  vs tally: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wrath_of_god for ponder; wrath_of_god for counterspell; pyroclasm for counterspell; wave_of_reckoning for mind_stone
+  vs skies: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wave_of_reckoning for mind_stone
+  vs watch: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; pyroclasm for counterspell; wave_of_reckoning for mind_stone
+  vs muster: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wrath_of_god for ponder; wrath_of_god for counterspell; pyroclasm for counterspell; wave_of_reckoning for mind_stone
+  vs warband: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wrath_of_god for ponder; wrath_of_god for counterspell; pyroclasm for counterspell; wave_of_reckoning for mind_stone
+  vs rabble: [guide] wall_of_reverence for ponder; wall_of_reverence for ponder; wall_of_reverence for ponder; wrath_of_god for ponder; wrath_of_god for counterspell; pyroclasm for counterspell; wave_of_reckoning for mind_stone
+  vs urcontrol: nothing
+  vs sweepers: nothing
+  vs theft: nothing
+  vs locks: nothing

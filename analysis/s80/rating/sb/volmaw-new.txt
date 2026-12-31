@@ -1,0 +1,210 @@
+
+mill — its fifteen (registered): 2 abyssalume, 2 control_magic, 2 essence_scatter, 2 faerie_macabre, 3 tendrils_of_corruption, 1 tidewall, 2 tormods_crypt, 1 traumatizer
+  vs undertow: [steal] control_magic for hedron_crab; control_magic for hedron_crab
+  vs undertowg: [steal] control_magic for hedron_crab; control_magic for hedron_crab
+  vs ubmill: nothing
+  vs abyssalume: [steal] control_magic for hedron_crab; control_magic for hedron_crab
+  vs rabble: nothing
+  vs stompy: [creatures] tendrils_of_corruption for hedron_crab; tendrils_of_corruption for hedron_crab; tendrils_of_corruption for hedron_crab  [counters] abyssalume for counterspell; abyssalume for counterspell; control_magic for counterspell
+  vs kindling: nothing
+  vs corona: [steal] control_magic for hedron_crab; control_magic for hedron_crab
+  vs drakonyx: [creatures] tendrils_of_corruption for hedron_crab; tendrils_of_corruption for hedron_crab; tendrils_of_corruption for hedron_crab  [counters] abyssalume for counterspell; abyssalume for counterspell; control_magic for counterspell  [steal] control_magic for hedron_crab
+  vs hydrorock: [steal] control_magic for hedron_crab; control_magic for hedron_crab
+  vs countersnake: [creatures] tendrils_of_corruption for hedron_crab; tendrils_of_corruption for hedron_crab; tendrils_of_corruption for hedron_crab  [counters] abyssalume for counterspell; abyssalume for counterspell; control_magic for counterspell  [steal] control_magic for hedron_crab
+  vs writ: [steal] control_magic for hedron_crab; control_magic for hedron_crab
+  vs reeve: [steal] control_magic for hedron_crab; control_magic for hedron_crab
+
+undertow — its fifteen (registered): 2 abyssalume, 2 control_magic, 2 essence_scatter, 2 faerie_macabre, 3 tendrils_of_corruption, 1 tidewall, 2 tormods_crypt, 1 wall_of_air
+  vs mill: [steal] control_magic for tome_scour; control_magic for tome_scour
+  vs undertowg: [steal] control_magic for tome_scour; control_magic for tome_scour
+  vs ubmill: nothing
+  vs abyssalume: [steal] control_magic for tome_scour; control_magic for tome_scour
+  vs rabble: nothing
+  vs stompy: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour
+  vs kindling: nothing
+  vs corona: [steal] control_magic for tome_scour; control_magic for tome_scour
+  vs drakonyx: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [steal] control_magic for tome_scour; control_magic for hedron_crab
+  vs hydrorock: [steal] control_magic for tome_scour; control_magic for tome_scour
+  vs countersnake: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour  [steal] control_magic for tome_scour; control_magic for hedron_crab
+  vs writ: [steal] control_magic for tome_scour; control_magic for tome_scour
+  vs reeve: [steal] control_magic for tome_scour; control_magic for tome_scour
+
+undertowg — its fifteen: 1 clio_lady_of_the_depths, 1 clutch_guard, 2 control_magic, 2 essence_scatter, 2 faerie_macabre, 3 tendrils_of_corruption, 1 tidewall, 2 tormods_crypt, 1 traumatizer
+  vs mill: [steal] control_magic for tome_scour; control_magic for tome_scour
+  vs undertow: [steal] control_magic for tome_scour; control_magic for tome_scour
+  vs ubmill: nothing
+  vs abyssalume: [steal] control_magic for tome_scour; control_magic for tome_scour
+  vs rabble: nothing
+  vs stompy: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for hedron_crab  [counters] clio_lady_of_the_depths for counterspell; clutch_guard for counterspell
+  vs kindling: nothing
+  vs corona: [steal] control_magic for tome_scour; control_magic for tome_scour
+  vs drakonyx: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for hedron_crab  [counters] clio_lady_of_the_depths for counterspell; clutch_guard for counterspell  [steal] control_magic for hedron_crab; control_magic for hedron_crab
+  vs hydrorock: [steal] control_magic for tome_scour; control_magic for tome_scour
+  vs countersnake: [creatures] tendrils_of_corruption for tome_scour; tendrils_of_corruption for tome_scour; tendrils_of_corruption for hedron_crab  [counters] clio_lady_of_the_depths for counterspell; clutch_guard for counterspell  [steal] control_magic for hedron_crab; control_magic for hedron_crab
+  vs writ: [steal] control_magic for tome_scour; control_magic for tome_scour
+  vs reeve: [steal] control_magic for tome_scour; control_magic for tome_scour
+
+ubmill — its fifteen: 2 clio_lady_of_the_depths, 2 control_magic, 2 essence_scatter, 2 faerie_macabre, 3 tendrils_of_corruption, 1 tidewall, 2 tormods_crypt, 1 traumatizer
+  vs mill: [steal] control_magic for thought_scour; control_magic for thought_scour
+  vs undertow: [steal] control_magic for thought_scour; control_magic for thought_scour
+  vs undertowg: [steal] control_magic for thought_scour; control_magic for thought_scour
+  vs abyssalume: [steal] control_magic for thought_scour; control_magic for thought_scour
+  vs rabble: nothing
+  vs stompy: [creatures] tendrils_of_corruption for thought_scour; tendrils_of_corruption for thought_scour; tendrils_of_corruption for thought_scour  [counters] clio_lady_of_the_depths for counterspell; clio_lady_of_the_depths for counterspell; control_magic for counterspell
+  vs kindling: nothing
+  vs corona: [steal] control_magic for thought_scour; control_magic for thought_scour
+  vs drakonyx: [creatures] tendrils_of_corruption for thought_scour; tendrils_of_corruption for thought_scour; tendrils_of_corruption for thought_scour  [counters] clio_lady_of_the_depths for counterspell; clio_lady_of_the_depths for counterspell; control_magic for counterspell  [steal] control_magic for moaning_wall
+  vs hydrorock: [steal] control_magic for thought_scour; control_magic for thought_scour
+  vs countersnake: [creatures] tendrils_of_corruption for thought_scour; tendrils_of_corruption for thought_scour; tendrils_of_corruption for thought_scour  [counters] clio_lady_of_the_depths for counterspell; clio_lady_of_the_depths for counterspell; control_magic for counterspell  [steal] control_magic for moaning_wall
+  vs writ: [steal] control_magic for thought_scour; control_magic for thought_scour
+  vs reeve: [steal] control_magic for thought_scour; control_magic for thought_scour
+
+abyssalume — its fifteen (registered): 2 control_magic, 2 essence_scatter, 2 faerie_macabre, 3 phyrexian_purge, 2 pyroclasm, 1 tidewall, 2 tormods_crypt, 1 traumatizer
+  vs mill: [sweepers] pyroclasm for vampire_nighthawk; pyroclasm for vampire_nighthawk  [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs undertow: [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs undertowg: [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs ubmill: nothing
+  vs rabble: nothing
+  vs stompy: [creatures] phyrexian_purge for vampire_nighthawk; phyrexian_purge for vampire_nighthawk; phyrexian_purge for vampire_nighthawk
+  vs kindling: nothing
+  vs corona: [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs drakonyx: [creatures] phyrexian_purge for vampire_nighthawk; phyrexian_purge for vampire_nighthawk; phyrexian_purge for vampire_nighthawk  [sweepers] pyroclasm for vampire_nighthawk; pyroclasm for nekrataal  [steal] control_magic for nekrataal; control_magic for nekrataal
+  vs hydrorock: [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs countersnake: [creatures] phyrexian_purge for vampire_nighthawk; phyrexian_purge for vampire_nighthawk; phyrexian_purge for vampire_nighthawk  [steal] control_magic for vampire_nighthawk; control_magic for nekrataal
+  vs writ: [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+  vs reeve: [steal] control_magic for vampire_nighthawk; control_magic for vampire_nighthawk
+
+rabble — its fifteen (registered): 4 the_ruby_tyrant, 3 abrade, 4 tormods_crypt, 4 faerie_macabre
+  vs mill: nothing
+  vs undertow: nothing
+  vs undertowg: nothing
+  vs ubmill: nothing
+  vs abyssalume: nothing
+  vs stompy: nothing
+  vs kindling: nothing
+  vs corona: nothing
+  vs drakonyx: nothing
+  vs hydrorock: nothing
+  vs countersnake: nothing
+  vs writ: nothing
+  vs reeve: nothing
+
+stompy — its fifteen (registered): 2 airship_crash, 2 clutch_guard, 1 domain_pouncer, 2 faerie_macabre, 3 foxglove_dose, 2 savage_twister, 2 tormods_crypt, 1 wall_of_blossoms
+  vs mill: nothing
+  vs undertow: nothing
+  vs undertowg: nothing
+  vs ubmill: nothing
+  vs abyssalume: nothing
+  vs rabble: nothing
+  vs kindling: nothing
+  vs corona: nothing
+  vs drakonyx: [creatures] foxglove_dose for rumbling_baloth; foxglove_dose for rumbling_baloth; foxglove_dose for rancor
+  vs hydrorock: nothing
+  vs countersnake: [creatures] foxglove_dose for rumbling_baloth; foxglove_dose for rumbling_baloth; foxglove_dose for rancor
+  vs writ: nothing
+  vs reeve: nothing
+
+kindling — its fifteen: 2 daunting_terror, 2 drakuseth_maw_of_flames, 2 faerie_macabre, 3 foxglove_dose, 2 pyroclasm, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors
+  vs mill: nothing
+  vs undertow: nothing
+  vs undertowg: nothing
+  vs ubmill: nothing
+  vs abyssalume: nothing
+  vs rabble: nothing
+  vs stompy: [creatures] foxglove_dose for abrade; foxglove_dose for hordeling_outburst; foxglove_dose for furnace_whelp
+  vs corona: nothing
+  vs drakonyx: [creatures] foxglove_dose for abrade; foxglove_dose for hordeling_outburst; foxglove_dose for furnace_whelp
+  vs hydrorock: nothing
+  vs countersnake: [creatures] foxglove_dose for abrade; foxglove_dose for hordeling_outburst; foxglove_dose for furnace_whelp
+  vs writ: nothing
+  vs reeve: nothing
+
+corona — its fifteen (registered): 1 pyroclasm, 3 wrath_of_god, 3 powerstone_minefield, 4 terrain_collapse, 4 flametongue_kavu
+  vs mill: nothing
+  vs undertow: nothing
+  vs undertowg: nothing
+  vs ubmill: nothing
+  vs abyssalume: nothing
+  vs rabble: nothing
+  vs stompy: nothing
+  vs kindling: nothing
+  vs drakonyx: [sweepers] wrath_of_god for highland_ritual; wrath_of_god for highland_ritual
+  vs hydrorock: nothing
+  vs countersnake: nothing
+  vs writ: nothing
+  vs reeve: nothing
+
+drakonyx — its fifteen (registered): 4 voracious_cobra, 4 pyroclasm, 4 seasoned_pyromancer, 3 the_ruby_tyrant
+  vs mill: nothing
+  vs undertow: nothing
+  vs undertowg: nothing
+  vs ubmill: nothing
+  vs abyssalume: nothing
+  vs rabble: [guide] pyroclasm for birds_of_paradise; pyroclasm for birds_of_paradise; pyroclasm for birds_of_paradise; pyroclasm for order_druid; voracious_cobra for manaba; voracious_cobra for manaba; voracious_cobra for manaba; voracious_cobra for order_druid; the_ruby_tyrant for the_emerald_keeper; the_ruby_tyrant for the_emerald_keeper; the_ruby_tyrant for order_druid
+  vs stompy: nothing
+  vs kindling: nothing
+  vs corona: nothing
+  vs hydrorock: nothing
+  vs countersnake: nothing
+  vs writ: nothing
+  vs reeve: nothing
+
+hydrorock — its fifteen (registered): 4 dungrove_elder, 1 putrefy, 2 the_meathook_massacre, 1 the_reeve, 1 drana_kalastria_bloodchief, 1 tendrils_of_corruption, 1 poison_tip_archer, 1 nekrataal, 1 seraphina_the_initiative, 1 vampire_nighthawk, 1 control_magic
+  vs mill: nothing
+  vs undertow: nothing
+  vs undertowg: nothing
+  vs ubmill: nothing
+  vs abyssalume: nothing
+  vs rabble: nothing
+  vs stompy: [guide] putrefy for seedborn_muse; tendrils_of_corruption for unearth
+  vs kindling: nothing
+  vs corona: nothing
+  vs drakonyx: [guide] putrefy for seedborn_muse; tendrils_of_corruption for unearth
+  vs countersnake: [guide] putrefy for seedborn_muse; tendrils_of_corruption for unearth
+  vs writ: nothing
+  vs reeve: [guide] putrefy for seedborn_muse
+
+countersnake — its fifteen (registered): 2 tormods_crypt, 2 faerie_macabre, 1 tidewall, 1 wall_of_blossoms, 1 deadly_recluse, 1 treetop_snarespinner, 1 drana_kalastria_bloodchief, 2 temporal_spring, 2 protocol, 2 essence_scatter
+  vs mill: [steal] protocol for deadly_recluse; protocol for wall_of_blossoms
+  vs undertow: [steal] protocol for deadly_recluse; protocol for wall_of_blossoms
+  vs undertowg: [steal] protocol for deadly_recluse; protocol for wall_of_blossoms
+  vs ubmill: nothing
+  vs abyssalume: [steal] protocol for deadly_recluse; protocol for wall_of_blossoms
+  vs rabble: nothing
+  vs stompy: [counters] drana_kalastria_bloodchief for counterspell; temporal_spring for counterspell; temporal_spring for counterspell
+  vs kindling: nothing
+  vs corona: [steal] protocol for deadly_recluse; protocol for wall_of_blossoms
+  vs drakonyx: [counters] drana_kalastria_bloodchief for counterspell; temporal_spring for counterspell; temporal_spring for counterspell  [creatureCounters] essence_scatter for absorb; essence_scatter for absorb  [steal] protocol for deadly_recluse; protocol for wall_of_blossoms
+  vs hydrorock: [steal] protocol for deadly_recluse; protocol for wall_of_blossoms
+  vs writ: [steal] protocol for deadly_recluse; protocol for wall_of_blossoms
+  vs reeve: [steal] protocol for deadly_recluse; protocol for wall_of_blossoms
+
+writ — its fifteen (registered): 4 tormods_crypt, 4 doom_blade, 4 faerie_macabre, 3 control_magic
+  vs mill: [steal] control_magic for arcane_collector; control_magic for arcane_collector
+  vs undertow: [steal] control_magic for arcane_collector; control_magic for arcane_collector
+  vs undertowg: [steal] control_magic for arcane_collector; control_magic for arcane_collector
+  vs ubmill: nothing
+  vs abyssalume: [steal] control_magic for arcane_collector; control_magic for arcane_collector
+  vs rabble: nothing
+  vs stompy: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs kindling: nothing
+  vs corona: [steal] control_magic for arcane_collector; control_magic for arcane_collector
+  vs drakonyx: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell  [creatureCounters] essence_scatter for undermine; essence_scatter for undermine
+  vs hydrorock: [steal] control_magic for arcane_collector; control_magic for arcane_collector
+  vs countersnake: [creatures] doom_blade for essence_scatter; doom_blade for essence_scatter  [counters] control_magic for counterspell; control_magic for counterspell; control_magic for counterspell
+  vs reeve: [steal] control_magic for arcane_collector; control_magic for arcane_collector
+
+reeve — its fifteen (registered): 3 tormods_crypt, 3 faerie_macabre, 3 essence_scatter, 3 duress, 3 doom_blade
+  vs mill: nothing
+  vs undertow: nothing
+  vs undertowg: nothing
+  vs ubmill: nothing
+  vs abyssalume: nothing
+  vs rabble: nothing
+  vs stompy: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell
+  vs kindling: nothing
+  vs corona: nothing
+  vs drakonyx: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for undermine; essence_scatter for undermine
+  vs hydrorock: nothing
+  vs countersnake: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell
+  vs writ: nothing

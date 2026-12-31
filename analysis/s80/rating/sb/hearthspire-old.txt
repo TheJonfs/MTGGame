@@ -1,0 +1,182 @@
+
+corona — its fifteen (registered): 2 wrath_of_god, 1 terrain_collapse, 1 discontinuous_flash, 2 disenchant, 2 faerie_macabre, 1 foxglove_dose, 1 intuitive_mastery, 1 swords_to_plowshares, 1 lightning_bolt, 1 domain_pouncer, 1 daunting_terror, 1 correspondence
+  vs drakonyx: [creatures] foxglove_dose for highland_ritual; swords_to_plowshares for highland_ritual; lightning_bolt for highland_ritual  [sweepers] wrath_of_god for highland_ritual; wrath_of_god for storm_shaman
+  vs hydrorock: [creatures] foxglove_dose for highland_ritual; swords_to_plowshares for highland_ritual; lightning_bolt for highland_ritual  [sweepers] wrath_of_god for highland_ritual; wrath_of_god for storm_shaman
+  vs silt: [creatures] foxglove_dose for highland_ritual; swords_to_plowshares for highland_ritual; lightning_bolt for highland_ritual  [blockers] domain_pouncer for highland_ritual
+  vs abyssalume: [creatures] foxglove_dose for highland_ritual; swords_to_plowshares for highland_ritual; lightning_bolt for highland_ritual
+  vs rabble: [creatures] foxglove_dose for highland_ritual; swords_to_plowshares for highland_ritual; lightning_bolt for highland_ritual
+  vs muster: [creatures] foxglove_dose for highland_ritual; swords_to_plowshares for highland_ritual; lightning_bolt for highland_ritual
+  vs reeve: [creatures] foxglove_dose for highland_ritual; swords_to_plowshares for highland_ritual; lightning_bolt for highland_ritual
+  vs marducontrol: [creatures] foxglove_dose for highland_ritual; swords_to_plowshares for highland_ritual; lightning_bolt for highland_ritual  [blockers] domain_pouncer for highland_ritual
+  vs pall: [creatures] foxglove_dose for highland_ritual; swords_to_plowshares for highland_ritual; lightning_bolt for highland_ritual
+  vs countersnake: [creatures] foxglove_dose for highland_ritual; swords_to_plowshares for highland_ritual; lightning_bolt for highland_ritual  [sweepers] wrath_of_god for highland_ritual; wrath_of_god for storm_shaman
+  vs mill: [creatures] foxglove_dose for highland_ritual; swords_to_plowshares for highland_ritual; lightning_bolt for highland_ritual  [sweepers] wrath_of_god for highland_ritual; wrath_of_god for storm_shaman
+  vs ordersnakes: [creatures] foxglove_dose for highland_ritual; swords_to_plowshares for highland_ritual; lightning_bolt for highland_ritual  [sweepers] wrath_of_god for highland_ritual; wrath_of_god for storm_shaman
+
+drakonyx — its fifteen (registered): 3 pyroclasm, 2 seasoned_pyromancer, 2 airship_crash, 1 correspondence, 2 faerie_macabre, 3 foxglove_dose, 1 terrain_collapse, 1 tormods_crypt
+  vs corona: nothing
+  vs hydrorock: nothing
+  vs silt: nothing
+  vs abyssalume: nothing
+  vs rabble: [guide] pyroclasm for birds_of_paradise; pyroclasm for birds_of_paradise; pyroclasm for birds_of_paradise
+  vs muster: nothing
+  vs reeve: nothing
+  vs marducontrol: nothing
+  vs pall: nothing
+  vs countersnake: nothing
+  vs mill: nothing
+  vs ordersnakes: nothing
+
+hydrorock — its fifteen (registered): 3 dungrove_elder, 3 tendrils_of_corruption, 1 poison_tip_archer, 2 airship_crash, 1 domain_pouncer, 2 protocol, 2 tormods_crypt, 1 glimpse_the_unthinkable
+  vs corona: [guide] tendrils_of_corruption for unearth
+  vs drakonyx: [guide] tendrils_of_corruption for unearth
+  vs silt: [guide] tendrils_of_corruption for unearth
+  vs abyssalume: [guide] tendrils_of_corruption for unearth
+  vs rabble: [guide] tendrils_of_corruption for unearth
+  vs muster: [guide] tendrils_of_corruption for unearth
+  vs reeve: [guide] tendrils_of_corruption for unearth
+  vs marducontrol: [guide] tendrils_of_corruption for unearth
+  vs pall: [guide] tendrils_of_corruption for unearth
+  vs countersnake: [guide] tendrils_of_corruption for unearth
+  vs mill: [guide] tendrils_of_corruption for unearth
+  vs ordersnakes: [guide] tendrils_of_corruption for unearth
+
+silt — its fifteen (registered): 3 banishing_cleric, 3 wave_of_reckoning, 2 disenchant, 2 essence_scatter, 3 tormods_crypt, 2 wall_of_air
+  vs corona: [counters] banishing_cleric for counterspell; banishing_cleric for counterspell; banishing_cleric for counterspell  [creatureCounters] essence_scatter for absorb
+  vs drakonyx: [counters] banishing_cleric for counterspell; banishing_cleric for counterspell; banishing_cleric for counterspell  [sweepers] wave_of_reckoning for wall_of_blossoms; wave_of_reckoning for wall_of_blossoms  [creatureCounters] essence_scatter for absorb  [blockers] wall_of_blossoms for banishing_cleric; wall_of_blossoms for banishing_cleric
+  vs hydrorock: [counters] banishing_cleric for counterspell; banishing_cleric for counterspell; banishing_cleric for counterspell  [sweepers] wave_of_reckoning for wall_of_blossoms; wave_of_reckoning for wall_of_blossoms  [creatureCounters] essence_scatter for absorb
+  vs abyssalume: [counters] banishing_cleric for counterspell; banishing_cleric for counterspell; banishing_cleric for counterspell
+  vs rabble: [counters] banishing_cleric for counterspell; banishing_cleric for counterspell; banishing_cleric for counterspell
+  vs muster: [counters] banishing_cleric for counterspell; banishing_cleric for counterspell; banishing_cleric for counterspell  [sweepers] wave_of_reckoning for wall_of_blossoms; wave_of_reckoning for wall_of_blossoms  [creatureCounters] essence_scatter for absorb
+  vs reeve: [counters] banishing_cleric for counterspell; banishing_cleric for counterspell; banishing_cleric for counterspell  [sweepers] wave_of_reckoning for wall_of_blossoms; wave_of_reckoning for wall_of_blossoms
+  vs marducontrol: [counters] banishing_cleric for counterspell; banishing_cleric for counterspell; banishing_cleric for counterspell  [creatureCounters] essence_scatter for absorb  [blockers] wall_of_air for wall_of_blossoms; wall_of_air for wall_of_blossoms
+  vs pall: [counters] banishing_cleric for counterspell; banishing_cleric for counterspell; banishing_cleric for counterspell  [creatureCounters] essence_scatter for absorb
+  vs countersnake: [counters] banishing_cleric for counterspell; banishing_cleric for counterspell; banishing_cleric for counterspell  [sweepers] wave_of_reckoning for wall_of_blossoms; wave_of_reckoning for wall_of_blossoms  [creatureCounters] essence_scatter for absorb  [blockers] wall_of_blossoms for banishing_cleric; wall_of_blossoms for banishing_cleric
+  vs mill: [counters] banishing_cleric for counterspell; banishing_cleric for counterspell; banishing_cleric for counterspell  [sweepers] wave_of_reckoning for wall_of_blossoms; wave_of_reckoning for wall_of_blossoms  [creatureCounters] essence_scatter for absorb
+  vs ordersnakes: [counters] banishing_cleric for counterspell; banishing_cleric for counterspell; banishing_cleric for counterspell  [sweepers] wave_of_reckoning for wall_of_blossoms; wave_of_reckoning for wall_of_blossoms  [creatureCounters] essence_scatter for absorb  [blockers] wall_of_blossoms for banishing_cleric; wall_of_blossoms for banishing_cleric
+
+abyssalume — its fifteen (registered): 2 foxglove_dose, 2 protocol, 2 nyxathid, 2 nekrataal, 1 flametongue_kavu, 3 lightning_bolt, 1 tainted_phoenix, 1 glory_hound, 1 aetherbolt
+  vs corona: [creatures] aetherbolt for counterspell; foxglove_dose for counterspell; foxglove_dose for counterspell  [counters] tainted_phoenix for undermine  [steal] protocol for vampire_nighthawk; protocol for vampire_nighthawk
+  vs drakonyx: [guide] lightning_bolt for command_of_the_depths; lightning_bolt for vampire_nighthawk; lightning_bolt for vampire_nighthawk; flametongue_kavu for the_jet_witch; nekrataal for vampire_nighthawk; nekrataal for tidewall; foxglove_dose for tidewall; foxglove_dose for dread_presence  [creatures] aetherbolt for counterspell  [counters] tainted_phoenix for counterspell; glory_hound for counterspell; protocol for undermine  [steal] protocol for dread_presence
+  vs hydrorock: [creatures] aetherbolt for counterspell; foxglove_dose for counterspell; foxglove_dose for counterspell  [counters] tainted_phoenix for undermine  [steal] protocol for vampire_nighthawk; protocol for vampire_nighthawk
+  vs silt: [creatures] aetherbolt for counterspell; foxglove_dose for counterspell; foxglove_dose for counterspell  [counters] tainted_phoenix for undermine
+  vs rabble: [guide] lightning_bolt for command_of_the_depths; lightning_bolt for vampire_nighthawk; lightning_bolt for vampire_nighthawk; flametongue_kavu for the_jet_witch; nekrataal for vampire_nighthawk; nekrataal for tidewall; foxglove_dose for tidewall; foxglove_dose for dread_presence  [creatures] aetherbolt for counterspell  [counters] tainted_phoenix for counterspell; glory_hound for counterspell; protocol for undermine
+  vs muster: [guide] lightning_bolt for command_of_the_depths; lightning_bolt for vampire_nighthawk; lightning_bolt for vampire_nighthawk; flametongue_kavu for the_jet_witch; nekrataal for vampire_nighthawk; nekrataal for tidewall; foxglove_dose for tidewall; foxglove_dose for dread_presence  [creatures] aetherbolt for counterspell  [counters] tainted_phoenix for counterspell; glory_hound for counterspell; protocol for undermine
+  vs reeve: [creatures] aetherbolt for counterspell; foxglove_dose for counterspell; foxglove_dose for counterspell  [counters] tainted_phoenix for undermine  [steal] protocol for vampire_nighthawk; protocol for vampire_nighthawk
+  vs marducontrol: [creatures] aetherbolt for counterspell; foxglove_dose for counterspell; foxglove_dose for counterspell  [counters] tainted_phoenix for undermine  [steal] protocol for vampire_nighthawk; protocol for vampire_nighthawk
+  vs pall: [creatures] aetherbolt for counterspell; foxglove_dose for counterspell; foxglove_dose for counterspell  [counters] tainted_phoenix for undermine  [steal] protocol for vampire_nighthawk; protocol for vampire_nighthawk
+  vs countersnake: [creatures] aetherbolt for counterspell; foxglove_dose for counterspell; foxglove_dose for counterspell  [counters] tainted_phoenix for undermine  [steal] protocol for vampire_nighthawk; protocol for vampire_nighthawk
+  vs mill: [creatures] aetherbolt for counterspell; foxglove_dose for counterspell; foxglove_dose for counterspell  [counters] tainted_phoenix for undermine  [steal] protocol for vampire_nighthawk; protocol for vampire_nighthawk
+  vs ordersnakes: [guide] lightning_bolt for command_of_the_depths; lightning_bolt for vampire_nighthawk; lightning_bolt for vampire_nighthawk; flametongue_kavu for the_jet_witch; nekrataal for vampire_nighthawk; nekrataal for tidewall; foxglove_dose for tidewall; foxglove_dose for dread_presence  [creatures] aetherbolt for counterspell  [counters] tainted_phoenix for counterspell; glory_hound for counterspell; protocol for undermine  [steal] protocol for dread_presence
+
+rabble — its fifteen (registered): 3 abrade, 3 tormods_crypt, 3 faerie_macabre, 1 burnfallow_exuberant, 1 daunting_terror, 3 foxglove_dose, 1 rage_cobra
+  vs corona: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs drakonyx: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs hydrorock: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs silt: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs abyssalume: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs muster: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs reeve: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs marducontrol: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs pall: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs countersnake: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs mill: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+  vs ordersnakes: [creatures] foxglove_dose for raging_goblin; foxglove_dose for raging_goblin; foxglove_dose for raging_goblin
+
+muster — its fifteen: 1 corontzasol, 1 daunting_terror, 2 disenchant, 1 domain_pouncer, 2 faerie_macabre, 3 foxglove_dose, 2 tormods_crypt, 1 wall_of_reverence, 2 wrath_of_god
+  vs corona: [creatures] foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm
+  vs drakonyx: [creatures] foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm  [blockers] wall_of_reverence for raise_the_alarm
+  vs hydrorock: [creatures] foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm
+  vs silt: [creatures] foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm  [blockers] domain_pouncer for raise_the_alarm; wall_of_reverence for savannah_lions
+  vs abyssalume: [creatures] foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm
+  vs rabble: [creatures] foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm
+  vs reeve: [creatures] foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm
+  vs marducontrol: [creatures] foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm  [blockers] domain_pouncer for raise_the_alarm; wall_of_reverence for savannah_lions
+  vs pall: [creatures] foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm
+  vs countersnake: [creatures] foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm  [blockers] wall_of_reverence for raise_the_alarm
+  vs mill: [creatures] foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm
+  vs ordersnakes: [creatures] foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm; foxglove_dose for raise_the_alarm  [blockers] wall_of_reverence for raise_the_alarm
+
+reeve — its fifteen (registered): 3 tormods_crypt, 3 faerie_macabre, 3 essence_scatter, 3 duress, 3 doom_blade
+  vs corona: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for undermine
+  vs drakonyx: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for undermine
+  vs hydrorock: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for undermine
+  vs silt: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for undermine
+  vs abyssalume: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell
+  vs rabble: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell
+  vs muster: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for undermine
+  vs marducontrol: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for undermine
+  vs pall: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for undermine
+  vs countersnake: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for undermine
+  vs mill: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for undermine
+  vs ordersnakes: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] wall_of_blossoms for counterspell; wall_of_blossoms for counterspell; wall_of_blossoms for counterspell  [creatureCounters] essence_scatter for undermine
+
+marducontrol — its fifteen (registered): 3 pyroclasm, 2 wrath_of_god, 3 banishing_cleric, 2 disenchant, 2 doom_blade, 3 tormods_crypt
+  vs corona: nothing
+  vs drakonyx: [sweepers] wrath_of_god for restoration_angel; wrath_of_god for restoration_angel
+  vs hydrorock: [sweepers] wrath_of_god for restoration_angel; wrath_of_god for restoration_angel
+  vs silt: [sweepers] wrath_of_god for restoration_angel; wrath_of_god for restoration_angel
+  vs abyssalume: nothing
+  vs rabble: nothing
+  vs muster: [sweepers] wrath_of_god for restoration_angel; wrath_of_god for restoration_angel
+  vs reeve: [sweepers] wrath_of_god for restoration_angel; wrath_of_god for restoration_angel
+  vs pall: nothing
+  vs countersnake: [sweepers] wrath_of_god for restoration_angel; wrath_of_god for restoration_angel
+  vs mill: [sweepers] wrath_of_god for restoration_angel; wrath_of_god for restoration_angel
+  vs ordersnakes: [sweepers] wrath_of_god for restoration_angel; wrath_of_god for restoration_angel
+
+pall — its fifteen (registered): 3 pyroclasm, 3 doom_blade, 3 tormods_crypt, 2 abrade, 3 typhoid_rats, 1 terror
+  vs corona: nothing
+  vs drakonyx: [sweepers] pyroclasm for lord_of_the_swamps; pyroclasm for lord_of_the_swamps
+  vs hydrorock: [sweepers] pyroclasm for lord_of_the_swamps; pyroclasm for lord_of_the_swamps
+  vs silt: [sweepers] pyroclasm for lord_of_the_swamps; pyroclasm for lord_of_the_swamps
+  vs abyssalume: nothing
+  vs rabble: nothing
+  vs muster: [sweepers] pyroclasm for lord_of_the_swamps; pyroclasm for lord_of_the_swamps
+  vs reeve: [sweepers] pyroclasm for lord_of_the_swamps; pyroclasm for lord_of_the_swamps
+  vs marducontrol: nothing
+  vs countersnake: [sweepers] pyroclasm for lord_of_the_swamps; pyroclasm for lord_of_the_swamps
+  vs mill: [sweepers] pyroclasm for lord_of_the_swamps; pyroclasm for lord_of_the_swamps
+  vs ordersnakes: [sweepers] pyroclasm for lord_of_the_swamps; pyroclasm for lord_of_the_swamps
+
+countersnake — its fifteen (registered): 3 vampire_nighthawk, 2 essence_scatter, 3 protocol, 2 airship_crash, 3 tormods_crypt, 2 the_meathook_massacre
+  vs corona: [creatures] airship_crash for deadly_recluse; airship_crash for deadly_recluse  [counters] the_meathook_massacre for counterspell; the_meathook_massacre for counterspell; protocol for counterspell  [creatureCounters] essence_scatter for undermine  [steal] protocol for wall_of_blossoms; protocol for wall_of_blossoms
+  vs drakonyx: [creatures] airship_crash for deadly_recluse; airship_crash for deadly_recluse  [counters] the_meathook_massacre for counterspell; the_meathook_massacre for counterspell; protocol for counterspell  [creatureCounters] essence_scatter for undermine  [steal] protocol for wall_of_blossoms; protocol for wall_of_blossoms  [blockers] wall_of_blossoms for reapers_forerunner; wall_of_blossoms for reapers_forerunner
+  vs hydrorock: [relics] airship_crash for deadly_recluse; airship_crash for deadly_recluse  [counters] the_meathook_massacre for counterspell; the_meathook_massacre for counterspell; protocol for counterspell  [creatureCounters] essence_scatter for undermine  [steal] protocol for wall_of_blossoms; protocol for wall_of_blossoms
+  vs silt: [relics] airship_crash for deadly_recluse; airship_crash for deadly_recluse  [counters] the_meathook_massacre for counterspell; the_meathook_massacre for counterspell; protocol for counterspell  [creatureCounters] essence_scatter for undermine  [blockers] deadly_recluse for wall_of_blossoms; deadly_recluse for wall_of_blossoms
+  vs abyssalume: [relics] airship_crash for deadly_recluse; airship_crash for deadly_recluse  [counters] the_meathook_massacre for counterspell; the_meathook_massacre for counterspell; protocol for counterspell  [steal] protocol for wall_of_blossoms; protocol for wall_of_blossoms
+  vs rabble: [creatures] airship_crash for deadly_recluse; airship_crash for deadly_recluse  [counters] the_meathook_massacre for counterspell; the_meathook_massacre for counterspell; protocol for counterspell
+  vs muster: [creatures] airship_crash for deadly_recluse; airship_crash for deadly_recluse  [counters] the_meathook_massacre for counterspell; the_meathook_massacre for counterspell; protocol for counterspell  [creatureCounters] essence_scatter for undermine
+  vs reeve: [relics] airship_crash for deadly_recluse; airship_crash for deadly_recluse  [counters] the_meathook_massacre for counterspell; the_meathook_massacre for counterspell; protocol for counterspell  [steal] protocol for wall_of_blossoms; protocol for wall_of_blossoms
+  vs marducontrol: [creatures] airship_crash for deadly_recluse; airship_crash for deadly_recluse  [counters] the_meathook_massacre for counterspell; the_meathook_massacre for counterspell; protocol for counterspell  [creatureCounters] essence_scatter for undermine  [steal] protocol for wall_of_blossoms; protocol for wall_of_blossoms  [blockers] deadly_recluse for wall_of_blossoms; deadly_recluse for wall_of_blossoms
+  vs pall: [relics] airship_crash for deadly_recluse; airship_crash for deadly_recluse  [counters] the_meathook_massacre for counterspell; the_meathook_massacre for counterspell; protocol for counterspell  [creatureCounters] essence_scatter for undermine  [steal] protocol for wall_of_blossoms; protocol for wall_of_blossoms
+  vs mill: [relics] airship_crash for deadly_recluse; airship_crash for deadly_recluse  [counters] the_meathook_massacre for counterspell; the_meathook_massacre for counterspell; protocol for counterspell  [creatureCounters] essence_scatter for undermine  [steal] protocol for wall_of_blossoms; protocol for wall_of_blossoms
+  vs ordersnakes: [creatures] airship_crash for deadly_recluse; airship_crash for deadly_recluse  [counters] the_meathook_massacre for counterspell; the_meathook_massacre for counterspell; protocol for counterspell  [creatureCounters] essence_scatter for undermine  [steal] protocol for wall_of_blossoms; protocol for wall_of_blossoms  [blockers] wall_of_blossoms for reapers_forerunner; wall_of_blossoms for reapers_forerunner
+
+mill — its fifteen (registered): 3 doom_blade, 2 essence_scatter, 2 airship_crash, 3 tormods_crypt, 3 vampire_nighthawk, 2 wall_of_air
+  vs corona: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] vampire_nighthawk for counterspell; vampire_nighthawk for counterspell; vampire_nighthawk for counterspell  [creatureCounters] essence_scatter for undermine
+  vs drakonyx: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] vampire_nighthawk for counterspell; vampire_nighthawk for counterspell; vampire_nighthawk for counterspell  [creatureCounters] essence_scatter for undermine  [blockers] wall_of_blossoms for vampire_nighthawk; wall_of_blossoms for vampire_nighthawk
+  vs hydrorock: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] vampire_nighthawk for counterspell; vampire_nighthawk for counterspell; vampire_nighthawk for counterspell  [creatureCounters] essence_scatter for undermine
+  vs silt: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] vampire_nighthawk for counterspell; vampire_nighthawk for counterspell; vampire_nighthawk for counterspell  [creatureCounters] essence_scatter for undermine  [blockers] wall_of_air for wall_of_blossoms; wall_of_air for vampire_nighthawk
+  vs abyssalume: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] vampire_nighthawk for counterspell; vampire_nighthawk for counterspell; vampire_nighthawk for counterspell
+  vs rabble: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] vampire_nighthawk for counterspell; vampire_nighthawk for counterspell; vampire_nighthawk for counterspell
+  vs muster: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] vampire_nighthawk for counterspell; vampire_nighthawk for counterspell; vampire_nighthawk for counterspell  [creatureCounters] essence_scatter for undermine
+  vs reeve: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] vampire_nighthawk for counterspell; vampire_nighthawk for counterspell; vampire_nighthawk for counterspell
+  vs marducontrol: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] vampire_nighthawk for counterspell; vampire_nighthawk for counterspell; vampire_nighthawk for counterspell  [creatureCounters] essence_scatter for undermine  [blockers] wall_of_air for wall_of_blossoms; wall_of_air for vampire_nighthawk
+  vs pall: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] vampire_nighthawk for counterspell; vampire_nighthawk for counterspell; vampire_nighthawk for counterspell  [creatureCounters] essence_scatter for undermine
+  vs countersnake: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] vampire_nighthawk for counterspell; vampire_nighthawk for counterspell; vampire_nighthawk for counterspell  [creatureCounters] essence_scatter for undermine  [blockers] wall_of_blossoms for vampire_nighthawk; wall_of_blossoms for vampire_nighthawk
+  vs ordersnakes: [creatures] doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms; doom_blade for wall_of_blossoms  [counters] vampire_nighthawk for counterspell; vampire_nighthawk for counterspell; vampire_nighthawk for counterspell  [creatureCounters] essence_scatter for undermine  [blockers] wall_of_blossoms for vampire_nighthawk; wall_of_blossoms for vampire_nighthawk
+
+ordersnakes — its fifteen (registered): 3 wall_of_razors, 4 wall_of_blossoms, 3 airship_crash, 2 dungrove_elder, 1 treetop_snarespinner, 1 seedborn_muse, 1 penumbra_wurm
+  vs corona: [guide] airship_crash for glory_hound; airship_crash for clutch_guard; airship_crash for daunting_terror
+  vs drakonyx: [guide] airship_crash for glory_hound; airship_crash for clutch_guard; airship_crash for daunting_terror
+  vs hydrorock: [guide] airship_crash for glory_hound; airship_crash for clutch_guard; airship_crash for daunting_terror
+  vs silt: [guide] airship_crash for glory_hound; airship_crash for clutch_guard; airship_crash for daunting_terror
+  vs abyssalume: [guide] airship_crash for glory_hound; airship_crash for clutch_guard; airship_crash for daunting_terror
+  vs rabble: [guide] wall_of_razors for shocking_sharpshooter; wall_of_razors for shocking_sharpshooter; wall_of_razors for shocking_sharpshooter; wall_of_blossoms for rage_cobra; wall_of_blossoms for rage_cobra; wall_of_blossoms for rage_cobra; wall_of_blossoms for the_emerald_keeper; dungrove_elder for glory_hound; dungrove_elder for clutch_guard; treetop_snarespinner for daunting_terror
+  vs muster: [guide] airship_crash for glory_hound; airship_crash for clutch_guard; airship_crash for daunting_terror
+  vs reeve: [guide] airship_crash for glory_hound; airship_crash for clutch_guard; airship_crash for daunting_terror
+  vs marducontrol: [guide] airship_crash for glory_hound; airship_crash for clutch_guard; airship_crash for daunting_terror
+  vs pall: [guide] airship_crash for glory_hound; airship_crash for clutch_guard; airship_crash for daunting_terror
+  vs countersnake: [guide] airship_crash for glory_hound; airship_crash for clutch_guard; airship_crash for daunting_terror
+  vs mill: [guide] airship_crash for glory_hound; airship_crash for clutch_guard; airship_crash for daunting_terror

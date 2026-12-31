@@ -1,0 +1,132 @@
+
+levy — its fifteen (registered): 1 swords_to_plowshares, 2 doom_blade, 2 drana_kalastria_bloodchief, 2 faerie_macabre, 2 disenchant, 2 tormods_crypt, 2 wrath_of_god, 1 youthful_valkyrie, 1 shadow_summoning
+  vs roll: nothing
+  vs chancel: nothing
+  vs thicket: [guide] swords_to_plowshares for shadow_summoning
+  vs auras: [guide] swords_to_plowshares for shadow_summoning
+  vs bfh: [guide] swords_to_plowshares for shadow_summoning
+  vs bw: [guide] swords_to_plowshares for shadow_summoning
+  vs wskies: nothing
+  vs warden: nothing
+  vs abzantokens: nothing
+  vs bwmassacrats: nothing
+
+roll — its fifteen: 2 disenchant, 1 domain_pouncer, 2 drana_kalastria_bloodchief, 2 faerie_macabre, 1 swords_to_plowshares, 2 tendrils_of_corruption, 2 tormods_crypt, 1 wall_of_reverence, 2 wrath_of_god
+  vs levy: nothing
+  vs chancel: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] domain_pouncer for soul_warden; wall_of_reverence for soul_warden
+  vs thicket: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden
+  vs auras: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] wall_of_reverence for soul_warden
+  vs bfh: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden
+  vs bw: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] domain_pouncer for soul_warden; wall_of_reverence for soul_warden
+  vs wskies: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] domain_pouncer for soul_warden; wall_of_reverence for soul_warden
+  vs warden: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] domain_pouncer for soul_warden; wall_of_reverence for soul_warden
+  vs abzantokens: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm
+  vs bwmassacrats: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden
+
+chancel — its fifteen (registered): 2 disenchant, 2 doom_blade, 2 faerie_macabre, 2 tormods_crypt, 1 swords_to_plowshares, 1 wall_of_reverence, 1 youthful_valkyrie, 1 wrath_of_god, 2 wave_of_reckoning, 1 retribution_of_the_meek
+  vs levy: [guide] wrath_of_god for vindicate
+  vs roll: [guide] wrath_of_god for vindicate
+  vs thicket: [creatures] swords_to_plowshares for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden
+  vs auras: [creatures] swords_to_plowshares for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden  [blockers] wall_of_reverence for soul_warden
+  vs bfh: [creatures] swords_to_plowshares for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden
+  vs bw: [creatures] swords_to_plowshares for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden  [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for karmic_mentor
+  vs wskies: [creatures] swords_to_plowshares for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden  [sweepers] wrath_of_god for soul_warden; wave_of_reckoning for karmic_mentor  [blockers] wall_of_reverence for karmic_mentor; youthful_valkyrie for karmic_mentor
+  vs warden: [creatures] swords_to_plowshares for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden  [sweepers] wrath_of_god for soul_warden; wave_of_reckoning for karmic_mentor  [blockers] wall_of_reverence for karmic_mentor; youthful_valkyrie for karmic_mentor
+  vs abzantokens: [guide] wrath_of_god for vindicate  [creatures] swords_to_plowshares for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden
+  vs bwmassacrats: [creatures] swords_to_plowshares for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden
+
+thicket — its fifteen: 2 airship_crash, 1 disenchant, 1 domain_pouncer, 1 earthrise, 2 faerie_macabre, 3 swords_to_plowshares, 2 tormods_crypt, 1 wall_of_reverence, 2 wrath_of_god
+  vs levy: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose
+  vs roll: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose
+  vs chancel: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs auras: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose  [creatures] swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] wall_of_reverence for pacifism
+  vs bfh: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose  [creatures] swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+  vs bw: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs wskies: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs warden: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs abzantokens: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose  [creatures] swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+  vs bwmassacrats: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose  [creatures] swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+
+auras — its fifteen: 4 airship_crash, 1 deadly_recluse, 1 domain_pouncer, 1 earthrise, 2 faerie_macabre, 1 mox_emerald, 1 mox_jet, 1 mox_pearl, 1 the_emerald_keeper, 2 tormods_crypt
+  vs levy: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser
+  vs roll: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser
+  vs chancel: [creatures] airship_crash for centaur_courser; airship_crash for centaur_courser  [blockers] domain_pouncer for blanchwood_armor; deadly_recluse for blanchwood_armor
+  vs thicket: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser
+  vs bfh: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser
+  vs bw: [creatures] airship_crash for centaur_courser; airship_crash for centaur_courser  [blockers] domain_pouncer for blanchwood_armor; deadly_recluse for blanchwood_armor
+  vs wskies: [creatures] airship_crash for centaur_courser; airship_crash for centaur_courser  [blockers] domain_pouncer for blanchwood_armor; deadly_recluse for blanchwood_armor
+  vs warden: [creatures] airship_crash for centaur_courser; airship_crash for centaur_courser  [blockers] domain_pouncer for blanchwood_armor; deadly_recluse for blanchwood_armor
+  vs abzantokens: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser
+  vs bwmassacrats: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser
+
+bfh — its fifteen (registered): 2 doom_blade, 2 deadly_recluse, 2 diabolic_edict, 2 prey_upon, 2 typhoid_rats, 4 gladecover_scout, 1 giant_growth
+  vs levy: nothing
+  vs roll: nothing
+  vs chancel: [creatures] doom_blade for elvish_visionary; doom_blade for elvish_visionary  [blockers] deadly_recluse for elvish_visionary; deadly_recluse for elvish_visionary
+  vs thicket: [creatures] doom_blade for elvish_visionary; doom_blade for elvish_visionary
+  vs auras: [creatures] doom_blade for elvish_visionary; doom_blade for elvish_visionary
+  vs bw: [creatures] doom_blade for elvish_visionary; doom_blade for elvish_visionary  [blockers] deadly_recluse for elvish_visionary; deadly_recluse for elvish_visionary
+  vs wskies: [creatures] doom_blade for elvish_visionary; doom_blade for elvish_visionary  [blockers] deadly_recluse for elvish_visionary; deadly_recluse for elvish_visionary
+  vs warden: [creatures] doom_blade for elvish_visionary; doom_blade for elvish_visionary  [blockers] deadly_recluse for elvish_visionary; deadly_recluse for elvish_visionary
+  vs abzantokens: [creatures] doom_blade for elvish_visionary; doom_blade for elvish_visionary
+  vs bwmassacrats: [creatures] doom_blade for elvish_visionary; doom_blade for elvish_visionary
+
+bw — its fifteen (registered): 2 disenchant, 2 inspiring_overseer, 3 tendrils_of_corruption, 1 tormods_crypt, 1 wall_of_reverence, 2 wave_of_reckoning, 1 youthful_valkyrie, 3 retribution_of_the_meek
+  vs levy: nothing
+  vs roll: nothing
+  vs chancel: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] wall_of_reverence for child_of_night; youthful_valkyrie for soul_warden
+  vs thicket: [guide] retribution_of_the_meek for doom_blade; retribution_of_the_meek for doom_blade; retribution_of_the_meek for doom_blade  [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night
+  vs auras: [guide] retribution_of_the_meek for doom_blade; retribution_of_the_meek for doom_blade; retribution_of_the_meek for doom_blade  [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] wall_of_reverence for child_of_night
+  vs bfh: [guide] retribution_of_the_meek for doom_blade; retribution_of_the_meek for doom_blade; retribution_of_the_meek for doom_blade  [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night
+  vs wskies: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] wall_of_reverence for child_of_night; youthful_valkyrie for soul_warden
+  vs warden: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night  [blockers] wall_of_reverence for child_of_night; youthful_valkyrie for soul_warden
+  vs abzantokens: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night
+  vs bwmassacrats: [creatures] tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night; tendrils_of_corruption for child_of_night
+
+wskies — its fifteen (registered): 2 captain_of_the_watch, 2 disenchant, 2 glorious_anthem, 1 longbow_archer, 2 pacifism, 1 savannah_lions, 1 tormods_crypt, 1 wave_of_reckoning, 3 retribution_of_the_meek
+  vs levy: nothing
+  vs roll: nothing
+  vs chancel: [blockers] longbow_archer for soul_warden
+  vs thicket: [guide] retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares
+  vs auras: [guide] retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares
+  vs bfh: [guide] retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares
+  vs bw: [blockers] longbow_archer for soul_warden
+  vs warden: [blockers] longbow_archer for soul_warden
+  vs abzantokens: nothing
+  vs bwmassacrats: nothing
+
+warden — its fifteen (registered): 2 wrath_of_god, 3 tormods_crypt, 2 duress, 2 disenchant, 3 doom_blade, 3 wave_of_reckoning
+  vs levy: nothing
+  vs roll: nothing
+  vs chancel: [creatures] doom_blade for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden
+  vs thicket: [creatures] doom_blade for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden
+  vs auras: [creatures] doom_blade for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden
+  vs bfh: [creatures] doom_blade for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden
+  vs bw: [creatures] doom_blade for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden
+  vs wskies: [creatures] doom_blade for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for dazzling_angel
+  vs abzantokens: [creatures] doom_blade for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden
+  vs bwmassacrats: [creatures] doom_blade for soul_warden; doom_blade for soul_warden; doom_blade for soul_warden
+
+abzantokens — its fifteen: 1 domain_pouncer, 1 earthrise, 2 faerie_macabre, 1 poison_tip_archer, 4 putrefy, 2 tormods_crypt, 2 vindicate, 2 wrath_of_god
+  vs levy: [relics] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm
+  vs roll: [relics] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm
+  vs chancel: [creatures] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] domain_pouncer for soul_warden; poison_tip_archer for soul_warden
+  vs thicket: [relics] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [creatures] putrefy for raise_the_alarm; vindicate for soul_warden; vindicate for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for soul_warden
+  vs auras: [relics] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [creatures] putrefy for raise_the_alarm; vindicate for soul_warden; vindicate for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for soul_warden
+  vs bfh: [relics] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [creatures] putrefy for raise_the_alarm; vindicate for soul_warden; vindicate for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for soul_warden
+  vs bw: [creatures] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] domain_pouncer for soul_warden; poison_tip_archer for soul_warden
+  vs wskies: [creatures] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] domain_pouncer for soul_warden; poison_tip_archer for soul_warden
+  vs warden: [creatures] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] domain_pouncer for soul_warden; poison_tip_archer for soul_warden
+  vs bwmassacrats: [relics] putrefy for raise_the_alarm; putrefy for raise_the_alarm; putrefy for raise_the_alarm  [creatures] putrefy for raise_the_alarm; vindicate for soul_warden; vindicate for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for soul_warden
+
+bwmassacrats — its fifteen (registered): 3 wrath_of_god, 3 drana_kalastria_bloodchief, 3 sign_in_blood, 3 diabolic_edict, 3 vigil_keeper
+  vs levy: [guide] wrath_of_god for vindicate; wrath_of_god for vindicate; wrath_of_god for vindicate; drana_kalastria_bloodchief for retribution_of_the_meek; drana_kalastria_bloodchief for retribution_of_the_meek; drana_kalastria_bloodchief for retribution_of_the_meek
+  vs roll: [guide] wrath_of_god for vindicate; wrath_of_god for vindicate; wrath_of_god for vindicate; drana_kalastria_bloodchief for retribution_of_the_meek; drana_kalastria_bloodchief for retribution_of_the_meek; drana_kalastria_bloodchief for retribution_of_the_meek
+  vs chancel: [guide] wrath_of_god for vindicate; wrath_of_god for vindicate; wrath_of_god for vindicate; drana_kalastria_bloodchief for retribution_of_the_meek; drana_kalastria_bloodchief for retribution_of_the_meek; drana_kalastria_bloodchief for retribution_of_the_meek
+  vs thicket: [guide] diabolic_edict for vindicate; diabolic_edict for vindicate; diabolic_edict for vindicate; wrath_of_god for soul_warden; wrath_of_god for soul_warden; wrath_of_god for soul_warden; drana_kalastria_bloodchief for dazzling_angel; drana_kalastria_bloodchief for dazzling_angel; drana_kalastria_bloodchief for dazzling_angel
+  vs auras: [guide] diabolic_edict for vindicate; diabolic_edict for vindicate; diabolic_edict for vindicate; wrath_of_god for soul_warden; wrath_of_god for soul_warden; wrath_of_god for soul_warden
+  vs bfh: [guide] diabolic_edict for vindicate; diabolic_edict for vindicate; diabolic_edict for vindicate; wrath_of_god for soul_warden; wrath_of_god for soul_warden; wrath_of_god for soul_warden; drana_kalastria_bloodchief for retribution_of_the_meek; drana_kalastria_bloodchief for retribution_of_the_meek; drana_kalastria_bloodchief for retribution_of_the_meek
+  vs bw: [guide] wrath_of_god for vindicate; wrath_of_god for vindicate; wrath_of_god for vindicate
+  vs wskies: [guide] wrath_of_god for vindicate; wrath_of_god for vindicate; wrath_of_god for vindicate
+  vs warden: [guide] wrath_of_god for vindicate; wrath_of_god for vindicate; wrath_of_god for vindicate; drana_kalastria_bloodchief for retribution_of_the_meek; drana_kalastria_bloodchief for retribution_of_the_meek; drana_kalastria_bloodchief for retribution_of_the_meek
+  vs abzantokens: [guide] wrath_of_god for vindicate; wrath_of_god for vindicate; wrath_of_god for vindicate; drana_kalastria_bloodchief for retribution_of_the_meek; drana_kalastria_bloodchief for retribution_of_the_meek; drana_kalastria_bloodchief for retribution_of_the_meek

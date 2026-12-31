@@ -1,0 +1,1 @@
+{"rows": [{"in": "drana_kalastria_bloodchief", "n": 2, "out": ["typhoid_rats"], "when": ["creatureDeck"]}, {"in": "daunting_terror", "n": 2, "out": ["typhoid_rats"], "when": ["creatureDeck"]}], "only": true}

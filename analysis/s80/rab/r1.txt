@@ -1,0 +1,3 @@
+primal         all  68.1 ± 2.0 | built  60.4 ± 2.5 | seeds  83.7 ± 3.5 | corona 68 drakon 79 hydror 76 silt 97 abyssa 75 muster 68 reeve 69 marduc 69 pall 68 counte 82 mill 97 monowh 33 monobl 30 monogr 42 monobl 70
+noprimal       all  65.9 ± 2.0 | built  57.1 ± 2.5 | seeds  83.6 ± 3.5 | corona 66 drakon 61 hydror 72 silt 97 abyssa 70 muster 64 reeve 76 marduc 62 pall 70 counte 87 mill 99 monowh 32 monobl 34 monogr 36 monobl 65
+163 s

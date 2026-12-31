@@ -1,0 +1,3 @@
+reeve-base     all  62.2 ± 2.1 | built  42.3 ± 3.2 | seeds  79.2 ± 2.9 | mill 24 undert 20 undert 37 ubmill 91 abyssa 62 rabble 43 stompy 44 kindli 80 corona 89 drakon 61 hydror 76 counte 90 writ 92
+reev2          all  61.6 ± 2.1 | built  40.1 ± 3.2 | seeds  80.0 ± 2.9 | mill 33 undert 34 undert 52 ubmill 95 abyssa 62 rabble 30 stompy 30 kindli 78 corona 81 drakon 50 hydror 84 counte 81 writ 89
+213 s

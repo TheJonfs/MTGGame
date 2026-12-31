@@ -1,0 +1,156 @@
+
+pall — its fifteen (registered): 2 tendrils_of_corruption, 1 drana_kalastria_bloodchief, 1 nekrataal, 4 hymn_to_tourach, 4 indulgent_aristocrat, 3 hypnotic_specter
+  vs marducontrol: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs rabble: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs muster: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs warband: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs roll: nothing
+  vs levy: nothing
+  vs chancel: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs watch: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs brremoval: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs burn: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+  vs witch: [creatures] tendrils_of_corruption for typhoid_rats; tendrils_of_corruption for typhoid_rats
+
+marducontrol — its fifteen (registered): 3 tormods_crypt, 3 faerie_macabre, 3 pyroclasm, 2 flametongue_kavu, 1 phyrexian_purge, 1 sacred_helix, 2 wrath_of_god
+  vs pall: [guide] tormods_crypt for swords_to_plowshares; tormods_crypt for swords_to_plowshares; tormods_crypt for vindicate; faerie_macabre for the_usher; faerie_macabre for the_usher; faerie_macabre for vindicate; wrath_of_god for vindicate; wrath_of_god for vindicate; sacred_helix for soul_warden
+  vs rabble: [guide] pyroclasm for swords_to_plowshares; pyroclasm for swords_to_plowshares; pyroclasm for vindicate; flametongue_kavu for vindicate; flametongue_kavu for vindicate; wrath_of_god for vindicate; wrath_of_god for phyrexian_purge; sacred_helix for phyrexian_purge
+  vs muster: [guide] pyroclasm for soul_warden; pyroclasm for soul_warden; pyroclasm for soul_warden; flametongue_kavu for soul_warden; flametongue_kavu for blood_artist; wrath_of_god for blood_artist; wrath_of_god for blood_artist; sacred_helix for blood_artist
+  vs warband: [guide] pyroclasm for soul_warden; pyroclasm for soul_warden; pyroclasm for soul_warden; flametongue_kavu for soul_warden; flametongue_kavu for blood_artist; wrath_of_god for blood_artist; wrath_of_god for blood_artist; sacred_helix for blood_artist
+  vs roll: [guide] wrath_of_god for swords_to_plowshares; wrath_of_god for swords_to_plowshares; sacred_helix for vindicate
+  vs levy: [guide] wrath_of_god for swords_to_plowshares; wrath_of_god for swords_to_plowshares; sacred_helix for vindicate
+  vs chancel: [guide] wrath_of_god for swords_to_plowshares; wrath_of_god for swords_to_plowshares; sacred_helix for vindicate
+  vs watch: [guide] wrath_of_god for swords_to_plowshares; wrath_of_god for swords_to_plowshares; sacred_helix for vindicate
+  vs brremoval: [guide] pyroclasm for soul_warden; pyroclasm for soul_warden; pyroclasm for soul_warden; flametongue_kavu for soul_warden; flametongue_kavu for blood_artist; wrath_of_god for blood_artist; wrath_of_god for blood_artist; sacred_helix for blood_artist
+  vs burn: nothing
+  vs witch: [guide] wrath_of_god for swords_to_plowshares; wrath_of_god for swords_to_plowshares; sacred_helix for vindicate
+
+rabble — its fifteen (registered): 4 the_ruby_tyrant, 3 abrade, 4 tormods_crypt, 4 faerie_macabre
+  vs pall: [graveyards] faerie_macabre for raging_goblin; tormods_crypt for raging_goblin; faerie_macabre for raging_goblin; tormods_crypt for raging_goblin
+  vs marducontrol: nothing
+  vs muster: nothing
+  vs warband: nothing
+  vs roll: nothing
+  vs levy: nothing
+  vs chancel: nothing
+  vs watch: nothing
+  vs brremoval: nothing
+  vs burn: nothing
+  vs witch: nothing
+
+muster — its fifteen: 2 corontzasol, 2 disenchant, 2 faerie_macabre, 3 sacred_helix, 2 tormods_crypt, 1 wall_of_razors, 1 wall_of_reverence, 2 wrath_of_god
+  vs pall: [graveyards] faerie_macabre for suntail_hawk; tormods_crypt for suntail_hawk; faerie_macabre for fencing_ace; tormods_crypt for fencing_ace  [creatures] sacred_helix for fencing_ace; sacred_helix for fencing_ace; sacred_helix for raise_the_alarm
+  vs marducontrol: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs rabble: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs warband: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs roll: nothing
+  vs levy: nothing
+  vs chancel: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace  [blockers] wall_of_reverence for fencing_ace
+  vs watch: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs brremoval: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace  [blockers] wall_of_reverence for fencing_ace
+  vs burn: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace
+  vs witch: [creatures] sacred_helix for suntail_hawk; sacred_helix for suntail_hawk; sacred_helix for fencing_ace  [blockers] wall_of_reverence for fencing_ace
+
+warband — its fifteen: 2 corontzasol, 2 disenchant, 2 faerie_macabre, 3 sacred_helix, 2 tormods_crypt, 1 wall_of_razors, 1 wall_of_reverence, 2 wrath_of_god
+  vs pall: [graveyards] faerie_macabre for goblin_grenade; tormods_crypt for goblin_grenade; faerie_macabre for goblin_grenade; tormods_crypt for goblin_grenade  [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs marducontrol: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs rabble: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs muster: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker  [blockers] wall_of_reverence for goblin_piker; wall_of_razors for hordeling_outburst
+  vs roll: nothing
+  vs levy: nothing
+  vs chancel: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker  [blockers] wall_of_reverence for goblin_piker
+  vs watch: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs brremoval: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker  [blockers] wall_of_reverence for goblin_piker
+  vs burn: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker
+  vs witch: [creatures] sacred_helix for goblin_piker; sacred_helix for goblin_piker; sacred_helix for goblin_piker  [blockers] wall_of_reverence for goblin_piker
+
+roll — its fifteen: 2 disenchant, 2 drana_kalastria_bloodchief, 2 faerie_macabre, 1 swords_to_plowshares, 2 tendrils_of_corruption, 2 tormods_crypt, 1 wall_of_reverence, 2 wrath_of_god, 1 youthful_valkyrie
+  vs pall: [graveyards] faerie_macabre for raise_the_alarm; tormods_crypt for raise_the_alarm; faerie_macabre for raise_the_alarm; tormods_crypt for raise_the_alarm  [creatures] swords_to_plowshares for soul_warden; tendrils_of_corruption for soul_warden; tendrils_of_corruption for soul_warden  [sweepers] wrath_of_god for soul_warden; wrath_of_god for karmic_mentor
+  vs marducontrol: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden
+  vs rabble: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm
+  vs muster: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [blockers] wall_of_reverence for raise_the_alarm
+  vs warband: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden
+  vs levy: nothing
+  vs chancel: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for soul_warden
+  vs watch: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm
+  vs brremoval: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden  [blockers] wall_of_reverence for soul_warden; youthful_valkyrie for soul_warden
+  vs burn: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for soul_warden
+  vs witch: [creatures] swords_to_plowshares for raise_the_alarm; tendrils_of_corruption for raise_the_alarm; tendrils_of_corruption for raise_the_alarm  [blockers] wall_of_reverence for raise_the_alarm; youthful_valkyrie for soul_warden
+
+levy — its fifteen (registered): 1 swords_to_plowshares, 2 doom_blade, 2 drana_kalastria_bloodchief, 2 faerie_macabre, 2 disenchant, 2 tormods_crypt, 2 wrath_of_god, 1 youthful_valkyrie, 1 shadow_summoning
+  vs pall: [guide] tormods_crypt for raise_the_alarm; tormods_crypt for raise_the_alarm; faerie_macabre for raise_the_alarm; faerie_macabre for raise_the_alarm
+  vs marducontrol: nothing
+  vs rabble: [guide] swords_to_plowshares for shadow_summoning
+  vs muster: [guide] swords_to_plowshares for shadow_summoning
+  vs warband: [guide] swords_to_plowshares for shadow_summoning
+  vs roll: nothing
+  vs chancel: nothing
+  vs watch: nothing
+  vs brremoval: [guide] swords_to_plowshares for shadow_summoning
+  vs burn: nothing
+  vs witch: nothing
+
+chancel — its fifteen: 2 disenchant, 2 faerie_macabre, 3 phyrexian_purge, 1 pyroclasm, 2 the_usher, 2 tormods_crypt, 1 wall_of_razors, 1 wall_of_reverence, 1 wrath_of_god
+  vs pall: [graveyards] faerie_macabre for soul_warden; tormods_crypt for soul_warden; faerie_macabre for soul_warden; tormods_crypt for soul_warden  [creatures] phyrexian_purge for karmic_mentor; phyrexian_purge for karmic_mentor; phyrexian_purge for karmic_mentor
+  vs marducontrol: [creatures] phyrexian_purge for soul_warden; phyrexian_purge for soul_warden; phyrexian_purge for soul_warden
+  vs rabble: [creatures] phyrexian_purge for soul_warden; phyrexian_purge for soul_warden; phyrexian_purge for soul_warden
+  vs muster: [creatures] phyrexian_purge for soul_warden; phyrexian_purge for soul_warden; phyrexian_purge for soul_warden  [blockers] wall_of_reverence for soul_warden; wall_of_razors for karmic_mentor
+  vs warband: [creatures] phyrexian_purge for soul_warden; phyrexian_purge for soul_warden; phyrexian_purge for soul_warden
+  vs roll: nothing
+  vs levy: nothing
+  vs watch: [creatures] phyrexian_purge for soul_warden; phyrexian_purge for soul_warden; phyrexian_purge for soul_warden
+  vs brremoval: [creatures] phyrexian_purge for soul_warden; phyrexian_purge for soul_warden; phyrexian_purge for soul_warden  [blockers] wall_of_reverence for soul_warden
+  vs burn: [creatures] phyrexian_purge for soul_warden; phyrexian_purge for soul_warden; phyrexian_purge for soul_warden
+  vs witch: [creatures] phyrexian_purge for soul_warden; phyrexian_purge for soul_warden; phyrexian_purge for soul_warden  [blockers] wall_of_reverence for soul_warden
+
+watch — its fifteen: 2 corontzasol, 2 disenchant, 2 faerie_macabre, 3 sacred_helix, 2 tormods_crypt, 1 wall_of_razors, 1 wall_of_reverence, 2 wrath_of_god
+  vs pall: [graveyards] faerie_macabre for raise_the_alarm; tormods_crypt for raise_the_alarm; faerie_macabre for raise_the_alarm; tormods_crypt for raise_the_alarm  [creatures] sacred_helix for hordeling_outburst; sacred_helix for hordeling_outburst; sacred_helix for hordeling_outburst
+  vs marducontrol: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+  vs rabble: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+  vs muster: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm  [blockers] wall_of_reverence for raise_the_alarm; wall_of_razors for hordeling_outburst
+  vs warband: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+  vs roll: nothing
+  vs levy: nothing
+  vs chancel: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for hordeling_outburst  [blockers] wall_of_reverence for hordeling_outburst
+  vs brremoval: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm  [sweepers] wrath_of_god for raise_the_alarm; wrath_of_god for hordeling_outburst  [blockers] wall_of_reverence for hordeling_outburst
+  vs burn: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm
+  vs witch: [creatures] sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm; sacred_helix for raise_the_alarm  [blockers] wall_of_reverence for raise_the_alarm
+
+brremoval — its fifteen: 2 drana_kalastria_bloodchief, 2 faerie_macabre, 1 mox_pearl, 3 phyrexian_purge, 2 pyroclasm, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors, 1 wheel_of_fortune
+  vs pall: [graveyards] faerie_macabre for typhoid_rats; tormods_crypt for typhoid_rats; faerie_macabre for typhoid_rats; tormods_crypt for typhoid_rats  [creatures] phyrexian_purge for blood_artist; phyrexian_purge for blood_artist; phyrexian_purge for blood_artist
+  vs marducontrol: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs rabble: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs muster: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] wall_of_razors for typhoid_rats
+  vs warband: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs roll: nothing
+  vs levy: nothing
+  vs chancel: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] shocking_sharpshooter for typhoid_rats
+  vs watch: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs burn: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats
+  vs witch: [creatures] phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats; phyrexian_purge for typhoid_rats  [blockers] shocking_sharpshooter for typhoid_rats
+
+burn — its fifteen: 1 daunting_terror, 2 faerie_macabre, 3 foxglove_dose, 1 mox_jet, 1 mox_pearl, 2 pyroclasm, 1 shocking_sharpshooter, 2 tormods_crypt, 1 wall_of_razors, 1 wheel_of_fortune
+  vs pall: [graveyards] faerie_macabre for abrade; tormods_crypt for abrade; faerie_macabre for hordeling_outburst; tormods_crypt for hordeling_outburst  [creatures] foxglove_dose for storm_shaman; foxglove_dose for storm_shaman; foxglove_dose for storm_shaman
+  vs marducontrol: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs rabble: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs muster: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] wall_of_razors for hordeling_outburst
+  vs warband: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs roll: nothing
+  vs levy: nothing
+  vs chancel: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] shocking_sharpshooter for hordeling_outburst
+  vs watch: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst
+  vs brremoval: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] shocking_sharpshooter for hordeling_outburst
+  vs witch: [creatures] foxglove_dose for abrade; foxglove_dose for abrade; foxglove_dose for hordeling_outburst  [blockers] shocking_sharpshooter for hordeling_outburst
+
+witch — its fifteen (registered): 3 flametongue_kavu, 3 doom_blade, 3 wave_of_reckoning, 3 tormods_crypt, 3 faerie_macabre
+  vs pall: [guide] tormods_crypt for hymn_to_tourach; tormods_crypt for hymn_to_tourach; tormods_crypt for hymn_to_tourach; faerie_macabre for hymn_to_tourach; faerie_macabre for hypnotic_specter; faerie_macabre for hypnotic_specter
+  vs marducontrol: [guide] tormods_crypt for hymn_to_tourach; tormods_crypt for hymn_to_tourach; tormods_crypt for hymn_to_tourach; faerie_macabre for hymn_to_tourach; faerie_macabre for hypnotic_specter; faerie_macabre for hypnotic_specter
+  vs rabble: [guide] wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; doom_blade for hypnotic_specter; doom_blade for hypnotic_specter; doom_blade for hypnotic_specter; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual
+  vs muster: [guide] wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; doom_blade for hypnotic_specter; doom_blade for hypnotic_specter; doom_blade for hypnotic_specter; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual
+  vs warband: [guide] wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; doom_blade for hypnotic_specter; doom_blade for hypnotic_specter; doom_blade for hypnotic_specter; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual
+  vs roll: [guide] wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual
+  vs levy: [guide] wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual
+  vs chancel: [guide] tormods_crypt for hymn_to_tourach; tormods_crypt for hymn_to_tourach; tormods_crypt for hymn_to_tourach; faerie_macabre for hymn_to_tourach; faerie_macabre for hypnotic_specter; faerie_macabre for hypnotic_specter
+  vs watch: [guide] wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual
+  vs brremoval: [guide] wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; doom_blade for hypnotic_specter; doom_blade for hypnotic_specter; doom_blade for hypnotic_specter; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual
+  vs burn: [guide] wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; wave_of_reckoning for hymn_to_tourach; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual; flametongue_kavu for dark_ritual

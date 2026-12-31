@@ -1,0 +1,75 @@
+stompy-base    all  61.6 ± 3.0 | built  55.2 ± 4.9 | seeds  65.6 ± 3.9 | mill 76 undert
+stom3          all  72.5 ± 3.0 | built  68.0 ± 4.9 | seeds  75.2 ± 3.9 | mill 68 undert
+58 s
+drakonyx-base  all  60.2 ± 3.0 | built  58.0 ± 4.9 | seeds  61.6 ± 3.9 | mill 65 undert
+drak4          all  58.4 ± 3.0 | built  50.0 ± 4.9 | seeds  63.6 ± 3.9 | mill 62 undert
+74 s
+reeve-base     all  64.2 ± 3.0 | built  59.0 ± 4.9 | seeds  67.5 ± 3.9 | mill 41 undert
+reev2          all  67.4 ± 3.0 | built  60.2 ± 4.9 | seeds  71.9 ± 3.9 | mill 50 undert
+139 s
+mill-base      all  59.3 ± 3.0 | built  49.8 ± 4.9 | seeds  65.3 ± 3.9 | undert 64 unde
+mill1          all  68.1 ± 3.0 | built  63.2 ± 4.9 | seeds  71.1 ± 3.9 | undert 65 unde
+65 s
+undertow-base  all  55.7 ± 3.0 | built  47.5 ± 4.9 | seeds  60.8 ± 3.9 | mill 36 undert
+undt2          all  72.4 ± 3.0 | built  61.5 ± 4.9 | seeds  79.2 ± 3.9 | mill 50 undert
+58 s
+abyssalume-base all  44.6 ± 3.0 | built  30.5 ± 4.9 | seeds  53.4 ± 3.9 | mill 32 under
+abys2          all  64.5 ± 3.0 | built  48.8 ± 4.9 | seeds  74.4 ± 3.9 | mill 34 undert
+95 s
+stompy: stom3 61.6 to 72.5, +10.8 ± 3.5 (n 1040) ADOPTED
+drakonyx: drak4 60.2 to 58.4, -1.8 ± 3.8 (n 1040) below the bar: the list stays
+reeve: reev2 64.2 to 67.4, +3.2 ± 3.5 (n 1040) below the bar: the list stays
+mill: mill1 59.3 to 68.1, +8.8 ± 3.6 (n 1040) ADOPTED
+undertow: undt2 55.7 to 72.4, +16.7 ± 3.7 (n 1040) ADOPTED
+abyssalume: abys2 44.6 to 64.5, +19.9 ± 3.6 (n 1040) ADOPTED
+  its old guide dropped
+stompy          72.0  was 63.8  | undert 62 mill 65 rabble 68 abyssa 65 drakon 60 reeve 57 undert 85 hydror 78 counte 75 kindli 80 writ 77 corona 88 ubmill 77
+undertow        70.8  was 54.1  | stompy 38 mill 43 rabble 52 abyssa 62 drakon 62 reeve 80 undert 73 hydror 82 counte 78 kindli 77 writ 87 corona 93 ubmill 93
+mill            65.6  was 61.3  | stompy 35 undert 57 rabble 32 abyssa 72 drakon 43 reeve 72 undert 75 hydror 83 counte 77 kindli 43 writ 73 corona 95 ubmill 97
+rabble          63.7  was 69.2  | stompy 32 undert 48 mill 68 abyssa 28 drakon 48 reeve 65 undert 85 hydror 70 counte 68 kindli 82 writ 90 corona 42 ubmill 100
+abyssalume      61.4  was 47.3  | stompy 35 undert 38 mill 28 rabble 72 drakon 43 reeve 45 undert 52 hydror 58 counte 80 kindli 97 writ 73 corona 77 ubmill 100
+drakonyx        59.6  was 63.6  | stompy 40 undert 38 mill 57 rabble 52 abyssa 57 reeve 53 undert 78 hydror 80 counte 58 kindli 70 writ 50 corona 63 ubmill 78
+reeve           57.7  was 64.5  | stompy 43 undert 20 mill 28 rabble 35 abyssa 55 drakon 47 undert 42 hydror 62 counte 82 kindli 75 writ 97 corona 78 ubmill 87
+undertowg       49.7  was 54  | stompy 15 undert 27 mill 25 rabble 15 abyssa 48 drakon 22 reeve 58 hydror 72 counte 67 kindli 45 writ 78 corona 88 ubmill 87
+hydrorock       40.6  was 42.4  | stompy 22 undert 18 mill 17 rabble 30 abyssa 42 drakon 20 reeve 38 undert 28 counte 52 kindli 37 writ 67 corona 75 ubmill 83
+countersnake    39.6  was 42.7  | stompy 25 undert 22 mill 23 rabble 32 abyssa 20 drakon 42 reeve 18 undert 33 hydror 48 kindli 57 writ 60 corona 68 ubmill 67
+kindling        38.7  was 42.8  | stompy 20 undert 23 mill 57 rabble 18 abyssa 3 drakon 30 reeve 25 undert 55 hydror 63 counte 43 writ 54 corona 12 ubmill 98
+writ            33.3  was 36.1  | stompy 23 undert 13 mill 27 rabble 10 abyssa 27 drakon 50 reeve 3 undert 22 hydror 33 counte 40 kindli 46 corona 65 ubmill 73
+corona          32.2  was 39.4  | stompy 12 undert 7 mill 5 rabble 58 abyssa 23 drakon 37 reeve 22 undert 12 hydror 25 counte 32 kindli 88 writ 35 ubmill 63
+ubmill          15.1  was 18.8  | stompy 23 undert 7 mill 3 rabble 0 abyssa 0 drakon 22 reeve 13 undert 13 hydror 17 counte 33 kindli 2 writ 27 corona 37
+322 s
+### volmaw: 9100 game ones
+
+| list | game one | on the play | on the draw | gap | against the mill lists |
+|---|---|---|---|---|---|
+| **the Undertow** | 66.2 | 72.0 | 60.3 | +11.7 | a mill list |
+| **Sultai Mill** | 65.2 | 71.5 | 58.8 | +12.8 | a mill list |
+| the Stampede | 62.2 | 64.9 | 59.4 | +5.5 | 68.5 |
+| the Rabble | 61.3 | 66.6 | 55.9 | +10.7 | 72.2 |
+| Grixis Abyss | 59.2 | 61.0 | 57.4 | +3.6 | 54.2 |
+| Sultai Reeve | 58.2 | 64.8 | 51.5 | +13.2 | 44.8 |
+| Gr Drakonyx | 55.3 | 63.6 | 46.9 | +16.7 | 51.8 |
+| **the Undertow (Sultai)** | 53.8 | 57.7 | 50.0 | +7.7 | a mill list |
+| Hydro Rock | 45.3 | 49.2 | 41.4 | +7.8 | 39.5 |
+| Countersnake | 40.8 | 44.4 | 37.2 | +7.2 | 32.5 |
+| Corona Midrange | 38.8 | 38.6 | 39.0 | -0.4 | 33.2 |
+| the Writ | 38.2 | 42.3 | 34.0 | +8.3 | 37.2 |
+| the Kindling | 38.0 | 43.2 | 32.8 | +10.4 | 56.5 |
+| **UB Mill** | 17.8 | 20.2 | 15.4 | +4.8 | a mill list |
+
+**The play wins 54.3%** of all games (a gap of +8.6 between play and draw; ± 1.0).
+**In mill mirrors the play wins 54.7%** (600 games; a gap of +9.3; ± 8.0 on the gap).
+Between two lists that are not mill lists the play wins 54.0% (4500 games; a gap of +7.9).
+A mill list against a list that is not: the mill list wins 51.0% (4000 games).
+
+| how the game ended | games | share | mean turn |
+|---|---|---|---|
+| LIFE | 6081 | 66.8% | 18.3 |
+| DECKED | 3011 | 33.1% | 17.4 |
+| draw (DRAW) | 6 | 0.1% | 20.5 |
+| draw (MAX_TURNS) | 2 | 0.0% | 121.0 |
+| all | 9100 | | 18.0 |
+
+Of 3011 games won by decking, a mill list won 2618; a list that is not a mill list won 393.
+
+For comparison, bodies (sixty cards): the play wins 53.9% (6600 games; gap +7.9); 0.3% of games end by decking; mean turn 17.6.

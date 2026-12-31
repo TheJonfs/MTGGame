@@ -1,0 +1,40 @@
+lumenclio-base all  72.6 ± 2.0 | built  60.4 ± 2.9 | seeds  83.4 ± 2.7 | silt 94 mill 93 undert 92 reeve 77 hydror 79 drakon 95 abyssa 70 rabble 61 marduc 39 levy 56 funpol 56 tollga 94 sacred 100 abzant 69 collap 15
+lum3           all  74.4 ± 2.0 | built  62.6 ± 2.9 | seeds  84.6 ± 2.7 | silt 94 mill 89 undert 94 reeve 61 hydror 69 drakon 98 abyssa 68 rabble 68 marduc 49 levy 68 funpol 60 tollga 88 sacred 100 abzant 84 collap 26
+143 s
+hydrorock-base all  57.9 ± 2.0 | built  43.3 ± 2.9 | seeds  70.7 ± 2.7 | silt 83 mill 62 undert 76 reeve 37 drakon 92 abyssa 60 rabble 60 marduc 21 levy 62 funpol 36 lumenc 21 tollga 87 sacred 99 abzant 62 collap 11
+hyd4           all  60.3 ± 2.0 | built  45.8 ± 2.9 | seeds  72.9 ± 2.7 | silt 81 mill 63 undert 75 reeve 42 drakon 94 abyssa 64 rabble 64 marduc 17 levy 68 funpol 42 lumenc 28 tollga 92 sacred 99 abzant 67 collap 9
+259 s
+rabble-base    all  51.9 ± 2.0 | built  42.0 ± 2.9 | seeds  60.5 ± 2.7 | silt 82 mill 66 undert 68 reeve 33 hydror 40 drakon 86 abyssa 37 marduc 31 levy 49 funpol 56 lumenc 39 tollga 34 sacred 85 abzant 58 collap 15
+rab1           all  80.8 ± 2.0 | built  72.1 ± 2.9 | seeds  88.4 ± 2.7 | silt 99 mill 88 undert 92 reeve 58 hydror 78 drakon 100 abyssa 83 marduc 62 levy 82 funpol 91 lumenc 74 tollga 65 sacred 98 abzant 92 collap 52
+rab4           all  73.5 ± 2.0 | built  65.1 ± 2.9 | seeds  80.8 ± 2.7 | silt 99 mill 84 undert 87 reeve 52 hydror 69 drakon 99 abyssa 74 marduc 48 levy 70 funpol 88 lumenc 67 tollga 37 sacred 92 abzant 87 collap 51
+151 s
+drakonyx-base  all  23.3 ± 2.0 | built   7.9 ± 2.9 | seeds  36.8 ± 2.7 | silt 46 mill 24 undert 31 reeve 5 hydror 8 abyssa 11 rabble 14 marduc 3 levy 18 funpol 20 lumenc 5 tollga 34 sacred 99 abzant 29 collap 2
+dra3           all  56.5 ± 2.0 | built  40.9 ± 2.9 | seeds  70.2 ± 2.7 | silt 86 mill 76 undert 79 reeve 30 hydror 53 abyssa 59 rabble 61 marduc 27 levy 68 funpol 58 lumenc 29 tollga 35 sacred 93 abzant 75 collap 18
+126 s
+lumenclio: lum3 72.6 to 74.4, +1.7 ± 1.8 (n 2400) below the bar: the list stays
+hydrorock: hyd4 57.9 to 60.3, +2.3 ± 1.9 (n 2400) ADOPTED
+rabble: rab1 51.9 to 80.8, +29.0 ± 2.2 (n 2400) ADOPTED
+drakonyx: dra3 23.3 to 56.5, +33.2 ± 2.2 (n 2400) ADOPTED
+collapse        80.6  was 83.1  | rabble 43 marduc 75 lumenc 87 reeve 70 funpol 83 hydror 88 levy 43 drakon 76 abyssa 90 mill 85 abzant 87 undert 85 tollga 98 silt 98 sacred 100
+rabble          79.2  was 51.7  | collap 57 marduc 52 lumenc 77 reeve 65 funpol 92 hydror 73 levy 75 drakon 78 abyssa 82 mill 88 abzant 96 undert 92 tollga 67 silt 98 sacred 98
+marducontrol    74.2  was 79.9  | collap 25 rabble 48 lumenc 63 reeve 68 funpol 62 hydror 78 levy 62 drakon 77 abyssa 63 mill 95 abzant 83 undert 95 tollga 97 silt 97 sacred 100
+lumenclio       65.7  was 73.1  | collap 13 rabble 23 marduc 37 reeve 75 funpol 50 hydror 65 levy 62 drakon 70 abyssa 63 mill 90 abzant 60 undert 90 tollga 90 silt 97 sacred 100
+reeve           59.1  was 63.7  | collap 30 rabble 35 marduc 32 lumenc 25 funpol 40 hydror 59 levy 43 drakon 68 abyssa 77 mill 68 abzant 58 undert 73 tollga 83 silt 93 sacred 100
+funpolice       56.3  was 58.4  | collap 17 rabble 8 marduc 38 lumenc 50 reeve 60 hydror 58 levy 17 drakon 43 abyssa 55 mill 68 abzant 68 undert 88 tollga 93 silt 82 sacred 98
+hydrorock       55.7  was 58.8  | collap 12 rabble 27 marduc 22 lumenc 35 reeve 41 funpol 42 levy 70 drakon 41 abyssa 58 mill 65 abzant 73 undert 78 tollga 93 silt 78 sacred 100
+levy            54.5  was 59.5  | collap 57 rabble 25 marduc 38 lumenc 38 reeve 57 funpol 83 hydror 30 drakon 32 abyssa 30 mill 65 abzant 67 undert 57 tollga 62 silt 98 sacred 78
+drakonyx        53.8  was 25.2  | collap 24 rabble 22 marduc 23 lumenc 30 reeve 32 funpol 57 hydror 59 levy 68 abyssa 60 mill 73 abzant 70 undert 73 tollga 37 silt 88 sacred 91
+abyssalume      50.1  was 54.6  | collap 10 rabble 18 marduc 37 lumenc 37 reeve 23 funpol 45 hydror 42 levy 70 drakon 40 mill 58 abzant 78 undert 65 tollga 52 silt 81 sacred 95
+mill            41.1  was 44.8  | collap 15 rabble 12 marduc 5 lumenc 10 reeve 32 funpol 32 hydror 35 levy 35 drakon 27 abyssa 42 abzant 50 undert 77 tollga 88 silt 63 sacred 95
+abzantokens     38.6  was 46.2  | collap 13 rabble 4 marduc 17 lumenc 40 reeve 42 funpol 32 hydror 27 levy 33 drakon 30 abyssa 22 mill 50 undert 50 tollga 65 silt 80 sacred 75
+undertow        33.3  was 36.7  | collap 15 rabble 8 marduc 5 lumenc 10 reeve 27 funpol 12 hydror 22 levy 43 drakon 27 abyssa 35 mill 23 abzant 50 tollga 77 silt 65 sacred 82
+tollgate        29.1  was 31.3  | collap 2 rabble 33 marduc 3 lumenc 10 reeve 17 funpol 7 hydror 7 levy 38 drakon 63 abyssa 48 mill 12 abzant 35 undert 23 silt 43 sacred 95
+silt            22.4  was 26.3  | collap 2 rabble 2 marduc 3 lumenc 3 reeve 7 funpol 18 hydror 22 levy 2 drakon 12 abyssa 19 mill 37 abzant 20 undert 35 tollga 57 sacred 98
+sacredminefield   6.3  was 6.9  | collap 0 rabble 2 marduc 0 lumenc 0 reeve 0 funpol 2 hydror 0 levy 22 drakon 9 abyssa 5 mill 5 abzant 25 undert 18 tollga 5 silt 2
+613 s
+collapse-now   all  81.8 ± 2.0 | built  70.9 ± 3.2 | seeds  89.0 ± 2.6 | silt 96 mill 88 undert 91 reeve 73 hydror 91 drakon 82 abyssa 90 rabble 48 marduc 69 levy 46 funpol 89 lumenc 85 tollga 97 sacred 100 abzant 81
+66 s
+marducontrol-now all  74.4 ± 2.0 | built  64.6 ± 3.2 | seeds  80.9 ± 2.6 | silt 96 mill 92 undert 94 reeve 68 hydror 83 drakon 73 abyssa 75 rabble 38 levy 64 funpol 61 lumenc 61 tollga 96 sacred 100 abzant 82 collap 31
+55 s
+rabble-now     all  78.7 ± 2.0 | built  71.8 ± 3.5 | seeds  82.1 ± 2.5 | silt 99 mill 88 undert 92 reeve 58 hydror 73 drakon 72 abyssa 83 marduc 62 levy 82 funpol 91 lumenc 74 tollga 65 sacred 98 abzant 92 collap 52
+53 s

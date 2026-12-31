@@ -1,0 +1,17 @@
+must1 | muster | guttersnipe, karmic_mentor, wall_of_reverence, angel_of_the_ruins, artisan_of_kozilek, reya_dawnbringer, discontinuous_flash, terrain_collapse, molten_rain, powerstone_minefield, wrath_of_god, angelic_destiny, corontzasol, secluded_steppe | king_of_the_plains, primal_of_the_mountains, banishing_cleric, youthful_valkyrie, mentor_of_the_meek, inspiring_overseer, char, hordeling_outburst, loxodon_warhammer, bonesplitter, dazzling_angel, dragon_fodder, abrade, plains
+must2 | must1 | dazzling_angel, dragon_fodder, abrade, youthful_valkyrie, 2 plains | corontzasol, storm_shaman, goblin_chieftain, vitalist, 2 mountain
+mard1 | marducontrol | soul_warden, burnfallow_exuberant, glory_hound, angelic_destiny, powerstone_minefield, reya_dawnbringer, captain_of_the_watch, graceful_restoration, corontzasol | doom_blade, lightning_bolt, terror, nekrataal, char, foxglove_dose, evolving_wilds, nyxathid, gravedigger
+mard2 | mard1 | isaura_the_levy, emeria_angel, serra_angel, wrath_of_god, 3 plains | daunting_terror, gallows_djinn, phyrexian_rager, diabolic_edict, 2 swamp, mountain
+drak1 | drakonyx | domain_pouncer, glory_hound, guttersnipe, young_pyromancer, wall_of_razors, rage_cobra, artisan_of_kozilek, dragon_mage, goblin_chieftain, drakuseth_maw_of_flames | llanowar_elves, wood_elves, rumbling_baloth, alpha_of_the_forests, lightning_bolt, char, harmonize, centaur_courser, wall_of_blossoms, abrade
+drak2 | drak1 | siege_gang_commander, daunting_terror, the_ruby_tyrant, valakut_the_molten_pinnacle, 2 mountain | little_bear, rancor, treetop_snarespinner, 3 forest
+rabb1 | rabble | wall_of_razors, dragon_mage, drakuseth_maw_of_flames, artisan_of_kozilek, basilisk_collar, altar_of_dementia, highland_ritual, mind_stone, pyroclasm, terrain_collapse | primal_of_the_mountains, goblin_piker, skirk_prospector, thundersnake, daunting_terror, arc_mage, furnace_whelp, hill_giant, gray_ogre, mountain
+reev1 | reeve | titania_protector_of_argoth, rancor, glimpse_the_unthinkable, aether_mutation, zombify, the_emerald_keeper, zinnia_the_undertow, tendrils_of_corruption, bitterblossom | vampire_nighthawk, essence_scatter, nekrataal, terror, clutch_guard, order_druid, gravedigger, diabolic_edict, evolving_wilds
+reev2 | reev1 | wall_of_blossoms, reapers_forerunner, mystic_snake, poison_tip_archer, seraphina_the_initiative, the_reeve, hydroilaur, rampaging_baloths, putrefy, temporal_spring, harmonize, order_druid, 5 forest, bayou, overgrown_tomb, tropical_island, wrackroot | silt_spirit, faerie_formation, master_of_the_islands, lord_of_the_swamps, gallows_djinn, man_o_war, mist_raven, hypnotic_specter, phyrexian_rager, wash_out, air_elemental, arcanis_the_omnipotent, 5 island, 3 swamp, lonely_sandbar
+hydr1 | hydrorock | domain_pouncer, revivalist, correspondence, discontinuous_flash, glimpse_the_unthinkable, zinnia_the_undertow, undermine, titania_protector_of_argoth, abyssalume | birds_of_paradise, nekrataal, doom_blade, terror, gravedigger, wall_of_blossoms, pelakka_wurm, harmonize, hypnotic_specter
+hydr2 | hydr1 | control_magic, mystic_snake, temporal_spring, clio_lady_of_the_depths, the_reeve, 4 island, breeding_pool, tropical_island, underground_sea, volmaw, wrackroot | alpha_of_the_forests, lord_of_the_swamps, rumbling_baloth, dungrove_elder, nyxathid, 5 forest, 2 swamp, treetop_snarespinner, llanowar_elves
+muster-base | muster | | 
+marducontrol-base | marducontrol | | 
+drakonyx-base | drakonyx | | 
+rabble-base | rabble | | 
+reeve-base | reeve | | 
+hydrorock-base | hydrorock | | 

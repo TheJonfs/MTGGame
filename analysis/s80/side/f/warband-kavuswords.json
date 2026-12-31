@@ -1,0 +1,1 @@
+{"rows": [{"in": "flametongue_kavu", "n": 2, "out": ["goblin_piker"], "when": ["creatureDeck"]}, {"in": "swords_to_plowshares", "n": 2, "out": ["goblin_piker"], "when": ["creatureDeck"]}], "only": true}

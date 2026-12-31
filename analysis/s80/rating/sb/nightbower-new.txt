@@ -1,0 +1,156 @@
+
+corona — its fifteen (registered): 1 angel_of_the_ruins, 1 artisan_of_kozilek, 1 char, 1 dawnwing_marshal, 1 disenchant, 1 faerie_macabre, 1 goblin_grenade, 1 guttersnipe, 1 karmic_mentor, 1 lightning_bolt, 1 restoration_angel, 1 vigil_keeper, 1 wave_of_reckoning, 1 tormods_crypt, 1 wall_of_razors
+  vs drakonyx: [creatures] lightning_bolt for highland_ritual  [sweepers] wave_of_reckoning for storm_shaman
+  vs hydrorock: [creatures] lightning_bolt for highland_ritual
+  vs silt: [creatures] lightning_bolt for highland_ritual  [sweepers] wave_of_reckoning for storm_shaman
+  vs abyssalume: [creatures] lightning_bolt for highland_ritual
+  vs rabble: [creatures] lightning_bolt for highland_ritual  [sweepers] wave_of_reckoning for storm_shaman
+  vs muster: [creatures] lightning_bolt for highland_ritual
+  vs reeve: [creatures] lightning_bolt for highland_ritual
+  vs marducontrol: [creatures] lightning_bolt for highland_ritual
+  vs pall: [creatures] lightning_bolt for highland_ritual
+  vs countersnake: [creatures] lightning_bolt for highland_ritual
+  vs mill: [creatures] lightning_bolt for highland_ritual
+
+drakonyx — its fifteen (registered): 1 airship_crash, 1 correspondence, 1 domain_pouncer, 1 drakuseth_maw_of_flames, 1 faerie_macabre, 1 foxglove_dose, 1 glory_hound, 1 goblin_grenade, 1 intuitive_mastery, 1 pyroclasm, 1 rage_cobra, 1 shock, 1 terrain_collapse, 1 tormods_crypt, 1 wall_of_razors
+  vs corona: [relics] airship_crash for abrade  [creatures] foxglove_dose for centaur_courser; goblin_grenade for wood_elves
+  vs hydrorock: [creatures] foxglove_dose for abrade; goblin_grenade for centaur_courser; airship_crash for wood_elves
+  vs silt: [creatures] foxglove_dose for abrade; goblin_grenade for centaur_courser; airship_crash for wood_elves  [blockers] domain_pouncer for rumbling_baloth
+  vs abyssalume: [relics] airship_crash for abrade  [creatures] foxglove_dose for centaur_courser; goblin_grenade for wood_elves
+  vs rabble: [creatures] foxglove_dose for abrade; goblin_grenade for centaur_courser; airship_crash for wood_elves
+  vs muster: [creatures] foxglove_dose for abrade; goblin_grenade for centaur_courser; airship_crash for wood_elves  [blockers] domain_pouncer for rumbling_baloth
+  vs reeve: [creatures] foxglove_dose for abrade; goblin_grenade for centaur_courser; airship_crash for wood_elves
+  vs marducontrol: [creatures] foxglove_dose for abrade; goblin_grenade for centaur_courser; airship_crash for wood_elves
+  vs pall: [relics] airship_crash for abrade  [creatures] foxglove_dose for centaur_courser; goblin_grenade for wood_elves  [blockers] domain_pouncer for rumbling_baloth
+  vs countersnake: [creatures] foxglove_dose for abrade; goblin_grenade for centaur_courser; airship_crash for wood_elves
+  vs mill: [creatures] foxglove_dose for abrade; goblin_grenade for centaur_courser; airship_crash for wood_elves
+
+hydrorock — its fifteen (registered): 1 abyssalume, 1 airship_crash, 1 correspondence, 1 discontinuous_flash, 1 domain_pouncer, 1 essence_scatter, 1 faerie_macabre, 1 glimpse_the_unthinkable, 1 glory_hound, 1 protocol, 1 tendrils_of_corruption, 1 the_jet_witch, 1 tidewall, 1 tormods_crypt, 1 undermine
+  vs corona: [relics] airship_crash for terror  [creatures] tendrils_of_corruption for wood_elves  [steal] protocol for unearth
+  vs drakonyx: [creatures] tendrils_of_corruption for wood_elves  [steal] protocol for unearth
+  vs silt: [creatures] tendrils_of_corruption for wood_elves  [steal] protocol for unearth  [blockers] domain_pouncer for order_druid; tidewall for wall_of_blossoms
+  vs abyssalume: [relics] airship_crash for terror  [creatures] tendrils_of_corruption for wood_elves  [steal] protocol for unearth
+  vs rabble: [creatures] tendrils_of_corruption for wood_elves
+  vs muster: [creatures] tendrils_of_corruption for wood_elves  [steal] protocol for unearth  [blockers] domain_pouncer for order_druid; tidewall for wall_of_blossoms
+  vs reeve: [creatures] tendrils_of_corruption for wood_elves  [steal] protocol for unearth
+  vs marducontrol: [creatures] tendrils_of_corruption for wood_elves  [steal] protocol for unearth
+  vs pall: [relics] airship_crash for terror  [creatures] tendrils_of_corruption for wood_elves  [steal] protocol for unearth  [blockers] domain_pouncer for order_druid; tidewall for wall_of_blossoms
+  vs countersnake: [creatures] tendrils_of_corruption for wood_elves  [steal] protocol for unearth
+  vs mill: [creatures] tendrils_of_corruption for wood_elves  [steal] protocol for unearth
+
+silt — its fifteen (registered): 1 wave_of_reckoning, 1 banishing_cleric, 1 wall_of_blossoms, 1 airship_crash, 1 command_of_the_depths, 1 correspondence, 1 discontinuous_flash, 1 disenchant, 1 essence_scatter, 1 faerie_macabre, 1 intuitive_mastery, 1 protocol, 1 swords_to_plowshares, 1 tormods_crypt, 1 temporal_spring
+  vs corona: [relics] airship_crash for hedron_crab  [counters] command_of_the_depths for absorb  [steal] protocol for wall_of_reverence
+  vs drakonyx: [creatures] swords_to_plowshares for hedron_crab  [counters] command_of_the_depths for absorb  [steal] protocol for wall_of_reverence
+  vs hydrorock: [creatures] swords_to_plowshares for hedron_crab  [counters] command_of_the_depths for absorb  [steal] protocol for wall_of_reverence
+  vs abyssalume: [relics] airship_crash for hedron_crab  [counters] command_of_the_depths for absorb  [steal] protocol for wall_of_reverence
+  vs rabble: [creatures] swords_to_plowshares for hedron_crab  [counters] command_of_the_depths for absorb
+  vs muster: [creatures] swords_to_plowshares for hedron_crab  [counters] command_of_the_depths for absorb  [steal] protocol for wall_of_reverence  [blockers] wall_of_reverence for arcane_collector
+  vs reeve: [creatures] swords_to_plowshares for hedron_crab  [counters] command_of_the_depths for absorb  [steal] protocol for wall_of_reverence
+  vs marducontrol: [creatures] swords_to_plowshares for hedron_crab  [counters] command_of_the_depths for absorb  [steal] protocol for wall_of_reverence
+  vs pall: [relics] airship_crash for hedron_crab  [steal] protocol for wall_of_reverence  [blockers] wall_of_reverence for arcane_collector
+  vs countersnake: [creatures] swords_to_plowshares for hedron_crab  [counters] command_of_the_depths for absorb  [steal] protocol for wall_of_reverence
+  vs mill: [creatures] swords_to_plowshares for hedron_crab  [counters] command_of_the_depths for absorb  [steal] protocol for wall_of_reverence
+
+abyssalume — its fifteen (registered): 1 foxglove_dose, 1 protocol, 1 nyxathid, 1 nekrataal, 1 lightning_bolt, 1 arcanis_the_omnipotent, 1 essence_scatter, 1 faerie_macabre, 1 hymn_to_tourach, 1 hypnotic_specter, 1 odile_the_tallyflame, 1 seasoned_pyromancer, 1 siege_gang_commander, 1 undead_gargantuan, 1 rage_cobra
+  vs corona: [creatures] foxglove_dose for vampire_nighthawk  [counters] undead_gargantuan for undermine  [steal] protocol for tidewall
+  vs drakonyx: [guide] lightning_bolt for command_of_the_depths; nekrataal for the_jet_witch; foxglove_dose for correspondence  [counters] undead_gargantuan for undermine  [steal] protocol for vampire_nighthawk
+  vs hydrorock: [creatures] foxglove_dose for vampire_nighthawk  [counters] undead_gargantuan for undermine  [steal] protocol for tidewall
+  vs silt: [guide] lightning_bolt for command_of_the_depths; nekrataal for the_jet_witch; foxglove_dose for correspondence  [counters] undead_gargantuan for undermine  [steal] protocol for vampire_nighthawk
+  vs rabble: [guide] lightning_bolt for command_of_the_depths; nekrataal for the_jet_witch; foxglove_dose for correspondence  [counters] undead_gargantuan for undermine
+  vs muster: [guide] lightning_bolt for command_of_the_depths; nekrataal for the_jet_witch; foxglove_dose for correspondence  [counters] undead_gargantuan for undermine  [steal] protocol for vampire_nighthawk
+  vs reeve: [creatures] foxglove_dose for vampire_nighthawk  [counters] undead_gargantuan for undermine  [steal] protocol for tidewall
+  vs marducontrol: [guide] lightning_bolt for command_of_the_depths; nekrataal for the_jet_witch; foxglove_dose for correspondence  [counters] undead_gargantuan for undermine  [steal] protocol for vampire_nighthawk
+  vs pall: [creatures] foxglove_dose for vampire_nighthawk  [steal] protocol for tidewall  [blockers] tidewall for flametongue_kavu
+  vs countersnake: [creatures] foxglove_dose for vampire_nighthawk  [counters] undead_gargantuan for undermine  [steal] protocol for tidewall
+  vs mill: [creatures] foxglove_dose for vampire_nighthawk  [counters] undead_gargantuan for undermine  [steal] protocol for tidewall
+
+rabble — its fifteen (registered): 1 altar_of_dementia, 1 artisan_of_kozilek, 1 basilisk_collar, 1 brute_force, 1 darksteel_myr, 1 dragon_mage, 1 drakuseth_maw_of_flames, 1 faerie_macabre, 1 highland_ritual, 1 mind_stone, 1 orcish_lumberjack, 1 pyroclasm, 1 terrain_collapse, 1 tormods_crypt, 1 wall_of_razors
+  vs corona: nothing
+  vs drakonyx: nothing
+  vs hydrorock: nothing
+  vs silt: nothing
+  vs abyssalume: nothing
+  vs muster: nothing
+  vs reeve: nothing
+  vs marducontrol: nothing
+  vs pall: nothing
+  vs countersnake: nothing
+  vs mill: nothing
+
+muster — its fifteen (registered): 1 blaze, 1 daunting_terror, 1 discontinuous_flash, 1 disenchant, 1 domain_pouncer, 1 drakuseth_maw_of_flames, 1 faerie_macabre, 1 goblin_grenade, 1 powerstone_minefield, 1 pyroclasm, 1 shock, 1 terrain_collapse, 1 tormods_crypt, 1 wall_of_reverence, 1 wave_of_reckoning
+  vs corona: [relics] disenchant for abrade  [creatures] goblin_grenade for bonesplitter
+  vs drakonyx: [creatures] goblin_grenade for abrade
+  vs hydrorock: [creatures] goblin_grenade for abrade
+  vs silt: [creatures] goblin_grenade for abrade  [sweepers] pyroclasm for bonesplitter; wave_of_reckoning for raise_the_alarm  [blockers] domain_pouncer for savannah_lions; wall_of_reverence for hordeling_outburst
+  vs abyssalume: [relics] disenchant for abrade  [creatures] goblin_grenade for bonesplitter
+  vs rabble: [creatures] goblin_grenade for abrade
+  vs reeve: [creatures] goblin_grenade for abrade
+  vs marducontrol: [creatures] goblin_grenade for abrade
+  vs pall: [relics] disenchant for abrade  [creatures] goblin_grenade for bonesplitter  [blockers] domain_pouncer for raise_the_alarm; wall_of_reverence for savannah_lions
+  vs countersnake: [creatures] goblin_grenade for abrade
+  vs mill: [creatures] goblin_grenade for abrade
+
+reeve — its fifteen (registered): 1 airship_crash, 1 clutch_guard, 1 correspondence, 1 daunting_terror, 1 discontinuous_flash, 1 domain_pouncer, 1 faerie_macabre, 1 glimpse_the_unthinkable, 1 glory_hound, 1 tendrils_of_corruption, 1 terrain_collapse, 1 the_emerald_keeper, 1 tidewall, 1 tormods_crypt, 1 zinnia_the_undertow
+  vs corona: [relics] airship_crash for terror  [creatures] tendrils_of_corruption for essence_scatter  [counters] clutch_guard for counterspell; daunting_terror for undermine
+  vs drakonyx: [creatures] tendrils_of_corruption for essence_scatter  [counters] clutch_guard for counterspell; daunting_terror for undermine
+  vs hydrorock: [creatures] tendrils_of_corruption for essence_scatter  [counters] clutch_guard for counterspell; daunting_terror for undermine
+  vs silt: [creatures] tendrils_of_corruption for essence_scatter  [counters] clutch_guard for counterspell; daunting_terror for undermine  [blockers] domain_pouncer for order_druid; tidewall for wall_of_blossoms
+  vs abyssalume: [relics] airship_crash for terror  [creatures] tendrils_of_corruption for essence_scatter  [counters] clutch_guard for counterspell; daunting_terror for undermine
+  vs rabble: [creatures] tendrils_of_corruption for essence_scatter  [counters] clutch_guard for counterspell; daunting_terror for undermine
+  vs muster: [creatures] tendrils_of_corruption for essence_scatter  [counters] clutch_guard for counterspell; daunting_terror for undermine  [blockers] domain_pouncer for order_druid; tidewall for wall_of_blossoms
+  vs marducontrol: [creatures] tendrils_of_corruption for essence_scatter  [counters] clutch_guard for counterspell; daunting_terror for undermine
+  vs pall: [relics] airship_crash for terror  [creatures] tendrils_of_corruption for order_druid  [blockers] domain_pouncer for wall_of_blossoms; tidewall for nyxathid
+  vs countersnake: [creatures] tendrils_of_corruption for essence_scatter  [counters] clutch_guard for counterspell; daunting_terror for undermine
+  vs mill: [creatures] tendrils_of_corruption for essence_scatter  [counters] clutch_guard for counterspell; daunting_terror for undermine
+
+marducontrol — its fifteen (registered): 1 corontzasol, 1 correspondence, 1 discontinuous_flash, 1 disenchant, 1 domain_pouncer, 1 faerie_macabre, 1 goblin_grenade, 1 isaura_the_levy, 1 powerstone_minefield, 1 pyroclasm, 1 shock, 1 tendrils_of_corruption, 1 tormods_crypt, 1 wall_of_reverence, 1 wrath_of_god
+  vs corona: [relics] disenchant for phyrexian_rager  [creatures] tendrils_of_corruption for gravedigger; goblin_grenade for gallows_djinn
+  vs drakonyx: [creatures] tendrils_of_corruption for phyrexian_rager; goblin_grenade for gravedigger  [sweepers] wrath_of_god for gallows_djinn; pyroclasm for blood_artist
+  vs hydrorock: [creatures] tendrils_of_corruption for phyrexian_rager; goblin_grenade for gravedigger  [sweepers] wrath_of_god for gallows_djinn; pyroclasm for blood_artist
+  vs silt: [creatures] tendrils_of_corruption for phyrexian_rager; goblin_grenade for gravedigger  [sweepers] wrath_of_god for gallows_djinn; pyroclasm for blood_artist  [blockers] domain_pouncer for diabolic_edict; wall_of_reverence for restoration_angel
+  vs abyssalume: [relics] disenchant for phyrexian_rager  [creatures] tendrils_of_corruption for gravedigger; goblin_grenade for gallows_djinn
+  vs rabble: [creatures] tendrils_of_corruption for phyrexian_rager; goblin_grenade for gravedigger  [sweepers] wrath_of_god for gallows_djinn; pyroclasm for blood_artist
+  vs muster: [creatures] tendrils_of_corruption for phyrexian_rager; goblin_grenade for gravedigger  [blockers] domain_pouncer for gallows_djinn; wall_of_reverence for blood_artist
+  vs reeve: [creatures] tendrils_of_corruption for phyrexian_rager; goblin_grenade for gravedigger
+  vs pall: [relics] disenchant for phyrexian_rager  [creatures] tendrils_of_corruption for gravedigger; goblin_grenade for gallows_djinn  [blockers] domain_pouncer for blood_artist; wall_of_reverence for diabolic_edict
+  vs countersnake: [creatures] tendrils_of_corruption for phyrexian_rager; goblin_grenade for gravedigger  [sweepers] wrath_of_god for gallows_djinn; pyroclasm for blood_artist
+  vs mill: [creatures] tendrils_of_corruption for phyrexian_rager; goblin_grenade for gravedigger  [sweepers] wrath_of_god for gallows_djinn; pyroclasm for blood_artist
+
+pall — its fifteen (registered): 1 nekrataal, 1 hymn_to_tourach, 1 indulgent_aristocrat, 1 correspondence, 1 daunting_terror, 1 discontinuous_flash, 1 disenchant, 1 domain_pouncer, 1 drakuseth_maw_of_flames, 1 dread_presence, 1 faerie_macabre, 1 foxglove_dose, 1 glory_hound, 1 swords_to_plowshares, 1 pyroclasm
+  vs corona: [creatures] foxglove_dose for typhoid_rats; swords_to_plowshares for dawnwing_marshal
+  vs drakonyx: [creatures] foxglove_dose for typhoid_rats; swords_to_plowshares for dawnwing_marshal  [sweepers] pyroclasm for blood_artist
+  vs hydrorock: [creatures] foxglove_dose for typhoid_rats; swords_to_plowshares for dawnwing_marshal  [sweepers] pyroclasm for blood_artist
+  vs silt: [creatures] foxglove_dose for typhoid_rats; swords_to_plowshares for dawnwing_marshal  [sweepers] pyroclasm for blood_artist  [blockers] domain_pouncer for burnfallow_exuberant
+  vs abyssalume: [creatures] foxglove_dose for typhoid_rats; swords_to_plowshares for dawnwing_marshal
+  vs rabble: [creatures] foxglove_dose for typhoid_rats; swords_to_plowshares for dawnwing_marshal  [sweepers] pyroclasm for blood_artist
+  vs muster: [creatures] foxglove_dose for typhoid_rats; swords_to_plowshares for dawnwing_marshal  [blockers] domain_pouncer for blood_artist
+  vs reeve: [creatures] foxglove_dose for typhoid_rats; swords_to_plowshares for dawnwing_marshal
+  vs marducontrol: [creatures] foxglove_dose for typhoid_rats; swords_to_plowshares for dawnwing_marshal
+  vs countersnake: [creatures] foxglove_dose for typhoid_rats; swords_to_plowshares for dawnwing_marshal  [sweepers] pyroclasm for blood_artist
+  vs mill: [creatures] foxglove_dose for typhoid_rats; swords_to_plowshares for dawnwing_marshal  [sweepers] pyroclasm for blood_artist
+
+countersnake — its fifteen (registered): 1 tormods_crypt, 1 faerie_macabre, 1 treetop_snarespinner, 1 drana_kalastria_bloodchief, 1 temporal_spring, 1 protocol, 1 essence_scatter, 1 airship_crash, 1 clutch_guard, 1 daunting_terror, 1 disenchant, 1 domain_pouncer, 1 command_of_the_depths, 1 traumatizer, 1 tendrils_of_corruption
+  vs corona: [relics] airship_crash for deadly_recluse  [creatures] tendrils_of_corruption for wall_of_blossoms  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for absorb; command_of_the_depths for undermine  [steal] protocol for restoration_angel
+  vs drakonyx: [creatures] tendrils_of_corruption for deadly_recluse  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for absorb; command_of_the_depths for undermine  [steal] protocol for wall_of_blossoms
+  vs hydrorock: [creatures] tendrils_of_corruption for deadly_recluse  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for absorb; command_of_the_depths for undermine  [steal] protocol for wall_of_blossoms
+  vs silt: [creatures] tendrils_of_corruption for deadly_recluse  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for absorb; command_of_the_depths for undermine  [steal] protocol for wall_of_blossoms  [blockers] domain_pouncer for restoration_angel; traumatizer for reapers_forerunner
+  vs abyssalume: [relics] airship_crash for deadly_recluse  [creatures] tendrils_of_corruption for wall_of_blossoms  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for absorb; command_of_the_depths for undermine  [steal] protocol for restoration_angel
+  vs rabble: [creatures] tendrils_of_corruption for deadly_recluse  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for absorb; command_of_the_depths for undermine
+  vs muster: [creatures] tendrils_of_corruption for deadly_recluse  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for absorb; command_of_the_depths for undermine  [steal] protocol for wall_of_blossoms  [blockers] domain_pouncer for restoration_angel; traumatizer for reapers_forerunner
+  vs reeve: [creatures] tendrils_of_corruption for deadly_recluse  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for absorb; command_of_the_depths for undermine  [steal] protocol for wall_of_blossoms
+  vs marducontrol: [creatures] tendrils_of_corruption for deadly_recluse  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for absorb; command_of_the_depths for undermine  [steal] protocol for wall_of_blossoms
+  vs pall: [relics] airship_crash for deadly_recluse  [creatures] tendrils_of_corruption for wall_of_blossoms  [steal] protocol for restoration_angel  [blockers] domain_pouncer for reapers_forerunner; traumatizer for frondland_felidar
+  vs mill: [creatures] tendrils_of_corruption for deadly_recluse  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for absorb; command_of_the_depths for undermine  [steal] protocol for wall_of_blossoms
+
+mill — its fifteen: 1 airship_crash, 1 clutch_guard, 1 command_of_the_depths, 1 correspondence, 1 daunting_terror, 1 domain_pouncer, 1 doom_blade, 1 drana_kalastria_bloodchief, 1 faerie_macabre, 1 tendrils_of_corruption, 1 terrain_collapse, 1 terror, 1 the_emerald_keeper, 1 tormods_crypt, 1 wall_of_blossoms
+  vs corona: [relics] airship_crash for hedron_crab  [creatures] tendrils_of_corruption for essence_scatter  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for undermine
+  vs drakonyx: [creatures] tendrils_of_corruption for hedron_crab; doom_blade for essence_scatter  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for undermine
+  vs hydrorock: [creatures] tendrils_of_corruption for hedron_crab; doom_blade for essence_scatter  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for undermine
+  vs silt: [creatures] tendrils_of_corruption for hedron_crab; doom_blade for essence_scatter  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for undermine  [blockers] domain_pouncer for vampire_nighthawk
+  vs abyssalume: [relics] airship_crash for hedron_crab  [creatures] tendrils_of_corruption for essence_scatter  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for undermine
+  vs rabble: [creatures] tendrils_of_corruption for hedron_crab; doom_blade for essence_scatter  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for undermine
+  vs muster: [creatures] tendrils_of_corruption for hedron_crab; doom_blade for essence_scatter  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for undermine  [blockers] domain_pouncer for vampire_nighthawk
+  vs reeve: [creatures] tendrils_of_corruption for hedron_crab; doom_blade for essence_scatter  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for undermine
+  vs marducontrol: [creatures] tendrils_of_corruption for hedron_crab; doom_blade for essence_scatter  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for undermine
+  vs pall: [relics] airship_crash for hedron_crab  [blockers] domain_pouncer for vampire_nighthawk
+  vs countersnake: [creatures] tendrils_of_corruption for hedron_crab; doom_blade for essence_scatter  [counters] clutch_guard for counterspell; drana_kalastria_bloodchief for undermine

@@ -1,0 +1,14 @@
+# mono-white: White Skies as Peasant has it; with the angels the tier cap kept out; a weenie deck cut from the Muster
+w_skies | 23 plains, 4 dazzling_angel, 4 youthful_valkyrie, 4 inspiring_overseer, 4 wall_of_reverence, 4 soul_warden, 3 wave_of_reckoning, 4 swords_to_plowshares, 4 vitalist, 2 karmic_mentor, 4 king_of_the_plains
+w_angels | 24 plains, 4 youthful_valkyrie, 4 inspiring_overseer, 2 wall_of_reverence, 4 soul_warden, 2 wave_of_reckoning, 4 swords_to_plowshares, 4 emeria_angel, 4 restoration_angel, 2 serra_angel, 2 banishing_cleric, 4 king_of_the_plains
+w_weenie | 21 plains, 4 savannah_lions, 4 soul_warden, 4 dawnwing_marshal, 4 banishing_cleric, 4 king_of_the_plains, 4 emeria_angel, 2 captain_of_the_watch, 4 glorious_anthem, 4 raise_the_alarm, 4 swords_to_plowshares, 1 inspiring_overseer
+# mono-black: Mono-Black Removal as Peasant has it; the Barrow without the Power; the two together on the land-count payoffs
+b_removal | 23 swamp, 4 typhoid_rats, 4 child_of_night, 4 vampire_nighthawk, 3 nyxathid, 3 gravedigger, 2 blood_artist, 4 doom_blade, 3 terror, 2 tendrils_of_corruption, 4 sign_in_blood, 4 lord_of_the_swamps
+b_barrow | 24 swamp, 4 the_jet_witch, 2 drana_kalastria_bloodchief, 4 vampire_nighthawk, 4 hypnotic_specter, 2 gravedigger, 4 doom_blade, 3 diabolic_edict, 4 tendrils_of_corruption, 2 duress, 3 sign_in_blood, 4 lord_of_the_swamps
+b_count | 24 swamp, 4 vampire_nighthawk, 4 hypnotic_specter, 4 lord_of_the_swamps, 4 dread_presence, 4 nekrataal, 2 drana_kalastria_bloodchief, 4 tendrils_of_corruption, 4 doom_blade, 2 the_meathook_massacre, 4 typhoid_rats
+# mono-green: Dungrove Auras as Nothing Sudden has it; the Alpha for the Coursers and two Wurms; ramp from the Wurmspeaker
+g_auras | 22 forest, 2 centaur_courser, 4 dungrove_elder, 4 gaean_wurm, 4 gladecover_scout, 4 llanowar_elves, 2 penumbra_wurm, 3 reapers_forerunner, 4 wall_of_blossoms, 4 blanchwood_armor, 3 harmonize, 4 rancor
+g_alpha | 22 forest, 4 alpha_of_the_forests, 4 dungrove_elder, 4 gaean_wurm, 4 gladecover_scout, 4 llanowar_elves, 3 reapers_forerunner, 4 wall_of_blossoms, 4 blanchwood_armor, 3 harmonize, 4 rancor
+g_druid | 24 forest, 4 birds_of_paradise, 4 llanowar_elves, 4 order_druid, 4 dungrove_elder, 4 gaean_wurm, 4 reapers_forerunner, 4 baru_wurmspeaker, 3 rampaging_baloths, 2 pelakka_wurm, 3 the_emerald_keeper
+# mono-blue: Chris's Alpha Blue, ported: its duals, Library, Lotus and Moxen are Islands, Time Walk a third Counterspell; his fifteen
+u_alpha | 21 island, 1 tallyflame_court, 1 volmaw, 4 master_of_the_islands, 4 silt_spirit, 3 clique_caller, 1 the_sapphire_sage, 1 faerie_formation, 3 wash_out, 2 control_magic, 2 protocol, 3 counterspell, 2 essence_scatter, 2 correspondence, 4 command_of_the_depths, 2 snap, 2 brainstorm, 1 ponder, 1 tidewall || 4 wall_of_air, 3 traumatizer, 3 gravitational_shift, 2 protocol, 2 tidewall, 1 faerie_formation

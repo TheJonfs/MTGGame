@@ -1,0 +1,13 @@
+# four of the best cards, fifteen to seventeen lands
+stom1 | 4 stomping_ground, 4 taiga, 7 forest, 4 llanowar_elves, 4 dungrove_elder, 4 gaean_wurm, 4 rancor, 4 lightning_bolt, 3 flametongue_kavu, 2 reapers_forerunner
+stom2 | 15 forest, 1 burnfallow, 4 llanowar_elves, 4 gladecover_scout, 4 dungrove_elder, 4 gaean_wurm, 4 rancor, 4 reapers_forerunner
+drak1 | 4 taiga, 4 stomping_ground, 1 burnfallow, 5 forest, 2 mountain, 4 birds_of_paradise, 2 manaba, 4 order_druid, 4 drakonyx, 4 flametongue_kavu, 3 reapers_forerunner, 2 the_emerald_keeper, 1 rampaging_baloths
+drak2 | 4 taiga, 4 stomping_ground, 1 burnfallow, 6 forest, 1 mountain, 4 birds_of_paradise, 4 order_druid, 3 drakonyx, 4 flametongue_kavu, 4 reapers_forerunner, 4 lightning_bolt, 1 rampaging_baloths
+reev1 | 4 underground_sea, 4 watery_grave, 3 bayou, 2 tropical_island, 1 overgrown_tomb, 1 nightbower, 1 volmaw, 1 wrackroot, 4 clio_lady_of_the_depths, 4 counterspell, 3 protocol, 4 putrefy, 3 reapers_forerunner, 2 control_magic, 3 wall_of_blossoms
+reev2 | 4 underground_sea, 4 watery_grave, 3 bayou, 2 tropical_island, 1 overgrown_tomb, 1 nightbower, 1 volmaw, 1 wrackroot, 4 clio_lady_of_the_depths, 3 counterspell, 3 protocol, 4 putrefy, 4 vampire_nighthawk, 2 control_magic, 3 reapers_forerunner
+mill1 | 4 underground_sea, 4 watery_grave, 4 evolving_wilds, 3 island, 1 volmaw, 4 hedron_crab, 4 glimpse_the_unthinkable, 4 silt_spirit, 4 clio_lady_of_the_depths, 3 traumatizer, 3 counterspell, 2 control_magic
+mill2 | 4 underground_sea, 4 watery_grave, 4 evolving_wilds, 3 island, 1 volmaw, 4 hedron_crab, 4 glimpse_the_unthinkable, 4 clio_lady_of_the_depths, 4 vampire_nighthawk, 4 doom_blade, 4 counterspell
+undt1 | 4 underground_sea, 4 watery_grave, 4 evolving_wilds, 3 island, 1 volmaw, 4 hedron_crab, 4 glimpse_the_unthinkable, 4 tome_scour, 4 clio_lady_of_the_depths, 4 tidewall, 4 counterspell
+undt2 | 4 underground_sea, 4 watery_grave, 4 evolving_wilds, 2 island, 1 volmaw, 4 hedron_crab, 4 glimpse_the_unthinkable, 4 tome_scour, 4 clio_lady_of_the_depths, 4 traumatizer, 4 command_of_the_depths, 1 control_magic
+abys1 | 4 underground_sea, 4 watery_grave, 3 volcanic_island, 3 badlands, 1 volmaw, 1 tallyflame_court, 1 cairnbrand, 4 clio_lady_of_the_depths, 4 vampire_nighthawk, 4 command_of_the_depths, 3 flametongue_kavu, 2 abyssalume, 3 the_jet_witch, 3 lightning_bolt
+abys2 | 4 underground_sea, 4 watery_grave, 3 volcanic_island, 4 badlands, 1 volmaw, 1 cairnbrand, 4 clio_lady_of_the_depths, 4 vampire_nighthawk, 4 command_of_the_depths, 4 flametongue_kavu, 3 nekrataal, 4 lightning_bolt

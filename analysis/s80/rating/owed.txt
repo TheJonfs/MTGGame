@@ -1,0 +1,100 @@
+rating:forced — 97 pack cards are owed a forced run (seen under 500 times in sealed213, noise213, draft213, or carried):
+  Abyssalume: seen 101, limited 2.124
+  Aether Mutation: seen 174, limited 2.121
+  Aetherbolt: seen 124, limited 2.204
+  Altar of Dementia: seen 18, limited 1.994
+  Badlands: seen 292, limited 1.972
+  Barren Moor: seen 0, limited 1.188
+  Bayou: seen 330, limited 2.021
+  Brute Force: seen 37, limited 1.185
+  Cloudshift: seen 88, limited 1.221
+  Corontzasol: seen 68, limited 2.176
+  Curiosity: seen 95, limited 1.169
+  Daunting Terror: seen 409, limited 2.29
+  Drakonyx: seen 41, limited 2.152
+  Drakuseth, Maw of Flames: seen 312, limited 2.17
+  Drana, Kalastria Bloodchief: seen 445, limited 2.423
+  Duress: seen 169, limited 2.029
+  Entomb: seen 13, limited 1.98
+  Experimental Overload: seen 109, limited 2.069
+  Faldor, the Muster: seen 345, limited 1.946
+  Forgotten Cave: seen 0, limited 1.188
+  Frontier Outpost: seen 382, limited 1.945
+  Furnace Whelp: seen 342, limited 1.82
+  Glare of Subdual: seen 115, limited 2.112
+  Glory Hound: seen 431, limited 1.994
+  Goblin Grenade: seen 74, limited 2.038
+  Goblin Matron: seen 165, limited 1.977
+  Goblin Piker: seen 433, limited 1.126
+  Graceful Restoration: seen 366, limited 2.046
+  Gravitational Shift: seen 12, limited 2.004
+  Highland Ritual: seen 0, limited 1.188
+  Hydroilaur: seen 250, limited 2.348
+  Intuitive Mastery: seen 25, limited 2.136
+  Isaura, the Levy: seen 436, limited 2.285
+  Library of Alexandria: seen 0, limited 2.094
+  Lonely Sandbar: seen 0, limited 1.188
+  Lumen, the Hearth Fire: seen 151, limited 2.221
+  Meliyan, the Torment: seen 13, limited 2.1
+  Merfolk Looter: seen 359, limited 1.246
+  Molten Rain: seen 28, limited 1.935
+  Mystic Snake: seen 138, limited 2.033
+  Odile, the Tallyflame: seen 0, limited 2.094
+  Orcish Lumberjack: seen 14, limited 1.167
+  Ovna, the Enchantress: seen 150, limited 2.064
+  Phyrexian Purge: seen 233, limited 2.266
+  Plateau: seen 103, limited 2.099
+  Poison-Tip Archer: seen 367, limited 2.232
+  Powerstone Minefield: seen 0, limited 2.094
+  Prey Upon: seen 126, limited 1.088
+  Putrefy: seen 304, limited 2.215
+  Reya Dawnbringer: seen 11, limited 2.093
+  Rumbling Baloth: seen 434, limited 1.825
+  Sacred Helix: seen 167, limited 2.044
+  Sapwell Dryad: seen 60, limited 2.019
+  Savage Twister: seen 157, limited 2.212
+  Savannah: seen 350, limited 2.143
+  Scepter of Dominance: seen 170, limited 1.982
+  Secluded Steppe: seen 0, limited 1.188
+  Seraphina, the Initiative: seen 328, limited 2.587
+  Shadow Summoning: seen 109, limited 2.075
+  Shevelport Quartermaster: seen 291, limited 1.584
+  Skirk Prospector: seen 75, limited 1.177
+  Static Sphere: seen 0, limited 2.094
+  Taiga: seen 185, limited 1.926
+  Tainted Phoenix: seen 66, limited 2.102
+  Temporal Spring: seen 93, limited 2.126
+  Terrain Collapse: seen 0, limited 2.094
+  The Bailiff: seen 0, limited 2.094
+  The Dredger: seen 17, limited 2.074
+  The Fordkeeper: seen 0, limited 2.094
+  The Jet Witch: seen 382, limited 2.1
+  The Pearl Cleric: seen 0, limited 2.094
+  The Reaper: seen 16, limited 2.154
+  The Reeve: seen 13, limited 2.126
+  The Ruby Tyrant: seen 291, limited 2.214
+  The Sower: seen 29, limited 2.039
+  The Stoker: seen 0, limited 2.094
+  The Unwinder: seen 0, limited 2.094
+  The Usher: seen 0, limited 2.094
+  The Warden: seen 110, limited 2.025
+  Thought Replacement: seen 114, limited 1.971
+  Thundersnake: seen 48, limited 2.026
+  Tome Scour: seen 163, limited 1.24
+  Tormod's Crypt: seen 15, limited 2.015
+  Tranquil Thicket: seen 0, limited 1.188
+  Tropical Island: seen 218, limited 2.165
+  Tundra: seen 473, limited 2.335
+  Underground Sea: seen 366, limited 2.242
+  Undermine: seen 58, limited 2.111
+  Valakut, the Molten Pinnacle: seen 0, limited 1.999
+  Vindicate: seen 413, limited 2.272
+  Volcanic Island: seen 322, limited 2.172
+  Voracious Cobra: seen 77, limited 2.159
+  Wall of Razors: seen 32, limited 1.967
+  Waste Not: seen 25, limited 1.975
+  Wheel of Fortune: seen 411, limited 1.806
+  Yuloke, the Animus: seen 215, limited 2.055
+  Zinnia, the Undertow: seen 468, limited 1.95
+
+--force abyssalume,aether_mutation,aetherbolt,altar_of_dementia,badlands,barren_moor,bayou,brute_force,cloudshift,corontzasol,curiosity,daunting_terror,drakonyx,drakuseth_maw_of_flames,drana_kalastria_bloodchief,duress,entomb,experimental_overload,faldor_the_muster,forgotten_cave,frontier_outpost,furnace_whelp,glare_of_subdual,glory_hound,goblin_grenade,goblin_matron,goblin_piker,graceful_restoration,gravitational_shift,highland_ritual,hydroilaur,intuitive_mastery,isaura_the_levy,library_of_alexandria,lonely_sandbar,lumen_the_hearth_fire,meliyan_the_torment,merfolk_looter,molten_rain,mystic_snake,odile_the_tallyflame,orcish_lumberjack,ovna_the_enchantress,phyrexian_purge,plateau,poison_tip_archer,powerstone_minefield,prey_upon,putrefy,reya_dawnbringer,rumbling_baloth,sacred_helix,sapwell_dryad,savage_twister,savannah,scepter_of_dominance,secluded_steppe,seraphina_the_initiative,shadow_summoning,shevelport_quartermaster,skirk_prospector,static_sphere,taiga,tainted_phoenix,temporal_spring,terrain_collapse,the_bailiff,the_dredger,the_fordkeeper,the_jet_witch,the_pearl_cleric,the_reaper,the_reeve,the_ruby_tyrant,the_sower,the_stoker,the_unwinder,the_usher,the_warden,thought_replacement,thundersnake,tome_scour,tormods_crypt,tranquil_thicket,tropical_island,tundra,underground_sea,undermine,valakut_the_molten_pinnacle,vindicate,volcanic_island,voracious_cobra,wall_of_razors,waste_not,wheel_of_fortune,yuloke_the_animus,zinnia_the_undertow

@@ -1,0 +1,11 @@
+w_skies        all  44.2 ± 3.8 | built  44.8 ± 4.8 | seeds  43.3 ± 6.3 | corona 43 drakon 52 hydror 28 abyssa 42 rabble 70 muster 62 reeve 20 marduc 37 pall 45 counte 47 mill 42
+w_angels       all  44.1 ± 3.8 | built  42.9 ± 4.8 | seeds  46.2 ± 6.3 | corona 48 drakon 42 hydror 33 abyssa 48 rabble 63 muster 53 reeve 18 marduc 48 pall 42 counte 43 mill 45
+w_weenie       all  53.9 ± 3.8 | built  51.4 ± 4.8 | seeds  58.3 ± 6.3 | corona 60 drakon 58 hydror 50 abyssa 48 rabble 75 muster 43 reeve 28 marduc 62 pall 43 counte 62 mill 63
+b_removal      all  41.8 ± 3.8 | built  39.0 ± 4.8 | seeds  46.7 ± 6.3 | corona 58 drakon 53 hydror 48 abyssa 37 rabble 67 muster 43 reeve 18 marduc 32 pall 12 counte 50 mill 42
+b_barrow       all  50.9 ± 3.8 | built  41.0 ± 4.8 | seeds  68.3 ± 6.3 | corona 65 drakon 28 hydror 67 abyssa 63 rabble 48 muster 33 reeve 42 marduc 45 pall 23 counte 70 mill 75
+b_count        all  51.5 ± 3.8 | built  46.2 ± 4.8 | seeds  60.8 ± 6.3 | corona 58 drakon 58 hydror 43 abyssa 53 rabble 58 muster 60 reeve 33 marduc 40 pall 30 counte 65 mill 67
+g_auras        all  62.4 ± 3.8 | built  57.1 ± 4.8 | seeds  71.7 ± 6.3 | corona 87 drakon 55 hydror 75 abyssa 62 rabble 57 muster 50 reeve 48 marduc 62 pall 53 counte 63 mill 75
+g_alpha        all  65.4 ± 3.8 | built  58.9 ± 4.8 | seeds  76.7 ± 6.3 | corona 83 drakon 62 hydror 67 abyssa 77 rabble 56 muster 68 reeve 47 marduc 58 pall 55 counte 70 mill 77
+g_druid        all  63.3 ± 3.8 | built  58.1 ± 4.8 | seeds  72.5 ± 6.3 | corona 73 drakon 65 hydror 55 abyssa 63 rabble 57 muster 60 reeve 40 marduc 63 pall 67 counte 73 mill 80
+u_alpha        all  42.3 ± 3.8 | built  34.5 ± 4.8 | seeds  55.8 ± 6.3 | corona 35 drakon 37 hydror 40 abyssa 62 rabble 25 muster 35 reeve 30 marduc 35 pall 40 counte 68 mill 58
+111 s

@@ -1,0 +1,12 @@
+rabble-base    all  53.6 ± 3.8 | built  46.7 ± 5.7 | seeds  59.4 ± 5.2 | corona 35 drakon 50 hydror 47 silt 60 abyssa 55 muster 37 reeve 53 marduc 47 pall 63 counte 75 mill 68
+rabb1          all  66.1 ± 3.8 | built  60.7 ± 5.7 | seeds  70.6 ± 5.2 | corona 48 drakon 68 hydror 68 silt 73 abyssa 67 muster 45 reeve 65 marduc 57 pall 73 counte 82 mill 80
+rabb2          all  65.7 ± 3.8 | built  61.0 ± 5.7 | seeds  69.6 ± 5.2 | corona 52 drakon 60 hydror 68 silt 73 abyssa 72 muster 52 reeve 63 marduc 62 pall 70 counte 70 mill 80
+must3          all  69.8 ± 3.8 | built  66.0 ± 5.7 | seeds  73.1 ± 5.2 | corona 47 drakon 65 hydror 67 silt 73 abyssa 85 rabble 63 reeve 77 marduc 58 pall 68 counte 83 mill 82
+mard3          all  65.5 ± 3.8 | built  64.0 ± 5.7 | seeds  66.7 ± 5.2 | corona 63 drakon 65 hydror 65 silt 72 abyssa 63 rabble 63 muster 65 reeve 62 pall 58 counte 78 mill 65
+mard4          all  66.4 ± 3.8 | built  59.7 ± 5.7 | seeds  72.1 ± 5.2 | corona 61 drakon 62 hydror 52 silt 83 abyssa 67 rabble 55 muster 68 reeve 62 pall 58 counte 83 mill 80
+drak3          all  61.0 ± 3.8 | built  56.7 ± 5.7 | seeds  64.6 ± 5.2 | corona 57 hydror 62 silt 72 abyssa 66 rabble 60 muster 47 reeve 53 marduc 62 pall 65 counte 65 mill 63
+drak4          all  60.3 ± 3.8 | built  57.7 ± 5.7 | seeds  62.5 ± 5.2 | corona 48 hydror 55 silt 70 abyssa 68 rabble 56 muster 52 reeve 63 marduc 62 pall 50 counte 72 mill 67
+reev3          all  63.9 ± 3.8 | built  60.5 ± 5.7 | seeds  66.7 ± 5.2 | corona 65 drakon 55 hydror 60 silt 78 abyssa 55 rabble 64 muster 58 marduc 65 pall 62 counte 73 mill 67
+reev4          all  68.8 ± 3.8 | built  62.7 ± 5.7 | seeds  73.9 ± 5.2 | corona 67 drakon 65 hydror 62 silt 80 abyssa 72 rabble 67 muster 57 marduc 63 pall 73 counte 70 mill 82
+hydr3          all  61.1 ± 3.8 | built  58.0 ± 5.7 | seeds  63.8 ± 5.2 | corona 53 drakon 68 silt 73 abyssa 44 rabble 52 muster 65 reeve 50 marduc 55 pall 62 counte 72 mill 78
+hydr4          all  65.8 ± 3.8 | built  66.0 ± 5.7 | seeds  65.7 ± 5.2 | corona 62 drakon 75 silt 82 abyssa 49 rabble 63 muster 68 reeve 63 marduc 60 pall 65 counte 72 mill 65

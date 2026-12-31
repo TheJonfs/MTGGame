@@ -1,0 +1,17 @@
+monogreen       71.8  was -  | monobl 47 rabble 58 reeve 37 drakon 82 monowh 67 hydror 73 muster 80 marduc 67 pall 90 monobl 70 abyssa 77 counte 57 mill 93 corona 83 silt 98
+monoblack       67.6  was -  | monogr 53 rabble 70 reeve 37 drakon 63 monowh 67 hydror 55 muster 80 marduc 72 pall 55 monobl 77 abyssa 55 counte 78 mill 80 corona 83 silt 88
+rabble          67.1  was 75.5  | monogr 42 monobl 30 reeve 70 drakon 77 monowh 32 hydror 75 muster 69 marduc 67 pall 60 monobl 70 abyssa 69 counte 87 mill 92 corona 67 silt 100
+reeve           63.9  was 59  | monogr 63 monobl 63 rabble 30 drakon 50 monowh 77 hydror 52 muster 58 marduc 45 pall 57 monobl 63 abyssa 62 counte 85 mill 87 corona 83 silt 83
+drakonyx        56.4  was 67.3  | monogr 18 monobl 37 rabble 23 reeve 50 monowh 42 hydror 62 muster 65 marduc 55 pall 67 monobl 50 abyssa 67 counte 67 mill 82 corona 73 silt 90
+monowhite       56.2  was -  | monogr 33 monobl 33 rabble 68 reeve 23 drakon 58 hydror 43 muster 55 marduc 65 pall 85 monobl 60 abyssa 33 counte 55 mill 72 corona 68 silt 90
+hydrorock       54.8  was 55.6  | monogr 27 monobl 45 rabble 25 reeve 48 drakon 38 monowh 57 muster 40 marduc 47 pall 30 monobl 70 abyssa 72 counte 80 mill 83 corona 85 silt 75
+muster          52.9  was 57.1  | monogr 20 monobl 20 rabble 31 reeve 42 drakon 35 monowh 45 hydror 60 marduc 68 pall 73 monobl 62 abyssa 53 counte 63 mill 78 corona 62 silt 82
+marducontrol    50.2  was 58.1  | monogr 33 monobl 28 rabble 33 reeve 55 drakon 45 monowh 35 hydror 53 muster 32 pall 33 monobl 58 abyssa 60 counte 63 mill 65 corona 75 silt 83
+pall            49.7  was 56  | monogr 10 monobl 45 rabble 40 reeve 43 drakon 33 monowh 15 hydror 70 muster 27 marduc 67 monobl 50 abyssa 73 counte 43 mill 53 corona 85 silt 90
+monoblue        47.9  was -  | monogr 30 monobl 23 rabble 30 reeve 37 drakon 50 monowh 40 hydror 30 muster 38 marduc 42 pall 50 abyssa 57 counte 58 mill 80 corona 58 silt 95
+abyssalume      44.6  was 42.1  | monogr 23 monobl 45 rabble 31 reeve 38 drakon 33 monowh 67 hydror 28 muster 47 marduc 40 pall 27 monobl 43 counte 78 mill 68 corona 33 silt 67
+countersnake    36.7  was 36.8  | monogr 43 monobl 22 rabble 13 reeve 15 drakon 33 monowh 45 hydror 20 muster 37 marduc 37 pall 57 monobl 42 abyssa 22 mill 50 corona 75 silt 40
+mill            29.8  was 32.1  | monogr 7 monobl 20 rabble 8 reeve 13 drakon 18 monowh 28 hydror 17 muster 22 marduc 35 pall 47 monobl 20 abyssa 32 counte 50 corona 65 silt 65
+corona          29.6  was 31.7  | monogr 17 monobl 17 rabble 33 reeve 17 drakon 27 monowh 32 hydror 15 muster 38 marduc 25 pall 15 monobl 42 abyssa 67 counte 25 mill 35 silt 40
+silt            20.9  was 28.6  | monogr 2 monobl 12 rabble 0 reeve 17 drakon 10 monowh 10 hydror 25 muster 18 marduc 17 pall 10 monobl 5 abyssa 33 counte 60 mill 35 corona 60
+538 s

@@ -1,0 +1,156 @@
+
+skies — its fifteen (registered): 2 control_magic, 2 disenchant, 2 essence_scatter, 3 tormods_crypt, 1 swords_to_plowshares, 2 wrath_of_god, 2 wave_of_reckoning, 1 retribution_of_the_meek
+  vs thicket: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell
+  vs uwskies: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [sweepers] wrath_of_god for youthful_valkyrie; wave_of_reckoning for youthful_valkyrie  [creatureCounters] essence_scatter for counterspell  [blockers] youthful_valkyrie for plumecreed_escort; youthful_valkyrie for plumecreed_escort
+  vs countersnake: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [creatureCounters] essence_scatter for counterspell  [blockers] youthful_valkyrie for plumecreed_escort
+  vs auras: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [sweepers] wrath_of_god for youthful_valkyrie; wave_of_reckoning for youthful_valkyrie  [creatureCounters] essence_scatter for counterspell
+  vs wurmspeaker: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [sweepers] wrath_of_god for youthful_valkyrie; wave_of_reckoning for youthful_valkyrie  [creatureCounters] essence_scatter for counterspell
+  vs wskies: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [sweepers] wrath_of_god for youthful_valkyrie; wave_of_reckoning for youthful_valkyrie  [creatureCounters] essence_scatter for counterspell  [blockers] youthful_valkyrie for plumecreed_escort; youthful_valkyrie for plumecreed_escort
+  vs locks: nothing
+  vs sower: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [creatureCounters] essence_scatter for counterspell  [blockers] youthful_valkyrie for plumecreed_escort
+  vs hexaura: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell
+  vs sourworms: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [sweepers] wrath_of_god for youthful_valkyrie; wave_of_reckoning for youthful_valkyrie  [creatureCounters] essence_scatter for counterspell
+  vs silt: [creatures] swords_to_plowshares for youthful_valkyrie  [counters] control_magic for counterspell; control_magic for counterspell; wrath_of_god for counterspell  [sweepers] wrath_of_god for youthful_valkyrie; wave_of_reckoning for youthful_valkyrie  [creatureCounters] essence_scatter for counterspell  [blockers] youthful_valkyrie for plumecreed_escort; youthful_valkyrie for plumecreed_escort
+
+thicket — its fifteen: 2 airship_crash, 2 clutch_guard, 1 disenchant, 1 domain_pouncer, 1 earthrise, 3 swords_to_plowshares, 2 tormods_crypt, 1 wall_of_reverence, 2 wrath_of_god
+  vs skies: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs uwskies: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs countersnake: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs auras: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose  [creatures] swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] wall_of_reverence for pacifism
+  vs wurmspeaker: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+  vs wskies: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs locks: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs sower: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+  vs hexaura: [relics] airship_crash for spirit_link; airship_crash for blurred_mongoose  [creatures] swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose
+  vs sourworms: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] wall_of_reverence for blurred_mongoose
+  vs silt: [creatures] swords_to_plowshares for spirit_link; swords_to_plowshares for blurred_mongoose; swords_to_plowshares for blurred_mongoose  [blockers] domain_pouncer for blurred_mongoose; wall_of_reverence for blurred_mongoose
+
+uwskies — its fifteen (registered): 1 arcane_collector, 2 disenchant, 2 essence_scatter, 2 protocol, 1 tormods_crypt, 1 wall_of_air, 1 wall_of_reverence, 2 wave_of_reckoning, 3 retribution_of_the_meek
+  vs skies: [counters] protocol for counterspell; protocol for counterspell; arcane_collector for counterspell  [creatureCounters] essence_scatter for counterspell  [blockers] wall_of_reverence for plumecreed_escort; wall_of_air for plumecreed_escort
+  vs thicket: [guide] retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares  [counters] protocol for counterspell; protocol for counterspell; arcane_collector for counterspell
+  vs countersnake: [counters] protocol for counterspell; protocol for counterspell; arcane_collector for counterspell  [creatureCounters] essence_scatter for counterspell  [blockers] wall_of_reverence for plumecreed_escort; wall_of_air for plumecreed_escort
+  vs auras: [guide] retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares  [counters] protocol for counterspell; protocol for counterspell; arcane_collector for counterspell  [creatureCounters] essence_scatter for counterspell  [blockers] wall_of_reverence for youthful_valkyrie; wall_of_air for youthful_valkyrie
+  vs wurmspeaker: [counters] protocol for counterspell; protocol for counterspell; arcane_collector for counterspell  [creatureCounters] essence_scatter for counterspell
+  vs wskies: [counters] protocol for counterspell; protocol for counterspell; arcane_collector for counterspell  [creatureCounters] essence_scatter for counterspell  [blockers] wall_of_reverence for plumecreed_escort; wall_of_air for plumecreed_escort
+  vs locks: [blockers] wall_of_reverence for plumecreed_escort; wall_of_air for plumecreed_escort
+  vs sower: [counters] protocol for counterspell; protocol for counterspell; arcane_collector for counterspell  [creatureCounters] essence_scatter for counterspell  [blockers] wall_of_reverence for plumecreed_escort; wall_of_air for plumecreed_escort
+  vs hexaura: [guide] retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares  [counters] protocol for counterspell; protocol for counterspell; arcane_collector for counterspell
+  vs sourworms: [counters] protocol for counterspell; protocol for counterspell; arcane_collector for counterspell  [creatureCounters] essence_scatter for counterspell  [blockers] wall_of_reverence for youthful_valkyrie; wall_of_air for youthful_valkyrie
+  vs silt: [counters] protocol for counterspell; protocol for counterspell; arcane_collector for counterspell  [creatureCounters] essence_scatter for counterspell  [blockers] wall_of_reverence for plumecreed_escort; wall_of_air for plumecreed_escort
+
+countersnake — its fifteen (registered): 4 tormods_crypt, 1 tidewall, 1 wall_of_blossoms, 1 deadly_recluse, 1 treetop_snarespinner, 1 wall_of_reverence, 2 temporal_spring, 2 protocol, 2 essence_scatter
+  vs skies: [counters] temporal_spring for counterspell; temporal_spring for counterspell; tidewall for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb  [blockers] wall_of_reverence for wall_of_blossoms; deadly_recluse for wall_of_blossoms
+  vs thicket: [counters] temporal_spring for counterspell; temporal_spring for counterspell; tidewall for counterspell  [steal] protocol for deadly_recluse; protocol for deadly_recluse
+  vs uwskies: [counters] temporal_spring for counterspell; temporal_spring for counterspell; tidewall for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb  [blockers] wall_of_reverence for wall_of_blossoms; deadly_recluse for wall_of_blossoms
+  vs auras: [counters] temporal_spring for counterspell; temporal_spring for counterspell; tidewall for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb  [blockers] wall_of_reverence for deadly_recluse; wall_of_blossoms for deadly_recluse
+  vs wurmspeaker: [counters] temporal_spring for counterspell; temporal_spring for counterspell; tidewall for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs wskies: [counters] temporal_spring for counterspell; temporal_spring for counterspell; tidewall for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb  [blockers] wall_of_reverence for wall_of_blossoms; deadly_recluse for wall_of_blossoms
+  vs locks: [blockers] tidewall for wall_of_blossoms; wall_of_reverence for wall_of_blossoms
+  vs sower: [counters] temporal_spring for counterspell; temporal_spring for counterspell; tidewall for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb  [steal] protocol for deadly_recluse; protocol for deadly_recluse  [blockers] wall_of_reverence for wall_of_blossoms; deadly_recluse for wall_of_blossoms
+  vs hexaura: [counters] temporal_spring for counterspell; temporal_spring for counterspell; tidewall for counterspell
+  vs sourworms: [counters] temporal_spring for counterspell; temporal_spring for counterspell; tidewall for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb  [steal] protocol for deadly_recluse; protocol for deadly_recluse  [blockers] wall_of_reverence for restoration_angel; wall_of_blossoms for restoration_angel
+  vs silt: [counters] temporal_spring for counterspell; temporal_spring for counterspell; tidewall for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb  [blockers] wall_of_reverence for wall_of_blossoms; deadly_recluse for wall_of_blossoms
+
+auras — its fifteen: 4 airship_crash, 2 clutch_guard, 1 deadly_recluse, 1 domain_pouncer, 1 earthrise, 1 mox_emerald, 1 mox_pearl, 1 mox_sapphire, 1 the_emerald_keeper, 2 tormods_crypt
+  vs skies: [creatures] airship_crash for centaur_courser; airship_crash for centaur_courser  [blockers] domain_pouncer for blanchwood_armor; deadly_recluse for blanchwood_armor
+  vs thicket: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser
+  vs uwskies: [creatures] airship_crash for centaur_courser; airship_crash for centaur_courser  [blockers] domain_pouncer for blanchwood_armor; deadly_recluse for blanchwood_armor
+  vs countersnake: [creatures] airship_crash for centaur_courser; airship_crash for centaur_courser  [blockers] domain_pouncer for blanchwood_armor; deadly_recluse for blanchwood_armor
+  vs wurmspeaker: [creatures] airship_crash for centaur_courser; airship_crash for centaur_courser
+  vs wskies: [creatures] airship_crash for centaur_courser; airship_crash for centaur_courser  [blockers] domain_pouncer for blanchwood_armor; deadly_recluse for blanchwood_armor
+  vs locks: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser  [blockers] domain_pouncer for blanchwood_armor; deadly_recluse for blanchwood_armor
+  vs sower: [creatures] airship_crash for centaur_courser; airship_crash for centaur_courser  [blockers] domain_pouncer for blanchwood_armor; deadly_recluse for blanchwood_armor
+  vs hexaura: [relics] airship_crash for centaur_courser; airship_crash for centaur_courser
+  vs sourworms: [creatures] airship_crash for centaur_courser; airship_crash for centaur_courser
+  vs silt: [creatures] airship_crash for centaur_courser; airship_crash for centaur_courser  [blockers] domain_pouncer for blanchwood_armor; deadly_recluse for blanchwood_armor
+
+wurmspeaker — its fifteen: 4 airship_crash, 2 clutch_guard, 1 domain_pouncer, 1 earthrise, 1 mox_pearl, 1 mox_sapphire, 2 the_emerald_keeper, 2 tormods_crypt, 1 wall_of_blossoms
+  vs skies: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] domain_pouncer for wood_elves; treetop_snarespinner for wood_elves
+  vs thicket: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner
+  vs uwskies: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] domain_pouncer for wood_elves; treetop_snarespinner for wood_elves
+  vs countersnake: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] domain_pouncer for wood_elves; treetop_snarespinner for wood_elves
+  vs auras: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner  [blockers] wall_of_blossoms for wood_elves
+  vs wskies: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] domain_pouncer for wood_elves; treetop_snarespinner for wood_elves
+  vs locks: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] domain_pouncer for wood_elves; treetop_snarespinner for wood_elves
+  vs sower: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] domain_pouncer for wood_elves; treetop_snarespinner for wood_elves
+  vs hexaura: [relics] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [creatures] airship_crash for treetop_snarespinner
+  vs sourworms: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] wall_of_blossoms for treetop_snarespinner
+  vs silt: [creatures] airship_crash for prey_upon; airship_crash for prey_upon; airship_crash for treetop_snarespinner  [blockers] domain_pouncer for wood_elves; treetop_snarespinner for wood_elves
+
+wskies — its fifteen (registered): 2 captain_of_the_watch, 2 disenchant, 2 glorious_anthem, 1 longbow_archer, 2 pacifism, 1 savannah_lions, 1 tormods_crypt, 1 wave_of_reckoning, 3 retribution_of_the_meek
+  vs skies: [blockers] longbow_archer for soul_warden
+  vs thicket: [guide] retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares
+  vs uwskies: [blockers] longbow_archer for soul_warden
+  vs countersnake: [blockers] longbow_archer for soul_warden
+  vs auras: [guide] retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares
+  vs wurmspeaker: nothing
+  vs locks: [blockers] longbow_archer for soul_warden
+  vs sower: [blockers] longbow_archer for soul_warden
+  vs hexaura: [guide] retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares; retribution_of_the_meek for swords_to_plowshares
+  vs sourworms: nothing
+  vs silt: [sweepers] wave_of_reckoning for youthful_valkyrie  [blockers] youthful_valkyrie for soul_warden; longbow_archer for soul_warden
+
+locks — its fifteen (registered): 2 essence_scatter, 2 protocol, 3 tormods_crypt, 3 vigil_keeper, 2 disenchant, 1 wrath_of_god, 1 wave_of_reckoning, 1 retribution_of_the_meek
+  vs skies: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs thicket: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for divination
+  vs uwskies: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs countersnake: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs auras: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs wurmspeaker: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs wskies: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs sower: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs hexaura: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for divination
+  vs sourworms: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+  vs silt: [counters] wrath_of_god for counterspell; protocol for counterspell; protocol for counterspell  [sweepers] wave_of_reckoning for divination  [creatureCounters] essence_scatter for counterspell; essence_scatter for absorb
+
+sower — its fifteen (registered): 3 wrath_of_god, 3 tormods_crypt, 2 disenchant, 3 essence_scatter, 2 absorb, 2 retribution_of_the_meek
+  vs skies: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell; wrath_of_god for counterspell
+  vs thicket: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell; wrath_of_god for counterspell
+  vs uwskies: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell; wrath_of_god for counterspell
+  vs countersnake: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell; wrath_of_god for counterspell
+  vs auras: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell; wrath_of_god for counterspell
+  vs wurmspeaker: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell; wrath_of_god for counterspell
+  vs wskies: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell; wrath_of_god for counterspell
+  vs locks: nothing
+  vs hexaura: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell; wrath_of_god for counterspell
+  vs sourworms: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell; wrath_of_god for counterspell
+  vs silt: [counters] wrath_of_god for counterspell; wrath_of_god for counterspell; wrath_of_god for counterspell
+
+hexaura — its fifteen (registered): 3 tormods_crypt, 3 disenchant, 3 wall_of_blossoms, 3 penumbra_wurm, 3 retribution_of_the_meek
+  vs skies: nothing
+  vs thicket: nothing
+  vs uwskies: nothing
+  vs countersnake: nothing
+  vs auras: [blockers] wall_of_blossoms for pacifism; wall_of_blossoms for pacifism
+  vs wurmspeaker: nothing
+  vs wskies: nothing
+  vs locks: nothing
+  vs sower: nothing
+  vs sourworms: [blockers] wall_of_blossoms for pacifism; wall_of_blossoms for pacifism
+  vs silt: nothing
+
+sourworms — its fifteen (registered): 4 treetop_snarespinner, 4 deadly_recluse, 4 control_magic, 3 protocol
+  vs skies: nothing
+  vs thicket: nothing
+  vs uwskies: nothing
+  vs countersnake: [guide] control_magic for pelakka_wurm; control_magic for gaean_wurm; control_magic for baru_wurmspeaker; control_magic for baru_wurmspeaker
+  vs auras: nothing
+  vs wurmspeaker: nothing
+  vs wskies: nothing
+  vs locks: [guide] control_magic for pelakka_wurm; control_magic for gaean_wurm; control_magic for baru_wurmspeaker; control_magic for baru_wurmspeaker
+  vs sower: nothing
+  vs hexaura: nothing
+  vs silt: nothing
+
+silt — its fifteen (registered): 4 wave_of_reckoning, 4 control_magic, 4 banishing_cleric, 3 wall_of_blossoms
+  vs skies: nothing
+  vs thicket: [steal] control_magic for hedron_crab; control_magic for hedron_crab
+  vs uwskies: nothing
+  vs countersnake: [steal] control_magic for hedron_crab; control_magic for hedron_crab
+  vs auras: [blockers] wall_of_blossoms for hedron_crab; wall_of_blossoms for hedron_crab
+  vs wurmspeaker: nothing
+  vs wskies: nothing
+  vs locks: nothing
+  vs sower: [steal] control_magic for hedron_crab; control_magic for hedron_crab
+  vs hexaura: nothing
+  vs sourworms: [steal] control_magic for hedron_crab; control_magic for hedron_crab  [blockers] wall_of_blossoms for hedron_crab; wall_of_blossoms for hedron_crab

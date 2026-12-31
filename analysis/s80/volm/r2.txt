@@ -1,0 +1,10 @@
+stom3          all  65.2 ± 4.3 | built  58.0 ± 6.9 | seeds  69.7 ± 5.5 | mill 58 undert 70 undert 88 ubmill 92 abyssa 75 rabble 52 kindli 75 corona 72 drakon 28 hydror 55 counte 52 writ 70 reeve 60
+stom4          all  58.2 ± 4.3 | built  48.5 ± 6.9 | seeds  64.2 ± 5.5 | mill 55 undert 58 undert 75 ubmill 75 abyssa 65 rabble 52 kindli 69 corona 60 drakon 30 hydror 65 counte 60 writ 58 reeve 35
+drak3          all  48.7 ± 4.3 | built  50.0 ± 6.9 | seeds  47.8 ± 5.5 | mill 70 undert 60 undert 60 ubmill 72 abyssa 30 rabble 45 stompy 52 kindli 60 corona 20 hydror 42 counte 38 writ 45 reeve 38
+drak4          all  62.5 ± 4.3 | built  62.5 ± 6.9 | seeds  62.5 ± 5.5 | mill 72 undert 75 undert 65 ubmill 75 abyssa 70 rabble 48 stompy 58 kindli 72 corona 50 hydror 75 counte 52 writ 62 reeve 38
+reev3          all  57.3 ± 4.3 | built  49.0 ± 6.9 | seeds  62.5 ± 5.5 | mill 35 undert 35 undert 45 ubmill 92 abyssa 88 rabble 35 stompy 45 kindli 68 corona 68 drakon 42 hydror 52 counte 65 writ 75
+reev4          all  55.0 ± 4.3 | built  42.5 ± 6.9 | seeds  62.8 ± 5.5 | mill 12 undert 30 undert 35 ubmill 82 abyssa 78 rabble 45 stompy 58 kindli 58 corona 82 drakon 35 hydror 68 counte 60 writ 72
+mill3          all  71.3 ± 4.3 | built  68.0 ± 6.9 | seeds  73.4 ± 5.5 | undert 62 undert 70 ubmill 92 abyssa 98 rabble 32 stompy 45 kindli 72 corona 78 drakon 52 hydror 75 counte 82 writ 85 reeve 82
+mill4          all  68.8 ± 4.3 | built  62.5 ± 6.9 | seeds  72.8 ± 5.5 | undert 52 undert 70 ubmill 85 abyssa 82 rabble 38 stompy 48 kindli 78 corona 85 drakon 65 hydror 70 counte 88 writ 70 reeve 65
+undt3          all  66.9 ± 4.3 | built  67.0 ± 6.9 | seeds  66.9 ± 5.5 | mill 50 undert 68 ubmill 98 abyssa 88 rabble 32 stompy 55 kindli 38 corona 82 drakon 70 hydror 65 counte 70 writ 82 reeve 72
+abys3          all  61.7 ± 4.3 | built  50.0 ± 6.9 | seeds  69.1 ± 5.5 | mill 50 undert 48 undert 40 ubmill 92 rabble 52 stompy 68 kindli 92 corona 65 drakon 48 hydror 60 counte 75 writ 75 reeve 38

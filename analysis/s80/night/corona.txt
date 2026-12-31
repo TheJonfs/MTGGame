@@ -1,0 +1,2 @@
+corona-reg     all  57.6 ± 2.3 | built  42.5 ± 3.2 | seeds  75.6 ± 3.5 | drakon 45 hydror 37 silt 79 abyssa 77 rabble 55 muster 43 reeve 36 marduc 39 pall 72 counte 76 mill 74
+90 s

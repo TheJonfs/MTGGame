@@ -1,0 +1,136 @@
+muster-base    all  60.3 ± 3.8 | built  55.0 ± 5.7 | seeds  64.7 ± 5.2 | corona 45 drakon 50 hydror 58 silt 63 abyssa 63 rabble 63 reeve 52 marduc 52 pall 65 counte 75 mill 77
+must1          all  64.2 ± 3.8 | built  62.3 ± 5.7 | seeds  65.8 ± 5.2 | corona 47 drakon 60 hydror 57 silt 63 abyssa 73 rabble 63 reeve 75 marduc 57 pall 58 counte 75 mill 78
+must2          all  66.8 ± 3.8 | built  62.3 ± 5.7 | seeds  70.6 ± 5.2 | corona 57 drakon 53 hydror 63 silt 75 abyssa 72 rabble 65 reeve 70 marduc 60 pall 67 counte 75 mill 78
+marducontrol-base all  53.0 ± 3.8 | built  49.0 ± 5.7 | seeds  56.4 ± 5.2 | corona 43 drakon 50 hydror 48 silt 72 abyssa 72 rabble 53 muster 48 reeve 45 pall 42 counte 50 mill 60
+mard1          all  57.5 ± 3.8 | built  52.7 ± 5.7 | seeds  61.5 ± 5.2 | corona 52 drakon 53 hydror 42 silt 73 abyssa 54 rabble 55 muster 52 reeve 62 pall 50 counte 70 mill 70
+mard2          all  69.1 ± 3.8 | built  66.0 ± 5.7 | seeds  71.7 ± 5.2 | corona 63 drakon 67 hydror 63 silt 78 abyssa 68 rabble 63 muster 72 reeve 65 pall 65 counte 80 mill 75
+drakonyx-base  all  54.4 ± 3.8 | built  48.0 ± 5.7 | seeds  59.7 ± 5.2 | corona 42 hydror 47 silt 73 abyssa 57 rabble 50 muster 50 reeve 43 marduc 50 pall 60 counte 55 mill 72
+drak1          all  63.9 ± 3.8 | built  59.7 ± 5.7 | seeds  67.5 ± 5.2 | corona 58 hydror 53 silt 72 abyssa 63 rabble 65 muster 53 reeve 65 marduc 62 pall 65 counte 75 mill 72
+drak2          all  63.0 ± 3.8 | built  56.7 ± 5.7 | seeds  68.3 ± 5.2 | corona 57 hydror 53 silt 73 abyssa 72 rabble 55 muster 55 reeve 58 marduc 62 pall 63 counte 72 mill 73
+('rabble-base', 'aggro', 'reeve', '91') :25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:642:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'analysis/s80/night/d/rabble-base.side.json'
+}
+
+Node.js v26.0.0
+
+('rabble-base', 'aggro', 'muster', '91') :25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:642:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'analysis/s80/night/d/rabble-base.side.json'
+}
+
+Node.js v26.0.0
+
+('rabble-base', 'aggro', 'corona', '91') :25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:642:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'analysis/s80/night/d/rabble-base.side.json'
+}
+
+Node.js v26.0.0
+
+('rabble-base', 'aggro', 'abyssalume', '91') :25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:642:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'analysis/s80/night/d/rabble-base.side.json'
+}
+
+Node.js v26.0.0
+
+('rabble-base', 'aggro', 'drakonyx', '91') :25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:642:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'analysis/s80/night/d/rabble-base.side.json'
+}
+
+Node.js v26.0.0
+
+('rabble-base', 'aggro', 'marducontrol', '91') :25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:642:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'analysis/s80/night/d/rabble-base.side.json'
+}
+
+Node.js v26.0.0
+
+('rabble-base', 'aggro', 'silt', '91') :25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:642:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'analysis/s80/night/d/rabble-base.side.json'
+}
+
+Node.js v26.0.0
+
+('rabble-base', 'aggro', 'pall', '91') :25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:642:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'analysis/s80/night/d/rabble-base.side.json'
+}
+
+Node.js v26.0.0
+
+('rabble-base', 'aggro', 'hydrorock', '91') :25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:642:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'analysis/s80/night/d/rabble-base.side.json'
+}
+
+Node.js v26.0.0
+
+('rabble-base', 'aggro', 'countersnake', '91') :25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:642:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'analysis/s80/night/d/rabble-base.side.json'
+}
+
+Node.js v26.0.0
+
+('rabble-base', 'aggro', 'mill', '91') :25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:642:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'analysis/s80/night/d/rabble-base.side.json'
+}
+
+Node.js v26.0.0
+
+reeve-base     all  56.2 ± 3.8 | built  50.3 ± 5.7 | seeds  61.1 ± 5.2 | corona 50 drakon 57 hydror 45 silt 78 abyssa 65 rabble 47 muster 48 marduc 55 pall 45 counte 65 mill 63
+reev1          all  67.3 ± 3.8 | built  61.7 ± 5.7 | seeds  71.9 ± 5.2 | corona 68 drakon 62 hydror 67 silt 82 abyssa 63 rabble 67 muster 55 marduc 58 pall 70 counte 77 mill 72
+reev2          all  62.3 ± 3.8 | built  57.0 ± 5.7 | seeds  66.7 ± 5.2 | corona 57 drakon 50 hydror 55 silt 78 abyssa 63 rabble 65 muster 53 marduc 62 pall 65 counte 67 mill 70
+hydrorock-base all  58.6 ± 3.8 | built  51.0 ± 5.7 | seeds  65.0 ± 5.2 | corona 53 drakon 53 silt 73 abyssa 58 rabble 53 muster 42 reeve 55 marduc 52 pall 63 counte 82 mill 60
+hydr1          all  63.9 ± 3.8 | built  59.8 ± 5.7 | seeds  67.4 ± 5.2 | corona 63 drakon 69 silt 85 abyssa 52 rabble 60 muster 63 reeve 57 marduc 50 pall 58 counte 78 mill 67
+hydr2          all  62.0 ± 3.8 | built  58.0 ± 5.7 | seeds  65.3 ± 5.2 | corona 62 drakon 65 silt 73 abyssa 60 rabble 67 muster 52 reeve 45 marduc 62 pall 68 counte 73 mill 55
