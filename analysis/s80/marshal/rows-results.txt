@@ -1,0 +1,42 @@
+## burnfallow:monowhite anthem (glorious_anthem:4:marshal_of_the_pure) seed 91
+matches 55.4 -> 61.5  +6.1 +/- 1.7   | game one 55.2 -> 60.4  +5.1 +/- 1.5   | later 53.2 -> 57.1  +3.9 +/- 2.3 (unpaired)   | n 2400
+by opponent: monogreen 36->54 (+18), mill 66->81 (+16), countersnake 53->67 (+14), monoblue 57->70 (+13), marducontrol 62->75 (+12), hydrorock 42->52 (+10), abyssalume 34->41 (+7), silt 89->95 (+6), reeve 24->29 (+6), rabble 66->71 (+5), monoblack 29->32 (+4), pall 88->91 (+3), drakonyx 62->62 (+1), muster 50->48 (-2), corona 74->53 (-21)
+pairings lost clear of error: corona -21+/-7
+ADR-168: CLEARS (estimate +6.1, lower bound +4.4)
+
+## burnfallow:monowhite king (king_of_the_plains:4:marshal_of_the_pure) seed 91
+matches 55.4 -> 63.1  +7.7 +/- 1.8   | game one 55.2 -> 60.5  +5.3 +/- 1.5   | later 53.2 -> 58.5  +5.3 +/- 2.3 (unpaired)   | n 2400
+by opponent: mill 66->88 (+22), countersnake 53->72 (+19), reeve 24->42 (+19), monoblue 57->71 (+14), monogreen 36->49 (+12), monoblack 29->40 (+11), silt 89->99 (+10), hydrorock 42->51 (+9), abyssalume 34->42 (+9), marducontrol 62->68 (+5), muster 50->51 (+1), drakonyx 62->63 (+1), pall 88->86 (-2), corona 74->68 (-6), rabble 66->55 (-11)
+pairings lost clear of error: rabble -11+/-8
+ADR-168: CLEARS (estimate +7.7, lower bound +5.9)
+
+## burnfallow:monowhite keeper (vigil_keeper:4:marshal_of_the_pure) seed 91
+matches 55.4 -> 60.7  +5.4 +/- 1.7   | game one 55.2 -> 58.6  +3.4 +/- 1.5   | later 53.2 -> 57.3  +4.1 +/- 2.3 (unpaired)   | n 2400
+by opponent: mill 66->86 (+21), monogreen 36->55 (+19), countersnake 53->67 (+14), monoblack 29->42 (+13), reeve 24->36 (+12), silt 89->98 (+9), monoblue 57->66 (+9), marducontrol 62->66 (+3), hydrorock 42->45 (+3), abyssalume 34->37 (+3), drakonyx 62->62 (+1), muster 50->50 (+0), rabble 66->61 (-5), corona 74->67 (-7), pall 88->74 (-14)
+pairings lost clear of error: corona -7+/-6, pall -14+/-6
+ADR-168: CLEARS (estimate +5.4, lower bound +3.6)
+
+## abzan:wskies vitalist (vitalist:4:marshal_of_the_pure) seed 91
+matches 52.2 -> 54.7  +2.4 +/- 2.0   | game one 53.3 -> 56.4  +3.1 +/- 1.8   | later 50.5 -> 51.9  +1.4 +/- 2.9 (unpaired)   | n 1600
+by opponent: warden 21->34 (+12), chancel 18->24 (+6), thicket 77->82 (+5), levy 61->65 (+4), bwmassacrats 56->61 (+4), auras 58->61 (+3), bfh 72->74 (+1), abzantokens 56->54 (-2), roll 49->46 (-3), bw 54->47 (-8)
+pairings lost clear of error: bw -8+/-7
+ADR-168: CLEARS (estimate +2.4, lower bound +0.5); second seed owed
+
+## abzan:wskies king (king_of_the_plains:4:marshal_of_the_pure) seed 91
+matches 52.2 -> 50.7  -1.6 +/- 2.2   | game one 53.3 -> 52.8  -0.5 +/- 2.0   | later 50.5 -> 48.9  -1.6 +/- 2.9 (unpaired)   | n 1600
+by opponent: warden 21->31 (+9), auras 58->63 (+5), chancel 18->21 (+3), thicket 77->78 (+1), bwmassacrats 56->57 (+1), bfh 72->72 (-1), abzantokens 56->54 (-2), roll 49->40 (-9), bw 54->45 (-9), levy 61->47 (-14)
+pairings lost clear of error: bw -9+/-8, levy -14+/-9, roll -9+/-7
+ADR-168: below (estimate -1.6, lower bound -3.8)
+
+## bant:wskies vitalist (vitalist:4:marshal_of_the_pure) seed 91
+matches 46.1 -> 47.6  +1.5 +/- 1.9   | game one 49.5 -> 47.6  -1.9 +/- 1.7   | later 46.2 -> 48.4  +2.2 +/- 2.7 (unpaired)   | n 1760
+by opponent: silt 46->67 (+21), thicket 64->74 (+10), auras 59->64 (+6), hexaura 67->71 (+4), sower 12->12 (+1), locks 16->16 (+0), wurmspeaker 64->63 (-1), sourworms 54->52 (-2), countersnake 37->34 (-3), skies 30->26 (-4), uwskies 59->44 (-14)
+pairings lost clear of error: uwskies -14+/-9
+ADR-168: below (estimate +1.5, lower bound -0.4)
+
+## bant:wskies resto (restoration_angel:4:marshal_of_the_pure) seed 91
+matches 46.1 -> 49.3  +3.2 +/- 2.1   | game one 49.5 -> 52.0  +2.5 +/- 1.8   | later 46.2 -> 48.0  +1.8 +/- 2.7 (unpaired)   | n 1760
+by opponent: silt 46->72 (+26), thicket 64->70 (+6), countersnake 37->43 (+6), auras 59->63 (+4), sourworms 54->57 (+3), wurmspeaker 64->66 (+2), sower 12->13 (+1), hexaura 67->67 (+0), uwskies 59->56 (-3), locks 16->12 (-4), skies 30->23 (-7)
+pairings lost clear of error: skies -7+/-7
+ADR-168: CLEARS (estimate +3.2, lower bound +1.2); second seed owed
+

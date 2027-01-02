@@ -1,0 +1,6 @@
+burnfallow:monowhite anthem: 56.5 -> 62.4  +5.9+/-1.2 [s91 +6.1+/-1.7, s173 +5.7+/-1.7] CLEARS  ! corona -18+/-5
+burnfallow:monowhite king: 56.5 -> 64.0  +7.5+/-1.2 [s91 +7.7+/-1.8, s173 +7.2+/-1.7] CLEARS  ! rabble -9+/-5, corona -8+/-4
+burnfallow:monowhite keeper: 56.5 -> 62.0  +5.5+/-1.2 [s91 +5.4+/-1.7, s173 +5.6+/-1.7] CLEARS  ! pall -12+/-4, corona -7+/-5, rabble -6+/-4
+abzan:wskies vitalist: 51.8 -> 53.7  +1.9+/-1.4 [s91 +2.4+/-2.0, s173 +1.3+/-1.9] below  ! bw -10+/-5
+bant:wskies vitalist: 46.4 -> 47.8  +1.3+/-1.4 [s91 +1.5+/-1.9, s173 +1.1+/-1.9] below  ! uwskies -14+/-6, countersnake -6+/-5
+bant:wskies resto: 46.4 -> 49.6  +3.2+/-1.5 [s91 +3.2+/-2.1, s173 +3.1+/-2.1] CLEARS  ! locks -6+/-4

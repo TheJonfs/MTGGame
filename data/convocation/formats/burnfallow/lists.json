@@ -1635,7 +1635,7 @@
    "title": "Mono-White Weenie (W)",
    "archetype": "aggro",
    "poolAt": 340,
-   "source": "S80 (built for the gate, 2026-12-30): from the Muster cut to white, with four King of the Plains, Vigil Keepers and Emeria Angels under four Glorious Anthem on twenty-two Plains. 56.1 ± 2.3 in matches against the field as it stood (160 a pairing, two seeds), 59 against the Rabble. The King is worth +2.1 ± 1.5 over Restoration Angel. White Skies as Peasant has it made 44 there. The fifteen is the field builder's.",
+   "source": "S80 (built for the gate, 2026-12-30): from the Muster cut to white, with four King of the Plains, Vigil Keepers and Emeria Angels under four Glorious Anthem on twenty-two Plains. 56.1 ± 2.3 in matches against the field as it stood (160 a pairing, two seeds), 59 against the Rabble. The King is worth +2.1 ± 1.5 over Restoration Angel. White Skies as Peasant has it made 44 there. The fifteen is the field builder's. After S80 (Chris's word, 2027-01-01): four Marshal of the Pure for the four Glorious Anthem (+5.9 ± 1.2, two seeds; the King's place was worth +7.5, but the cycle's own card stays in the cycle's format).",
    "decklist": [
     {
      "cardId": "plains",
@@ -1670,7 +1670,7 @@
      "count": 2
     },
     {
-     "cardId": "glorious_anthem",
+     "cardId": "marshal_of_the_pure",
      "count": 4
     },
     {

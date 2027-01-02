@@ -1,102 +1,102 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-31",
+ "when": "2027-01-01",
  "matchesAPairing": 60,
  "byList": {
   "abyssalume": {
-   "matches": 44.9,
+   "matches": 44.7,
    "gameOne": 45.2,
-   "later": 46.9,
+   "later": 46.6,
    "n": 900
   },
   "corona": {
-   "matches": 29.4,
-   "gameOne": 36.2,
-   "later": 35.4,
+   "matches": 30.7,
+   "gameOne": 36.7,
+   "later": 36.7,
    "n": 900
   },
   "countersnake": {
-   "matches": 38.1,
-   "gameOne": 40.6,
-   "later": 41.7,
+   "matches": 36.8,
+   "gameOne": 39.8,
+   "later": 41.1,
    "n": 900
   },
   "drakonyx": {
-   "matches": 56.7,
-   "gameOne": 56.5,
-   "later": 54.4,
+   "matches": 56.4,
+   "gameOne": 55.9,
+   "later": 54.2,
    "n": 900
   },
   "hydrorock": {
-   "matches": 55.1,
-   "gameOne": 54.4,
-   "later": 52.6,
+   "matches": 54.9,
+   "gameOne": 53.4,
+   "later": 52.7,
    "n": 900
   },
   "marducontrol": {
-   "matches": 50.4,
-   "gameOne": 49.9,
-   "later": 49.8,
+   "matches": 49.7,
+   "gameOne": 49.3,
+   "later": 49.4,
    "n": 900
   },
   "mill": {
-   "matches": 28.9,
-   "gameOne": 38.6,
-   "later": 34.5,
+   "matches": 28.2,
+   "gameOne": 37.8,
+   "later": 33.7,
    "n": 900
   },
   "monoblack": {
-   "matches": 66.3,
+   "matches": 66.1,
    "gameOne": 61.3,
-   "later": 60.1,
+   "later": 59.7,
    "n": 900
   },
   "monoblue": {
-   "matches": 47.1,
-   "gameOne": 45.2,
-   "later": 49.5,
+   "matches": 46.1,
+   "gameOne": 44.4,
+   "later": 48.8,
    "n": 900
   },
   "monogreen": {
-   "matches": 71.8,
-   "gameOne": 66.6,
-   "later": 64.8,
+   "matches": 70.6,
+   "gameOne": 66.3,
+   "later": 63.8,
    "n": 900
   },
   "monowhite": {
-   "matches": 56.6,
-   "gameOne": 57.1,
-   "later": 53.2,
+   "matches": 61.8,
+   "gameOne": 62.4,
+   "later": 56,
    "n": 900
   },
   "muster": {
-   "matches": 53.1,
-   "gameOne": 55.2,
-   "later": 50,
+   "matches": 53.3,
+   "gameOne": 55.3,
+   "later": 50.4,
    "n": 900
   },
   "pall": {
-   "matches": 49,
-   "gameOne": 53.2,
-   "later": 47.4,
+   "matches": 48.9,
+   "gameOne": 52.7,
+   "later": 47.5,
    "n": 900
   },
   "rabble": {
-   "matches": 68.2,
-   "gameOne": 60.7,
-   "later": 65,
+   "matches": 67.9,
+   "gameOne": 60.9,
+   "later": 64.7,
    "n": 900
   },
   "reeve": {
-   "matches": 63.8,
-   "gameOne": 58.1,
-   "later": 60.3,
+   "matches": 63.6,
+   "gameOne": 57.4,
+   "later": 60.2,
    "n": 900
   },
   "silt": {
-   "matches": 20.6,
-   "gameOne": 21.2,
-   "later": 32.8,
+   "matches": 20.3,
+   "gameOne": 21,
+   "later": 32.5,
    "n": 900
   }
  },
@@ -138,7 +138,7 @@
    "n": 60
   },
   "abyssalume|monowhite": {
-   "w": 40,
+   "w": 38,
    "n": 60
   },
   "abyssalume|muster": {
@@ -198,7 +198,7 @@
    "n": 60
   },
   "corona|monowhite": {
-   "w": 19,
+   "w": 30,
    "n": 60
   },
   "corona|muster": {
@@ -258,7 +258,7 @@
    "n": 60
   },
   "countersnake|monowhite": {
-   "w": 27,
+   "w": 15,
    "n": 60
   },
   "countersnake|muster": {
@@ -318,7 +318,7 @@
    "n": 60
   },
   "drakonyx|monowhite": {
-   "w": 25,
+   "w": 23,
    "n": 60
   },
   "drakonyx|muster": {
@@ -378,7 +378,7 @@
    "n": 60
   },
   "hydrorock|monowhite": {
-   "w": 34,
+   "w": 32,
    "n": 60
   },
   "hydrorock|muster": {
@@ -438,7 +438,7 @@
    "n": 60
   },
   "marducontrol|monowhite": {
-   "w": 21,
+   "w": 14,
    "n": 60
   },
   "marducontrol|muster": {
@@ -498,7 +498,7 @@
    "n": 60
   },
   "mill|monowhite": {
-   "w": 17,
+   "w": 11,
    "n": 60
   },
   "mill|muster": {
@@ -558,7 +558,7 @@
    "n": 60
   },
   "monoblack|monowhite": {
-   "w": 40,
+   "w": 38,
    "n": 60
   },
   "monoblack|muster": {
@@ -618,7 +618,7 @@
    "n": 60
   },
   "monoblue|monowhite": {
-   "w": 24,
+   "w": 15,
    "n": 60
   },
   "monoblue|muster": {
@@ -678,7 +678,7 @@
    "n": 60
   },
   "monogreen|monowhite": {
-   "w": 40,
+   "w": 29,
    "n": 60
   },
   "monogreen|muster": {
@@ -702,63 +702,63 @@
    "n": 60
   },
   "monowhite|abyssalume": {
-   "w": 20,
+   "w": 22,
    "n": 60
   },
   "monowhite|corona": {
-   "w": 41,
+   "w": 30,
    "n": 60
   },
   "monowhite|countersnake": {
-   "w": 33,
+   "w": 45,
    "n": 60
   },
   "monowhite|drakonyx": {
-   "w": 35,
+   "w": 37,
    "n": 60
   },
   "monowhite|hydrorock": {
-   "w": 26,
+   "w": 28,
    "n": 60
   },
   "monowhite|marducontrol": {
-   "w": 39,
+   "w": 46,
    "n": 60
   },
   "monowhite|mill": {
-   "w": 43,
+   "w": 49,
    "n": 60
   },
   "monowhite|monoblack": {
-   "w": 20,
+   "w": 22,
    "n": 60
   },
   "monowhite|monoblue": {
-   "w": 36,
+   "w": 45,
    "n": 60
   },
   "monowhite|monogreen": {
-   "w": 20,
+   "w": 31,
    "n": 60
   },
   "monowhite|muster": {
-   "w": 32,
+   "w": 30,
    "n": 60
   },
   "monowhite|pall": {
-   "w": 55,
+   "w": 56,
    "n": 60
   },
   "monowhite|rabble": {
-   "w": 41,
+   "w": 43,
    "n": 60
   },
   "monowhite|reeve": {
-   "w": 14,
+   "w": 16,
    "n": 60
   },
   "monowhite|silt": {
-   "w": 54,
+   "w": 56,
    "n": 60
   },
   "muster|abyssalume": {
@@ -802,7 +802,7 @@
    "n": 60
   },
   "muster|monowhite": {
-   "w": 28,
+   "w": 30,
    "n": 60
   },
   "muster|pall": {
@@ -862,7 +862,7 @@
    "n": 60
   },
   "pall|monowhite": {
-   "w": 5,
+   "w": 4,
    "n": 60
   },
   "pall|muster": {
@@ -922,7 +922,7 @@
    "n": 60
   },
   "rabble|monowhite": {
-   "w": 19,
+   "w": 17,
    "n": 60
   },
   "rabble|muster": {
@@ -982,7 +982,7 @@
    "n": 60
   },
   "reeve|monowhite": {
-   "w": 46,
+   "w": 44,
    "n": 60
   },
   "reeve|muster": {
@@ -1042,7 +1042,7 @@
    "n": 60
   },
   "silt|monowhite": {
-   "w": 6,
+   "w": 4,
    "n": 60
   },
   "silt|muster": {

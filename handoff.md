@@ -5,7 +5,7 @@
 ## State of the world
 - **The game**: a rules engine, a world, a Convocation of **eighteen formats** with fields and a door, and a pilot. Pool **345**, forty-one cards a mono colour; R-145 is the last rule entry. `pnpm viewer` runs it.
 - **The pilot is version 217.** Books 214 to 217 play the five cards added after the session and touch nothing else. **The rating table is v1.9**, built on pilot 213, and has not seen those five; the builder, the drafter and the sideboard AI read it.
-- **Tables of record**: all eighteen formats and the two gates without a door (Nightbower, Volmaw) stand on pilot 213 and v1.9 (books 214 to 217 change none of their games), 60 matches a pairing on one seed. A list's own error is 3 to 4 points. The study control `open-no-power` is still pilot 195's.
+- **Tables of record**: all eighteen formats and the two gates without a door (Nightbower, Volmaw) stand on pilot 213 and v1.9 (books 214 to 217 change none of their games; the pairings of the Marshal's two lists were played again on 217), 60 matches a pairing on one seed. A list's own error is 3 to 4 points. The study control `open-no-power` is still pilot 195's.
 - **Leaders, in matches**:
 
 | Format | First | Second |
@@ -21,18 +21,18 @@
 | Sultai | the Reeve 74.3 | Hydro Rock 72.0 |
 | Abzan | the Chancel 60.8 | Dungrove Auras 58.0 |
 | Temur | Temur Snakes (the Reaper) 75.0 | Emerald Snakes 64.4 |
-| Bant | Bant Sower 72.7 | Sour Worms 59.4 |
+| Bant | Bant Sower 72.5 | Sour Worms 59.2 |
 | Bodies | Emerald Snakes 72.3 | Reaper Clio 68.2 |
 | Nothing Dear | Emerald Snakes 71.3 | the Minefield 63.3 |
 | Nothing Sudden | Bant Flash Snakes 72.1 | Emerald Snakes 66.9 |
 | Nothing Weak | Corona Collapse 80.7 | the Rabble 79.2 |
 | Hearthspire | the Rabble 64.0 | Mardu Control 63.3 |
-| Burnfallow | Dungrove Druids 71.8 | the Rabble 68.2 |
+| Burnfallow | Dungrove Druids 70.6 | the Rabble 67.9 |
 | Nightbower (no door) | the Muster 68.0 | Mardu Control 65.9 |
 | Volmaw (no door) | the Stampede 73.5 | the Undertow 71.4 |
 
 - **Tests**: 1,609 passed, 2 skipped, no failures and no Errors line (2026-12-31, in three shards); typecheck clean.
-- **Git**: Session 80 is committed (`a30e6be9`, its analysis `613be83d`) and **not pushed**; the five cards after it are committed on top, not pushed either. The deployed site is Session 79's: pilot 213 on v1.8, without Burnfallow. Push only when Chris asks, after `pnpm build:web`.
+- **Git**: Session 80 and the five cards after it (`88317988`) are pushed (2026-12-31). The Marshal's two adoptions with their tables followed (2027-01-01). The deployed site plays pilot 217 on v1.9, with Burnfallow open. Push only when Chris asks, after `pnpm build:web`.
 
 ## This session
 Brief `docs/briefs/session-80-brief.md`, Parts 0 to 5 done. Matches are 160 a pairing over two seeds unless said.
@@ -121,7 +121,7 @@ Its lists do best in Nothing Sudden, Burnfallow and Nightbower, and worst in Bod
 | Molten Tide | {R} instant, custom, tier 1 | R-145 | the Rabble has no use for it; in a big-mana red list 216 of 480, against Highland Ritual's 239 |
 | Gaea's Touch | tier 1 | R-144 | 221 of 480 for Rancor, which makes 252 |
 
-- Four of the five needed a pilot rule (books 214 to 217). None is in a registered list.
+- Four of the five needed a pilot rule (books 214 to 217). The Marshal is in two registered lists (190); the other four are in none.
 
 **Deviations**
 1. **Bant's Thicket was fixed outside the brief's five lists.** v1.9 sided its Pacifism out and it fell 6.2 points; `protect` on Pacifism is +4.1 ± 2.1, and it is back at 47.4.
@@ -142,7 +142,7 @@ Numbers are kept; new ones start at 184. Owner in brackets: **I** the implemente
 - **189 [I]** — The Mox Jets nine built fifteens gained in v1.9 are never sided in: a wasted slot, not a loss.
 
 *The five new cards*
-- **190 [C]** — None has a home. The Marshal is the one that earned a trial in matches (mono-white at Burnfallow, White Skies); the other four want a list built around them.
+- **190 [C]** — **The Marshal is in two lists, on his word** (2027-01-01): mono-white at Burnfallow for Glorious Anthem (+5.9 ± 1.2; table 56.6 to 61.8) and White Skies in Bant for Restoration Angel (+3.2 ± 1.5; table 47.1 to 50.0). The King's place at Burnfallow was worth +7.5, and he kept the King. Below the bar in Abzan's White Skies; not legal in Peasant. The other four new cards have no home and want a list built around them.
 - **191 [P]** — **The rating has not seen them**, and Peasant's score lacks the three it may play (Nightmare, Molten Tide, Gaea's Touch). They read their tier's mean until the next rebuild.
 - **192 [I]** — The pilot weighs the Marshal's block bonus once blocks are chosen, not while it chooses them, and it does not plan an attack around a Tide and a pump.
 

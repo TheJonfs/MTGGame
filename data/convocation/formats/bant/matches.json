@@ -1,78 +1,78 @@
 {
  "_comment": "The Open in matches (ADR-171): the table of record's match, game-one and games-two-and-three columns by list. Written by `pnpm open:rr --matches-report <shards> --record` — do not edit by hand. docs/reference/open-lists.md is generated from it.",
- "when": "2026-12-31",
+ "when": "2027-01-01",
  "matchesAPairing": 60,
  "byList": {
   "auras": {
-   "matches": 52.4,
-   "gameOne": 48.8,
-   "later": 52.7,
+   "matches": 52,
+   "gameOne": 48.5,
+   "later": 52.3,
    "n": 660
   },
   "countersnake": {
-   "matches": 49.1,
-   "gameOne": 53.6,
-   "later": 48.2,
+   "matches": 48.6,
+   "gameOne": 53.2,
+   "later": 48,
    "n": 660
   },
   "hexaura": {
-   "matches": 49.7,
-   "gameOne": 51.5,
-   "later": 49.1,
+   "matches": 49.8,
+   "gameOne": 52.1,
+   "later": 48.9,
    "n": 660
   },
   "locks": {
-   "matches": 53,
-   "gameOne": 52.6,
-   "later": 52.5,
+   "matches": 53.6,
+   "gameOne": 52.9,
+   "later": 53.1,
    "n": 660
   },
   "silt": {
-   "matches": 30.7,
-   "gameOne": 33.9,
-   "later": 38.1,
+   "matches": 27.8,
+   "gameOne": 32.3,
+   "later": 36.1,
    "n": 660
   },
   "skies": {
-   "matches": 56.7,
-   "gameOne": 52.6,
-   "later": 55.5,
+   "matches": 57.4,
+   "gameOne": 53.2,
+   "later": 56.2,
    "n": 660
   },
   "sourworms": {
-   "matches": 59.4,
+   "matches": 59.2,
    "gameOne": 53.6,
-   "later": 57.5,
+   "later": 57.2,
    "n": 660
   },
   "sower": {
-   "matches": 72.7,
-   "gameOne": 64.2,
-   "later": 66.9,
+   "matches": 72.5,
+   "gameOne": 63.8,
+   "later": 66.8,
    "n": 660
   },
   "thicket": {
-   "matches": 47.4,
-   "gameOne": 47.6,
-   "later": 48.2,
+   "matches": 47.1,
+   "gameOne": 47.3,
+   "later": 48,
    "n": 660
   },
   "uwskies": {
-   "matches": 36.4,
-   "gameOne": 39.5,
-   "later": 40.4,
+   "matches": 36.8,
+   "gameOne": 39.7,
+   "later": 41.3,
    "n": 660
   },
   "wskies": {
-   "matches": 47.1,
-   "gameOne": 52.4,
-   "later": 46,
+   "matches": 50,
+   "gameOne": 54.4,
+   "later": 47.5,
    "n": 660
   },
   "wurmspeaker": {
-   "matches": 45.5,
-   "gameOne": 49.5,
-   "later": 45.3,
+   "matches": 45,
+   "gameOne": 49.1,
+   "later": 45.1,
    "n": 660
   }
  },
@@ -114,7 +114,7 @@
    "n": 60
   },
   "auras|wskies": {
-   "w": 25,
+   "w": 22,
    "n": 60
   },
   "auras|wurmspeaker": {
@@ -158,7 +158,7 @@
    "n": 60
   },
   "countersnake|wskies": {
-   "w": 37,
+   "w": 34,
    "n": 60
   },
   "countersnake|wurmspeaker": {
@@ -202,7 +202,7 @@
    "n": 60
   },
   "hexaura|wskies": {
-   "w": 14,
+   "w": 15,
    "n": 60
   },
   "hexaura|wurmspeaker": {
@@ -246,7 +246,7 @@
    "n": 60
   },
   "locks|wskies": {
-   "w": 50,
+   "w": 54,
    "n": 60
   },
   "locks|wurmspeaker": {
@@ -290,7 +290,7 @@
    "n": 60
   },
   "silt|wskies": {
-   "w": 34,
+   "w": 15,
    "n": 60
   },
   "silt|wurmspeaker": {
@@ -334,7 +334,7 @@
    "n": 60
   },
   "skies|wskies": {
-   "w": 41,
+   "w": 46,
    "n": 60
   },
   "skies|wurmspeaker": {
@@ -378,7 +378,7 @@
    "n": 60
   },
   "sourworms|wskies": {
-   "w": 28,
+   "w": 27,
    "n": 60
   },
   "sourworms|wurmspeaker": {
@@ -422,7 +422,7 @@
    "n": 60
   },
   "sower|wskies": {
-   "w": 49,
+   "w": 48,
    "n": 60
   },
   "sower|wurmspeaker": {
@@ -466,7 +466,7 @@
    "n": 60
   },
   "thicket|wskies": {
-   "w": 21,
+   "w": 19,
    "n": 60
   },
   "thicket|wurmspeaker": {
@@ -510,7 +510,7 @@
    "n": 60
   },
   "uwskies|wskies": {
-   "w": 24,
+   "w": 27,
    "n": 60
   },
   "uwskies|wurmspeaker": {
@@ -518,47 +518,47 @@
    "n": 60
   },
   "wskies|auras": {
-   "w": 35,
+   "w": 38,
    "n": 60
   },
   "wskies|countersnake": {
-   "w": 23,
-   "n": 60
-  },
-  "wskies|hexaura": {
-   "w": 46,
-   "n": 60
-  },
-  "wskies|locks": {
-   "w": 10,
-   "n": 60
-  },
-  "wskies|silt": {
    "w": 26,
    "n": 60
   },
+  "wskies|hexaura": {
+   "w": 45,
+   "n": 60
+  },
+  "wskies|locks": {
+   "w": 6,
+   "n": 60
+  },
+  "wskies|silt": {
+   "w": 45,
+   "n": 60
+  },
   "wskies|skies": {
-   "w": 19,
+   "w": 14,
    "n": 60
   },
   "wskies|sourworms": {
-   "w": 32,
+   "w": 33,
    "n": 60
   },
   "wskies|sower": {
-   "w": 11,
+   "w": 12,
    "n": 60
   },
   "wskies|thicket": {
-   "w": 39,
+   "w": 41,
    "n": 60
   },
   "wskies|uwskies": {
-   "w": 36,
+   "w": 33,
    "n": 60
   },
   "wskies|wurmspeaker": {
-   "w": 34,
+   "w": 37,
    "n": 60
   },
   "wurmspeaker|auras": {
@@ -602,7 +602,7 @@
    "n": 60
   },
   "wurmspeaker|wskies": {
-   "w": 26,
+   "w": 23,
    "n": 60
   }
  }

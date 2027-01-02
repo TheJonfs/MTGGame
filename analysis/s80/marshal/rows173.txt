@@ -1,0 +1,6 @@
+burnfallow monowhite anthem glorious_anthem:4:marshal_of_the_pure
+burnfallow monowhite king king_of_the_plains:4:marshal_of_the_pure
+burnfallow monowhite keeper vigil_keeper:4:marshal_of_the_pure
+abzan wskies vitalist vitalist:4:marshal_of_the_pure
+bant wskies vitalist vitalist:4:marshal_of_the_pure
+bant wskies resto restoration_angel:4:marshal_of_the_pure
