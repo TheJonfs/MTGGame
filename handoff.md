@@ -32,7 +32,7 @@
 | Volmaw (no door) | the Stampede 73.5 | the Undertow 71.4 |
 
 - **Tests**: 1,609 passed, 2 skipped, no failures and no Errors line (2026-12-31, in three shards); typecheck clean.
-- **Git**: Session 80 and the five cards after it (`88317988`) are pushed (2026-12-31). The Marshal's two adoptions with their tables followed (2027-01-01). The deployed site plays pilot 217 on v1.9, with Burnfallow open. Push only when Chris asks, after `pnpm build:web`.
+- **Git**: Session 80 and the five cards after it (`88317988`) are pushed (2026-12-31). The Marshal's two adoptions with their tables, and two table fixes for Frontier Outpost (its Aura beside the land, its modes in words), are pushed (2027-01-01). The deployed site plays pilot 217 on v1.9, with Burnfallow open. Push only when Chris asks, after `pnpm build:web`.
 
 ## This session
 Brief `docs/briefs/session-80-brief.md`, Parts 0 to 5 done. Matches are 160 a pairing over two seeds unless said.

@@ -1,6 +1,6 @@
 /** Prose labels for actions, targets, and events — the log and decision panel speak these. */
 import type { ResolvedTarget } from "@shandalar/cards";
-import type { Action, GameState } from "@shandalar/engine";
+import { abilitiesOf, type Action, type EngineCtx, type GameState } from "@shandalar/engine";
 import type { CardDef } from "@shandalar/cards";
 
 export function cardName(pool: Map<string, CardDef>, cardId: string): string {
@@ -36,8 +36,8 @@ export function actionLabel(state: GameState, pool: Map<string, CardDef>, a: Act
     case "playLand": return `Play ${name(a.objectId)}`;
     case "castSpell": return `Cast ${name(a.objectId)}${a.x !== undefined ? ` (X=${a.x})` : ""}${a.mode !== undefined ? ` — ${pool.get(state.objects[a.objectId]?.cardId ?? "")?.modes?.[a.mode]?.label ?? `mode ${a.mode + 1}`}` : ""}${targets(a.targets)}`;
     case "activateAbility": {
-      // S29 (Arc Mage): a modal activation names its mode.
-      const modeLabel = a.mode !== undefined ? (() => { const o = state.objects[a.objectId]; const ab = o ? pool.get(o.cardId)?.abilities?.[a.abilityIndex] : undefined; return ab && ab.kind === "activated" ? ab.modes?.[a.mode]?.label : undefined; })() : undefined;
+      // S29 (Arc Mage): a modal activation names its mode — a granted ability's too (Frontier Outpost's land).
+      const modeLabel = a.mode !== undefined ? (() => { const ab = abilitiesOf({ state, defs: { def: (id: string) => pool.get(id)! } } as unknown as EngineCtx, a.objectId)[a.abilityIndex]?.ability; return ab && ab.kind === "activated" ? ab.modes?.[a.mode]?.label : undefined; })() : undefined;
       return `Activate ${name(a.objectId)}${modeLabel ? ` — ${modeLabel}` : ""}${a.x !== undefined ? ` (X=${a.x})` : ""}${targets(a.targets)}`;
     }
     case "tapForMana": return `Tap ${name(a.objectId)} for mana`;

@@ -89,26 +89,23 @@ function PermanentsRow(props: BoardProps & { player: PlayerId; mirrored?: boolea
     <CardTile key={id} ctx={ctx} obj={getObject(state, id)} small={small} onHover={onHover} onClick={onClick} selected={selected === id} extraClass={classFor?.(id)} controller={ctl(id)} />
   );
 
+  /** A permanent of the row with whatever is attached to it beside it — a land (Frontier Outpost) like any other. */
+  const hosted = (id: string, small = false) =>
+    held(id) || attachments.has(id) ? (
+      <div className={`host-group${held(id) ? " staged-away" : ""}`} key={id} aria-hidden={held(id) || undefined}>
+        {tile(id, small)}
+        {attachments.has(id) && <AttachStack ids={attachments.get(id)!} tile={tile} />}
+      </div>
+    ) : (
+      tile(id, small)
+    );
+
   const creaturesRow = (
     <div className="zone-row">
-      {rest.map((id) =>
-        held(id) ? (
-          <div className="host-group staged-away" key={id} aria-hidden>
-            {tile(id)}
-            {attachments.has(id) && <AttachStack ids={attachments.get(id)!} tile={tile} />}
-          </div>
-        ) : attachments.has(id) ? (
-          <div className="host-group" key={id}>
-            {tile(id)}
-            <AttachStack ids={attachments.get(id)!} tile={tile} />
-          </div>
-        ) : (
-          tile(id)
-        ),
-      )}
+      {rest.map((id) => hosted(id))}
     </div>
   );
-  const landsRow = <div className="zone-row lands">{lands.map((id) => tile(id, true))}</div>;
+  const landsRow = <div className="zone-row lands">{lands.map((id) => hosted(id, true))}</div>;
   // S10 playtest: the opponent's lands sit nearest their hand (mirrored),
   // their creatures nearest the center — like sitting across a real table.
   return mirrored ? (

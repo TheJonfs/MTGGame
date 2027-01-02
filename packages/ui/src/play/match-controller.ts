@@ -1498,11 +1498,12 @@ export class MatchController {
     if (!o) return;
     this.beginCast(this.phase.sourceObjectId, o.variants);
   }
-  /** A mode's printed label — a spell's `modes`, or the activated ability's. */
+  /** A mode's printed label — a spell's `modes`, or the activated ability's (found in the engine's own list, so an ability
+   * another permanent grants has its words too: Frontier Outpost's land). */
   private modeLabel(objectId: string, action: Action): string {
     const mode = (action as { mode?: number }).mode ?? 0;
     const d = this.pool.get(this.game.state.objects[objectId]?.cardId ?? "");
-    const ab = action.type === "activateAbility" ? d?.abilities?.[action.abilityIndex] : undefined;
+    const ab = action.type === "activateAbility" ? abilitiesOf(this.game.ctx, objectId)[action.abilityIndex]?.ability : undefined;
     const label = action.type === "activateAbility" ? (ab && "modes" in ab ? ab.modes?.[mode]?.label : undefined) : d?.modes?.[mode]?.label;
     return label ?? `Mode ${mode + 1}`;
   }
